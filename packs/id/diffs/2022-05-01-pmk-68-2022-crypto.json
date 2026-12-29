@@ -1,0 +1,57 @@
+{
+  "$schema": "../../../schemas/policy-diff.schema.json",
+  "schema_version": "1.0.0",
+  "id": "2022-05-01-pmk-68-2022-crypto",
+  "jurisdiction": "ID",
+  "pack_id": "id",
+  "title": "PMK 68/2022: PPN and PPh 22 on crypto assets",
+  "summary": "Crypto transfers take PPN of 1% or 2% of the PPN rate and final PPh 22 of 0.1% or 0.2%, depending on whether the platform is registered.",
+  "legal_basis": [
+    {
+      "title": "PMK 68/PMK.03/2022",
+      "instrument": "PMK 68/PMK.03/2022",
+      "url": "https://jdih.kemenkeu.go.id/download/7e87ffb9-d6b1-41a1-8f57-1ad6b868feec/68~PMK.03~2022Per.pdf",
+      "pinpoint": "Pasal 21, 22, 30 dan 33: berlaku 1 Mei 2022",
+      "publisher": "Kementerian Keuangan"
+    }
+  ],
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-29",
+    "notes": "Read in the official instrument text through a text extraction of the PDF."
+  },
+  "changes": [
+    {
+      "id": "2022-05-01-pmk-68-2022-crypto-coverage",
+      "effective_from": "2022-05-01",
+      "change_type": "treatment_added",
+      "summary": "Crypto transfers take PPN of 1% or 2% of the PPN rate and final PPh 22 of 0.1% or 0.2%, depending on whether the platform is registered.",
+      "affected": {
+        "tax_ids": [
+          "ppn",
+          "pph22"
+        ],
+        "treatment_ids": [
+          "ppn-crypto-registered",
+          "ppn-crypto-unregistered",
+          "ppn-crypto-mining-service",
+          "pph22-crypto-domestic",
+          "pph22-crypto-unregistered",
+          "pph22-crypto-mining"
+        ],
+        "semantic_codes": [
+          "standard",
+          "final"
+        ]
+      },
+      "migration_impact": {
+        "severity": "high",
+        "summary": "Select the treatment by taxpayer and transaction scope, then apply the stated base. The library does not compute the tax.",
+        "systems": [
+          "invoicing",
+          "filing"
+        ]
+      }
+    }
+  ]
+}

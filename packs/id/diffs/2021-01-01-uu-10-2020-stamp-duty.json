@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schemas/policy-diff.schema.json",
+  "schema_version": "1.0.0",
+  "id": "2021-01-01-uu-10-2020-stamp-duty",
+  "jurisdiction": "ID",
+  "pack_id": "id",
+  "title": "UU 10/2020: single stamp duty of IDR 10,000",
+  "summary": "One rate of IDR 10,000 per document replaces the earlier two rates. Documents stating money are dutiable above IDR 5 million.",
+  "legal_basis": [
+    {
+      "title": "UU 10/2020",
+      "instrument": "UU 10/2020",
+      "url": "https://jdih.setkab.go.id/PUUdoc/176264/UU_Nomor_10_Tahun_2020.pdf",
+      "pinpoint": "Pasal 3-5, 7 dan 32: tarif tetap Rp10.000, berlaku 1 Januari 2021",
+      "publisher": "Sekretariat Kabinet"
+    }
+  ],
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-29",
+    "notes": "Read in the official instrument text through a text extraction of the PDF."
+  },
+  "changes": [
+    {
+      "id": "2021-01-01-uu-10-2020-stamp-duty-coverage",
+      "effective_from": "2021-01-01",
+      "change_type": "treatment_added",
+      "summary": "One rate of IDR 10,000 per document replaces the earlier two rates. Documents stating money are dutiable above IDR 5 million.",
+      "affected": {
+        "tax_ids": [
+          "bea-meterai"
+        ],
+        "treatment_ids": [
+          "meterai-document",
+          "meterai-exempt"
+        ],
+        "semantic_codes": [
+          "standard",
+          "exempt"
+        ]
+      },
+      "migration_impact": {
+        "severity": "medium",
+        "summary": "Select the treatment by taxpayer and transaction scope, then apply the stated base. The library does not compute the tax.",
+        "systems": [
+          "invoicing",
+          "filing"
+        ]
+      }
+    }
+  ]
+}

@@ -81,7 +81,7 @@ npm run validate
 npm run build
 ```
 
-`npm run validate` checks `packs/_template` and `packs/id` against the JSON Schemas and the integrity rules (successor links, non-overlapping dates, citations on verified rates).
+`npm run validate` checks every pack under `packs/` against the JSON Schemas and the integrity rules (successor links, non-overlapping dates, citations on verified rates).
 
 Resolve the Indonesia standard VAT treatment on a date:
 
@@ -106,7 +106,9 @@ The package name is `open-tax`, license `MPL-2.0`, `private` false. Schemas are 
 
 Copy [`packs/_template`](packs/_template) to `packs/<iso>/`. The step-by-step maintainer guide is [CONTRIBUTING.md](CONTRIBUTING.md#become-a-country-pack-maintainer). How a local rule lands on a universal key is [benchmarks/global-comparison.md](benchmarks/global-comparison.md).
 
-The first real pack is [Indonesia](packs/id/README.md): PPN (including the 1 April 2022 move from 10% to 11%, and PMK 131/2024 from 1 January 2025), the dibebaskan / tidak dipungut / non-objek split, and starter PPh 21, 22, 23, 4(2), and 26 categories. Monthly TER percentages, PPh 22 percentages, PPh 4(2) percentages, and PPnBM rates are not invented to fill the file.
+The deepest pack is [Indonesia](packs/id/README.md): PPN and PPnBM with their history, PPh 4(2), 15, 21 (including the full TER tables), 22, 23, 26 and corporate income tax, stamp duty, regional-tax ceilings, and the DJP payment-code dictionary. What it leaves out, such as treaty rates and actual regional rates, is listed there. A gap is never filled with an invented number.
+
+Starter packs cover [Singapore](packs/sg/README.md), [Malaysia](packs/my/README.md), [China](packs/cn/README.md) and [India](packs/in/README.md): the main consumption-tax rates and, except for India, headline income tax.
 
 ## Corrections
 
@@ -120,7 +122,8 @@ A pull request that changes a regulated rule must cite the source, keep `effecti
 | --- | --- |
 | `schemas/` | JSON Schema draft 2020-12 for regimes, policy diffs, and dictionary entries |
 | `packs/_template/` | Copy-paste starter |
-| `packs/id/` | Indonesia starter |
+| `packs/id/` | Indonesia |
+| `packs/sg/`, `packs/my/`, `packs/cn/`, `packs/in/` | Singapore, Malaysia, China and India starters |
 | `benchmarks/` | How other administrations and open projects relate to the four layers |
 | `packages/open-tax/` | TypeScript ESM and CJS library, and the `open-tax` command |
 | `packaging/homebrew/` | Homebrew formula template for `glc-works/tap` |

@@ -1,0 +1,314 @@
+{
+  "$schema": "../../../schemas/dictionary-entry.schema.json",
+  "schema_version": "1.0.0",
+  "dictionary_id": "id-ptkp-status",
+  "jurisdiction": "ID",
+  "pack_id": "id",
+  "kind": "other",
+  "name": "PTKP status codes",
+  "authority": "Direktorat Jenderal Pajak",
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-29",
+    "notes": "Amounts read in the regulation. The government has announced a change for 2027 without an amount or a regulation as of 29 December 2026."
+  },
+  "notes": "Status is fixed on 1 January of the tax year, with at most three dependants. Amounts add up from the PTKP parameters of pph21-last-period. K/I statuses are for the annual return; the TER table has no category for them.",
+  "entries": [
+    {
+      "code": "TK/0",
+      "name": "Single, 0 dependants",
+      "description": "PTKP IDR 54,000,000 a year.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-ter-monthly-a",
+        "semantic_code": "withholding",
+        "notes": "Monthly TER category for this status. TER applies from 1 January 2024."
+      },
+      "legal_citations": [
+        {
+          "title": "Penyesuaian Besarnya Penghasilan Tidak Kena Pajak",
+          "instrument": "PMK 101/PMK.010/2016",
+          "url": "https://fiskal.kemenkeu.go.id/files/peraturan/file/PMK1010102016.pdf",
+          "pinpoint": "Pasal 1 dan 3: berlaku mulai Tahun Pajak 2016",
+          "publisher": "Kementerian Keuangan"
+        },
+        {
+          "title": "PP 58/2023",
+          "instrument": "PP 58/2023",
+          "url": "https://jdih.kemenkeu.go.id/download/e47c3fc4-a912-4bf1-bcad-335fee3f71f8/2023pp058.pdf",
+          "pinpoint": "Pasal 2 ayat (4): kategori TER",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2016-01-01"
+    },
+    {
+      "code": "TK/1",
+      "name": "Single, 1 dependant",
+      "description": "PTKP IDR 58,500,000 a year.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-ter-monthly-a",
+        "semantic_code": "withholding",
+        "notes": "Monthly TER category for this status. TER applies from 1 January 2024."
+      },
+      "legal_citations": [
+        {
+          "title": "Penyesuaian Besarnya Penghasilan Tidak Kena Pajak",
+          "instrument": "PMK 101/PMK.010/2016",
+          "url": "https://fiskal.kemenkeu.go.id/files/peraturan/file/PMK1010102016.pdf",
+          "pinpoint": "Pasal 1 dan 3: berlaku mulai Tahun Pajak 2016",
+          "publisher": "Kementerian Keuangan"
+        },
+        {
+          "title": "PP 58/2023",
+          "instrument": "PP 58/2023",
+          "url": "https://jdih.kemenkeu.go.id/download/e47c3fc4-a912-4bf1-bcad-335fee3f71f8/2023pp058.pdf",
+          "pinpoint": "Pasal 2 ayat (4): kategori TER",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2016-01-01"
+    },
+    {
+      "code": "TK/2",
+      "name": "Single, 2 dependants",
+      "description": "PTKP IDR 63,000,000 a year.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-ter-monthly-b",
+        "semantic_code": "withholding",
+        "notes": "Monthly TER category for this status. TER applies from 1 January 2024."
+      },
+      "legal_citations": [
+        {
+          "title": "Penyesuaian Besarnya Penghasilan Tidak Kena Pajak",
+          "instrument": "PMK 101/PMK.010/2016",
+          "url": "https://fiskal.kemenkeu.go.id/files/peraturan/file/PMK1010102016.pdf",
+          "pinpoint": "Pasal 1 dan 3: berlaku mulai Tahun Pajak 2016",
+          "publisher": "Kementerian Keuangan"
+        },
+        {
+          "title": "PP 58/2023",
+          "instrument": "PP 58/2023",
+          "url": "https://jdih.kemenkeu.go.id/download/e47c3fc4-a912-4bf1-bcad-335fee3f71f8/2023pp058.pdf",
+          "pinpoint": "Pasal 2 ayat (4): kategori TER",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2016-01-01"
+    },
+    {
+      "code": "TK/3",
+      "name": "Single, 3 dependants",
+      "description": "PTKP IDR 67,500,000 a year.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-ter-monthly-b",
+        "semantic_code": "withholding",
+        "notes": "Monthly TER category for this status. TER applies from 1 January 2024."
+      },
+      "legal_citations": [
+        {
+          "title": "Penyesuaian Besarnya Penghasilan Tidak Kena Pajak",
+          "instrument": "PMK 101/PMK.010/2016",
+          "url": "https://fiskal.kemenkeu.go.id/files/peraturan/file/PMK1010102016.pdf",
+          "pinpoint": "Pasal 1 dan 3: berlaku mulai Tahun Pajak 2016",
+          "publisher": "Kementerian Keuangan"
+        },
+        {
+          "title": "PP 58/2023",
+          "instrument": "PP 58/2023",
+          "url": "https://jdih.kemenkeu.go.id/download/e47c3fc4-a912-4bf1-bcad-335fee3f71f8/2023pp058.pdf",
+          "pinpoint": "Pasal 2 ayat (4): kategori TER",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2016-01-01"
+    },
+    {
+      "code": "K/0",
+      "name": "Married, 0 dependants",
+      "description": "PTKP IDR 58,500,000 a year.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-ter-monthly-a",
+        "semantic_code": "withholding",
+        "notes": "Monthly TER category for this status. TER applies from 1 January 2024."
+      },
+      "legal_citations": [
+        {
+          "title": "Penyesuaian Besarnya Penghasilan Tidak Kena Pajak",
+          "instrument": "PMK 101/PMK.010/2016",
+          "url": "https://fiskal.kemenkeu.go.id/files/peraturan/file/PMK1010102016.pdf",
+          "pinpoint": "Pasal 1 dan 3: berlaku mulai Tahun Pajak 2016",
+          "publisher": "Kementerian Keuangan"
+        },
+        {
+          "title": "PP 58/2023",
+          "instrument": "PP 58/2023",
+          "url": "https://jdih.kemenkeu.go.id/download/e47c3fc4-a912-4bf1-bcad-335fee3f71f8/2023pp058.pdf",
+          "pinpoint": "Pasal 2 ayat (4): kategori TER",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2016-01-01"
+    },
+    {
+      "code": "K/1",
+      "name": "Married, 1 dependant",
+      "description": "PTKP IDR 63,000,000 a year.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-ter-monthly-b",
+        "semantic_code": "withholding",
+        "notes": "Monthly TER category for this status. TER applies from 1 January 2024."
+      },
+      "legal_citations": [
+        {
+          "title": "Penyesuaian Besarnya Penghasilan Tidak Kena Pajak",
+          "instrument": "PMK 101/PMK.010/2016",
+          "url": "https://fiskal.kemenkeu.go.id/files/peraturan/file/PMK1010102016.pdf",
+          "pinpoint": "Pasal 1 dan 3: berlaku mulai Tahun Pajak 2016",
+          "publisher": "Kementerian Keuangan"
+        },
+        {
+          "title": "PP 58/2023",
+          "instrument": "PP 58/2023",
+          "url": "https://jdih.kemenkeu.go.id/download/e47c3fc4-a912-4bf1-bcad-335fee3f71f8/2023pp058.pdf",
+          "pinpoint": "Pasal 2 ayat (4): kategori TER",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2016-01-01"
+    },
+    {
+      "code": "K/2",
+      "name": "Married, 2 dependants",
+      "description": "PTKP IDR 67,500,000 a year.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-ter-monthly-b",
+        "semantic_code": "withholding",
+        "notes": "Monthly TER category for this status. TER applies from 1 January 2024."
+      },
+      "legal_citations": [
+        {
+          "title": "Penyesuaian Besarnya Penghasilan Tidak Kena Pajak",
+          "instrument": "PMK 101/PMK.010/2016",
+          "url": "https://fiskal.kemenkeu.go.id/files/peraturan/file/PMK1010102016.pdf",
+          "pinpoint": "Pasal 1 dan 3: berlaku mulai Tahun Pajak 2016",
+          "publisher": "Kementerian Keuangan"
+        },
+        {
+          "title": "PP 58/2023",
+          "instrument": "PP 58/2023",
+          "url": "https://jdih.kemenkeu.go.id/download/e47c3fc4-a912-4bf1-bcad-335fee3f71f8/2023pp058.pdf",
+          "pinpoint": "Pasal 2 ayat (4): kategori TER",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2016-01-01"
+    },
+    {
+      "code": "K/3",
+      "name": "Married, 3 dependants",
+      "description": "PTKP IDR 72,000,000 a year.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-ter-monthly-c",
+        "semantic_code": "withholding",
+        "notes": "Monthly TER category for this status. TER applies from 1 January 2024."
+      },
+      "legal_citations": [
+        {
+          "title": "Penyesuaian Besarnya Penghasilan Tidak Kena Pajak",
+          "instrument": "PMK 101/PMK.010/2016",
+          "url": "https://fiskal.kemenkeu.go.id/files/peraturan/file/PMK1010102016.pdf",
+          "pinpoint": "Pasal 1 dan 3: berlaku mulai Tahun Pajak 2016",
+          "publisher": "Kementerian Keuangan"
+        },
+        {
+          "title": "PP 58/2023",
+          "instrument": "PP 58/2023",
+          "url": "https://jdih.kemenkeu.go.id/download/e47c3fc4-a912-4bf1-bcad-335fee3f71f8/2023pp058.pdf",
+          "pinpoint": "Pasal 2 ayat (4): kategori TER",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2016-01-01"
+    },
+    {
+      "code": "K/I/0",
+      "name": "Married, wife's income combined with the husband's, 0 dependants",
+      "description": "PTKP IDR 112,500,000 a year.",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Penyesuaian Besarnya Penghasilan Tidak Kena Pajak",
+          "instrument": "PMK 101/PMK.010/2016",
+          "url": "https://fiskal.kemenkeu.go.id/files/peraturan/file/PMK1010102016.pdf",
+          "pinpoint": "Pasal 1 dan 3: berlaku mulai Tahun Pajak 2016",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2016-01-01"
+    },
+    {
+      "code": "K/I/1",
+      "name": "Married, wife's income combined with the husband's, 1 dependant",
+      "description": "PTKP IDR 117,000,000 a year.",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Penyesuaian Besarnya Penghasilan Tidak Kena Pajak",
+          "instrument": "PMK 101/PMK.010/2016",
+          "url": "https://fiskal.kemenkeu.go.id/files/peraturan/file/PMK1010102016.pdf",
+          "pinpoint": "Pasal 1 dan 3: berlaku mulai Tahun Pajak 2016",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2016-01-01"
+    },
+    {
+      "code": "K/I/2",
+      "name": "Married, wife's income combined with the husband's, 2 dependants",
+      "description": "PTKP IDR 121,500,000 a year.",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Penyesuaian Besarnya Penghasilan Tidak Kena Pajak",
+          "instrument": "PMK 101/PMK.010/2016",
+          "url": "https://fiskal.kemenkeu.go.id/files/peraturan/file/PMK1010102016.pdf",
+          "pinpoint": "Pasal 1 dan 3: berlaku mulai Tahun Pajak 2016",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2016-01-01"
+    },
+    {
+      "code": "K/I/3",
+      "name": "Married, wife's income combined with the husband's, 3 dependants",
+      "description": "PTKP IDR 126,000,000 a year.",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Penyesuaian Besarnya Penghasilan Tidak Kena Pajak",
+          "instrument": "PMK 101/PMK.010/2016",
+          "url": "https://fiskal.kemenkeu.go.id/files/peraturan/file/PMK1010102016.pdf",
+          "pinpoint": "Pasal 1 dan 3: berlaku mulai Tahun Pajak 2016",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2016-01-01"
+    }
+  ]
+}
