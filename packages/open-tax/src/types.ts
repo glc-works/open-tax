@@ -28,9 +28,45 @@ export type VerificationStatus =
 export interface Citation {
   title: string;
   instrument: string;
+  /** Id of the law or regulation in Regime.instruments. */
+  instrument_id?: string;
   url?: string;
   pinpoint?: string;
   publisher?: string;
+}
+
+export type InstrumentStatus =
+  | "in_force"
+  | "amended"
+  | "partly_revoked"
+  | "revoked"
+  | "lapsed"
+  | "unknown";
+
+export interface InstrumentChange {
+  instrument: string;
+  instrument_id?: string;
+  effective_from?: string;
+  scope?: "whole" | "part";
+  pinpoint?: string;
+  notes?: string;
+}
+
+/** Legal status of a law or regulation on status_as_of. */
+export interface Instrument {
+  id: string;
+  instrument: string;
+  title: string;
+  status: InstrumentStatus;
+  status_as_of: string;
+  in_force_from?: string;
+  /** Inclusive last day. */
+  in_force_to?: string;
+  amended_by?: InstrumentChange[];
+  revoked_by?: Array<InstrumentChange & { scope: "whole" | "part" }>;
+  source_url?: string;
+  verification: Verification;
+  notes?: string;
 }
 
 export interface Verification {
@@ -156,6 +192,7 @@ export interface Regime {
     github?: string;
     url?: string;
   };
+  instruments?: Instrument[];
   semantic_mappings: SemanticMapping[];
   taxes: Tax[];
   notes?: string;

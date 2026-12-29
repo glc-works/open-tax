@@ -8,6 +8,7 @@ import { parseIsoDate } from "./dates.js";
 import { readSchemaDocument, type SchemaName } from "./schema-path.js";
 import type {
   Dictionary,
+  Instrument,
   PolicyDiff,
   Regime,
   Treatment,
@@ -97,6 +98,102 @@ function requireVerifiedCitation(
       ),
     );
   }
+}
+
+function checkInstruments(regime: Regime): ValidationIssue[] {
+  const issues: ValidationIssue[] = [];
+  const byId = new Map<string, Instrument>();
+  const instruments = regime.instruments ?? [];
+  instruments.forEach((instrument, index) => {
+    if (byId.has(instrument.id)) {
+      issues.push(issue("error", `/instruments/${index}/id`, `Duplicate instrument id ${instrument.id}.`));
+    }
+    byId.set(instrument.id, instrument);
+  });
+
+  instruments.forEach((instrument, index) => {
+    const path = `/instruments/${index}`;
+    const fail = (message: string): void => {
+      issues.push(issue("error", path, `${instrument.id}: ${message}`));
+    };
+    const revocations = instrument.revoked_by ?? [];
+    for (const change of [...(instrument.amended_by ?? []), ...revocations]) {
+      if (change.instrument_id === undefined) continue;
+      if (change.instrument_id === instrument.id) fail("an instrument cannot amend or revoke itself.");
+      else if (!byId.has(change.instrument_id)) fail(`unknown instrument ${change.instrument_id}.`);
+    }
+
+    const whole = revocations.some((change) => change.scope === "whole");
+    const ended = instrument.in_force_to !== undefined && instrument.in_force_to < instrument.status_as_of;
+    if (whole !== (instrument.status === "revoked")) {
+      fail("status revoked and a revoked_by entry with scope whole go together.");
+    }
+    if (instrument.status === "partly_revoked" && revocations.length === 0) {
+      fail("status partly_revoked needs a revoked_by entry with scope part.");
+    }
+    if (instrument.status === "amended" && !instrument.amended_by) {
+      fail("status amended needs amended_by.");
+    }
+    if (instrument.status === "in_force" && (instrument.amended_by || revocations.length > 0)) {
+      fail("status in_force cannot carry amended_by or revoked_by.");
+    }
+    if ((instrument.status === "revoked" || instrument.status === "lapsed") !== ended) {
+      fail("status revoked or lapsed needs an in_force_to before status_as_of, and no other status may have one.");
+    }
+    if (
+      instrument.in_force_from !== undefined &&
+      instrument.in_force_to !== undefined &&
+      instrument.in_force_to < instrument.in_force_from
+    ) {
+      fail("in_force_to is earlier than in_force_from.");
+    }
+    if (
+      (instrument.verification.status === "verified" ||
+        instrument.verification.status === "verified_starter") &&
+      !instrument.source_url
+    ) {
+      fail("a verified status needs source_url.");
+    }
+  });
+
+  regime.taxes.forEach((tax, taxIndex) => {
+    tax.treatments.forEach((treatment, treatmentIndex) => {
+      treatment.rates.forEach((version, versionIndex) => {
+        const path = `/taxes/${taxIndex}/treatments/${treatmentIndex}/rates/${versionIndex}`;
+        const cited: Instrument[] = [];
+        version.legal_citations.forEach((citation, citationIndex) => {
+          if (citation.instrument_id === undefined) return;
+          const instrument = byId.get(citation.instrument_id);
+          if (instrument) {
+            cited.push(instrument);
+          } else {
+            issues.push(
+              issue(
+                "error",
+                `${path}/legal_citations/${citationIndex}/instrument_id`,
+                `Unknown instrument ${citation.instrument_id}.`,
+              ),
+            );
+          }
+        });
+        const outlived = cited.every(
+          (instrument) =>
+            instrument.in_force_to !== undefined &&
+            (version.effective_to === undefined || version.effective_to > instrument.in_force_to),
+        );
+        if (cited.length > 0 && outlived) {
+          issues.push(
+            issue(
+              "warning",
+              path,
+              `Rate version ${version.id} runs past the last day of every instrument it cites. Close it or cite the successor.`,
+            ),
+          );
+        }
+      });
+    });
+  });
+  return issues;
 }
 
 export function checkPackIntegrity(regime: Regime, options: ValidateOptions = {}): ValidationIssue[] {
@@ -336,6 +433,7 @@ export function checkPackIntegrity(regime: Regime, options: ValidateOptions = {}
     }
   }
 
+  issues.push(...checkInstruments(regime));
   return issues;
 }
 

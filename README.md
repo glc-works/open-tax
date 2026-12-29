@@ -8,7 +8,7 @@ The first-party code, schemas, documentation, and tax packs are published under 
 
 ## Four layers
 
-1. **Jurisdiction tax regime.** `packs/<iso>/regime.json` names the country, currency, tax authority, and maintainer, then lists each tax and its treatments. Every rate version has `effective_from`, an optional inclusive `effective_to`, legal citations, and `successor_of` / `superseded_by` links. History stays in the file.
+1. **Jurisdiction tax regime.** `packs/<iso>/regime.json` names the country, currency, tax authority, and maintainer, then lists each tax and its treatments. Every rate version has `effective_from`, an optional inclusive `effective_to`, legal citations, and `successor_of` / `superseded_by` links. History stays in the file. An optional `instruments` list gives the legal status of each cited law or regulation: in force, amended, partly revoked, revoked or lapsed, with what changed it and when. A citation points to it with `instrument_id`.
 2. **Semantic tax treatment codes.** Local rules map onto a small universal vocabulary: `standard`, `reduced`, `super_reduced`, `zero`, `exempt`, `out_of_scope`, `reverse_charge`, `withholding`, `luxury`, `not_collected`, and `final`. The mapping rule on each treatment says when to choose it. Local names stay in `local_name` and `local_code`.
 3. **Authority, filing, and commodity dictionaries.** KAP/KJS, HS, BTKI, HSN/SAC, NCM, and similar codes are identifiers. A dictionary entry may point at a treatment. The code itself is not a rate.
 4. **Regulatory policy diffs.** `packs/<iso>/diffs/*.json` is the change log: legal basis, effective date, affected codes, the base formula in words, and the migration impact on invoicing, payroll, or filing.

@@ -18,6 +18,29 @@ Copy this folder to `packs/<iso>/`, using the lowercase ISO 3166-1 alpha-2 code 
 - Use `effective_from_bound: "in_force_by"` only when you have verified the rate on that date but have not yet cited the original commencement.
 - When the law changes, add a new version. Point `superseded_by` and `successor_of` at each other. Do not edit the old number.
 
+## Status of laws and regulations (optional)
+
+A rate version says when a number applies. `instruments` says whether the law behind it still stands. List each cited law or regulation once and point citations at it with `instrument_id`:
+
+```json
+{
+  "id": "act-1-2020",
+  "instrument": "Act 1/2020",
+  "title": "Example act",
+  "status": "revoked",
+  "status_as_of": "2026-01-01",
+  "in_force_from": "2020-01-01",
+  "in_force_to": "2025-06-30",
+  "revoked_by": [
+    { "instrument": "Act 2/2025", "effective_from": "2025-07-01", "scope": "whole", "pinpoint": "s 9" }
+  ],
+  "source_url": "https://example.org/act-2-2025",
+  "verification": { "status": "verified", "reviewed_on": "2026-01-01" }
+}
+```
+
+The statuses are `in_force`, `amended`, `partly_revoked`, `revoked`, `lapsed` (its period ended without a revocation) and `unknown`. The validator rejects a status that contradicts its dates or links, and warns when a rate runs past the last day of every instrument it cites.
+
 ## Check
 
 From the repository root:

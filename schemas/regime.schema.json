@@ -59,6 +59,12 @@
         "url": { "type": "string", "format": "uri" }
       }
     },
+    "instruments": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Legal status of the laws and regulations the pack cites, as of status_as_of. Optional. A citation points here with instrument_id.",
+      "items": { "$ref": "#/$defs/instrument" }
+    },
     "semantic_mappings": {
       "type": "array",
       "minItems": 1,
@@ -105,9 +111,87 @@
           "minLength": 1,
           "description": "Formal citation, including article or section when known."
         },
+        "instrument_id": {
+          "$ref": "#/$defs/instrumentId",
+          "description": "Id of the cited law or regulation in the pack's instruments list."
+        },
         "url": { "type": "string", "format": "uri" },
         "pinpoint": { "type": "string" },
         "publisher": { "type": "string" }
+      }
+    },
+    "instrumentId": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9_-]{1,80}$"
+    },
+    "instrument": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "instrument", "title", "status", "status_as_of", "verification"],
+      "properties": {
+        "id": { "$ref": "#/$defs/instrumentId" },
+        "instrument": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Short formal name and number, without an article."
+        },
+        "title": { "type": "string", "minLength": 1 },
+        "status": {
+          "type": "string",
+          "enum": ["in_force", "amended", "partly_revoked", "revoked", "lapsed", "unknown"],
+          "description": "in_force: no change found. amended: in force as changed by amended_by. partly_revoked: some provisions revoked, the rest in force. revoked: wholly revoked. lapsed: not revoked, but the period it covers has ended. unknown: not established."
+        },
+        "status_as_of": {
+          "type": "string",
+          "format": "date",
+          "description": "The day the status was checked. Later changes are not reflected."
+        },
+        "in_force_from": { "type": "string", "format": "date" },
+        "in_force_to": {
+          "type": "string",
+          "format": "date",
+          "description": "Inclusive last day. Also set on an instrument in force whose end date is already fixed."
+        },
+        "amended_by": {
+          "type": "array",
+          "minItems": 1,
+          "description": "Later instruments that amend this one, oldest first.",
+          "items": { "$ref": "#/$defs/instrumentChange" }
+        },
+        "revoked_by": {
+          "type": "array",
+          "minItems": 1,
+          "description": "Later instruments that revoke this one. Each entry states its scope.",
+          "items": {
+            "allOf": [{ "$ref": "#/$defs/instrumentChange" }],
+            "type": "object",
+            "properties": { "scope": true },
+            "required": ["scope"]
+          }
+        },
+        "source_url": {
+          "type": "string",
+          "format": "uri",
+          "description": "Where the status was read."
+        },
+        "verification": { "$ref": "#/$defs/verification" },
+        "notes": { "type": "string" }
+      }
+    },
+    "instrumentChange": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["instrument"],
+      "properties": {
+        "instrument": { "type": "string", "minLength": 1 },
+        "instrument_id": {
+          "$ref": "#/$defs/instrumentId",
+          "description": "Set when the changing instrument is also in the instruments list."
+        },
+        "effective_from": { "type": "string", "format": "date" },
+        "scope": { "type": "string", "enum": ["whole", "part"] },
+        "pinpoint": { "type": "string" },
+        "notes": { "type": "string" }
       }
     },
     "verification": {

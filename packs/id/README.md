@@ -276,6 +276,33 @@ Vehicle tax, transfer duty, minerals and their opsen start on 5 January 2025; th
 rest on 5 January 2024. Provinces without regencies, such as DKI Jakarta, have
 higher vehicle ceilings and no opsen.
 
+## Status of laws and regulations
+
+`instruments` lists the 71 laws and regulations the pack relies on, checked on
+2026-12-29. Citations on rates point there with `instrument_id`.
+
+| Status | Count | Meaning |
+| --- | --- | --- |
+| `in_force` | 38 | No later change found |
+| `amended` | 15 | In force, as changed by `amended_by` |
+| `partly_revoked` | 6 | Some provisions revoked, the rest in force |
+| `revoked` | 7 | Replaced as a whole. Kept because older rates cite it |
+| `lapsed` | 5 | Incentives for 2025 that ended without a revocation |
+
+Read the status together with its date:
+
+- `in_force_from` is the day the regulation itself took effect. A rate can start
+  earlier when the regulation applies backwards, as PMK 11/2025 does.
+- PMK 90/2025 and PMK 105/2025 are in force until 31 December 2026. They need
+  a new status in January.
+- The Ministry database labels some expired or revoked regulations as in force,
+  PMK 68/PMK.03/2022 among them. Where the closing article of a later regulation
+  says otherwise, the pack follows the article.
+- Six entries rest on a secondary legal database and are marked
+  `verified_starter`.
+- Explanations, press releases and news items have no `instrument_id`. Citations
+  in the diffs and dictionaries are not linked yet.
+
 ## Dictionaries
 
 | File | Content |
