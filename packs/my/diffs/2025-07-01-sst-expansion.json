@@ -20,6 +20,13 @@
       "url": "https://mysst.customs.gov.my/wp-content/uploads/2025/07/1-PUA-170_2025.pdf",
       "pinpoint": "para 1(2) in force 1 Julai 2025; para 2(1) sepuluh peratus on all taxable goods except s 35 exemption orders & non-commercial baggage; para 2(3)(a) Jadual Pertama lima peratus; 2(3)(b) Jadual Kedua specific rates",
       "publisher": "Federal Government Gazette / AGC"
+    },
+    {
+      "title": "Service Tax (Rate of Tax) Order 2018",
+      "instrument": "P.U. (A) 213/2018, made under the Service Tax Act 2018 [Act 807]",
+      "url": "https://mysst.customs.gov.my/wp-content/uploads/2025/03/Service-Tax-Rate-Of-Tax-Order-2018.pdf",
+      "pinpoint": "In operation 1 September 2018; RM25.00 for each principal or supplementary credit or charge card",
+      "publisher": "Federal Government Gazette / AGC"
     }
   ],
   "changes": [
@@ -61,8 +68,8 @@
     {
       "id": "my-st-card-25",
       "effective_from": "2025-07-01",
-      "change_type": "treatment_added",
-      "summary": "Second Schedule specific service tax of RM25 per principal or supplementary credit or charge card, on activation and every 12 months or part.",
+      "change_type": "clarification",
+      "summary": "The Second Schedule restates the specific RM25 charge per principal or supplementary credit or charge card. The charge itself dates from 1 September 2018 under P.U.(A) 213/2018.",
       "affected": {
         "semantic_codes": [
           "standard"
@@ -75,8 +82,8 @@
         ]
       },
       "migration_impact": {
-        "severity": "medium",
-        "summary": "Card issuers must charge RM25 per card per year under the 2025 Rate Order. A earlier RM25 practice, if any, is not encoded because it was not cited from an opened 2018 order.",
+        "severity": "low",
+        "summary": "No change of amount on 1 July 2025. An earlier edition of this pack wrongly started the charge on that date; lookups before it now return RM25 from 1 September 2018.",
         "systems": [
           "invoicing",
           "filing"

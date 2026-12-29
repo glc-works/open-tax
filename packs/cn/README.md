@@ -10,7 +10,7 @@ Reviewed against the cited STA, State Council gazette, gov.cn, and NPC pages on 
 | --- | --- | --- |
 | Standard VAT: 17% (in force by 1 Jan 1994–30 Apr 2018), 16% (1 May 2018–31 Mar 2019), 13% (1 Apr 2019–31 Dec 2025), 13% under the VAT Law (from 1 Jan 2026) | `standard` | 17% is `verified_starter` (confirmed as the pre-change rate by 财税〔2018〕32号; 1994 start uses `in_force_by` because the 1993 Provisional Regulations text was not opened). Later steps are cited to Circular 32, Announcement 39, and the VAT Law. |
 | Reduced VAT path: 11% (in force by 1 Jan 2018–30 Apr 2018), 10% (1 May 2018–31 Mar 2019), 9% (1 Apr 2019–31 Dec 2025), 9% under the VAT Law (from 1 Jan 2026) | `reduced` (`cn-vat-reduced-9`) | 11% is `verified_starter`. The legal start of the 11% band was not pinned; 1994 is not used as its start. |
-| 6% VAT band: 1 May 2016–31 Dec 2025 (财税〔2016〕36号), then 6% under VAT Law Art. 10 (from 1 Jan 2026) | `reduced` (`cn-vat-reduced-6`) | Cited to the State Council gazette text of Circular 36 and the SAT notification page, then the VAT Law. |
+| 6% VAT band: in force by 1 May 2016–31 Dec 2025 (财税〔2016〕36号; first used in the 2012 pilot under 财税〔2011〕111号), then 6% under VAT Law Art. 10 (from 1 Jan 2026) | `reduced` (`cn-vat-reduced-6`) | Cited to the State Council gazette text of Circular 36 and the SAT notification page, then the VAT Law. |
 | 3% simplified collection rate under VAT Law Art. 11, from 1 Jan 2026 | `reduced` (`cn-vat-simplified-3`) | Collection rate, typically for small-scale taxpayers, not a general-method band. |
 | Export and prescribed cross-border zero rate, from 1 Jan 2026 | `zero` | VAT Law Art. 10(4) and (5). |
 | VAT exemption, from 1 Jan 2026 | `exempt` | VAT Law Art. 24, category only. |
@@ -27,7 +27,7 @@ A sample of 19-digit 税收分类编码 from STA Announcement [2017] No. 45 is i
 - The legal start of the 11% reduced band (post-营改增 consolidation). This pack only claims that 11% was in force by 1 January 2018.
 - Pre-2026 export zero-rating and exemptions under the Provisional Regulations (not opened as prior versions).
 - Pre-2026 simplified collection-rate history, including 财税〔2009〕9号.
-- The temporary 1% COVID/SME simplified collection-rate reduction (not verified with dates or citations in the source research).
+- The 1% collection rate for small-scale taxpayers (Announcement 2026 No. 10, 1 January 2026 to 31 December 2027) as its own treatment. It is described in the notes on the 3% rate; earlier periods were not checked.
 - VAT refund rates, retention rates, or incentive pilots.
 - The 10% reduced rate for non-resident enterprise passive income under the EIT Implementation Regulations (often associated with Art. 91). It is widely cited in secondary sources but was not opened, so it is not encoded. The statutory rate in this pack is 20%.
 - Individual income tax, consumption tax, customs duty, and local extra charges.

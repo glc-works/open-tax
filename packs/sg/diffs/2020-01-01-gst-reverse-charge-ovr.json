@@ -57,7 +57,7 @@
       },
       "migration_impact": {
         "severity": "high",
-        "summary": "Partial-exempt and other non-full-credit GST-registered persons must identify imported services, account for output tax at 7%, and report the value in GST F5 (Boxes 1, 5 and 14).",
+        "summary": "Partial-exempt and other non-full-credit GST-registered persons must identify imported services, account for output tax at 7%, and report the value in GST F5 (Boxes 1 and 5, and the reverse charge question: Box 14 on the earlier form, Box 12 on the revised form).",
         "systems": [
           "invoicing",
           "filing",

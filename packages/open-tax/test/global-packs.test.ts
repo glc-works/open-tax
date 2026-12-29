@@ -96,14 +96,17 @@ test("Singapore corporate tax is 17% and director withholding moves from 22% to 
   );
 });
 
-test("Singapore GST F5 dictionary lists boxes 1 through 17", () => {
+test("Singapore GST F5 dictionary follows the revised return numbering", () => {
   const dictionary = loadDictionary("sg", "gst-f5-boxes.json");
   assert.equal(dictionary.dictionary_id, "sg-gst-f5-boxes");
   const codes = dictionary.entries.map((entry) => entry.code);
-  assert.deepEqual(
-    codes,
-    Array.from({ length: 17 }, (_, index) => String(index + 1)),
-  );
+  assert.deepEqual(codes, [
+    ...Array.from({ length: 9 }, (_, index) => String(index + 1)),
+    "10a", "10b", "10c", "11", "12", "13a", "13b", "14",
+  ]);
+  const reverseCharge = dictionary.entries.find((entry) => entry.code === "12");
+  assert.equal(reverseCharge?.maps_to?.treatment_id, "sg-gst-reverse-charge");
+  assert.match(reverseCharge?.description ?? "", /Box 14 on the earlier/);
 });
 
 test("Malaysia service tax and sales tax are not creditable", () => {
@@ -112,7 +115,7 @@ test("Malaysia service tax and sales tax are not creditable", () => {
   for (const treatmentId of [
     "my-service-tax-standard",
     "my-service-tax-first-schedule-6",
-    "my-service-tax-rental-leasing",
+    "my-service-tax-credit-card",
     "my-sales-tax-standard",
     "my-sales-tax-reduced",
   ]) {
@@ -130,29 +133,32 @@ test("Malaysia service tax moves from 6% to 8% on 2024-03-01", () => {
   assert.equal(on("2024-03-01")?.rate.value, "0.08");
 });
 
-test("Malaysia rental and leasing is 8% then a 6% effective formula on an 8% statutory rate", () => {
+test("Malaysia rental and leasing is 8% in 2025, then joins the First Schedule at 6%", () => {
   const regime = loadRegime("my");
-  const introduced = resolveTaxAtDate(regime, {
-    date: "2025-07-01",
-    treatmentId: "my-service-tax-rental-leasing",
-  })[0];
-  assert.equal(introduced?.versionId, "my-service-tax-rental-leasing-8");
-  assert.equal(introduced?.rate.value, "0.08");
+  const rental = (date: string) =>
+    resolveTaxAtDate(regime, { date, treatmentId: "my-service-tax-rental-leasing" });
+  assert.deepEqual(rental("2025-06-30"), []);
+  assert.equal(rental("2025-07-01")[0]?.rate.value, "0.08");
+  assert.equal(rental("2025-12-31")[0]?.versionId, "my-service-tax-rental-leasing-8");
+  assert.deepEqual(rental("2026-01-01"), []);
 
-  const before = resolveTaxAtDate(regime, {
-    date: "2025-06-30",
-    treatmentId: "my-service-tax-rental-leasing",
-  });
-  assert.deepEqual(before, []);
+  const first = (date: string) =>
+    resolveTaxAtDate(regime, { date, treatmentId: "my-service-tax-first-schedule-6" })[0];
+  assert.equal(first("2025-12-31")?.versionId, "my-service-tax-first-schedule-6-2025");
+  assert.equal(first("2026-01-01")?.versionId, "my-service-tax-first-schedule-6-2026");
+  assert.match(first("2026-01-01")?.notes ?? "", /rental or leasing/);
+  assert.equal(first("2027-01-01")?.versionId, "my-service-tax-first-schedule-6-2027");
+  assert.match(first("2027-01-01")?.notes ?? "", /aged person care/);
+  assert.equal(first("2027-01-01")?.rate.value, "0.06");
+});
 
-  const adjusted = resolveTaxAtDate(regime, {
-    date: "2026-01-01",
-    treatmentId: "my-service-tax-rental-leasing",
-  })[0];
-  assert.equal(adjusted?.versionId, "my-service-tax-rental-leasing-admin-6");
-  assert.equal(adjusted?.rate.kind, "formula");
-  assert.equal(adjusted?.rate.value, "0.06");
-  assert.equal(adjusted?.rate.statutory_value, "0.08");
+test("Malaysia card service tax is RM25 from the 2018 Order", () => {
+  const regime = loadRegime("my");
+  const on = (date: string) =>
+    resolveTaxAtDate(regime, { date, treatmentId: "my-service-tax-credit-card" });
+  assert.deepEqual(on("2018-08-31"), []);
+  assert.equal(on("2018-09-01")[0]?.rate.value, "25");
+  assert.equal(on("2018-09-01")[0]?.rate.currency, "MYR");
 });
 
 test("Malaysia sales tax 10% and 5% start on 2025-07-01", () => {
@@ -202,6 +208,7 @@ test("China reduced 9% and 6% bands and the 3% simplified rate", () => {
   const six = resolveTaxAtDate(regime, { date: "2016-05-01", treatmentId: "cn-vat-reduced-6" })[0];
   assert.equal(six?.versionId, "cn-vat-reduced-6-pilot");
   assert.equal(six?.rate.value, "0.06");
+  assert.equal(six?.effectiveFromBound, "in_force_by");
   assert.ok(
     six?.legalCitations.some((citation) => citation.instrument.includes("财税〔2016〕36号")),
   );
@@ -226,7 +233,7 @@ test("China tax classification sample uses 19-digit codes", () => {
   }
 });
 
-test("India GST keeps 18% and 5%, and retires 12% on 2025-09-21", () => {
+test("India GST keeps 18% and 5%, and narrows 12% to bricks and tiles on 2025-09-22", () => {
   const regime = loadRegime("in");
   const standard = resolveTaxAtDate(regime, { date: "2025-09-22", treatmentId: "in-gst-standard" })[0];
   assert.equal(standard?.rate.value, "0.18");
@@ -242,8 +249,21 @@ test("India GST keeps 18% and 5%, and retires 12% on 2025-09-21", () => {
   const after = resolveTaxAtDate(regime, {
     date: "2025-09-22",
     treatmentId: "in-gst-reduced-12",
-  });
-  assert.deepEqual(after, []);
+  })[0];
+  assert.equal(after?.versionId, "in-gst-reduced-12-bricks");
+  assert.equal(after?.rate.value, "0.12");
+  assert.match(after?.notes ?? "", /6904 10 00/);
+});
+
+test("India deferred pan masala and tobacco goods stay at 28% through 2026-01-31", () => {
+  const regime = loadRegime("in");
+  const on = (date: string) =>
+    resolveTaxAtDate(regime, { date, treatmentId: "in-gst-demerit-deferred" });
+  assert.equal(on("2025-10-01")[0]?.rate.value, "0.28");
+  assert.equal(on("2026-01-31")[0]?.rate.value, "0.28");
+  assert.deepEqual(on("2026-02-01"), []);
+  const rule = regime.semantic_mappings.find((m) => m.treatment_id === "in-gst-luxury-28-40")?.rule;
+  assert.match(rule ?? "", /pan masala, gutkha/);
 });
 
 test("India luxury GST moves from 28% to 40% on 2025-09-22 and again on 2026-02-01", () => {

@@ -452,7 +452,7 @@
           "collection": {
             "method": "none"
           },
-          "notes": "Not reported in GST F5 Boxes 1-3; include in Box 13 Revenue if the supply forms part of revenue. Includes third-country sales, TOGC, and supplies by non-taxable persons."
+          "notes": "Not reported in GST F5 Boxes 1-3; include in Box 11 Revenue (Box 13 on the earlier form) if the supply forms part of revenue. Includes third-country sales, TOGC, and supplies by non-taxable persons."
         },
         {
           "id": "sg-gst-reverse-charge",
@@ -610,7 +610,7 @@
           "collection": {
             "method": "self_assessment"
           },
-          "notes": "Applies from 1 January 2020 to B2B imported services received by GST-registered persons not entitled to full input tax credit. Extended to low-value goods from 1 January 2023. The recipient accounts for GST at the prevailing standard rate. Value is also included in F5 Box 1 (and Box 5); Box 14 is the yes/no disclosure."
+          "notes": "Applies from 1 January 2020 to B2B imported services received by GST-registered persons not entitled to full input tax credit. Extended to low-value goods from 1 January 2023. The recipient accounts for GST at the prevailing standard rate. Value is also included in F5 Box 1 (and Box 5); Box 12 is the yes/no disclosure (Box 14 on the earlier form)."
         },
         {
           "id": "sg-gst-ovr",

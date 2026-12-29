@@ -31,14 +31,20 @@
     {
       "semantic_code": "reduced",
       "treatment_id": "in-gst-reduced-12",
-      "rule": "Use only for historical supplies that took the 12% slab through 21 September 2025. Do not use it for supplies on or after 22 September 2025.",
-      "local_name": "12% slab (retired)"
+      "rule": "Use for supplies in the 12% slab through 21 September 2025. From 22 September 2025 use it only for the bricks and tiles listed in Notification 14/2025 (6815, 6901 00 10, 6904 10 00, 6905 10 00).",
+      "local_name": "12% slab"
     },
     {
       "semantic_code": "luxury",
       "treatment_id": "in-gst-luxury-28-40",
-      "rule": "Use for de-merit goods that moved from 28% to 40% on 22 September 2025. Do not use it for cigarettes, chewing tobacco such as zarda, unmanufactured tobacco, or beedi on a date from 22 September 2025 through 31 January 2026: those goods kept their previous GST rate plus compensation cess, and that transition-period rate is not encoded. From 1 February 2026 the 40% version covers the notified tobacco and pan masala goods other than bidis and other than tobacco leaves. Do not use luxury for compensation cess.",
+      "rule": "Use for de-merit goods that moved from 28% to 40% on 22 September 2025. Do not use it for pan masala, gutkha, cigarettes, chewing tobacco such as zarda, unmanufactured tobacco, or beedi on a date from 22 September 2025 through 31 January 2026: use in-gst-demerit-deferred. From 1 February 2026 the 40% version covers the notified tobacco and pan masala goods other than bidis and other than tobacco leaves. Do not use luxury for compensation cess.",
       "local_name": "De-merit 28%/40%"
+    },
+    {
+      "semantic_code": "luxury",
+      "treatment_id": "in-gst-demerit-deferred",
+      "rule": "Use for pan masala, gutkha, cigarettes, zarda, unmanufactured tobacco other than leaves, and beedi from 22 September 2025 through 31 January 2026.",
+      "local_name": "De-merit 28%, deferred goods"
     },
     {
       "semantic_code": "zero",
@@ -181,11 +187,11 @@
           "collection": {
             "method": "invoice"
           },
-          "notes": "5% combined. Input-credit entitlement can depend on the supply (for example the Council annexure describes hotel accommodation at 5% without ITC after 22 September 2025). Read the notification, not this pack, for credit."
+          "notes": "5% combined. Input-credit entitlement can depend on the supply (for example the Council annexure describes hotel accommodation at 5% without ITC after 22 September 2025). Read the notification, not this pack, for credit. Secondary reports say Notification 06/2026-CT(Rate) allows limited credit for hotels, restaurants and catering from 1 November 2026; that text was not opened."
         },
         {
           "id": "in-gst-reduced-12",
-          "name": "Reduced GST (12%) — retired 21 September 2025",
+          "name": "Reduced GST (12%)",
           "semantic_code": "reduced",
           "rates": [
             {
@@ -218,7 +224,33 @@
                 "notes": "CBIC official rate-notification PDFs (including 1/2017-CT(Rate), 9/2025-CT(Rate), 10/2025-CT(Rate), and 19/2025-CT(Rate)) timed out from the research box. This version is verified_starter on the official GST Council / PIB press releases named in the citations, reviewed on 2026-11-13. Open the notification PDFs before marking the rate verified."
               },
               "effective_to": "2025-09-21",
-              "notes": "12% slab under the 2017 four-tier structure. Abolished / migrated on 22 September 2025: goods and services in this slab moved to 5% or 18% (or another surviving treatment) as set out in the Council annexures. This version is retired; there is no open 12% rate."
+              "notes": "12% slab under the 2017 four-tier structure. On 22 September 2025 nearly all goods and services in it moved to 5% or 18% as set out in the Council annexures. Listed bricks and tiles stayed at 12%; see the next version.",
+              "superseded_by": "in-gst-reduced-12-bricks"
+            },
+            {
+              "id": "in-gst-reduced-12-bricks",
+              "effective_from": "2025-09-22",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.12"
+              },
+              "legal_citations": [
+                {
+                  "title": "State counterpart of Notification No. 14/2025-Central Tax (Rate)",
+                  "instrument": "Karnataka Notification 14/2025 (State Tax, Rate), 6% State tax, read together with 14/2025-Central Tax (Rate) at 6% central tax",
+                  "url": "https://gst.kar.nic.in/Documents/NOTIFICATIONS/STR1419925.pdf",
+                  "pinpoint": "6815 fly ash bricks, aggregates and blocks; 6901 00 10; 6904 10 00; 6905 10 00; in force 22 September 2025",
+                  "publisher": "Government of Karnataka"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-29",
+                "notes": "Read in the Karnataka State notification. The central notification was not opened."
+              },
+              "notes": "Only fly ash bricks, aggregates and blocks (6815), bricks of fossil meals (6901 00 10), building bricks (6904 10 00) and earthen or roofing tiles (6905 10 00). 6% central tax plus 6% State tax.",
+              "successor_of": "in-gst-reduced-12-2017"
             }
           ],
           "local_name": "GST 12% slab",
@@ -227,7 +259,7 @@
           "collection": {
             "method": "invoice"
           },
-          "notes": "Retired after 21 September 2025. Keep the historical version; do not treat 12% as an open rate."
+          "notes": "A general slab through 21 September 2025. From 22 September 2025 it survives only for listed bricks and tiles."
         },
         {
           "id": "in-gst-luxury-28-40",
@@ -264,7 +296,7 @@
                 "notes": "CBIC official rate-notification PDFs (including 1/2017-CT(Rate), 9/2025-CT(Rate), 10/2025-CT(Rate), and 19/2025-CT(Rate)) timed out from the research box. This version is verified_starter on the official GST Council / PIB press releases named in the citations, reviewed on 2026-11-13. Open the notification PDFs before marking the rate verified."
               },
               "effective_to": "2025-09-21",
-              "notes": "28% de-merit / luxury slab under the 2017 four-tier structure.",
+              "notes": "28% de-merit / luxury slab under the 2017 four-tier structure. On 22 September 2025 some goods moved to 40% and most others (for example cement, air conditioners and small cars) moved to 18%. Pan masala, gutkha and tobacco goods stayed at 28% until 31 January 2026: see in-gst-demerit-deferred.",
               "superseded_by": "in-gst-luxury-40"
             },
             {
@@ -297,7 +329,7 @@
                 "notes": "CBIC official rate-notification PDFs (including 1/2017-CT(Rate), 9/2025-CT(Rate), 10/2025-CT(Rate), and 19/2025-CT(Rate)) timed out from the research box. This version is verified_starter on the official GST Council / PIB press releases named in the citations, reviewed on 2026-11-13. Open the notification PDFs before marking the rate verified."
               },
               "effective_to": "2026-01-31",
-              "notes": "Special de-merit 40% rate from 22 September 2025 for goods that moved on that date. Cigarettes, chewing tobacco such as zarda, unmanufactured tobacco, and beedi kept their previous GST rate plus compensation cess until 1 February 2026. That transition-period rate is not encoded, so a date in this window must not be read as 40% for those goods.",
+              "notes": "Special de-merit 40% rate from 22 September 2025 for goods that moved on that date. Pan masala, gutkha, cigarettes, chewing tobacco such as zarda, unmanufactured tobacco, and beedi stayed at 28% plus compensation cess through 31 January 2026: use in-gst-demerit-deferred for those goods in this window.",
               "successor_of": "in-gst-luxury-28",
               "superseded_by": "in-gst-luxury-40-tobacco"
             },
@@ -330,7 +362,7 @@
                 "reviewed_on": "2026-11-13",
                 "notes": "CBIC official rate-notification PDFs (including 1/2017-CT(Rate), 9/2025-CT(Rate), 10/2025-CT(Rate), and 19/2025-CT(Rate)) timed out from the research box. This version is verified_starter on the official GST Council / PIB press releases named in the citations, reviewed on 2026-11-13. Open the notification PDFs before marking the rate verified."
               },
-              "notes": "From 1 February 2026, pan masala, manufactured tobacco products other than bidis, cigarettes, and nicotine inhalation products move to 40%, and compensation cess on those goods is nil, as summarised in the GST Council December 2025 newsletter (Notifications 19/2025-CT(Rate) and 03/2025-Compensation Cess (Rate), dated 31 December 2025, not opened). Unmanufactured tobacco in that 40% scope excludes tobacco leaves: the PIB FAQ states tobacco leaves were already at 5%, and that 5% leaf rate is not encoded here. Bidi is described in the 56th Council annexure as moving from 28% to 18%, not to 40%. Whether any goods remain at 28% after this date was not confirmed.",
+              "notes": "From 1 February 2026, pan masala, manufactured tobacco products other than bidis, cigarettes, and nicotine inhalation products move to 40%, and compensation cess on those goods is nil, as summarised in the GST Council December 2025 newsletter (Notifications 19/2025-CT(Rate) and 03/2025-Compensation Cess (Rate), dated 31 December 2025, not opened). Unmanufactured tobacco in that 40% scope excludes tobacco leaves: the GST Council FAQ (September 2025, Q49) states tobacco leaves were already at 5%, and that 5% leaf rate is not encoded here. Bidi is described in the 56th Council annexure as moving from 28% to 18%, not to 40%. No goods remain at 28% after this date: the 14% central-tax schedule was omitted.",
               "successor_of": "in-gst-luxury-40"
             }
           ],
@@ -341,6 +373,59 @@
             "method": "invoice"
           },
           "notes": "28% through 21 September 2025, then 40%. Compensation cess, where it still applies, is a separate levy and is not encoded as a rate in this pack."
+        },
+        {
+          "id": "in-gst-demerit-deferred",
+          "name": "Deferred pan masala and tobacco goods (28%)",
+          "local_name": "GST de-merit rate, deferred goods",
+          "semantic_code": "luxury",
+          "chargeability": "charged",
+          "input_credit": "see_citation",
+          "collection": {
+            "method": "invoice"
+          },
+          "notes": "Pan masala, gutkha, cigarettes, zarda and other chewing tobacco, unmanufactured tobacco other than leaves, and beedi. Compensation cess was charged on top in this window and is not encoded. From 1 February 2026 beedi moved to 18% and the others to 40%.",
+          "rates": [
+            {
+              "id": "in-gst-demerit-deferred-28",
+              "effective_from": "2025-09-22",
+              "effective_from_bound": "exact",
+              "effective_to": "2026-01-31",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.28"
+              },
+              "legal_citations": [
+                {
+                  "title": "FAQs-3 on decisions of the 56th GST Council (PIB, 18 Sep 2025)",
+                  "instrument": "PIB press release PRID 2168426",
+                  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2168426&lang=2&reg=3",
+                  "pinpoint": "Q1: Notification No. 9/2025-Central Tax (Rate) dt 17.9.2025 supersedes 1/2017-CT(Rate) dt 28.6.2017; Q2: 10/2025-CT(Rate) exemptions supersedes 2/2017; Q4: 2/2025-Compensation Cess (Rate)",
+                  "publisher": "Press Information Bureau"
+                },
+                {
+                  "title": "Recommendations of the 56th Meeting of the GST Council (PIB press release, 03 Sep 2025)",
+                  "instrument": "GST Council / PIB press release with Annexures",
+                  "url": "https://www.gstcouncil.gov.in/sites/default/files/2025-09/press_release_press_information_bureau.pdf",
+                  "pinpoint": "2-rate structure: Standard 18%, Merit 5%, special de-merit 40%; implementation paras a-d: services & most goods wef 22 Sep 2025; tobacco/pan masala deferred",
+                  "publisher": "GST Council"
+                },
+                {
+                  "title": "GST Council Monthly Newsletter, December 2025",
+                  "instrument": "Notification No. 19/2025-Central Tax (Rate) dated 31 December 2025, as summarised in the newsletter",
+                  "url": "https://gstcouncil.gov.in/sites/default/files/2026-01/monthly_newsletter_december_2025_1.pdf",
+                  "pinpoint": "Schedule VII (14%) omitted with effect from 1 February 2026",
+                  "publisher": "GST Council"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-29",
+                "notes": "Read in the 56th Council press release and the December 2025 newsletter. The central notifications were not opened."
+              },
+              "notes": "For dates before 22 September 2025 use in-gst-luxury-28-40, which carries the same 28%."
+            }
+          ]
         },
         {
           "id": "in-gst-zero",

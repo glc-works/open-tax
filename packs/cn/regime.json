@@ -304,13 +304,20 @@
                   "url": "https://www.gov.cn/yaowen/liebiao/202412/content_6994557.htm",
                   "pinpoint": "第十条（一）13%（二）9%（三）6%（四）出口货物税率为零（五）跨境服务/无形资产零税率；第十一条 简易计税征收率3%；第三十八条 自2026年1月1日起施行，《增值税暂行条例》同时废止",
                   "publisher": "中国政府网 gov.cn"
+                },
+                {
+                  "title": "关于增值税征税具体范围有关事项的公告",
+                  "instrument": "财政部 税务总局公告2026年第9号",
+                  "url": "https://szs.mof.gov.cn/zhengcefabu/202601/t20260131_3983035.htm",
+                  "pinpoint": "自2026年1月1日起施行；附件2 电信服务",
+                  "publisher": "财政部"
                 }
               ],
               "verification": {
                 "status": "verified",
                 "reviewed_on": "2026-11-13"
               },
-              "notes": "PRC VAT Law Art. 10(2): 9% on transportation, postal, basic telecoms, construction, immovable-property leasing, sales of immovable property, transfer of land-use rights, and the listed goods (agricultural products, household utilities, books, feed, fertilizer, and others named in the article).",
+              "notes": "PRC VAT Law Art. 10(2): 9% on transportation, postal, basic telecoms, construction, immovable-property leasing, sales of immovable property, transfer of land-use rights, and the listed goods (agricultural products, household utilities, books, feed, fertilizer, and others named in the article). Basic telecoms covers voice, mobile data, SMS/MMS and broadband access under Announcement 2026 No. 9, Annex 2.",
               "successor_of": "cn-vat-reduced-9"
             }
           ],
@@ -330,7 +337,7 @@
             {
               "id": "cn-vat-reduced-6-pilot",
               "effective_from": "2016-05-01",
-              "effective_from_bound": "exact",
+              "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.06"
@@ -349,6 +356,13 @@
                   "url": "https://www.chinatax.gov.cn/chinatax/n810341/n810765/n1990035/201603/c2192724/content.html",
                   "pinpoint": "SAT notification page: instrument date 2016-03-23 and commencement 自2016年5月1日起",
                   "publisher": "国家税务总局"
+                },
+                {
+                  "title": "营业税改征增值税试点方案及试点实施办法",
+                  "instrument": "财税〔2011〕111号, 试点实施办法 第十二条",
+                  "url": "https://shanghai.chinatax.gov.cn/tax/zcfw/rdwd/201201/t389096.html",
+                  "pinpoint": "提供现代服务业服务（有形动产租赁服务除外），税率为6%",
+                  "publisher": "国家税务总局上海市税务局"
                 }
               ],
               "verification": {
@@ -356,7 +370,7 @@
                 "reviewed_on": "2026-11-13"
               },
               "effective_to": "2025-12-31",
-              "notes": "财税〔2016〕36号 Annex 1 Art. 15(1): 6% default rate on taxable activities other than the items then listed at 11%, 17%, and 0%. The 6% band was not itself rewritten by the 2018 and 2019 rate notices. effective_to is the day before the VAT Law commences, not a sunset written into Circular 36.",
+              "notes": "财税〔2016〕36号 Annex 1 Art. 15(1): 6% default rate on taxable activities other than the items then listed at 11%, 17%, and 0%. The 6% band was not itself rewritten by the 2018 and 2019 rate notices. effective_to is the day before the VAT Law commences, not a sunset written into Circular 36. The 6% rate itself is older: the 2012 pilot under 财税〔2011〕111号 already applied it to modern services. This version starts with the nationwide circular, so its start is an in-force bound.",
               "superseded_by": "cn-vat-reduced-6-law"
             },
             {
@@ -374,13 +388,20 @@
                   "url": "https://www.gov.cn/yaowen/liebiao/202412/content_6994557.htm",
                   "pinpoint": "第十条（一）13%（二）9%（三）6%（四）出口货物税率为零（五）跨境服务/无形资产零税率；第十一条 简易计税征收率3%；第三十八条 自2026年1月1日起施行，《增值税暂行条例》同时废止",
                   "publisher": "中国政府网 gov.cn"
+                },
+                {
+                  "title": "关于增值税征税具体范围有关事项的公告",
+                  "instrument": "财政部 税务总局公告2026年第9号",
+                  "url": "https://szs.mof.gov.cn/zhengcefabu/202601/t20260131_3983035.htm",
+                  "pinpoint": "自2026年1月1日起施行；附件2 电信服务",
+                  "publisher": "财政部"
                 }
               ],
               "verification": {
                 "status": "verified",
                 "reviewed_on": "2026-11-13"
               },
-              "notes": "PRC VAT Law Art. 10(3): 6% on sales of services and intangible assets other than the items in Art. 10(1), (2) and (5).",
+              "notes": "PRC VAT Law Art. 10(3): 6% on sales of services and intangible assets other than the items in Art. 10(1), (2) and (5). From the same day Announcement 2026 No. 9 moves mobile data, SMS/MMS and broadband access out of value-added telecoms (6%) into basic telecoms (9%).",
               "successor_of": "cn-vat-reduced-6-pilot"
             }
           ],
@@ -390,7 +411,7 @@
           "collection": {
             "method": "invoice"
           },
-          "notes": "6% band originating in 财税〔2016〕36号 and restated in VAT Law Art. 10(3)."
+          "notes": "6% band, first used in the 2012 pilot (财税〔2011〕111号), applied nationwide by 财税〔2016〕36号 and restated in VAT Law Art. 10(3)."
         },
         {
           "id": "cn-vat-simplified-3",
@@ -412,13 +433,20 @@
                   "url": "https://www.gov.cn/yaowen/liebiao/202412/content_6994557.htm",
                   "pinpoint": "第十条（一）13%（二）9%（三）6%（四）出口货物税率为零（五）跨境服务/无形资产零税率；第十一条 简易计税征收率3%；第三十八条 自2026年1月1日起施行，《增值税暂行条例》同时废止",
                   "publisher": "中国政府网 gov.cn"
+                },
+                {
+                  "title": "关于增值税法施行后增值税优惠政策衔接事项的公告",
+                  "instrument": "财政部 税务总局公告2026年第10号",
+                  "url": "https://www.mof.gov.cn/jrttts/202602/t20260203_3983175.htm",
+                  "pinpoint": "依照3%征收率减按1%征收率征收增值税，2026年1月1日至2027年12月31日",
+                  "publisher": "财政部"
                 }
               ],
               "verification": {
                 "status": "verified",
                 "reviewed_on": "2026-11-13"
               },
-              "notes": "PRC VAT Law Art. 11: 3% collection rate (征收率) under the simplified method, typically used by small-scale taxpayers. This is a collection rate, not one of the Art. 10 bands. Earlier Provisional Regulations / 财税〔2009〕9号 simplified-rate history was not opened in the source research and is not encoded. A temporary 1% COVID/SME collection-rate reduction is mentioned in secondary discussion only and was not verified with dates or citations, so it is omitted."
+              "notes": "PRC VAT Law Art. 11: 3% collection rate (征收率) under the simplified method, typically used by small-scale taxpayers. This is a collection rate, not one of the Art. 10 bands. Earlier Provisional Regulations / 财税〔2009〕9号 simplified-rate history was not opened in the source research and is not encoded. From 1 January 2026 through 31 December 2027, small-scale taxpayers pay 1% in place of 3% on taxable transactions other than selling or leasing immovable property and transferring land-use rights (Announcement 2026 No. 10). That relief is noted here and not encoded as a separate rate."
             }
           ],
           "local_name": "增值税简易计税征收率3%",

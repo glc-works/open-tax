@@ -19,12 +19,12 @@ Reviewed against the cited IRAS, AGC (Singapore Statutes Online), and MOF pages 
 | Start-up tax exemption (SUTE), YA 2020+, first 3 YAs: 75% of the first S$100,000 and 50% of the next S$100,000 | `reduced` | Same: exemption fractions, with the IRAS eligibility conditions in the notes. |
 | S 45 withholding: interest 15%; royalties 10%; know-how 10%; movable-property rent 15%; technical assistance / management fees at the prevailing CIT rate (17%); non-resident director 22% through 31 Dec 2022, then 24% from 1 Jan 2023; professionals 15%; public entertainers 15%; NR property traders 15%; casino international market agents 3% | `withholding` | Rates as stated on the IRAS WHT page. Most figures use `effective_from_bound: in_force_by` on the review date because a legal start was not pinned. |
 
-GST F5 boxes 1–17 are in `dictionaries/gst-f5-boxes.json`.
+GST F5 boxes 1–14, in the numbering of the revised return, are in `dictionaries/gst-f5-boxes.json`.
 
 ## What is not encoded
 
 - Accounting-software tax codes (SR, ZR, ES33, TX and similar). These come from the IRAS ASR+ / IAF specification and were not verified.
-- GST F5 boxes 18–21 (Import GST Deferment Scheme section), listed only as a note on the dictionary.
+- GST F5 boxes 15a–15d (Import GST Deferment Scheme section), listed only as a note on the dictionary.
 - Pre-YA 2020 PTE and SUTE exemption schedules (described on the IRAS page, but a legal start date for those earlier schedules was not pinned).
 - Corporate tax rebates and other s 43 reliefs beyond PTE and SUTE.
 - The S-REIT 10% withholding concession for distributions to non-resident non-individuals. The IRAS page indicated a Budget 2025 extension beyond 31 Dec 2025, but the fetched page was truncated and the concession end date was not confirmed. Do not treat 10% as an open-ended verified rate.

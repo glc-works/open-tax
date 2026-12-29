@@ -5,7 +5,7 @@
   "jurisdiction": "IN",
   "pack_id": "in",
   "title": "56th GST Council: rate rationalisation from 22 September 2025",
-  "summary": "The 56th GST Council recommended a two-rate structure of a 18% standard rate, a 5% merit rate, and a special 40% de-merit rate, implemented from 22 September 2025 for services and most goods. The 12% slab is abolished and those supplies migrate to 5% or 18% (or another surviving treatment). The 28% de-merit slab becomes 40% for goods that move on this date. Pan masala, gutkha, cigarettes, chewing tobacco, unmanufactured tobacco, and bidi stay on their old GST rates plus compensation cess until 1 February 2026. These figures rest on official GST Council / PIB releases; the underlying CBIC notification PDFs were not opened.",
+  "summary": "The 56th GST Council recommended a two-rate structure of a 18% standard rate, a 5% merit rate, and a special 40% de-merit rate, implemented from 22 September 2025 for services and most goods. The 12% slab is abolished except for listed bricks and tiles; the other supplies in it migrate to 5% or 18% (or another surviving treatment). The 28% de-merit slab becomes 40% for goods that move on this date. Pan masala, gutkha, cigarettes, chewing tobacco, unmanufactured tobacco, and bidi stay at 28% plus compensation cess until 1 February 2026. These figures rest on official GST Council / PIB releases; the underlying CBIC notification PDFs were not opened.",
   "legal_basis": [
     {
       "title": "Recommendations of the 56th Meeting of the GST Council (PIB press release, 03 Sep 2025)",
@@ -20,14 +20,21 @@
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2168426&lang=2&reg=3",
       "pinpoint": "Q1: Notification No. 9/2025-Central Tax (Rate) dt 17.9.2025 supersedes 1/2017-CT(Rate) dt 28.6.2017; Q2: 10/2025-CT(Rate) exemptions supersedes 2/2017; Q4: 2/2025-Compensation Cess (Rate)",
       "publisher": "Press Information Bureau"
+    },
+    {
+      "title": "State counterpart of Notification No. 14/2025-Central Tax (Rate)",
+      "instrument": "Karnataka Notification 14/2025 (State Tax, Rate), 6% State tax, read together with 14/2025-Central Tax (Rate) at 6% central tax",
+      "url": "https://gst.kar.nic.in/Documents/NOTIFICATIONS/STR1419925.pdf",
+      "pinpoint": "6815 fly ash bricks, aggregates and blocks; 6901 00 10; 6904 10 00; 6905 10 00; in force 22 September 2025",
+      "publisher": "Government of Karnataka"
     }
   ],
   "changes": [
     {
-      "id": "in-gst-12-retired",
+      "id": "in-gst-12-narrowed",
       "effective_from": "2025-09-22",
-      "change_type": "treatment_removed",
-      "summary": "The 12% GST slab ends on 21 September 2025. Supplies that had been at 12% migrate to 5%, 18%, or another surviving treatment as set out in the Council annexures.",
+      "change_type": "scope_change",
+      "summary": "The 12% GST slab ends for nearly all supplies on 21 September 2025; they migrate to 5%, 18%, or another surviving treatment. Fly ash bricks, building bricks and roofing tiles listed in Notification 14/2025 stay at 12%.",
       "affected": {
         "semantic_codes": [
           "reduced"
@@ -41,7 +48,7 @@
       },
       "migration_impact": {
         "severity": "high",
-        "summary": "Do not issue 12% invoices for supplies from 22 September 2025. Recode each former 12% heading from the annexure (for example butter and ghee to 5%; certain works contracts and exploration services to 18%).",
+        "summary": "Do not issue 12% invoices from 22 September 2025 except for the listed bricks and tiles. Recode each other former 12% heading from the annexure (for example butter and ghee to 5%; certain works contracts and exploration services to 18%).",
         "systems": [
           "invoicing",
           "filing",
@@ -55,7 +62,7 @@
         "description": "12% slab in force through 21 September 2025."
       },
       "after": {
-        "description": "12% slab retired. Destination rates are heading-specific."
+        "description": "12% only for listed bricks and tiles. Other destination rates are heading-specific."
       }
     },
     {
@@ -103,7 +110,8 @@
           "luxury"
         ],
         "treatment_ids": [
-          "in-gst-luxury-28-40"
+          "in-gst-luxury-28-40",
+          "in-gst-demerit-deferred"
         ],
         "tax_ids": [
           "gst"
@@ -111,7 +119,7 @@
       },
       "migration_impact": {
         "severity": "high",
-        "summary": "Invoices for de-merit goods that the annexure moves on 22 September 2025 use 40%. Deferred tobacco and pan masala goods stay on their previous GST rate plus compensation cess until 1 February 2026.",
+        "summary": "Invoices for de-merit goods that the annexure moves on 22 September 2025 use 40%. Deferred tobacco and pan masala goods stay at 28% plus compensation cess until 1 February 2026.",
         "systems": [
           "invoicing",
           "filing",
