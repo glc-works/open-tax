@@ -1,0 +1,56 @@
+{
+  "$schema": "../../../schemas/policy-diff.schema.json",
+  "schema_version": "1.0.0",
+  "id": "2023-05-01-pmk-48-2023-gold",
+  "jurisdiction": "ID",
+  "pack_id": "id",
+  "title": "PMK 48/2023: gold jewellery PPN and PPh 22",
+  "summary": "Gold jewellery takes PPN at 10% or 15% of the PPN rate, and gold sales take a creditable 0.25% PPh 22.",
+  "legal_basis": [
+    {
+      "title": "PMK 48/2023",
+      "instrument": "PMK 48/2023",
+      "url": "https://jdih.kemenkeu.go.id/download/a0aa02e4-837d-4236-baba-7095e2ace61a/2023pmkeuangan048.pdf.pdf",
+      "pinpoint": "Pasal 2, 4, 5 dan 28: 0,25% dari Harga Jual, berlaku 1 Mei 2023",
+      "publisher": "Kementerian Keuangan"
+    }
+  ],
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-29",
+    "notes": "Read in the official instrument text through a text extraction of the PDF."
+  },
+  "changes": [
+    {
+      "id": "2023-05-01-pmk-48-2023-gold-coverage",
+      "effective_from": "2023-05-01",
+      "change_type": "treatment_added",
+      "summary": "Gold jewellery takes PPN at 10% or 15% of the PPN rate, and gold sales take a creditable 0.25% PPh 22.",
+      "affected": {
+        "tax_ids": [
+          "ppn",
+          "pph22"
+        ],
+        "treatment_ids": [
+          "ppn-gold-jewellery-10",
+          "ppn-gold-jewellery-15",
+          "ppn-gold-trader-to-manufacturer",
+          "pph22-gold-sale"
+        ],
+        "semantic_codes": [
+          "standard",
+          "zero",
+          "withholding"
+        ]
+      },
+      "migration_impact": {
+        "severity": "high",
+        "summary": "Select the treatment by taxpayer and transaction scope, then apply the stated base. The library does not compute the tax.",
+        "systems": [
+          "invoicing",
+          "filing"
+        ]
+      }
+    }
+  ]
+}

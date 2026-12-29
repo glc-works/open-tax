@@ -1,0 +1,3451 @@
+{
+  "$schema": "../../../schemas/dictionary-entry.schema.json",
+  "schema_version": "1.0.0",
+  "dictionary_id": "id-kap-kjs",
+  "jurisdiction": "ID",
+  "pack_id": "id",
+  "kind": "authority_filing",
+  "name": "Kode Akun Pajak / Kode Jenis Setoran",
+  "authority": "Direktorat Jenderal Pajak",
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-29",
+    "notes": "All 203 code pairs of the PER-8/PJ/2026 annex, extracted twice from the PDF and compared. Names follow the annex; descriptions are shortened. Six withdrawn codes that older data may still carry are listed as deprecated."
+  },
+  "notes": "Codes are the KAP-KJS pair written as 411211-100. A filing code identifies the deposit. It does not select a rate. The annex is in force from 28 July 2026; entries without effective_from may be older.",
+  "entries": [
+    {
+      "code": "411111-100",
+      "name": "Masa PPh Minyak Bumi",
+      "description": "Pembayaran masa PPh Minyak Bumi",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411111-110",
+      "name": "Masa PPh Minyak Bumi",
+      "description": "Pembayaran masa PPh Minyak Bumi atas penyesuaian pemeriksaan",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411111-200",
+      "name": "Tahunan PPh Minyak Bumi",
+      "description": "Pembayaran tahunan PPh Minyak Bumi",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411111-300",
+      "name": "Tagihan/Ketetapan PPh Minyak Bumi",
+      "description": "Pembayaran PPh Minyak Bumi yang masih harus dibayar berdasarkan STP, SKP, SK Keberatan/Non-Keberatan, Putusan Banding, atau Putusan Peninjauan Kembali",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411111-500",
+      "name": "Pengungkapan Ketidakbenaran Perbuatan",
+      "description": "Pembayaran PPh Minyak Bumi atas pengungkapan ketidakbenaran perbuatan, Pasal 8 ayat (3) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411111-520",
+      "name": "Pengungkapan Ketidakbenaran Pengisian Surat Pemberitahuan",
+      "description": "Pembayaran PPh Minyak Bumi atas pengungkapan ketidakbenaran pengisian SPT, Pasal 8 ayat (4) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411111-521",
+      "name": "Sanksi Kenaikan Pengungkapan Ketidakbenaran Pengisian Surat Pemberitahuan",
+      "description": "Pembayaran PPh Minyak Bumi atas sanksi kenaikan pengungkapan ketidakbenaran pengisian SPT, Pasal 8 ayat (4) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411112-100",
+      "name": "Masa PPh Gas Alam",
+      "description": "Pembayaran masa PPh Gas Alam",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411112-110",
+      "name": "Masa PPh Gas Alam",
+      "description": "Pembayaran masa PPh Gas Alam atas penyesuaian pemeriksaan",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411112-200",
+      "name": "Tahunan PPh Gas Alam",
+      "description": "Pembayaran tahunan PPh Gas Alam",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411112-300",
+      "name": "Tagihan/Ketetapan PPh Gas Alam",
+      "description": "Pembayaran PPh Gas Alam yang masih harus dibayar berdasarkan STP, SKP, SK Keberatan/Non-Keberatan, Putusan Banding, atau Putusan Peninjauan Kembali",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411112-500",
+      "name": "Pengungkapan Ketidakbenaran Perbuatan",
+      "description": "Pembayaran PPh Gas Alam atas pengungkapan ketidakbenaran perbuatan, Pasal 8 ayat (3) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411112-520",
+      "name": "Pengungkapan Ketidakbenaran Pengisian Surat Pemberitahuan",
+      "description": "Pembayaran PPh Gas Alam atas pengungkapan ketidakbenaran pengisian SPT, Pasal 8 ayat (4) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411112-521",
+      "name": "Sanksi Kenaikan Pengungkapan Ketidakbenaran Pengisian Surat Pemberitahuan",
+      "description": "Pembayaran PPh Gas Alam atas sanksi kenaikan pengungkapan ketidakbenaran pengisian SPT, Pasal 8 ayat (4) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411113-100",
+      "name": "Masa PPh Panas Bumi",
+      "description": "Pembayaran masa PPh Panas Bumi",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411113-200",
+      "name": "Tahunan PPh Panas Bumi",
+      "description": "Pembayaran tahunan PPh Panas Bumi",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411113-300",
+      "name": "Tagihan/Ketetapan PPh Panas Bumi",
+      "description": "Pembayaran PPh Panas Bumi yang masih harus dibayar berdasarkan STP, SKP, SK Keberatan/Non-Keberatan, Putusan Banding, atau Putusan Peninjauan Kembali",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411119-100",
+      "name": "Masa PPh Migas Lainnya",
+      "description": "Pembayaran masa PPh Migas Lainnya",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411119-200",
+      "name": "Tahunan PPh Migas Lainnya",
+      "description": "Pembayaran tahunan PPh Migas Lainnya",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411119-300",
+      "name": "Tagihan/Ketetapan PPh Migas Lainnya",
+      "description": "Pembayaran PPh Migas Lainnya yang masih harus dibayar berdasarkan STP, SKP, SK Keberatan/Non-Keberatan, Putusan Banding, atau Putusan Peninjauan Kembali",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411121-100",
+      "name": "Masa PPh Pasal 21",
+      "description": "PPh Pasal 21 yang masih harus disetor menurut SPT Masa PPh Pasal 21 (termasuk SPT pembetulan sebelum pemeriksaan)",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411121-300",
+      "name": "Tagihan/Ketetapan PPh Pasal 21",
+      "description": "Pembayaran PPh Pasal 21 yang masih harus dibayar berdasarkan STP, SKP, SK Keberatan/Non-Keberatan, Putusan Banding, atau Putusan Peninjauan Kembali",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411121-500",
+      "name": "Pengungkapan Ketidakbenaran Perbuatan",
+      "description": "Pembayaran PPh Pasal 21 atas pengungkapan ketidakbenaran perbuatan, Pasal 8 ayat (3) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411121-520",
+      "name": "Pengungkapan Ketidakbenaran Pengisian Surat Pemberitahuan",
+      "description": "Pembayaran PPh Pasal 21 atas pengungkapan ketidakbenaran pengisian SPT, Pasal 8 ayat (4) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411121-521",
+      "name": "Sanksi Kenaikan Pengungkapan Ketidakbenaran Pengisian Surat Pemberitahuan",
+      "description": "Pembayaran PPh Pasal 21 atas sanksi kenaikan pengungkapan ketidakbenaran pengisian SPT, Pasal 8 ayat (4) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411122-100",
+      "name": "Masa PPh Pasal 22",
+      "description": "PPh Pasal 22 yang masih harus disetor menurut SPT Masa Unifikasi (termasuk SPT pembetulan sebelum pemeriksaan)",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411122-404",
+      "name": "PPh Pasal 22 atas Ekspor Komoditas Tambang Batubara, Mineral Logam, dan Mineral Bukan Logam",
+      "description": "Pembayaran PPh Pasal 22 atas ekspor komoditas tambang batubara, mineral logam, dan mineral bukan logam",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411122-300",
+      "name": "Tagihan/Ketetapan PPh Pasal 22",
+      "description": "Pembayaran PPh Pasal 22 yang masih harus dibayar berdasarkan STP, SKP, SK Keberatan/Non-Keberatan, Putusan Banding, atau Putusan Peninjauan Kembali",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411122-500",
+      "name": "Pengungkapan Ketidakbenaran Perbuatan",
+      "description": "Pembayaran PPh Pasal 22 atas pengungkapan ketidakbenaran perbuatan, Pasal 8 ayat (3) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411122-520",
+      "name": "Pengungkapan Ketidakbenaran Pengisian Surat Pemberitahuan",
+      "description": "Pembayaran PPh Pasal 22 atas pengungkapan ketidakbenaran pengisian SPT, Pasal 8 ayat (4) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411122-521",
+      "name": "Sanksi Kenaikan Pengungkapan Ketidakbenaran Pengisian Surat Pemberitahuan",
+      "description": "Pembayaran PPh Pasal 22 atas sanksi kenaikan pengungkapan ketidakbenaran pengisian SPT, Pasal 8 ayat (4) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411122-900",
+      "name": "Pemungutan PPh Pasal 22 oleh Non-Instansi Pemerintah",
+      "description": "PPh Pasal 22 yang dipungut pemungut non-instansi pemerintah menurut SPT Masa PPh Unifikasi (termasuk SPT pembetulan sebelum pemeriksaan)",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411122-910",
+      "name": "Pemungutan PPh Pasal 22 oleh Instansi Pemerintah",
+      "description": "PPh Pasal 22 yang dipungut pemungut instansi pemerintah menurut SPT Masa PPh Unifikasi (termasuk SPT pembetulan sebelum pemeriksaan)",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411123-100",
+      "name": "Masa PPh Pasal 22 Impor",
+      "description": "Pembayaran PPh Pasal 22 atas transaksi impor",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411123-102",
+      "name": "Setoran Masa PPh Pasal 22 Impor atas SP3DRI",
+      "description": "Pembayaran PPh Pasal 22 Impor atas SP3DRI",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22"
+      },
+      "effective_from": "2026-07-28",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411123-300",
+      "name": "Tagihan/Ketetapan PPh Pasal 22 Impor",
+      "description": "Pembayaran PPh Pasal 22 Impor yang masih harus dibayar berdasarkan STP, SKP, SK Keberatan/Non-Keberatan, Putusan Banding, atau Putusan Peninjauan Kembali",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411124-100",
+      "name": "Masa PPh Pasal 23",
+      "description": "PPh Pasal 23 yang masih harus disetor menurut SPT Masa Unifikasi (termasuk SPT pembetulan sebelum pemeriksaan)",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411124-300",
+      "name": "Tagihan/Ketetapan PPh Pasal 23",
+      "description": "Pembayaran PPh Pasal 23 yang masih harus dibayar berdasarkan STP, SKP, SK Keberatan/Non-Keberatan, Putusan Banding, atau Putusan Peninjauan Kembali",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411124-500",
+      "name": "Pengungkapan Ketidakbenaran Perbuatan",
+      "description": "Pembayaran PPh Pasal 23 atas pengungkapan ketidakbenaran perbuatan, Pasal 8 ayat (3) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411124-520",
+      "name": "Pengungkapan Ketidakbenaran Pengisian Surat Pemberitahuan",
+      "description": "Pembayaran PPh Pasal 23 atas pengungkapan ketidakbenaran pengisian SPT, Pasal 8 ayat (4) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411124-521",
+      "name": "Sanksi Kenaikan Pengungkapan Ketidakbenaran Pengisian Surat Pemberitahuan",
+      "description": "Pembayaran PPh Pasal 23 atas sanksi kenaikan pengungkapan ketidakbenaran pengisian SPT, Pasal 8 ayat (4) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411125-100",
+      "name": "Masa PPh Pasal 25 Orang Pribadi",
+      "description": "Pembayaran masa PPh Pasal 25 orang pribadi yang terutang",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411125-101",
+      "name": "Masa PPh Pasal 25 Orang Pribadi Pengusaha Tertentu",
+      "description": "Pembayaran masa PPh Pasal 25 orang pribadi pengusaha tertentu",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411125-200",
+      "name": "Tahunan PPh Orang Pribadi",
+      "description": "Kurang bayar menurut SPT Tahunan PPh Orang Pribadi (termasuk SPT pembetulan sebelum pemeriksaan)",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411125-300",
+      "name": "Tagihan/Ketetapan PPh Orang Pribadi",
+      "description": "Pembayaran PPh Orang Pribadi yang masih harus dibayar berdasarkan STP, SKP, SK Keberatan/Non-Keberatan, Putusan Banding, atau Putusan Peninjauan Kembali",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411125-500",
+      "name": "Pengungkapan Ketidakbenaran Perbuatan",
+      "description": "Pembayaran PPh Orang Pribadi atas pengungkapan ketidakbenaran perbuatan, Pasal 8 ayat (3) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411125-520",
+      "name": "Pengungkapan Ketidakbenaran Pengisian Surat Pemberitahuan",
+      "description": "Pembayaran PPh Orang Pribadi atas pengungkapan ketidakbenaran pengisian SPT, Pasal 8 ayat (4) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411125-521",
+      "name": "Sanksi Kenaikan Pengungkapan Ketidakbenaran Pengisian Surat Pemberitahuan",
+      "description": "Pembayaran PPh Orang Pribadi atas sanksi kenaikan pengungkapan ketidakbenaran pengisian SPT, Pasal 8 ayat (4) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411126-100",
+      "name": "Masa PPh Pasal 25 Badan",
+      "description": "Pembayaran masa PPh Pasal 25 badan yang terutang",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "corporate-income-tax"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411126-200",
+      "name": "Tahunan PPh Badan",
+      "description": "Kurang bayar menurut SPT Tahunan PPh Badan (termasuk SPT pembetulan sebelum pemeriksaan)",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "corporate-income-tax"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411126-300",
+      "name": "Tagihan/Ketetapan PPh Badan",
+      "description": "Pembayaran PPh Badan yang masih harus dibayar berdasarkan STP, SKP, SK Keberatan/Non-Keberatan, Putusan Banding, atau Putusan Peninjauan Kembali",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411126-500",
+      "name": "Pengungkapan Ketidakbenaran Perbuatan",
+      "description": "Pembayaran PPh Badan atas pengungkapan ketidakbenaran perbuatan, Pasal 8 ayat (3) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411126-520",
+      "name": "Pengungkapan Ketidakbenaran Pengisian Surat Pemberitahuan",
+      "description": "Pembayaran PPh Badan atas pengungkapan ketidakbenaran pengisian SPT, Pasal 8 ayat (4) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411126-521",
+      "name": "Sanksi Kenaikan Pengungkapan Ketidakbenaran Pengisian Surat Pemberitahuan",
+      "description": "Pembayaran PPh Badan atas sanksi kenaikan pengungkapan ketidakbenaran pengisian SPT, Pasal 8 ayat (4) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411126-610",
+      "name": "Pajak Tambahan Income Inclusion Rules (IIR)",
+      "description": "Pajak tambahan berdasarkan Income Inclusion Rules (IIR) menurut SPT Tahunan PPh dalam rangka GloBE (termasuk SPT pembetulan sebelum pemeriksaan)",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "corporate-income-tax"
+      },
+      "effective_from": "2026-07-28",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411126-620",
+      "name": "Pajak Tambahan Undertaxed Payment Rules (UTPR)",
+      "description": "Pajak tambahan berdasarkan Undertaxed Payment Rules (UTPR) menurut SPT Tahunan PPh dalam rangka GloBE (termasuk SPT pembetulan sebelum pemeriksaan)",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "corporate-income-tax"
+      },
+      "effective_from": "2026-07-28",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411126-630",
+      "name": "Pajak Tambahan berdasarkan Domestic Minimum Top-Up Tax (DMTT)",
+      "description": "Pajak tambahan berdasarkan Domestic Minimum Top-Up Tax (DMTT) menurut SPT Tahunan PPh dalam rangka GloBE (termasuk SPT pembetulan sebelum pemeriksaan)",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "corporate-income-tax"
+      },
+      "effective_from": "2026-07-28",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411127-100",
+      "name": "Masa PPh Pasal 26",
+      "description": "PPh Pasal 26 yang masih harus disetor menurut SPT Masa PPh Pasal 21 (termasuk SPT pembetulan sebelum pemeriksaan)",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph26",
+        "semantic_code": "withholding",
+        "notes": "Do not apply the 20% pph26 treatment until the income type is known."
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411127-110",
+      "name": "Masa PPh Pasal 26 selain PPh Pasal 21/26",
+      "description": "PPh Pasal 26 yang masih harus disetor menurut SPT Masa Unifikasi (termasuk SPT pembetulan sebelum pemeriksaan)",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph26"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411127-300",
+      "name": "Tagihan/Ketetapan PPh Pasal 26",
+      "description": "Pembayaran PPh Pasal 26 yang masih harus dibayar berdasarkan STP, SKP, SK Keberatan/Non-Keberatan, Putusan Banding, atau Putusan Peninjauan Kembali",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411127-500",
+      "name": "Pengungkapan Ketidakbenaran Perbuatan",
+      "description": "Pembayaran PPh Pasal 26 atas pengungkapan ketidakbenaran perbuatan, Pasal 8 ayat (3) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411127-520",
+      "name": "Pengungkapan Ketidakbenaran Pengisian Surat Pemberitahuan",
+      "description": "Pembayaran PPh Pasal 26 atas pengungkapan ketidakbenaran pengisian SPT, Pasal 8 ayat (4) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411127-521",
+      "name": "Sanksi Kenaikan Pengungkapan Ketidakbenaran Pengisian Surat Pemberitahuan",
+      "description": "Pembayaran PPh Pasal 26 atas sanksi kenaikan pengungkapan ketidakbenaran pengisian SPT, Pasal 8 ayat (4) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411128-100",
+      "name": "Masa PPh Final",
+      "description": "PPh Final yang masih harus disetor menurut SPT Masa Unifikasi (termasuk SPT pembetulan sebelum pemeriksaan)",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph4-2"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411128-107",
+      "name": "Tambahan PPS Pasal 7 Ayat (4) Huruf b UU HPP",
+      "description": "Tambahan PPS berdasarkan Pasal 7 ayat (4) huruf b UU HPP",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph4-2"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411128-108",
+      "name": "Tambahan PPS Pasal 12 Ayat (4) Huruf b UU HPP",
+      "description": "Tambahan PPS berdasarkan Pasal 12 ayat (4) huruf b UU HPP",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph4-2"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411128-111",
+      "name": "PPh Final PMSE",
+      "description": "Pembayaran PPh Final Perdagangan Melalui Sistem Elektronik (PMSE)",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph4-2"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411128-300",
+      "name": "Tagihan/Ketetapan PPh Final",
+      "description": "Pembayaran PPh Final yang masih harus dibayar berdasarkan STP, SKP, SK Keberatan/Non-Keberatan, Putusan Banding, atau Putusan Peninjauan Kembali",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411128-402",
+      "name": "PPh Final Pasal 4 Ayat (2) atas Penghasilan dari Pengalihan Hak atas Tanah dan/atau Bangunan atau Perjanjian Pengikatan Jual Beli Tanah dan/atau Bangunan yang Pertama",
+      "description": "PPh Final atas pengalihan hak atas tanah dan/atau bangunan atau PPJB yang pertama",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph4-2"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411128-403",
+      "name": "PPh Final Pasal 4 Ayat (2) atas Penghasilan dari Persewaan Tanah dan/atau Bangunan",
+      "description": "PPh Final atas penghasilan dari persewaan tanah dan/atau bangunan",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph4-2",
+        "treatment_id": "pph4-2-rent",
+        "semantic_code": "final"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411128-416",
+      "name": "PPh Final Pasal 19 atas Revaluasi Aktiva Tetap",
+      "description": "PPh Final atas revaluasi aktiva tetap",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph4-2",
+        "treatment_id": "pph4-2-asset-revaluation",
+        "semantic_code": "final"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411128-420",
+      "name": "PPh Final Pasal 4 Ayat (2) atas Penghasilan dari Usaha yang Diterima atau Diperoleh Wajib Pajak yang Memiliki Peredaran Bruto Tertentu",
+      "description": "PPh Final atas penghasilan usaha Wajib Pajak dengan peredaran bruto tertentu",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph4-2",
+        "treatment_id": "pph4-2-umkm",
+        "semantic_code": "final",
+        "notes": "Billing classification only; eligibility and applicable scope version still depend on taxpayer and income facts."
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411128-422",
+      "name": "PPh Final atas Pengungkapan Harta Bersih Tambahan yang Dianggap sebagai Penghasilan dan Dikenai Pajak Penghasilan",
+      "description": "PPh Final atas pengungkapan harta bersih menurut SPT Masa PPh Final Pengungkapan Harta Bersih",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph4-2"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411128-423",
+      "name": "PPh Final Pasal 4 Ayat (2) atas Royalti Buku",
+      "description": "PPh Final atas royalti buku yang disetor sendiri oleh penerima penghasilan sesuai PP yang mengatur royalti buku. No rate is encoded: the regulation on book royalties was still a draft on 29 December 2026. Before 2025 this code was used for UMKM withholding.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph4-2"
+      },
+      "effective_from": "2026-07-28",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411128-427",
+      "name": "PPS Pasal 5 Ayat (5) UU HPP",
+      "description": "Pembayaran PPS berdasarkan Pasal 5 ayat (5) UU HPP",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph4-2"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411128-428",
+      "name": "PPS Pasal 9 Ayat (1) UU HPP",
+      "description": "Pembayaran PPS berdasarkan Pasal 9 ayat (1) UU HPP",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph4-2"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411128-432",
+      "name": "PPh Final Pasal 4 Ayat (2) atas Penghasilan dari Perubahan atau Adendum Perjanjian Pengikatan Jual Beli Tanah dan/atau Bangunan",
+      "description": "PPh Final atas perubahan atau adendum PPJB tanah dan/atau bangunan",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph4-2"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411128-500",
+      "name": "Pengungkapan Ketidakbenaran Perbuatan",
+      "description": "Pembayaran PPh Final atas pengungkapan ketidakbenaran perbuatan, Pasal 8 ayat (3) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411128-520",
+      "name": "Pengungkapan Ketidakbenaran Pengisian Surat Pemberitahuan",
+      "description": "Pembayaran PPh Final atas pengungkapan ketidakbenaran pengisian SPT, Pasal 8 ayat (4) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411128-521",
+      "name": "Sanksi Kenaikan Pengungkapan Ketidakbenaran Pengisian Surat Pemberitahuan",
+      "description": "Pembayaran PPh Final atas sanksi kenaikan pengungkapan ketidakbenaran pengisian SPT, Pasal 8 ayat (4) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411128-600",
+      "name": "PPh Final Pasal 15",
+      "description": "PPh Final Pasal 15 selain atas jasa penerbangan dalam negeri menurut SPT Masa Unifikasi (termasuk SPT pembetulan sebelum pemeriksaan)",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph15",
+        "notes": "Article 15 income other than domestic aviation. The code does not select a rate."
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411128-601",
+      "name": "PPh Final Pasal 15 atas Penghasilan dari Imbalan yang Dibayarkan atau Terutang kepada Perusahaan Pelayaran Luar Negeri yang Disetor Sendiri",
+      "description": "PPh Final Pasal 15 atas imbalan pengangkutan orang/barang selain perjanjian charter yang disetor sendiri oleh perusahaan pelayaran luar negeri",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph15",
+        "treatment_id": "pph15-foreign-shipping-airline",
+        "semantic_code": "final",
+        "notes": "Only shipping income that the foreign company pays itself."
+      },
+      "effective_from": "2026-07-28",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411129-100",
+      "name": "PPh Non-Migas Lainnya",
+      "description": "Masa PPh Non-Migas Lainnya selain PPh Pasal 15 atas jasa penerbangan dalam negeri",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411129-300",
+      "name": "Tagihan/Ketetapan PPh Non-Migas Lainnya",
+      "description": "Pembayaran PPh Non-Migas Lainnya yang masih harus dibayar berdasarkan STP, SKP, SK Keberatan/Non-Keberatan, Putusan Banding, atau Putusan Peninjauan Kembali",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411129-500",
+      "name": "Pengungkapan Ketidakbenaran Perbuatan",
+      "description": "Pembayaran PPh Non-Migas Lainnya atas pengungkapan ketidakbenaran perbuatan, Pasal 8 ayat (3) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411129-512",
+      "name": "Uang Tebusan Pengampunan Pajak",
+      "description": "Pembayaran uang tebusan pengampunan pajak",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411129-513",
+      "name": "Pembayaran Pasal 8 Ayat (3) Huruf d UU Pengampunan Pajak",
+      "description": "Pajak yang tidak atau kurang dibayar bagi WP yang sedang diperiksa bukti permulaan dan/atau disidik",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411129-520",
+      "name": "Pengungkapan Ketidakbenaran Pengisian Surat Pemberitahuan",
+      "description": "Pembayaran PPh Non-Migas Lainnya atas pengungkapan ketidakbenaran pengisian SPT, Pasal 8 ayat (4) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411129-521",
+      "name": "Sanksi Kenaikan Pengungkapan Ketidakbenaran Pengisian Surat Pemberitahuan",
+      "description": "Pembayaran PPh Non-Migas Lainnya atas sanksi kenaikan pengungkapan ketidakbenaran pengisian SPT, Pasal 8 ayat (4) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411129-600",
+      "name": "PPh Non-Migas Lainnya Pasal 15",
+      "description": "PPh Pasal 15 atas jasa penerbangan dalam negeri yang bersifat nonfinal menurut SPT Masa Unifikasi (termasuk SPT pembetulan sebelum pemeriksaan)",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411211-100",
+      "name": "Setoran Masa PPN Dalam Negeri",
+      "description": "PPN yang masih harus dibayar menurut SPT Masa PPN Dalam Negeri (termasuk SPT pembetulan sebelum pemeriksaan)",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411211-103",
+      "name": "Setoran Kegiatan Membangun Sendiri",
+      "description": "PPN terutang atas kegiatan membangun sendiri",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-besaran-self-build",
+        "semantic_code": "standard"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411211-107",
+      "name": "Setoran PPN atas penyerahan BKP dan/atau JKP dari KPBPB",
+      "description": "PPN atas penyerahan BKP dan/atau JKP dari Kawasan Perdagangan Bebas dan Pelabuhan Bebas (KPBPB)",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411211-108",
+      "name": "Setoran PPN atas tanggung jawab renteng bagi Pembeli BKP/Penerima JKP",
+      "description": "PPN atas tanggung jawab renteng pembeli BKP/penerima JKP",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411211-109",
+      "name": "Setoran PPN atas penyerahan BKP melalui juru lelang",
+      "description": "PPN atas penyerahan BKP melalui juru lelang",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411211-111",
+      "name": "Pemungutan PPN Dalam Negeri oleh Pihak Lain",
+      "description": "PPN yang dipungut pihak lain menurut SPT Masa PPN Dalam Negeri atau SPT Masa Pemungut PPN Non-PKP (termasuk SPT pembetulan sebelum pemeriksaan)",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411211-121",
+      "name": "Setoran PPN semula dapat fasilitas (dapat dikreditkan)",
+      "description": "PPN yang semula mendapat fasilitas, dapat dikreditkan",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411211-122",
+      "name": "Setoran PPN semula dapat fasilitas (tidak dapat dikreditkan)",
+      "description": "PPN yang semula mendapat fasilitas, tidak dapat dikreditkan",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411211-123",
+      "name": "Setoran PPN oleh pihak lain di TLDDP yang menerima penyerahan BKP milik SPLN dari Kawasan Berikat",
+      "description": "PPN oleh pihak lain di TLDDP yang menerima penyerahan BKP milik SPLN dari Kawasan Berikat",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn"
+      },
+      "effective_from": "2026-07-28",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411211-140",
+      "name": "Pembayaran kembali oleh PNABI atas PPN yang seharusnya tidak diberikan pembebasan",
+      "description": "Pembayaran kembali oleh PNABI atas PPN yang seharusnya tidak dibebaskan",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411211-300",
+      "name": "Tagihan/Ketetapan PPN Dalam Negeri",
+      "description": "Pembayaran PPN Dalam Negeri yang masih harus dibayar berdasarkan STP, SKP, SK Keberatan/Non-Keberatan, Putusan Banding, atau Putusan Peninjauan Kembali",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411211-500",
+      "name": "Pengungkapan Ketidakbenaran Perbuatan",
+      "description": "Pembayaran PPN Dalam Negeri atas pengungkapan ketidakbenaran perbuatan, Pasal 8 ayat (3) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411211-520",
+      "name": "Pengungkapan Ketidakbenaran Pengisian Surat Pemberitahuan",
+      "description": "Pembayaran PPN Dalam Negeri atas pengungkapan ketidakbenaran pengisian SPT, Pasal 8 ayat (4) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411211-521",
+      "name": "Sanksi Kenaikan Pengungkapan Ketidakbenaran Pengisian Surat Pemberitahuan",
+      "description": "Pembayaran PPN Dalam Negeri atas sanksi kenaikan pengungkapan ketidakbenaran pengisian SPT, Pasal 8 ayat (4) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411211-900",
+      "name": "Pemungut PPN Dalam Negeri Non-Instansi Pemerintah",
+      "description": "PPN yang dipungut pemungut non-instansi pemerintah menurut SPT Masa terkait (termasuk SPT pembetulan sebelum pemeriksaan)",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411211-910",
+      "name": "Pemungut PPN Dalam Negeri Instansi Pemerintah",
+      "description": "PPN yang dipungut pemungut instansi pemerintah menurut SPT Masa terkait (termasuk SPT pembetulan sebelum pemeriksaan)",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411212-100",
+      "name": "Setoran Masa PPN Impor",
+      "description": "PPN terutang pada saat impor BKP",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411212-101",
+      "name": "Setoran Masa PPN Pemanfaatan BKP Tidak Berwujud atau JKP dari luar Daerah Pabean",
+      "description": "PPN atas pemanfaatan BKP tidak berwujud atau JKP dari luar Daerah Pabean",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411212-102",
+      "name": "Setoran Masa PPN Impor atas SP3DRI",
+      "description": "PPN Impor atas SP3DRI",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411212-121",
+      "name": "Setoran PPN Impor semula dapat fasilitas (dapat dikreditkan)",
+      "description": "PPN Impor yang semula mendapat fasilitas, dapat dikreditkan",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411212-122",
+      "name": "Setoran PPN Impor semula dapat fasilitas (tidak dapat dikreditkan)",
+      "description": "PPN Impor yang semula mendapat fasilitas, tidak dapat dikreditkan",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411212-300",
+      "name": "Tagihan/Ketetapan PPN Impor",
+      "description": "Pembayaran PPN Impor yang masih harus dibayar berdasarkan STP, SKP, SK Keberatan/Non-Keberatan, Putusan Banding, atau Putusan Peninjauan Kembali",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411212-900",
+      "name": "Pemungut PPN Impor Non-Instansi Pemerintah",
+      "description": "PPN Impor yang dipungut pemungut non-instansi pemerintah",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411212-910",
+      "name": "Pemungut PPN Impor Instansi Pemerintah",
+      "description": "PPN Impor yang dipungut pemungut instansi pemerintah",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411219-100",
+      "name": "Setoran Masa PPN Lainnya",
+      "description": "Pembayaran PPN Lainnya yang terutang",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411219-111",
+      "name": "Setoran Masa PPN PMSE",
+      "description": "PPN PMSE menurut SPT Masa Pemungut PPN PMSE Luar Negeri",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411219-300",
+      "name": "Tagihan/Ketetapan PPN Lainnya",
+      "description": "Pembayaran PPN Lainnya yang masih harus dibayar berdasarkan STP, SKP, SK Keberatan/Non-Keberatan, Putusan Banding, atau Putusan Peninjauan Kembali",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411219-500",
+      "name": "Pengungkapan Ketidakbenaran Perbuatan",
+      "description": "Pembayaran PPN Lainnya atas pengungkapan ketidakbenaran perbuatan, Pasal 8 ayat (3) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411219-520",
+      "name": "Pengungkapan Ketidakbenaran Pengisian Surat Pemberitahuan",
+      "description": "Pembayaran PPN Lainnya atas pengungkapan ketidakbenaran pengisian SPT, Pasal 8 ayat (4) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411219-521",
+      "name": "Sanksi Kenaikan Pengungkapan Ketidakbenaran Pengisian Surat Pemberitahuan",
+      "description": "Pembayaran PPN Lainnya atas sanksi kenaikan pengungkapan ketidakbenaran pengisian SPT, Pasal 8 ayat (4) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411221-100",
+      "name": "Setoran Masa PPnBM Dalam Negeri",
+      "description": "PPnBM yang masih harus dibayar menurut SPT Masa PPN Dalam Negeri (termasuk SPT pembetulan sebelum pemeriksaan)",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411221-107",
+      "name": "Setoran PPnBM Dalam Negeri atas penyerahan BKP dan/atau JKP di KPBPB",
+      "description": "PPnBM atas penyerahan BKP dan/atau JKP di KPBPB",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411221-108",
+      "name": "Setoran PPnBM Dalam Negeri atas tanggung jawab renteng bagi Pembeli BKP/Penerima JKP",
+      "description": "PPnBM atas tanggung jawab renteng pembeli BKP/penerima JKP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411221-111",
+      "name": "Pemungutan PPnBM Dalam Negeri oleh Pihak Lain",
+      "description": "PPnBM yang dipungut pihak lain menurut SPT Masa terkait",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411221-122",
+      "name": "Setoran PPnBM Dalam Negeri semula dapat fasilitas (tidak dapat dikreditkan)",
+      "description": "PPnBM yang semula mendapat fasilitas, tidak dapat dikreditkan",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411221-140",
+      "name": "Pembayaran kembali oleh PNABI atas PPnBM Dalam Negeri yang seharusnya tidak diberikan pembebasan",
+      "description": "Pembayaran kembali oleh PNABI atas PPnBM yang seharusnya tidak dibebaskan",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411221-300",
+      "name": "Tagihan/Ketetapan PPnBM Dalam Negeri",
+      "description": "Pembayaran PPnBM Dalam Negeri yang masih harus dibayar berdasarkan STP, SKP, SK Keberatan/Non-Keberatan, Putusan Banding, atau Putusan Peninjauan Kembali",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411221-500",
+      "name": "Pengungkapan Ketidakbenaran Perbuatan",
+      "description": "Pembayaran PPnBM Dalam Negeri atas pengungkapan ketidakbenaran perbuatan, Pasal 8 ayat (3) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411221-520",
+      "name": "Pengungkapan Ketidakbenaran Pengisian Surat Pemberitahuan",
+      "description": "Pembayaran PPnBM Dalam Negeri atas pengungkapan ketidakbenaran pengisian SPT, Pasal 8 ayat (4) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411221-521",
+      "name": "Sanksi Kenaikan Pengungkapan Ketidakbenaran Pengisian Surat Pemberitahuan",
+      "description": "Pembayaran PPnBM Dalam Negeri atas sanksi kenaikan pengungkapan ketidakbenaran pengisian SPT, Pasal 8 ayat (4) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411221-900",
+      "name": "Pemungut PPnBM Dalam Negeri Non-Instansi Pemerintah",
+      "description": "PPnBM yang dipungut pemungut non-instansi pemerintah",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411221-910",
+      "name": "Pemungut PPnBM Dalam Negeri Instansi Pemerintah",
+      "description": "PPnBM yang dipungut pemungut instansi pemerintah",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411222-100",
+      "name": "Setoran Masa PPnBM Impor",
+      "description": "PPnBM terutang pada saat impor BKP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411222-102",
+      "name": "Setoran Masa PPnBM Impor atas SP3DRI",
+      "description": "PPnBM Impor atas SP3DRI",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411222-300",
+      "name": "Tagihan/Ketetapan PPnBM Impor",
+      "description": "Pembayaran PPnBM Impor yang masih harus dibayar berdasarkan STP, SKP, SK Keberatan/Non-Keberatan, Putusan Banding, atau Putusan Peninjauan Kembali",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411222-900",
+      "name": "Pemungut PPnBM Impor Non-Instansi Pemerintah",
+      "description": "PPnBM Impor yang dipungut pemungut non-instansi pemerintah",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411222-910",
+      "name": "Pemungut PPnBM Impor Instansi Pemerintah",
+      "description": "PPnBM Impor yang dipungut pemungut instansi pemerintah",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411229-100",
+      "name": "Setoran Masa PPnBM Lainnya",
+      "description": "Pembayaran PPnBM Lainnya yang terutang",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411229-300",
+      "name": "Tagihan/Ketetapan PPnBM Lainnya",
+      "description": "Pembayaran PPnBM Lainnya yang masih harus dibayar berdasarkan STP, SKP, SK Keberatan/Non-Keberatan, Putusan Banding, atau Putusan Peninjauan Kembali",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411313-300",
+      "name": "Tagihan/Ketetapan PBB Sektor Perkebunan",
+      "description": "Pembayaran PBB Sektor Perkebunan yang masih harus dibayar berdasarkan dokumen tagihan atau ketetapan",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411313-500",
+      "name": "Pengungkapan Ketidakbenaran Perbuatan",
+      "description": "Pembayaran PBB Sektor Perkebunan atas pengungkapan ketidakbenaran perbuatan, Pasal 8 ayat (3) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411314-300",
+      "name": "Tagihan/Ketetapan PBB Sektor Perhutanan",
+      "description": "Pembayaran PBB Sektor Perhutanan yang masih harus dibayar berdasarkan dokumen tagihan atau ketetapan",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411314-500",
+      "name": "Pengungkapan Ketidakbenaran Perbuatan",
+      "description": "Pembayaran PBB Sektor Perhutanan atas pengungkapan ketidakbenaran perbuatan, Pasal 8 ayat (3) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411315-300",
+      "name": "Tagihan/Ketetapan PBB Sektor Pertambangan untuk Pertambangan Mineral dan Batubara",
+      "description": "Pembayaran PBB Sektor Pertambangan untuk Pertambangan Mineral dan Batubara yang masih harus dibayar berdasarkan dokumen tagihan atau ketetapan",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411315-500",
+      "name": "Pengungkapan Ketidakbenaran Perbuatan",
+      "description": "Pembayaran PBB Sektor Pertambangan untuk Pertambangan Mineral dan Batubara atas pengungkapan ketidakbenaran perbuatan, Pasal 8 ayat (3) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411316-300",
+      "name": "Tagihan/Ketetapan PBB Sektor Pertambangan untuk Pertambangan Minyak Bumi dan Gas Bumi",
+      "description": "Pembayaran PBB Sektor Pertambangan untuk Pertambangan Minyak Bumi dan Gas Bumi yang masih harus dibayar berdasarkan dokumen tagihan atau ketetapan",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411316-500",
+      "name": "Pengungkapan Ketidakbenaran Perbuatan",
+      "description": "Pembayaran PBB Sektor Pertambangan untuk Pertambangan Minyak Bumi dan Gas Bumi atas pengungkapan ketidakbenaran perbuatan, Pasal 8 ayat (3) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411317-300",
+      "name": "Tagihan/Ketetapan PBB Sektor Pertambangan untuk Pertambangan Panas Bumi",
+      "description": "Pembayaran PBB Sektor Pertambangan untuk Pertambangan Panas Bumi yang masih harus dibayar berdasarkan dokumen tagihan atau ketetapan",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411317-500",
+      "name": "Pengungkapan Ketidakbenaran Perbuatan",
+      "description": "Pembayaran PBB Sektor Pertambangan untuk Pertambangan Panas Bumi atas pengungkapan ketidakbenaran perbuatan, Pasal 8 ayat (3) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411319-300",
+      "name": "Tagihan/Ketetapan PBB Sektor Lainnya",
+      "description": "Pembayaran PBB Sektor Lainnya yang masih harus dibayar berdasarkan dokumen tagihan atau ketetapan",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411319-500",
+      "name": "Pengungkapan Ketidakbenaran Perbuatan",
+      "description": "Pembayaran PBB Sektor Lainnya atas pengungkapan ketidakbenaran perbuatan, Pasal 8 ayat (3) UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411611-100",
+      "name": "Setoran Bea Meterai dengan SSP",
+      "description": "Pembayaran Bea Meterai dengan SSP",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "bea-meterai"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411611-101",
+      "name": "Setoran Deposit Meterai Komputerisasi",
+      "description": "Deposit Meterai Komputerisasi",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "bea-meterai"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411611-102",
+      "name": "Penyediaan atau Pendistribusian Meterai Elektronik kepada Distributor Meterai Elektronik",
+      "description": "Penyediaan atau pendistribusian Meterai Elektronik kepada distributor",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "bea-meterai"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411611-201",
+      "name": "Setoran Deposit Meterai Teraan",
+      "description": "Deposit Meterai Teraan",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "bea-meterai"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411611-300",
+      "name": "Tagihan/Ketetapan Bea Meterai",
+      "description": "Pembayaran Bea Meterai yang masih harus dibayar berdasarkan STP, SKP, SK Keberatan/Non-Keberatan, Putusan Banding, atau Putusan Peninjauan Kembali",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "bea-meterai"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411611-500",
+      "name": "Pengungkapan Ketidakbenaran Perbuatan",
+      "description": "Pembayaran Bea Meterai atas pengungkapan ketidakbenaran perbuatan, Pasal 8 ayat (3) UU KUP",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "bea-meterai"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411611-512",
+      "name": "Sanksi Administratif Pemeteraian Kemudian",
+      "description": "Pembayaran sanksi administratif pemeteraian kemudian",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "bea-meterai"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411611-520",
+      "name": "Pengungkapan Ketidakbenaran Pengisian Surat Pemberitahuan",
+      "description": "Pembayaran Bea Meterai atas pengungkapan ketidakbenaran pengisian SPT, Pasal 8 ayat (4) UU KUP",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "bea-meterai"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411611-521",
+      "name": "Sanksi Kenaikan Pengungkapan Ketidakbenaran Pengisian Surat Pemberitahuan",
+      "description": "Pembayaran Bea Meterai atas sanksi kenaikan pengungkapan ketidakbenaran pengisian SPT, Pasal 8 ayat (4) UU KUP",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "bea-meterai"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411611-900",
+      "name": "Pemungutan Bea Meterai",
+      "description": "Penyetoran Bea Meterai yang dipungut menurut SPT Masa Bea Meterai (termasuk SPT pembetulan sebelum pemeriksaan)",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "bea-meterai"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411612-100",
+      "name": "Penyetoran Hasil Penjualan Meterai Tempel",
+      "description": "Penyetoran hasil penjualan Meterai Tempel",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411612-300",
+      "name": "Tagihan/Ketetapan Meterai Tempel",
+      "description": "Pembayaran hasil penjualan Meterai Tempel yang masih harus dibayar berdasarkan STP, SKP, SK Keberatan/Non-Keberatan, Putusan Banding, atau Putusan Peninjauan Kembali",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411613-100",
+      "name": "Pajak Penjualan Batubara",
+      "description": "Pembayaran Pajak Penjualan Batubara",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "bea-meterai"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411613-300",
+      "name": "Tagihan/Ketetapan Pajak Penjualan Batubara",
+      "description": "Pembayaran Pajak Penjualan Batubara yang masih harus dibayar berdasarkan STP, SKP, SK Keberatan/Non-Keberatan, Putusan Banding, atau Putusan Peninjauan Kembali",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "bea-meterai"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411618-100",
+      "name": "Setoran untuk Deposit Pajak",
+      "description": "Pembayaran Deposit Pajak",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411618-200",
+      "name": "Setoran untuk Deposit Pajak Perpanjangan Jangka Waktu Penyampaian SPT Tahunan",
+      "description": "Deposit Pajak terkait permohonan perpanjangan jangka waktu penyampaian SPT Tahunan",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411618-300",
+      "name": "Tagihan/Ketetapan Deposit Pajak",
+      "description": "Pembayaran Deposit Pajak yang masih harus dibayar berdasarkan STP, SKP, SK Keberatan/Non-Keberatan, Putusan Banding, atau Putusan Peninjauan Kembali",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411618-610",
+      "name": "Pajak Tambahan Income Inclusion Rules (IIR)",
+      "description": "Pembayaran pajak tambahan berdasarkan Income Inclusion Rules (IIR)",
+      "status": "active",
+      "effective_from": "2026-07-28",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411618-620",
+      "name": "Pajak Tambahan Undertaxed Payment Rules (UTPR)",
+      "description": "Pembayaran pajak tambahan berdasarkan Undertaxed Payment Rules (UTPR)",
+      "status": "active",
+      "effective_from": "2026-07-28",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411618-630",
+      "name": "Pajak Tambahan berdasarkan Domestic Minimum Top-Up Tax (DMTT)",
+      "description": "Pembayaran pajak tambahan berdasarkan Domestic Minimum Top-Up Tax (DMTT)",
+      "status": "active",
+      "effective_from": "2026-07-28",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411619-100",
+      "name": "Setoran Masa Pajak Tidak Langsung Lainnya",
+      "description": "Pembayaran masa pajak tidak langsung lainnya yang terutang",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411619-111",
+      "name": "Setoran Pajak Transaksi Elektronik (PTE)",
+      "description": "Pembayaran Pajak Transaksi Elektronik",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411619-300",
+      "name": "Tagihan/Ketetapan Pajak Tidak Langsung Lainnya",
+      "description": "Pembayaran Pajak Tidak Langsung Lainnya yang masih harus dibayar berdasarkan STP, SKP, SK Keberatan/Non-Keberatan, Putusan Banding, atau Putusan Peninjauan Kembali",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411619-530",
+      "name": "Penghentian Penyidikan Pasal 44B UU KUP (Pokok dan Sanksi Denda)",
+      "description": "Pokok dan sanksi denda atas penghentian penyidikan, Pasal 44B UU KUP",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411619-900",
+      "name": "Pemungutan Pajak Tidak Langsung Lainnya Non-Instansi Pemerintah",
+      "description": "Pajak tidak langsung lainnya yang dipungut non-instansi pemerintah",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411619-910",
+      "name": "Pemungutan Pajak Tidak Langsung Lainnya Instansi Pemerintah APBN",
+      "description": "Pajak tidak langsung lainnya yang dipungut instansi pemerintah APBN",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411621-300",
+      "name": "Tagihan/Ketetapan atas Bunga Penagihan PPh",
+      "description": "Pembayaran Bunga Penagihan PPh yang masih harus dibayar",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411622-100",
+      "name": "Bunga Penagihan PPN Impor",
+      "description": "Pembayaran Bunga Penagihan PPN Impor",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411622-300",
+      "name": "Tagihan/Ketetapan atas Bunga Penagihan PPN",
+      "description": "Pembayaran Bunga Penagihan PPN yang masih harus dibayar",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411623-300",
+      "name": "Tagihan/Ketetapan atas Bunga Penagihan PPnBM",
+      "description": "Pembayaran Bunga Penagihan PPnBM yang masih harus dibayar",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411629-300",
+      "name": "Tagihan/Ketetapan atas Bunga Penagihan Pajak Lainnya",
+      "description": "Pembayaran Bunga Penagihan Pajak Lainnya yang masih harus dibayar",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411141-800",
+      "name": "PPh Pasal 21 Ditanggung Pemerintah",
+      "description": "Pembayaran PPh Pasal 21 ditanggung pemerintah",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411142-800",
+      "name": "PPh Pasal 22 Ditanggung Pemerintah",
+      "description": "Pembayaran PPh Pasal 22 ditanggung pemerintah",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411143-800",
+      "name": "PPh Pasal 22 Impor Ditanggung Pemerintah",
+      "description": "Pembayaran PPh Pasal 22 Impor ditanggung pemerintah",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411144-800",
+      "name": "PPh Pasal 23 Ditanggung Pemerintah",
+      "description": "Pembayaran PPh Pasal 23 ditanggung pemerintah",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411145-800",
+      "name": "PPh Pasal 25/29 Orang Pribadi Ditanggung Pemerintah",
+      "description": "Pembayaran PPh Pasal 25/29 Orang Pribadi ditanggung pemerintah",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411146-800",
+      "name": "PPh Pasal 25/29 Badan Ditanggung Pemerintah",
+      "description": "Pembayaran PPh Pasal 25/29 Badan ditanggung pemerintah",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411147-800",
+      "name": "PPh Pasal 26 Ditanggung Pemerintah",
+      "description": "Pembayaran PPh Pasal 26 ditanggung pemerintah",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411148-800",
+      "name": "PPh Final Ditanggung Pemerintah",
+      "description": "Pembayaran PPh Final ditanggung pemerintah",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411149-800",
+      "name": "PPh Non Migas Lainnya Ditanggung Pemerintah",
+      "description": "Pembayaran PPh Non Migas Lainnya ditanggung pemerintah",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411241-800",
+      "name": "PPN Ditanggung Pemerintah",
+      "description": "Pembayaran PPN ditanggung pemerintah",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411242-800",
+      "name": "PPnBM Ditanggung Pemerintah dalam Rangka Penanganan Pandemi",
+      "description": "Pembayaran PPnBM ditanggung pemerintah dalam rangka penanganan pandemi",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411243-800",
+      "name": "PPnBM Ditanggung Pemerintah",
+      "description": "Pembayaran PPnBM ditanggung pemerintah",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411631-800",
+      "name": "Bunga Penagihan PPh Ditanggung Pemerintah",
+      "description": "Pembayaran Bunga Penagihan PPh ditanggung pemerintah",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411641-100",
+      "name": "Setoran Masa Pajak Eksternalitas - Karbon",
+      "description": "Setoran Masa Pajak Eksternalitas - Karbon",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411641-121",
+      "name": "Setoran Impor Pajak Eksternalitas - Karbon",
+      "description": "Setoran Impor Pajak Eksternalitas - Karbon",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411641-200",
+      "name": "Setoran Tahunan Pajak Eksternalitas - Karbon",
+      "description": "Setoran Tahunan Pajak Eksternalitas - Karbon",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411641-300",
+      "name": "Tagihan/Ketetapan Pajak Eksternalitas - Karbon",
+      "description": "Pajak Eksternalitas - Karbon yang masih harus dibayar",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411651-300",
+      "name": "Tagihan/Ketetapan atas Denda Penagihan PPh",
+      "description": "Pembayaran Denda Penagihan PPh yang masih harus dibayar",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411652-300",
+      "name": "Tagihan/Ketetapan atas Denda Penagihan PPN",
+      "description": "Pembayaran Denda Penagihan PPN yang masih harus dibayar",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411653-300",
+      "name": "Tagihan/Ketetapan atas Denda Penagihan PPnBM",
+      "description": "Pembayaran Denda Penagihan PPnBM yang masih harus dibayar",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411659-300",
+      "name": "Tagihan/Ketetapan atas Denda Penagihan Pajak Lainnya",
+      "description": "Pembayaran Denda Penagihan Pajak Lainnya yang masih harus dibayar",
+      "status": "active",
+      "effective_from": "2026-07-28",
+      "legal_citations": [
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-8/PJ/2026, perubahan PER-10/PJ/2024",
+          "url": "https://jdih.kemenkeu.go.id/api/download/1776299a-4c3d-4a30-bc27-8ba896550f7f/PER-8_PJ_2026.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 28 Juli 2026",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411124-101",
+      "name": "PPh Pasal 23 atas Dividen",
+      "description": "Withdrawn: PER-10/PJ/2024 (from 1 January 2025) and PER-8/PJ/2026 (from 28 July 2026) do not list it. Use 411124-100.",
+      "status": "deprecated",
+      "effective_to": "2024-12-31",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-15",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Jenis Pajak dan Kode Jenis Setoran",
+          "instrument": "Kode Akun Pajak 411124, Kode Jenis Setoran 101",
+          "url": "https://www.pajak.go.id/id/kode-jenis-pajak-dan-kode-jenis-setoran",
+          "pinpoint": "PPh Pasal 23 atas Dividen",
+          "publisher": "Direktorat Jenderal Pajak"
+        },
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-10/PJ/2024",
+          "url": "https://pajak.go.id/sites/default/files/Lampiran_PER_10_PJ_2024.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 1 Januari 2025",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411124-102",
+      "name": "PPh Pasal 23 atas Bunga",
+      "description": "Withdrawn: PER-10/PJ/2024 (from 1 January 2025) and PER-8/PJ/2026 (from 28 July 2026) do not list it. Use 411124-100.",
+      "status": "deprecated",
+      "effective_to": "2024-12-31",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-15",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Jenis Pajak dan Kode Jenis Setoran",
+          "instrument": "Kode Akun Pajak 411124, Kode Jenis Setoran 102",
+          "url": "https://www.pajak.go.id/id/kode-jenis-pajak-dan-kode-jenis-setoran",
+          "pinpoint": "PPh Pasal 23 atas Bunga",
+          "publisher": "Direktorat Jenderal Pajak"
+        },
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-10/PJ/2024",
+          "url": "https://pajak.go.id/sites/default/files/Lampiran_PER_10_PJ_2024.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 1 Januari 2025",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411124-103",
+      "name": "PPh Pasal 23 atas Royalti",
+      "description": "Withdrawn: PER-10/PJ/2024 (from 1 January 2025) and PER-8/PJ/2026 (from 28 July 2026) do not list it. Use 411124-100.",
+      "status": "deprecated",
+      "effective_to": "2024-12-31",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-15",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Jenis Pajak dan Kode Jenis Setoran",
+          "instrument": "Kode Akun Pajak 411124, Kode Jenis Setoran 103",
+          "url": "https://www.pajak.go.id/id/kode-jenis-pajak-dan-kode-jenis-setoran",
+          "pinpoint": "PPh Pasal 23 atas Royalti",
+          "publisher": "Direktorat Jenderal Pajak"
+        },
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-10/PJ/2024",
+          "url": "https://pajak.go.id/sites/default/files/Lampiran_PER_10_PJ_2024.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 1 Januari 2025",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411124-104",
+      "name": "PPh Pasal 23 atas Jasa",
+      "description": "Withdrawn: PER-10/PJ/2024 (from 1 January 2025) and PER-8/PJ/2026 (from 28 July 2026) do not list it. Use 411124-100.",
+      "status": "deprecated",
+      "effective_to": "2024-12-31",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Jenis Pajak dan Kode Jenis Setoran",
+          "instrument": "Kode Akun Pajak 411124, Kode Jenis Setoran 104",
+          "url": "https://www.pajak.go.id/id/kode-jenis-pajak-dan-kode-jenis-setoran",
+          "pinpoint": "PPh Pasal 23 atas Jasa",
+          "publisher": "Direktorat Jenderal Pajak"
+        },
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-10/PJ/2024",
+          "url": "https://pajak.go.id/sites/default/files/Lampiran_PER_10_PJ_2024.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 1 Januari 2025",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411128-404",
+      "name": "PPh Final Pasal 4 ayat (2) atas Bunga Deposito / Tabungan, Jasa Giro dan Diskonto SBI",
+      "description": "Withdrawn: PER-10/PJ/2024 (from 1 January 2025) and PER-8/PJ/2026 (from 28 July 2026) do not list it. Use 411128-100.",
+      "status": "deprecated",
+      "effective_to": "2024-12-31",
+      "maps_to": {
+        "tax_id": "pph4-2",
+        "treatment_id": "pph4-2",
+        "semantic_code": "final"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode Jenis Pajak dan Kode Jenis Setoran",
+          "instrument": "Kode Akun Pajak 411128, Kode Jenis Setoran 404",
+          "url": "https://www.pajak.go.id/id/kode-jenis-pajak-dan-kode-jenis-setoran",
+          "pinpoint": "PPh Final Pasal 4 ayat (2) atas Bunga Deposito / Tabungan, Jasa Giro dan Diskonto SBI",
+          "publisher": "Direktorat Jenderal Pajak"
+        },
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-10/PJ/2024",
+          "url": "https://pajak.go.id/sites/default/files/Lampiran_PER_10_PJ_2024.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 1 Januari 2025",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "411128-423",
+      "name": "PPh Final UMKM Pemotongan atau Pemungutan",
+      "description": "Withdrawn as a UMKM code: PER-10/PJ/2024 (from 1 January 2025) does not list it. Use 411128-100. From 28 July 2026 PER-8/PJ/2026 gives the same code a new meaning, PPh Final Pasal 4 ayat (2) on book royalties; do not use it for UMKM withholding.",
+      "status": "deprecated",
+      "effective_to": "2024-12-31",
+      "maps_to": {
+        "tax_id": "pph4-2",
+        "treatment_id": "pph4-2-umkm",
+        "semantic_code": "final",
+        "notes": "Billing classification only; eligibility and applicable scope version still depend on taxpayer and income facts."
+      },
+      "legal_citations": [
+        {
+          "title": "Kewajiban Bendahara Memotong PPh Final UMKM",
+          "instrument": "Kementerian Keuangan, petunjuk KAP 411128 / KJS 420 dan 423",
+          "url": "https://mediakeuangan.kemenkeu.go.id/article/show/kewajiban-bendahara-memotong-pph-final-umkm",
+          "pinpoint": "Setor sendiri (420); dipotong atau dipungut (423)",
+          "publisher": "Kementerian Keuangan"
+        },
+        {
+          "title": "Kode Akun Pajak dan Kode Jenis Setoran",
+          "instrument": "PER-10/PJ/2024",
+          "url": "https://pajak.go.id/sites/default/files/Lampiran_PER_10_PJ_2024.pdf",
+          "pinpoint": "Lampiran huruf B, berlaku 1 Januari 2025",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ],
+      "verification": {
+        "status": "verified_starter",
+        "reviewed_on": "2026-11-14",
+        "notes": "Sample billing identifiers only; no legal commencement or payment deadline asserted."
+      }
+    }
+  ]
+}

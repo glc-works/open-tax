@@ -1,0 +1,1258 @@
+{
+  "$schema": "../../../schemas/dictionary-entry.schema.json",
+  "schema_version": "1.0.0",
+  "dictionary_id": "id-pph23-services",
+  "jurisdiction": "ID",
+  "pack_id": "id",
+  "kind": "other",
+  "name": "PPh 23 other services (jasa lain)",
+  "authority": "Kementerian Keuangan",
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-29",
+    "notes": "All 62 services, letters a to bj. Names are shortened from the regulation."
+  },
+  "notes": "The code is the letter in PMK 141/2015 Pasal 1 ayat (6). These services take 2% when paid to a resident company or permanent establishment, on the gross amount excluding PPN. Documented worker pay, materials, third-party pass-through and reimbursements are left out of the base, except for catering. Income under a final tax is outside.",
+  "entries": [
+    {
+      "code": "a",
+      "name": "Penilai",
+      "description": "Appraisal.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf a",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "b",
+      "name": "Aktuaris",
+      "description": "Actuarial.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf b",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "c",
+      "name": "Akuntansi, pembukuan, atestasi laporan keuangan",
+      "description": "Accounting, bookkeeping, attestation.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf c",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "d",
+      "name": "Hukum",
+      "description": "Legal.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf d",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "e",
+      "name": "Arsitektur",
+      "description": "Architecture.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf e",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "f",
+      "name": "Perencanaan kota dan arsitektur lanskap",
+      "description": "City planning, landscape architecture.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf f",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "g",
+      "name": "Perancangan",
+      "description": "Design.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf g",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "h",
+      "name": "Pengeboran migas, kecuali oleh BUT",
+      "description": "Oil and gas drilling, except by a permanent establishment.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf h",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "i",
+      "name": "Penunjang usaha panas bumi dan migas",
+      "description": "Geothermal and oil and gas support.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf i",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "j",
+      "name": "Penambangan dan penunjang selain panas bumi dan migas",
+      "description": "Mining and mining support, other than geothermal, oil and gas.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf j",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "k",
+      "name": "Penunjang penerbangan dan bandar udara",
+      "description": "Aviation and airport support.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf k",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "l",
+      "name": "Penebangan hutan",
+      "description": "Logging.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf l",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "m",
+      "name": "Pengolahan limbah",
+      "description": "Waste processing.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf m",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "n",
+      "name": "Penyediaan tenaga kerja dan/atau tenaga ahli (outsourcing)",
+      "description": "Manpower supply, outsourcing.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf n",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "o",
+      "name": "Perantara dan/atau keagenan",
+      "description": "Brokerage and agency.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf o",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "p",
+      "name": "Perdagangan surat berharga, kecuali bursa, KSEI, KPEI",
+      "description": "Securities trading services, except exchanges, KSEI, KPEI.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf p",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "q",
+      "name": "Kustodian/penyimpanan/penitipan, kecuali KSEI",
+      "description": "Custody and safekeeping, except KSEI.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf q",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "r",
+      "name": "Pengisian suara dan/atau sulih suara",
+      "description": "Voice-over, dubbing.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf r",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "s",
+      "name": "Mixing film",
+      "description": "Film mixing.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf s",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "t",
+      "name": "Pembuatan sarana promosi film, iklan, poster dan sejenisnya",
+      "description": "Production of promotional materials.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf t",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "u",
+      "name": "Software, hardware, sistem komputer, termasuk perawatan dan perbaikan",
+      "description": "Computer software, hardware, systems, incl. maintenance.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf u",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "v",
+      "name": "Pembuatan dan/atau pengelolaan website",
+      "description": "Website creation and management.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf v",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "w",
+      "name": "Internet termasuk sambungannya",
+      "description": "Internet, including connection.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf w",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "x",
+      "name": "Penyimpanan, pengolahan, penyaluran data, informasi, program",
+      "description": "Data storage, processing, distribution.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf x",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "y",
+      "name": "Instalasi mesin, peralatan, listrik, telepon, AC, TV kabel dll. (kecuali oleh pengusaha konstruksi berizin)",
+      "description": "Installation (except by licensed construction firms).",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf y",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "z",
+      "name": "Perawatan/perbaikan mesin, peralatan, instalasi, bangunan (kecuali oleh pengusaha konstruksi berizin)",
+      "description": "Maintenance and repair of equipment, buildings (same exception).",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf z",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "aa",
+      "name": "Perawatan kendaraan dan alat transportasi darat, laut, udara",
+      "description": "Vehicle and transport equipment maintenance.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf aa",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "ab",
+      "name": "Maklon",
+      "description": "Contract manufacturing.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf ab",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "ac",
+      "name": "Penyelidikan dan keamanan",
+      "description": "Investigation and security.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf ac",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "ad",
+      "name": "Penyelenggara kegiatan (event organizer)",
+      "description": "Event organising.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf ad",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "ae",
+      "name": "Penyediaan tempat/waktu dalam media dan jasa periklanan",
+      "description": "Media space or time, advertising.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf ae",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "af",
+      "name": "Pembasmian hama",
+      "description": "Pest control.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf af",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "ag",
+      "name": "Kebersihan (cleaning service)",
+      "description": "Cleaning.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf ag",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "ah",
+      "name": "Penyedotan septic tank",
+      "description": "Septic tank emptying.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf ah",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "ai",
+      "name": "Pemeliharaan kolam",
+      "description": "Pool maintenance.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf ai",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "aj",
+      "name": "Katering atau tata boga",
+      "description": "Catering.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf aj",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "ak",
+      "name": "Freight forwarding",
+      "description": "Freight forwarding.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf ak",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "al",
+      "name": "Logistik",
+      "description": "Logistics.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf al",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "am",
+      "name": "Pengurusan dokumen",
+      "description": "Document processing.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf am",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "an",
+      "name": "Pengepakan",
+      "description": "Packing.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf an",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "ao",
+      "name": "Loading dan unloading",
+      "description": "Loading and unloading.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf ao",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "ap",
+      "name": "Laboratorium dan/atau pengujian, kecuali untuk penelitian akademis",
+      "description": "Laboratory and testing, except academic research.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf ap",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "aq",
+      "name": "Pengelolaan parkir",
+      "description": "Parking management.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf aq",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "ar",
+      "name": "Penyondiran tanah",
+      "description": "Soil sounding.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf ar",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "as",
+      "name": "Penyiapan dan/atau pengolahan lahan",
+      "description": "Land preparation.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf as",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "at",
+      "name": "Pembibitan dan/atau penanaman bibit",
+      "description": "Seeding and planting.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf at",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "au",
+      "name": "Pemeliharaan tanaman",
+      "description": "Plant maintenance.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf au",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "av",
+      "name": "Pemanenan",
+      "description": "Harvesting.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf av",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "aw",
+      "name": "Pengolahan hasil pertanian, perkebunan, perikanan, peternakan, kehutanan",
+      "description": "Processing farm, plantation, fishery, livestock, forestry products.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf aw",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "ax",
+      "name": "Dekorasi",
+      "description": "Decoration.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf ax",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "ay",
+      "name": "Pencetakan/penerbitan",
+      "description": "Printing and publishing.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf ay",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "az",
+      "name": "Penerjemahan",
+      "description": "Translation.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf az",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "ba",
+      "name": "Pengangkutan/ekspedisi, kecuali yang diatur Pasal 15 UU PPh",
+      "description": "Transport and expedition, except Article 15 income.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf ba",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "bb",
+      "name": "Pelayanan kepelabuhanan",
+      "description": "Port services.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf bb",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "bc",
+      "name": "Pengangkutan melalui jalur pipa",
+      "description": "Pipeline transport.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf bc",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "bd",
+      "name": "Pengelolaan penitipan anak",
+      "description": "Child day-care.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf bd",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "be",
+      "name": "Pelatihan dan/atau kursus",
+      "description": "Training and courses.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf be",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "bf",
+      "name": "Pengiriman dan pengisian uang ke ATM",
+      "description": "Cash delivery and ATM filling.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf bf",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "bg",
+      "name": "Sertifikasi",
+      "description": "Certification.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf bg",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "bh",
+      "name": "Survei",
+      "description": "Surveying.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf bh",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "bi",
+      "name": "Tester",
+      "description": "Tester.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf bi",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    },
+    {
+      "code": "bj",
+      "name": "Jasa lain yang dibebankan pada APBN atau APBD",
+      "description": "Any other service paid from APBN or APBD.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph23",
+        "treatment_id": "pph23-2",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "Jenis Jasa Lain PPh Pasal 23",
+          "instrument": "PMK 141/PMK.03/2015",
+          "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
+          "pinpoint": "Pasal 1 ayat (6) huruf bj",
+          "publisher": "Kementerian Keuangan"
+        }
+      ]
+    }
+  ]
+}

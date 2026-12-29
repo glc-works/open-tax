@@ -27,7 +27,8 @@ test("PMK 51 import classes preserve commencement, API distinctions and the auct
 });
 
 test("PMK 51 final fuel/gas classes stay distinct from non-final fuel/gas and all lubricants", () => {
-  const finals = resolveTaxAtDate(regime, { date: "2025-08-01", taxId: "pph22", semanticCode: "final" });
+  const finals = resolveTaxAtDate(regime, { date: "2025-08-01", taxId: "pph22", semanticCode: "final" })
+    .filter((row) => !row.treatmentId.startsWith("pph22-crypto-"));
   assert.equal(finals.length, 4);
   assert.ok(finals.every((row) => row.treatmentId.endsWith("-agent")));
   for (const suffix of ["fuel-pertamina-spbu", "fuel-other-spbu", "fuel-other", "gas"]) {

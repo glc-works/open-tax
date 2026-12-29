@@ -1,0 +1,58 @@
+{
+  "$schema": "../../../schemas/policy-diff.schema.json",
+  "schema_version": "1.0.0",
+  "id": "2026-10-01-pmk-37-2025-marketplace",
+  "jurisdiction": "ID",
+  "pack_id": "id",
+  "title": "PMK 37/2025: marketplace PPh 22 starts to be collected",
+  "summary": "Appointed marketplaces collect 0.5% PPh 22 from sellers. The regulation dates from 14 July 2025; collection started on 1 October 2026.",
+  "legal_basis": [
+    {
+      "title": "PMK 37/2025",
+      "instrument": "PMK 37/2025",
+      "url": "https://jdih.kemenkeu.go.id/download/ca01c2bc-8e46-4509-a7a5-a5ca13f84599/2025pmkeuangan037.pdf",
+      "pinpoint": "Pasal 3, 6-8 dan 10: 0,5% dari peredaran bruto, berlaku 14 Juli 2025",
+      "publisher": "Kementerian Keuangan"
+    },
+    {
+      "title": "PMK 37/2025, mulai dipungut 1 Oktober 2026",
+      "instrument": "PMK 37/2025, mulai dipungut 1 Oktober 2026",
+      "url": "https://news.ddtc.co.id/berita/nasional/1822926/sah-pemungutan-pph-22-marketplace-ternyata-sudah-berlaku-hari-ini",
+      "pinpoint": "Pemungutan dimulai 1 Oktober 2026",
+      "publisher": "DDTC News (secondary)"
+    }
+  ],
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-29",
+    "notes": "The regulation was read in the official text. The 1 October 2026 start rests on news reports of the DJP announcement."
+  },
+  "changes": [
+    {
+      "id": "2026-10-01-pmk-37-2025-marketplace-coverage",
+      "effective_from": "2026-10-01",
+      "change_type": "collection_change",
+      "summary": "Appointed marketplaces collect 0.5% PPh 22 from sellers. The regulation dates from 14 July 2025; collection started on 1 October 2026.",
+      "affected": {
+        "tax_ids": [
+          "pph22"
+        ],
+        "treatment_ids": [
+          "pph22-marketplace"
+        ],
+        "semantic_codes": [
+          "withholding"
+        ]
+      },
+      "migration_impact": {
+        "severity": "high",
+        "summary": "Record the 0.5% withheld by the marketplace as a tax credit, or as part of the final tax for UMKM sellers. Individuals up to IDR 500 million a year need the statement on file.",
+        "systems": [
+          "invoicing",
+          "filing",
+          "ecommerce"
+        ]
+      }
+    }
+  ]
+}

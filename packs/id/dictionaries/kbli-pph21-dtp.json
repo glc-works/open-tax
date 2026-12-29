@@ -1,0 +1,2944 @@
+{
+  "$schema": "../../../schemas/dictionary-entry.schema.json",
+  "schema_version": "1.0.0",
+  "dictionary_id": "id-kbli-pph21-dtp",
+  "jurisdiction": "ID",
+  "pack_id": "id",
+  "kind": "sector",
+  "name": "KBLI codes with PPh 21 borne by the government",
+  "authority": "Kementerian Keuangan",
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-29",
+    "notes": "The 133 codes of PMK 105/2025 Lampiran A. The split between the industry sectors follows the KBLI prefix; the annex prints one industry list."
+  },
+  "notes": "The employer's main KBLI in the DJP database must be on this list. The incentive ends with tax period December 2026.",
+  "entries": [
+    {
+      "code": "13111",
+      "name": "Industri Persiapan Serat Tekstil",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "13112",
+      "name": "Industri Pemintalan Benang",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "13113",
+      "name": "Industri Pemintalan Benang Jahit",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "13121",
+      "name": "Industri Pertenunan (Bukan Pertenunan Karung Goni dan Karung Lainnya)",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "13122",
+      "name": "Industri Kain Tenun Ikat",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "13123",
+      "name": "Industri Bulu Tiruan Tenunan",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "13131",
+      "name": "Industri Penyempurnaan Benang",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "13132",
+      "name": "Industri Penyempurnaan Kain",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "13133",
+      "name": "Industri Pencetakan Kain",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "13134",
+      "name": "Industri Batik",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "13911",
+      "name": "Industri Kain Rajutan",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "13912",
+      "name": "Industri Kain Sulaman",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "13913",
+      "name": "Industri Bulu Tiruan Rajutan",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "13921",
+      "name": "Industri Barang Jadi Tekstil untuk Keperluan Rumah Tangga",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "13922",
+      "name": "Industri Barang Jadi Tekstil Sulaman",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "13923",
+      "name": "Industri Bantal dan Sejenisnya",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "13924",
+      "name": "Industri Barang Jadi Rajutan dan Sulaman",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "13925",
+      "name": "Industri Karung Goni",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "13926",
+      "name": "Industri Karung Bukan Goni",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "13929",
+      "name": "Industri Barang Jadi Tekstil Lainnya",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "13930",
+      "name": "Industri Karpet dan Permadani",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "13941",
+      "name": "Industri Tali",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "13942",
+      "name": "Industri Barang dari Tali",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "13991",
+      "name": "Industri Kain Pita (Narrow Fabric)",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "13992",
+      "name": "Industri yang Menghasilkan Kain Keperluan Industri",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "13993",
+      "name": "Industri Non Woven (Bukan Tenunan)",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "13994",
+      "name": "Industri Kain Ban",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "13995",
+      "name": "Industri Kapuk",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "13996",
+      "name": "Industri Kain Tulle dan Kain Jaring",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "13999",
+      "name": "Industri Tekstil Lainnya YTDL",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "14111",
+      "name": "Industri Pakaian Jadi (Konveksi) dari Tekstil",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "14112",
+      "name": "Industri Pakaian Jadi (Konveksi) dari Kulit",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "14120",
+      "name": "Penjahitan dan Pembuatan Pakaian Sesuai Pesanan",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "14131",
+      "name": "Industri Perlengkapan Pakaian dari Tekstil",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "14132",
+      "name": "Industri Perlengkapan Pakaian dari Kulit",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "14200",
+      "name": "Industri Pakaian Jadi dan Barang dari Kulit Berbulu",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "14301",
+      "name": "Industri Pakaian Jadi Rajutan",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "14302",
+      "name": "Industri Pakaian Jadi Sulaman/Bordir",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "14303",
+      "name": "Industri Rajutan Kaos Kaki dan Sejenisnya",
+      "description": "Sector: tekstil dan pakaian jadi.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "15111",
+      "name": "Industri Pengawetan Kulit",
+      "description": "Sector: kulit dan barang dari kulit.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "15112",
+      "name": "Industri Penyamakan Kulit",
+      "description": "Sector: kulit dan barang dari kulit.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "15113",
+      "name": "Industri Pencelupan Kulit Bulu",
+      "description": "Sector: kulit dan barang dari kulit.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "15114",
+      "name": "Industri Kulit Komposisi",
+      "description": "Sector: kulit dan barang dari kulit.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "15121",
+      "name": "Industri Barang dari Kulit dan Kulit Komposisi untuk Keperluan Pribadi",
+      "description": "Sector: kulit dan barang dari kulit.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "15122",
+      "name": "Industri Barang dari Kulit dan Kulit Komposisi untuk Keperluan Teknik/Industri",
+      "description": "Sector: kulit dan barang dari kulit.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "15123",
+      "name": "Industri Barang dari Kulit dan Kulit Komposisi untuk Keperluan Hewan",
+      "description": "Sector: kulit dan barang dari kulit.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "15129",
+      "name": "Industri Barang dari Kulit dan Kulit Komposisi untuk Keperluan Lainnya",
+      "description": "Sector: kulit dan barang dari kulit.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "15201",
+      "name": "Industri Alas Kaki untuk Keperluan Sehari-Hari",
+      "description": "Sector: alas kaki.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "15202",
+      "name": "Industri Sepatu Olahraga",
+      "description": "Sector: alas kaki.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "15203",
+      "name": "Industri Sepatu Teknik Lapangan/Keperluan Industri",
+      "description": "Sector: alas kaki.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "15209",
+      "name": "Industri Alas Kaki Lainnya",
+      "description": "Sector: alas kaki.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "31001",
+      "name": "Industri Furnitur dari Kayu",
+      "description": "Sector: furnitur.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "31002",
+      "name": "Industri Furnitur dari Rotan dan atau Bambu",
+      "description": "Sector: furnitur.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "31003",
+      "name": "Industri Furnitur dari Plastik",
+      "description": "Sector: furnitur.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "31004",
+      "name": "Industri Furnitur dari Logam",
+      "description": "Sector: furnitur.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "31009",
+      "name": "Industri Furnitur Lainnya",
+      "description": "Sector: furnitur.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-01-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "49425",
+      "name": "Angkutan Darat Wisata",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "50113",
+      "name": "Angkutan Laut Dalam Negeri Untuk Wisata",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "50122",
+      "name": "Angkutan Laut Luar Negeri Untuk Wisata",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "55110",
+      "name": "Hotel Bintang",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "55120",
+      "name": "Hotel Melati",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "55130",
+      "name": "Pondok Wisata",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "55191",
+      "name": "Penginapan Remaja (Youth Hostel)",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "55192",
+      "name": "Bumi Perkemahan, Persinggahan Karavan dan Taman Karavan",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "55193",
+      "name": "Vila",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "55194",
+      "name": "Apartemen Hotel",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "55199",
+      "name": "Penyediaan Akomodasi Jangka Pendek Lainnya",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "55900",
+      "name": "Penyediaan Akomodasi Lainnya",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "56101",
+      "name": "Restoran",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "56102",
+      "name": "Rumah/Warung Makan",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "56103",
+      "name": "Kedai Makanan",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "56104",
+      "name": "Penyediaan Makanan Keliling/Tempat Tidak Tetap",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "56109",
+      "name": "Restoran dan Penyediaan Makanan Keliling Lainnya",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "56210",
+      "name": "Jasa Boga Untuk Suatu Event Tertentu (Event Catering)",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "56290",
+      "name": "Penyediaan Jasa Boga Periode Tertentu",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "56301",
+      "name": "Bar",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "56302",
+      "name": "Kelab Malam atau Diskotek yang Utamanya Menyediakan Minuman",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "56303",
+      "name": "Rumah Minum/Kafe",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "56304",
+      "name": "Kedai Minuman",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "56306",
+      "name": "Penyediaan Minuman Keliling/Tempat Tidak Tetap",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "68112",
+      "name": "Penyewaan Venue Penyelenggaraan Aktivitas MICE dan Event Khusus",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "68120",
+      "name": "Kawasan Pariwisata",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "70201",
+      "name": "Aktivitas Konsultansi Pariwisata",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "79111",
+      "name": "Aktivitas Agen Perjalanan Wisata",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "79119",
+      "name": "Aktivitas Agen Perjalanan Lainnya",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "79121",
+      "name": "Aktivitas Biro Perjalanan Wisata",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "79129",
+      "name": "Aktivitas Biro Perjalanan Lainnya",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "79911",
+      "name": "Jasa Informasi Pariwisata",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "79912",
+      "name": "Jasa Informasi Daya Tarik Wisata",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "79921",
+      "name": "Jasa Pramuwisata",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "79922",
+      "name": "Jasa Interpreter Wisata",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "79990",
+      "name": "Jasa Reservasi Lainnya YBDI YTDL",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "82301",
+      "name": "Jasa Penyelenggara Pertemuan, Perjalanan Insentif, Konferensi dan Pameran (MICE)",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "82302",
+      "name": "Jasa Penyelenggara Event Khusus (Special Event)",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "90030",
+      "name": "Aktivitas Impresariat Bidang Seni dan Festival Seni",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "90040",
+      "name": "Aktivitas Operasional Fasilitas Seni",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "91022",
+      "name": "Museum yang Dikelola Swasta",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "91024",
+      "name": "Peninggalan Sejarah/Cagar Budaya yang Dikelola Swasta",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "91029",
+      "name": "Wisata Budaya Lainnya",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "93111",
+      "name": "Fasilitas Stadion",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "93112",
+      "name": "Fasilitas Sirkuit",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "93113",
+      "name": "Fasilitas Gelanggang/Arena",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "93114",
+      "name": "Fasilitas Lapangan",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "93115",
+      "name": "Fasilitas Olahraga Beladiri",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "93116",
+      "name": "Fasilitas Pusat Kebugaran/Fitness Center",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "93119",
+      "name": "Pengelolaan Fasilitas Olah Raga Lainnya",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "93191",
+      "name": "Promotor Kegiatan Olahraga",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "93193",
+      "name": "Aktivitas Perburuan",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "93195",
+      "name": "Aktivitas Olahraga Tradisional",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "93211",
+      "name": "Taman Rekreasi",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "93219",
+      "name": "Aktivitas Taman Bertema atau Taman Hiburan Lainnya",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "93221",
+      "name": "Pemandian Alam",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "93222",
+      "name": "Wisata Gua",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "93223",
+      "name": "Wisata Petualangan Alam",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "93224",
+      "name": "Wisata Pantai",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "93229",
+      "name": "Daya Tarik Wisata Alam Lainnya",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "93231",
+      "name": "Wisata Agro",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "93239",
+      "name": "Daya Tarik Wisata Buatan/Binaan Manusia Lainnya",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "93241",
+      "name": "Arung Jeram",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "93242",
+      "name": "Wisata Selam",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "93243",
+      "name": "Dermaga Marina",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "93244",
+      "name": "Kolam Pemancingan",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "93245",
+      "name": "Wisata Memancing",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "93246",
+      "name": "Aktivitas Wisata Air",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "93249",
+      "name": "Wisata Tirta Lainnya",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "93291",
+      "name": "Klub Malam",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "93292",
+      "name": "Karaoke",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "93293",
+      "name": "Usaha Arena Permainan",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "93294",
+      "name": "Diskotek",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "93299",
+      "name": "Aktivitas Hiburan dan Rekreasi Lainnya YTDL",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "96121",
+      "name": "Rumah Pijat",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "96122",
+      "name": "Aktivitas Spa (Sante Par Aqua)",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    },
+    {
+      "code": "96129",
+      "name": "Aktivitas Kebugaran Lainnya",
+      "description": "Sector: pariwisata.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph21",
+        "treatment_id": "pph21-dtp",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PMK 105/2025",
+          "instrument": "PMK 105/2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/cb203b0c-bdc8-409d-bf9c-a71264d96f60/2025pmkeuangan105.pdf",
+          "pinpoint": "Lampiran huruf A",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31"
+    }
+  ]
+}

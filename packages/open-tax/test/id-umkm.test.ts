@@ -53,15 +53,15 @@ test("UMKM policy diffs describe initial PP 55 coverage and a scope change, not 
 });
 
 test("UMKM billing dictionary distinguishes self-payment from withholding without selecting eligibility", () => {
-  const dictionary = JSON.parse(readFileSync(join(root, "packs/id/dictionaries/kap-kjs.sample.json"), "utf8")) as Dictionary;
-  for (const code of ["411128-420", "411128-423"]) {
+  const dictionary = JSON.parse(readFileSync(join(root, "packs/id/dictionaries/kap-kjs.json"), "utf8")) as Dictionary;
+  for (const code of ["411128-420"]) {
     const entry = dictionary.entries.find((item) => item.code === code);
     assert.equal(entry?.maps_to?.treatment_id, "pph4-2-umkm");
     assert.equal(entry?.maps_to?.semantic_code, "final");
     assert.match(entry?.maps_to?.notes ?? "", /eligibility/);
     assert.ok(entry?.legal_citations?.every((citation) => citation.url?.startsWith("https://")));
   }
-  const withheld = dictionary.entries.find((item) => item.code === "411128-423");
+  const withheld = dictionary.entries.find((item) => item.code === "411128-423" && item.status === "deprecated");
   assert.equal(withheld?.status, "deprecated");
   assert.equal(withheld?.effective_to, "2024-12-31");
   assert.match(withheld?.description ?? "", /book royalties/);

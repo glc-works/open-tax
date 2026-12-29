@@ -1,0 +1,73 @@
+{
+  "$schema": "../../../schemas/policy-diff.schema.json",
+  "schema_version": "1.0.0",
+  "id": "2024-01-05-uu-1-2022-regional",
+  "jurisdiction": "ID",
+  "pack_id": "id",
+  "title": "UU 1/2022: regional tax limits",
+  "summary": "Records the highest rates regions may set, and the fixed surcharges. Vehicle taxes, the minerals tax and the surcharges start on 5 January 2025.",
+  "legal_basis": [
+    {
+      "title": "UU 1/2022",
+      "instrument": "UU 1/2022",
+      "url": "https://jdih.kemenkeu.go.id/download/770ecf1d-664b-48a1-88f4-8849b8ca7258/1TAHUN2022UU.pdf",
+      "pinpoint": "Pasal 10-83",
+      "publisher": "Kementerian Keuangan"
+    },
+    {
+      "title": "Modul PDRD: Opsen Pajak Daerah (edisi revisi)",
+      "instrument": "Modul PDRD: Opsen Pajak Daerah (edisi revisi)",
+      "url": "https://djpk.kemenkeu.go.id/wp-content/uploads/2025/08/Modul_PDRD_Opsen_Pajak_Daerah_Edisi_Revisi_upload.pdf",
+      "pinpoint": "Pasal 191 UU 1/2022: mulai berlaku 5 Januari 2025",
+      "publisher": "DJPK Kementerian Keuangan"
+    }
+  ],
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-29",
+    "notes": "Ceiling and base read in the official text of UU 1/2022. The commencement articles were cut off in the copies that opened, so the start date rests on Ministry of Finance material and news."
+  },
+  "changes": [
+    {
+      "id": "2024-01-05-uu-1-2022-regional-coverage",
+      "effective_from": "2024-01-05",
+      "change_type": "treatment_added",
+      "summary": "Records the highest rates regions may set, and the fixed surcharges. Vehicle taxes, the minerals tax and the surcharges start on 5 January 2025.",
+      "affected": {
+        "tax_ids": [
+          "pajak-daerah"
+        ],
+        "treatment_ids": [
+          "daerah-bphtb",
+          "daerah-pbb-p2",
+          "daerah-pbjt-food",
+          "daerah-pbjt-hotel",
+          "daerah-pbjt-parking",
+          "daerah-pbjt-entertainment",
+          "daerah-pbjt-nightlife",
+          "daerah-pbjt-electricity",
+          "daerah-pbjt-electricity-industry",
+          "daerah-pbjt-electricity-own",
+          "daerah-reklame",
+          "daerah-groundwater",
+          "daerah-swallow-nest",
+          "daerah-fuel",
+          "daerah-heavy-equipment",
+          "daerah-surface-water",
+          "daerah-cigarette"
+        ],
+        "semantic_codes": [
+          "standard"
+        ]
+      },
+      "migration_impact": {
+        "severity": "medium",
+        "summary": "Take the actual rate from the regional regulation. Restaurants and hotels charge PBJT instead of PPN.",
+        "systems": [
+          "invoicing",
+          "filing"
+        ]
+      }
+    }
+  ]
+}
