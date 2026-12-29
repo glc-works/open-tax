@@ -20,6 +20,7 @@ test("passenger CO2 branches distinguish capacity, exact boundary conditions and
       const row = on(id)[0]!;
       assert.equal(row.rate.value, values[i]);
       assert.equal(row.taxId, "ppnbm");
+      assert.equal(row.effectiveFromBound, "in_force_by");
       assert.match(row.notes!, /fewer than 10 persons including the driver/);
       assert.match(row.notes!, /Only the CO2 branch/);
       assert.match(row.notes!, /not the first legal introduction/);

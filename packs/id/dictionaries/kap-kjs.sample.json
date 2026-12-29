@@ -10,7 +10,7 @@
   "verification": {
     "status": "verified_starter",
     "reviewed_on": "2026-11-13",
-    "notes": "Sample of deposit codes copied from the DJP Kode Jenis Pajak page. Not the full KAP/KJS list, and not a rate table."
+    "notes": "Sample of deposit codes copied from the DJP Kode Jenis Pajak page and checked on 29 December 2026 against the annexes of PER-10/PJ/2024 and PER-8/PJ/2026. Not the full KAP/KJS list, and not a rate table."
   },
   "notes": "Codes are the KAP-KJS pair written as 411211-100. A filing code identifies the deposit. It does not select a PPN percentage or a TER row.",
   "entries": [
@@ -68,7 +68,7 @@
       "status": "sample",
       "maps_to": {
         "tax_id": "pph23",
-        "notes": "General monthly deposit. Dividends, interest, and royalties use 411124-101 through 411124-103. Services use 411124-104."
+        "notes": "General monthly deposit for every Pasal 23 income type from 1 January 2025. The separate codes for dividends, interest, royalties and services were withdrawn."
       },
       "legal_citations": [
         {
@@ -83,7 +83,9 @@
     {
       "code": "411124-101",
       "name": "PPh Pasal 23 atas Dividen",
-      "status": "sample",
+      "description": "Withdrawn: PER-10/PJ/2024 (from 1 January 2025) and PER-8/PJ/2026 (from 28 July 2026) do not list it. Use 411124-100.",
+      "status": "deprecated",
+      "effective_to": "2024-12-31",
       "maps_to": { "tax_id": "pph23", "treatment_id": "pph23-15", "semantic_code": "withholding" },
       "legal_citations": [
         {
@@ -98,7 +100,9 @@
     {
       "code": "411124-102",
       "name": "PPh Pasal 23 atas Bunga",
-      "status": "sample",
+      "description": "Withdrawn: PER-10/PJ/2024 (from 1 January 2025) and PER-8/PJ/2026 (from 28 July 2026) do not list it. Use 411124-100.",
+      "status": "deprecated",
+      "effective_to": "2024-12-31",
       "maps_to": { "tax_id": "pph23", "treatment_id": "pph23-15", "semantic_code": "withholding" },
       "legal_citations": [
         {
@@ -113,7 +117,9 @@
     {
       "code": "411124-103",
       "name": "PPh Pasal 23 atas Royalti",
-      "status": "sample",
+      "description": "Withdrawn: PER-10/PJ/2024 (from 1 January 2025) and PER-8/PJ/2026 (from 28 July 2026) do not list it. Use 411124-100.",
+      "status": "deprecated",
+      "effective_to": "2024-12-31",
       "maps_to": { "tax_id": "pph23", "treatment_id": "pph23-15", "semantic_code": "withholding" },
       "legal_citations": [
         {
@@ -128,7 +134,9 @@
     {
       "code": "411124-104",
       "name": "PPh Pasal 23 atas Jasa",
-      "status": "sample",
+      "description": "Withdrawn: PER-10/PJ/2024 (from 1 January 2025) and PER-8/PJ/2026 (from 28 July 2026) do not list it. Use 411124-100.",
+      "status": "deprecated",
+      "effective_to": "2024-12-31",
       "maps_to": { "tax_id": "pph23", "treatment_id": "pph23-2", "semantic_code": "withholding" },
       "legal_citations": [
         {
@@ -195,8 +203,9 @@
     {
       "code": "411128-404",
       "name": "PPh Final Pasal 4 ayat (2) atas Bunga Deposito / Tabungan, Jasa Giro dan Diskonto SBI",
-      "description": "Filing name only. The percentage is not encoded.",
-      "status": "sample",
+      "description": "Withdrawn: PER-10/PJ/2024 (from 1 January 2025) and PER-8/PJ/2026 (from 28 July 2026) do not list it. Use 411128-100.",
+      "status": "deprecated",
+      "effective_to": "2024-12-31",
       "maps_to": { "tax_id": "pph4-2", "treatment_id": "pph4-2", "semantic_code": "final" },
       "legal_citations": [
         {
@@ -269,7 +278,9 @@
     {
       "code": "411128-423",
       "name": "PPh Final UMKM Pemotongan atau Pemungutan",
-      "status": "sample",
+      "description": "Withdrawn as a UMKM code: PER-10/PJ/2024 (from 1 January 2025) does not list it. Use 411128-100. From 28 July 2026 PER-8/PJ/2026 gives the same code a new meaning, PPh Final Pasal 4 ayat (2) on book royalties; do not use it for UMKM withholding.",
+      "status": "deprecated",
+      "effective_to": "2024-12-31",
       "maps_to": {
         "tax_id": "pph4-2",
         "treatment_id": "pph4-2-umkm",

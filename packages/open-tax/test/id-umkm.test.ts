@@ -61,4 +61,8 @@ test("UMKM billing dictionary distinguishes self-payment from withholding withou
     assert.match(entry?.maps_to?.notes ?? "", /eligibility/);
     assert.ok(entry?.legal_citations?.every((citation) => citation.url?.startsWith("https://")));
   }
+  const withheld = dictionary.entries.find((item) => item.code === "411128-423");
+  assert.equal(withheld?.status, "deprecated");
+  assert.equal(withheld?.effective_to, "2024-12-31");
+  assert.match(withheld?.description ?? "", /book royalties/);
 });

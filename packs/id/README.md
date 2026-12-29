@@ -104,8 +104,9 @@ commencement, not retrospective eligibility or an as-known-at legal state.
 The notes and citations must accompany the rate; a date and turnover amount
 alone cannot establish eligibility. PP 23/2018 history is not reconstructed.
 
-The KAP/KJS sample adds 411128-420 for self-payment and 411128-423 for
-withholding/collection, verified against the
+The KAP/KJS sample adds 411128-420 for self-payment. Code 411128-423, once
+used for withholding/collection, was withdrawn on 1 January 2025 and has meant
+book royalties since 28 July 2026 (PER-8/PJ/2026). Older use is described in the
 [Ministry of Finance billing explanation](https://mediakeuangan.kemenkeu.go.id/article/show/kewajiban-bendahara-memotong-pph-final-umkm).
 These codes identify payment types, not tax eligibility, commencement dates or
 current filing deadlines. The generic PPh 4(2) category still has no universal

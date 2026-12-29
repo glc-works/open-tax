@@ -19,7 +19,7 @@
     "github": "glc-works/open-tax",
     "url": "https://github.com/glc-works/open-tax"
   },
-  "notes": "Verified starter for PPN and the core PPh withholding categories. This is not a filing position and not a complete rate engine. PPh 4(2) percentages outside the UMKM treatment are intentionally absent. Silence means not encoded, not zero. Windows marked in_force_by are verified on that date; the legal start may be earlier.",
+  "notes": "Verified starter for PPN and the core PPh withholding categories. This is not a filing position and not a complete rate engine. PPh 4(2) percentages are encoded only for the separately named families; the general pph4-2 treatment carries none. Silence means not encoded, not zero. Windows marked in_force_by are verified on that date; the legal start may be earlier.",
   "semantic_mappings": [
     {
       "semantic_code": "standard",
@@ -6284,7 +6284,7 @@
               "notes": "Applies to eligible individuals only, cumulatively from the first tax period; not a company allowance."
             }
           ],
-          "notes": "Exclude individual professional services under Article 56(3)-(4), foreign income taxed abroad, income final-taxed under other rules, and non-tax objects. Article 60 bases tax on monthly business turnover before the specified discounts; the cumulative IDR 500 million annual excluded portion applies to individuals only. Under Article 61 a taxpayer crossing the turnover ceiling during a tax year continues this regime through that year, with ordinary taxation in following years as provided by law. Article 62 allows self-payment or withholding/collection by an appointed payer. A date or filing code does not establish eligibility. PP 20 Article II can affect tax years 2025 and 2026; the resolver only selects the version by instrument commencement, not retrospective entitlement or an as-known-at legal state.",
+          "notes": "Exclude individual professional services under Article 56(3)-(4), foreign income taxed abroad, income final-taxed under other rules, and non-tax objects. Article 60 bases tax on monthly business turnover before the specified discounts; the cumulative IDR 500 million annual excluded portion applies to individuals only. Under Article 61 a taxpayer crossing the turnover ceiling during a tax year continues this regime through that year, with ordinary taxation in following years as provided by law. Article 62 allows self-payment or withholding/collection by an appointed payer. A date or filing code does not establish eligibility. PP 20/2026 Article II lets CV, firms, ordinary PT and BUM Desa finish their existing term and qualifying cooperatives continue through tax year 2029. Article II(1)(f) ends the regime after tax year 2026 for individuals and single-person companies caught by the new Article 57(2)(b) or (e), including combined turnover above IDR 4.8 billion, so they leave it on 1 January 2027. Article II can also affect tax years 2025 and 2026; the resolver only selects the version by instrument commencement, not retrospective entitlement or an as-known-at legal state.",
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-11-14",
@@ -6866,7 +6866,7 @@
                   "title": "PP 91/2021",
                   "instrument": "PP 91/2021",
                   "url": "https://www.pajak.go.id/id/peraturan/pajak-penghasilan-atas-penghasilan-berupa-bunga-obligasi-yang-diterima-atau-diperoleh",
-                  "pinpoint": "Pasal 1-4 dan Pasal 6: 30 Agustus 2021",
+                  "pinpoint": "Pasal 1-4 dan Pasal 8: 30 Agustus 2021",
                   "publisher": "Kementerian Keuangan / Direktorat Jenderal Pajak"
                 }
               ],
@@ -7411,7 +7411,7 @@
             {
               "id": "ppnbm-passenger-upto-3000-under-150-20220401",
               "effective_from": "2022-04-01",
-              "effective_from_bound": "exact",
+              "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.15",
@@ -7456,7 +7456,7 @@
             {
               "id": "ppnbm-passenger-upto-3000-150-200-20220401",
               "effective_from": "2022-04-01",
-              "effective_from_bound": "exact",
+              "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.20",
@@ -7501,7 +7501,7 @@
             {
               "id": "ppnbm-passenger-upto-3000-200-250-20220401",
               "effective_from": "2022-04-01",
-              "effective_from_bound": "exact",
+              "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.25",
@@ -7546,7 +7546,7 @@
             {
               "id": "ppnbm-passenger-upto-3000-over-250-20220401",
               "effective_from": "2022-04-01",
-              "effective_from_bound": "exact",
+              "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.40",
@@ -7591,7 +7591,7 @@
             {
               "id": "ppnbm-passenger-3000-4000-under-150-20220401",
               "effective_from": "2022-04-01",
-              "effective_from_bound": "exact",
+              "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.40",
@@ -7636,7 +7636,7 @@
             {
               "id": "ppnbm-passenger-3000-4000-150-200-20220401",
               "effective_from": "2022-04-01",
-              "effective_from_bound": "exact",
+              "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.50",
@@ -7681,7 +7681,7 @@
             {
               "id": "ppnbm-passenger-3000-4000-200-250-20220401",
               "effective_from": "2022-04-01",
-              "effective_from_bound": "exact",
+              "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.60",
@@ -7726,7 +7726,7 @@
             {
               "id": "ppnbm-passenger-3000-4000-over-250-20220401",
               "effective_from": "2022-04-01",
-              "effective_from_bound": "exact",
+              "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.70",
@@ -7771,7 +7771,7 @@
             {
               "id": "ppnbm-vehicle-golf-20220401",
               "effective_from": "2022-04-01",
-              "effective_from_bound": "exact",
+              "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.50",
@@ -7816,7 +7816,7 @@
             {
               "id": "ppnbm-vehicle-terrain-20220401",
               "effective_from": "2022-04-01",
-              "effective_from_bound": "exact",
+              "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.60",
@@ -7861,7 +7861,7 @@
             {
               "id": "ppnbm-vehicle-motorcycle-250-500-20220401",
               "effective_from": "2022-04-01",
-              "effective_from_bound": "exact",
+              "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.60",
@@ -7906,7 +7906,7 @@
             {
               "id": "ppnbm-vehicle-motorcycle-over-500-20220401",
               "effective_from": "2022-04-01",
-              "effective_from_bound": "exact",
+              "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.95",
@@ -7951,7 +7951,7 @@
             {
               "id": "ppnbm-vehicle-caravan-20220401",
               "effective_from": "2022-04-01",
-              "effective_from_bound": "exact",
+              "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.95",
@@ -7996,7 +7996,7 @@
             {
               "id": "ppnbm-vehicle-over-4000-20220401",
               "effective_from": "2022-04-01",
-              "effective_from_bound": "exact",
+              "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.95",
