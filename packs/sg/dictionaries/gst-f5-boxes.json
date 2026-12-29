@@ -1,0 +1,402 @@
+{
+  "$schema": "https://raw.githubusercontent.com/glc-works/open-tax/main/schemas/dictionary-entry.schema.json",
+  "schema_version": "1.0.0",
+  "dictionary_id": "sg-gst-f5-boxes",
+  "jurisdiction": "SG",
+  "pack_id": "sg",
+  "kind": "authority_filing",
+  "name": "IRAS GST F5 return boxes",
+  "authority": "Inland Revenue Authority of Singapore",
+  "verification": {
+    "status": "verified",
+    "reviewed_on": "2026-12-29",
+    "notes": "Box numbers follow the revised GST return in the IRAS guide dated 29 December 2026. IRAS does not state there when the revised form replaced the earlier numbering (boxes 10 to 17); each renumbered entry names its earlier number. Boxes 15a to 15d (IGDS) are for IGDS-approved businesses only and are not listed here."
+  },
+  "notes": "IRAS publishes F5 box numbers, not separate transaction codes. Accounting-software tax codes such as SR, ZR, ES33, and TX come from the IRAS Accounting Software Register Plus (ASR+) / IAF specification and were not verified in the source research; they are not included.",
+  "entries": [
+    {
+      "code": "1",
+      "name": "Total value of standard-rated supplies",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "IRAS | Completing GST Return",
+          "instrument": "IRAS webpage: GST F5 box-by-box guidance",
+          "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/filing-gst/completing-gst-returns",
+          "publisher": "IRAS"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-11-13"
+      },
+      "maps_to": {
+        "tax_id": "gst",
+        "treatment_id": "sg-gst-standard",
+        "semantic_code": "standard"
+      }
+    },
+    {
+      "code": "2",
+      "name": "Total value of zero-rated supplies",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "IRAS | Completing GST Return",
+          "instrument": "IRAS webpage: GST F5 box-by-box guidance",
+          "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/filing-gst/completing-gst-returns",
+          "publisher": "IRAS"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-11-13"
+      },
+      "maps_to": {
+        "tax_id": "gst",
+        "treatment_id": "sg-gst-zero",
+        "semantic_code": "zero"
+      }
+    },
+    {
+      "code": "3",
+      "name": "Total value of exempt supplies",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "IRAS | Completing GST Return",
+          "instrument": "IRAS webpage: GST F5 box-by-box guidance",
+          "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/filing-gst/completing-gst-returns",
+          "publisher": "IRAS"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-11-13"
+      },
+      "maps_to": {
+        "tax_id": "gst",
+        "treatment_id": "sg-gst-exempt",
+        "semantic_code": "exempt"
+      }
+    },
+    {
+      "code": "4",
+      "name": "Total value of boxes (1)+(2)+(3)",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "IRAS | Completing GST Return",
+          "instrument": "IRAS webpage: GST F5 box-by-box guidance",
+          "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/filing-gst/completing-gst-returns",
+          "publisher": "IRAS"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-11-13"
+      }
+    },
+    {
+      "code": "5",
+      "name": "Total value of taxable purchases",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "IRAS | Completing GST Return",
+          "instrument": "IRAS webpage: GST F5 box-by-box guidance",
+          "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/filing-gst/completing-gst-returns",
+          "publisher": "IRAS"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-11-13"
+      }
+    },
+    {
+      "code": "6",
+      "name": "Output tax due",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "IRAS | Completing GST Return",
+          "instrument": "IRAS webpage: GST F5 box-by-box guidance",
+          "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/filing-gst/completing-gst-returns",
+          "publisher": "IRAS"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-11-13"
+      }
+    },
+    {
+      "code": "7",
+      "name": "Input tax and refunds claimed",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "IRAS | Completing GST Return",
+          "instrument": "IRAS webpage: GST F5 box-by-box guidance",
+          "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/filing-gst/completing-gst-returns",
+          "publisher": "IRAS"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-11-13"
+      }
+    },
+    {
+      "code": "8",
+      "name": "Net GST to be paid to or claimed from IRAS",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "IRAS | Completing GST Return",
+          "instrument": "IRAS webpage: GST F5 box-by-box guidance",
+          "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/filing-gst/completing-gst-returns",
+          "publisher": "IRAS"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-11-13"
+      }
+    },
+    {
+      "code": "9",
+      "name": "Total value of goods imported under the MES/ A3PL/ other approved schemes",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "IRAS | Completing GST Return",
+          "instrument": "IRAS webpage: GST F5 box-by-box guidance",
+          "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/filing-gst/completing-gst-returns",
+          "publisher": "IRAS"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-11-13"
+      }
+    },
+    {
+      "code": "10a",
+      "name": "Did you claim for GST you had refunded to tourists?",
+      "description": "Numbered Box 10 on the earlier F5 form.",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "IRAS e-Tax Guide: GST: How Do I Prepare My GST Return?",
+          "instrument": "IRAS e-Tax Guide, twelfth edition, 29 December 2026",
+          "url": "https://www.iras.gov.sg/media/docs/default-source/e-tax/etaxguide_gst_how-do-i-prepare-my-gst-return.pdf",
+          "pinpoint": "Change log: references to GST return boxes updated to reflect the revised GST return",
+          "publisher": "IRAS"
+        },
+        {
+          "title": "IRAS | Completing GST Return",
+          "instrument": "IRAS webpage: GST F5 box-by-box guidance",
+          "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/filing-gst/completing-gst-returns",
+          "publisher": "IRAS"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "code": "10b",
+      "name": "Did you make any bad debt claims and/or refund claims for reverse charge transactions?",
+      "description": "Numbered Box 11 on the earlier F5 form.",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "IRAS e-Tax Guide: GST: How Do I Prepare My GST Return?",
+          "instrument": "IRAS e-Tax Guide, twelfth edition, 29 December 2026",
+          "url": "https://www.iras.gov.sg/media/docs/default-source/e-tax/etaxguide_gst_how-do-i-prepare-my-gst-return.pdf",
+          "pinpoint": "Change log: references to GST return boxes updated to reflect the revised GST return",
+          "publisher": "IRAS"
+        },
+        {
+          "title": "IRAS | Completing GST Return",
+          "instrument": "IRAS webpage: GST F5 box-by-box guidance",
+          "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/filing-gst/completing-gst-returns",
+          "publisher": "IRAS"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "code": "10c",
+      "name": "Did you make any pre-registration claims?",
+      "description": "Numbered Box 12 on the earlier F5 form.",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "IRAS e-Tax Guide: GST: How Do I Prepare My GST Return?",
+          "instrument": "IRAS e-Tax Guide, twelfth edition, 29 December 2026",
+          "url": "https://www.iras.gov.sg/media/docs/default-source/e-tax/etaxguide_gst_how-do-i-prepare-my-gst-return.pdf",
+          "pinpoint": "Change log: references to GST return boxes updated to reflect the revised GST return",
+          "publisher": "IRAS"
+        },
+        {
+          "title": "IRAS | Completing GST Return",
+          "instrument": "IRAS webpage: GST F5 box-by-box guidance",
+          "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/filing-gst/completing-gst-returns",
+          "publisher": "IRAS"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "code": "11",
+      "name": "Revenue",
+      "description": "Numbered Box 13 on the earlier F5 form.",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "IRAS e-Tax Guide: GST: How Do I Prepare My GST Return?",
+          "instrument": "IRAS e-Tax Guide, twelfth edition, 29 December 2026",
+          "url": "https://www.iras.gov.sg/media/docs/default-source/e-tax/etaxguide_gst_how-do-i-prepare-my-gst-return.pdf",
+          "pinpoint": "Change log: references to GST return boxes updated to reflect the revised GST return",
+          "publisher": "IRAS"
+        },
+        {
+          "title": "IRAS | Completing GST Return",
+          "instrument": "IRAS webpage: GST F5 box-by-box guidance",
+          "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/filing-gst/completing-gst-returns",
+          "publisher": "IRAS"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-29"
+      },
+      "maps_to": {
+        "tax_id": "gst",
+        "notes": "Box 11 is accounting revenue, including revenue from ordinary taxable supplies. Out-of-scope supplies are reported here only when they form part of revenue. Do not classify the whole box as out of scope."
+      }
+    },
+    {
+      "code": "12",
+      "name": "Did you import services subject to GST under Reverse Charge?",
+      "description": "Numbered Box 14 on the earlier F5 form.",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "IRAS e-Tax Guide: GST: How Do I Prepare My GST Return?",
+          "instrument": "IRAS e-Tax Guide, twelfth edition, 29 December 2026",
+          "url": "https://www.iras.gov.sg/media/docs/default-source/e-tax/etaxguide_gst_how-do-i-prepare-my-gst-return.pdf",
+          "pinpoint": "Change log: references to GST return boxes updated to reflect the revised GST return",
+          "publisher": "IRAS"
+        },
+        {
+          "title": "IRAS | Completing GST Return",
+          "instrument": "IRAS webpage: GST F5 box-by-box guidance",
+          "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/filing-gst/completing-gst-returns",
+          "publisher": "IRAS"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-29"
+      },
+      "maps_to": {
+        "tax_id": "gst",
+        "treatment_id": "sg-gst-reverse-charge",
+        "semantic_code": "reverse_charge",
+        "notes": "Value is also included in Box 1 (and Box 5)."
+      }
+    },
+    {
+      "code": "13a",
+      "name": "Did you operate an electronic marketplace to supply remote services subject to GST on behalf of third-party suppliers?",
+      "description": "Numbered Box 15 on the earlier F5 form.",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "IRAS e-Tax Guide: GST: How Do I Prepare My GST Return?",
+          "instrument": "IRAS e-Tax Guide, twelfth edition, 29 December 2026",
+          "url": "https://www.iras.gov.sg/media/docs/default-source/e-tax/etaxguide_gst_how-do-i-prepare-my-gst-return.pdf",
+          "pinpoint": "Change log: references to GST return boxes updated to reflect the revised GST return",
+          "publisher": "IRAS"
+        },
+        {
+          "title": "IRAS | Completing GST Return",
+          "instrument": "IRAS webpage: GST F5 box-by-box guidance",
+          "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/filing-gst/completing-gst-returns",
+          "publisher": "IRAS"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "code": "13b",
+      "name": "Are you a redeliverer or electronic marketplace operator supplying imported low-value goods that is subject to GST?",
+      "description": "Numbered Box 16 on the earlier F5 form.",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "IRAS e-Tax Guide: GST: How Do I Prepare My GST Return?",
+          "instrument": "IRAS e-Tax Guide, twelfth edition, 29 December 2026",
+          "url": "https://www.iras.gov.sg/media/docs/default-source/e-tax/etaxguide_gst_how-do-i-prepare-my-gst-return.pdf",
+          "pinpoint": "Change log: references to GST return boxes updated to reflect the revised GST return",
+          "publisher": "IRAS"
+        },
+        {
+          "title": "IRAS | Completing GST Return",
+          "instrument": "IRAS webpage: GST F5 box-by-box guidance",
+          "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/filing-gst/completing-gst-returns",
+          "publisher": "IRAS"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "code": "14",
+      "name": "Did you supply imported low-value goods that is subject to GST?",
+      "description": "Numbered Box 17 on the earlier F5 form.",
+      "status": "active",
+      "legal_citations": [
+        {
+          "title": "IRAS e-Tax Guide: GST: How Do I Prepare My GST Return?",
+          "instrument": "IRAS e-Tax Guide, twelfth edition, 29 December 2026",
+          "url": "https://www.iras.gov.sg/media/docs/default-source/e-tax/etaxguide_gst_how-do-i-prepare-my-gst-return.pdf",
+          "pinpoint": "Change log: references to GST return boxes updated to reflect the revised GST return",
+          "publisher": "IRAS"
+        },
+        {
+          "title": "IRAS | Completing GST Return",
+          "instrument": "IRAS webpage: GST F5 box-by-box guidance",
+          "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/filing-gst/completing-gst-returns",
+          "publisher": "IRAS"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-29"
+      },
+      "maps_to": {
+        "tax_id": "gst",
+        "treatment_id": "sg-gst-ovr",
+        "semantic_code": "standard",
+        "notes": "OVR / imported low-value goods disclosure. The supply is standard-rated and collected by the overseas vendor or marketplace."
+      }
+    }
+  ]
+}

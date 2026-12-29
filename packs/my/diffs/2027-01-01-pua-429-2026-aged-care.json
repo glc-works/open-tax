@@ -1,0 +1,63 @@
+{
+  "$schema": "https://raw.githubusercontent.com/glc-works/open-tax/main/schemas/policy-diff.schema.json",
+  "schema_version": "1.0.0",
+  "id": "2027-01-01-pua-429-2026-aged-care",
+  "jurisdiction": "MY",
+  "pack_id": "my",
+  "title": "P.U.(A) 429/2026: aged person care services at 6% from 1 January 2027",
+  "summary": "Aged person care services join the First Schedule and move from 8% to 6%.",
+  "legal_basis": [
+    {
+      "title": "Service Tax (Rate of Tax) (Amendment) (No. 2) Order 2026",
+      "instrument": "P.U. (A) 429/2026, amending the First Schedule of P.U. (A) 213/2018",
+      "url": "https://mysst.customs.gov.my/sst-orders/",
+      "pinpoint": "In operation 1 January 2027; inserts item 15, provision of aged person care services, after item 14. The PDF is linked from the MySST orders page",
+      "publisher": "Federal Government Gazette / AGC"
+    }
+  ],
+  "changes": [
+    {
+      "id": "my-st-aged-care-6",
+      "effective_from": "2027-01-01",
+      "change_type": "rate_change",
+      "summary": "Provision of aged person care services moves from the general 8% rate to the First Schedule at 6%.",
+      "affected": {
+        "semantic_codes": [
+          "standard",
+          "reduced"
+        ],
+        "treatment_ids": [
+          "my-service-tax-standard",
+          "my-service-tax-first-schedule-6"
+        ],
+        "tax_ids": [
+          "service-tax"
+        ]
+      },
+      "migration_impact": {
+        "severity": "medium",
+        "summary": "Charge 6% on aged person care services provided from 1 January 2027.",
+        "systems": [
+          "invoicing",
+          "filing"
+        ]
+      },
+      "computation": {
+        "statutory_rate": "0.06",
+        "effective_rate": "0.06"
+      },
+      "before": {
+        "statutory_rate": "0.08",
+        "effective_rate": "0.08"
+      },
+      "after": {
+        "statutory_rate": "0.06",
+        "effective_rate": "0.06"
+      }
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "reviewed_on": "2026-12-29"
+  }
+}

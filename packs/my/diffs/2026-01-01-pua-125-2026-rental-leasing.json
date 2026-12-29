@@ -1,0 +1,80 @@
+{
+  "$schema": "https://raw.githubusercontent.com/glc-works/open-tax/main/schemas/policy-diff.schema.json",
+  "schema_version": "1.0.0",
+  "id": "2026-01-01-pua-125-2026-rental-leasing",
+  "jurisdiction": "MY",
+  "pack_id": "my",
+  "title": "P.U.(A) 125/2026: rental or leasing at 6% from 1 January 2026",
+  "summary": "Rental or leasing services join the First Schedule at a statutory 6%, deemed from 1 January 2026. The Order replaces the 2% administrative exemption in Service Tax Policy 2/2025, which had already produced a 6% charge on an 8% statutory rate.",
+  "legal_basis": [
+    {
+      "title": "Service Tax (Rate of Tax) (Amendment) Order 2026",
+      "instrument": "P.U. (A) 125/2026, amending the First Schedule of P.U. (A) 213/2018",
+      "url": "https://kpmg.com/my/en/insights/2026/03/6-percent-service-tax-rate-for-rental-or-leasing-services.html",
+      "pinpoint": "Gazetted 13 March 2026, deemed in operation 1 January 2026. Read through KPMG and BDO summaries; the gazette PDF did not load",
+      "publisher": "KPMG Malaysia (secondary)"
+    },
+    {
+      "title": "Dasar Cukai Perkhidmatan Bil. 2/2025 (Pindaan No. 4) — Sewaan atau Pajakan",
+      "instrument": "RMCD Service Tax Policy No. 2/2025 (Amendment No. 4), item 8",
+      "url": "https://mysst.customs.gov.my/wp-content/uploads/2026/04/DCP-2-2025-Sewaan-atau-Pajakan-Pindaan-No.4.pdf",
+      "pinpoint": "Bil. 8: pengecualian 2% atas kadar cukai perkhidmatan sewaan atau pajakan, berkuat kuasa 1 Januari 2026; Lampiran B",
+      "publisher": "RMCD"
+    },
+    {
+      "title": "MySST | Background",
+      "instrument": "RMCD MySST webpage, Tax Rate section",
+      "url": "https://mysst.customs.gov.my/background/",
+      "publisher": "Royal Malaysian Customs Department"
+    }
+  ],
+  "changes": [
+    {
+      "id": "my-st-rental-first-schedule",
+      "effective_from": "2026-01-01",
+      "change_type": "rate_change",
+      "summary": "Rental or leasing moves from the general 8% rate to the First Schedule at 6%.",
+      "affected": {
+        "semantic_codes": [
+          "standard",
+          "reduced"
+        ],
+        "treatment_ids": [
+          "my-service-tax-rental-leasing",
+          "my-service-tax-first-schedule-6"
+        ],
+        "tax_ids": [
+          "service-tax"
+        ]
+      },
+      "migration_impact": {
+        "severity": "medium",
+        "summary": "Charge 6% on rental or leasing from 1 January 2026 and map it to my-service-tax-first-schedule-6. The invoice wording and SST-02 reporting that the 2% exemption required no longer apply.",
+        "systems": [
+          "invoicing",
+          "filing",
+          "reporting"
+        ]
+      },
+      "computation": {
+        "statutory_rate": "0.06",
+        "effective_rate": "0.06"
+      },
+      "before": {
+        "statutory_rate": "0.08",
+        "effective_rate": "0.08",
+        "description": "General 8% statutory and effective rate on rental or leasing."
+      },
+      "after": {
+        "statutory_rate": "0.06",
+        "effective_rate": "0.06",
+        "description": "First Schedule rate."
+      }
+    }
+  ],
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-29",
+    "notes": "Order read through KPMG and BDO summaries; MySST Background states 6% from 1 January 2026."
+  }
+}
