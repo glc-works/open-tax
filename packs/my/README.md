@@ -10,7 +10,7 @@ Reviewed against the cited RMCD gazette orders, MySST pages, DCP 2/2025, and LHD
 
 | Local rule | Semantic key | What the numbers are |
 | --- | --- | --- |
-| Service tax, general rate: 6% (1 Sep 2018–29 Feb 2024), 8% (from 1 Mar 2024) | `standard` | 6% is `verified_starter` (MySST Background; parent order P.U.(A) 213/2018 was named but not opened). 8% is cited to P.U.(A) 64/2024 and restated by P.U.(A) 173/2025. |
+| Service tax, general rate: 6% (1 Sep 2018–29 Feb 2024), 8% (from 1 Mar 2024) | `standard` | 6% is cited to P.U.(A) 213/2018. 8% is cited to P.U.(A) 64/2024 and restated by P.U.(A) 173/2025. |
 | Service tax, First Schedule 6% from 1 Mar 2024 (F&B, telecoms, parking, logistics), widened on 1 Jul 2025, with rental or leasing from 1 Jan 2026 and aged person care from 1 Jan 2027 | `reduced` | Cited to P.U.(A) 64/2024, 173/2025, 125/2026 and 429/2026. The 125/2026 text was read through secondary summaries. |
 | Service tax on credit and charge cards, RM25 per card per year from 1 Sep 2018 | `standard` (`my-service-tax-credit-card`) | Specific charge under P.U.(A) 213/2018, restated in the P.U.(A) 173/2025 Second Schedule, not a reduced ad valorem band. |
 | Service tax on rental or leasing: 8% (1 Jul 2025–31 Dec 2025) | `standard` (`my-service-tax-rental-leasing`) | Closed. From 1 Jan 2026 rental or leasing is in the First Schedule at 6%. |
