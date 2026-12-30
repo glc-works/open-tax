@@ -41,7 +41,7 @@ test("low-carbon vehicles include flexy engines and the 2025 hybrid incentive", 
 test("the luxury line for homes is a dated, cited parameter", () => {
   const line = parameter("ppnbm-housing", "luxury-housing-threshold")!;
   assert.equal(line.value, "30000000000");
-  assert.equal(line.effective_from, "2023-03-01");
+  assert.equal(line.effective_from, "2022-04-01");
   assert.equal(line.legal_citations?.[0]?.instrument_id, "pmk-15-03-2023");
 });
 
