@@ -26,16 +26,60 @@
       "amended_by": [
         {
           "instrument": "Act 34 of 2021",
-          "effective_from": "2022-01-01"
+          "effective_from": "2022-01-01",
+          "notes": "Other parts apply from 1 January 2023."
+        },
+        {
+          "instrument": "Act 25 of 2021",
+          "effective_from": "2022-04-01"
+        },
+        {
+          "instrument": "S 311/2022",
+          "effective_from": "2022-04-11"
+        },
+        {
+          "instrument": "Act 1 of 2022",
+          "effective_from": "2022-07-29"
+        },
+        {
+          "instrument": "S 712/2022",
+          "effective_from": "2022-09-01"
         },
         {
           "instrument": "Act 33 of 2022",
-          "effective_from": "2022-11-04"
+          "effective_from": "2022-11-04",
+          "notes": "Other parts apply from 21 August 2023 and 26 April 2024."
         },
         {
           "instrument": "Act 35 of 2022",
           "effective_from": "2022-12-05",
-          "pinpoint": "s 16"
+          "pinpoint": "s 16",
+          "notes": "The timeline also lists it at 1 January 2022 and 1 January 2023."
+        },
+        {
+          "instrument": "S 109/2023",
+          "effective_from": "2023-03-01"
+        },
+        {
+          "instrument": "S 330/2023",
+          "effective_from": "2023-06-05"
+        },
+        {
+          "instrument": "S 405/2023",
+          "effective_from": "2023-06-23"
+        },
+        {
+          "instrument": "Act 30 of 2023",
+          "effective_from": "2023-10-30",
+          "notes": "Other parts apply from 1 January 2024."
+        },
+        {
+          "instrument": "S 250/2024",
+          "effective_from": "2024-04-01"
+        },
+        {
+          "instrument": "Act 14 of 2024",
+          "effective_from": "2024-04-30"
         },
         {
           "instrument": "Act 24 of 2024",
@@ -44,15 +88,31 @@
         {
           "instrument": "Act 5 of 2025",
           "effective_from": "2025-03-09"
+        },
+        {
+          "instrument": "S 443/2025",
+          "effective_from": "2025-07-01"
+        },
+        {
+          "instrument": "Act 25 of 2025",
+          "effective_from": "2025-12-08"
+        },
+        {
+          "instrument": "S 590/2026",
+          "effective_from": "2026-09-11"
+        },
+        {
+          "instrument": "Act 23 of 2026",
+          "effective_from": "2026-11-04"
         }
       ],
-      "source_url": "https://sso.agc.gov.sg/Act/GSTA1993?ViewType=Pdf&_=20171104014631",
+      "source_url": "https://sso.agc.gov.sg/Act/GSTA1993",
       "verification": {
-        "status": "verified_starter",
+        "status": "verified",
         "reviewed_on": "2026-12-30",
-        "notes": "Read in the consolidated text in force from 9 March 2025. Later amendments were not checked."
+        "notes": "Read in the version timeline of Singapore Statutes Online, current version as at 30 December 2026. The amending Acts and orders were not opened."
       },
-      "notes": "Tax was first charged on 1 April 1994. amended_by lists only changes after the 2020 Revised Edition that were visible in the part of the text read."
+      "notes": "Tax was first charged on 1 April 1994. amended_by lists the changes after the 2020 Revised Edition, each with its first date in the timeline. S numbers are subsidiary legislation."
     },
     {
       "id": "ita-1947",
@@ -62,17 +122,69 @@
       "status_as_of": "2026-12-30",
       "amended_by": [
         {
+          "instrument": "Act 2 of 2024",
+          "effective_from": "2024-04-16"
+        },
+        {
+          "instrument": "Act 30 of 2024",
+          "effective_from": "2024-11-01",
+          "notes": "Other parts apply from 1 January 2025."
+        },
+        {
+          "instrument": "Act 24 of 2024",
+          "effective_from": "2024-11-14"
+        },
+        {
           "instrument": "Income Tax (Amendment) Act 2024 (No. 35 of 2024)",
           "effective_from": "2024-11-27",
           "notes": "Main commencement. Some sections apply from other dates in 2024 and from 1 January 2025."
+        },
+        {
+          "instrument": "Act 5 of 2025",
+          "effective_from": "2025-03-09"
+        },
+        {
+          "instrument": "Act 36 of 2024",
+          "effective_from": "2025-03-20"
+        },
+        {
+          "instrument": "Act 46 of 2024",
+          "effective_from": "2025-04-01"
+        },
+        {
+          "instrument": "Act 25 of 2025",
+          "effective_from": "2025-12-08",
+          "notes": "Other parts apply from earlier dates in 2024 and 2025."
+        },
+        {
+          "instrument": "Act 17 of 2026",
+          "effective_from": "2026-07-01"
+        },
+        {
+          "instrument": "Act 3 of 2026",
+          "effective_from": "2026-08-01"
+        },
+        {
+          "instrument": "S 588/2026",
+          "effective_from": "2026-09-11"
+        },
+        {
+          "instrument": "Act 23 of 2026",
+          "effective_from": "2026-11-04",
+          "notes": "Other parts apply from earlier dates in 2025 and 2026, and one from 1 July 2027."
+        },
+        {
+          "instrument": "S 896/2026",
+          "effective_from": "2026-12-02"
         }
       ],
-      "source_url": "https://sso.agc.gov.sg/Acts-Supp/35-2024/Published/20241127?DocDate=20241127",
+      "source_url": "https://sso.agc.gov.sg/Act/ITA1947",
       "verification": {
-        "status": "verified_starter",
+        "status": "verified",
         "reviewed_on": "2026-12-30",
-        "notes": "Read in the 2024 amending Act. Later amendments were not checked."
-      }
+        "notes": "Read in the version timeline of Singapore Statutes Online, current version as at 30 December 2026. Of the amending Acts only No. 35 of 2024 was opened."
+      },
+      "notes": "amended_by lists the Acts and orders of 2024 to 2026. Earlier changes to the 2020 Revised Edition are left out."
     }
   ],
   "semantic_mappings": [
@@ -133,27 +245,27 @@
     {
       "semantic_code": "withholding",
       "treatment_id": "sg-wht-interest",
-      "rule": "Use for withholding on interest, commissions and fees in connection with a loan or indebtedness paid to a non-resident."
+      "rule": "Use for withholding on interest, commissions and fees in connection with a loan or indebtedness paid to a non-resident. Only where the income comes from operations outside Singapore: with operations in Singapore the rate is the corporate rate (17%), or 24% for an individual (22% from 2016 to 2022)."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "sg-wht-royalty",
-      "rule": "Use for withholding on royalties or lump sums for use of movable property paid to a non-resident. Not for royalties paid to an author, composer or choreographer: use sg-wht-author-royalty."
+      "rule": "Use for withholding on royalties or lump sums for use of movable property paid to a non-resident. Not for royalties paid to an author, composer or choreographer: use sg-wht-author-royalty. Only where the income comes from operations outside Singapore: with operations in Singapore the rate is the corporate rate (17%), or 24% for an individual (22% from 2016 to 2022)."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "sg-wht-author-royalty",
-      "rule": "Use for withholding on royalties and other payments to a non-resident author, composer or choreographer."
+      "rule": "Use for withholding on royalties and other payments to a non-resident author, composer or choreographer. Apply the rate to the base in base_formula, not to the full payment: the share of gross royalties that is taxed rises from 10% to 40% for income of 2026 and 70% for 2027, and net royalties are taxed from 2028."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "sg-wht-knowhow",
-      "rule": "Use for withholding on payments for use of scientific, technical, industrial or commercial knowledge or information."
+      "rule": "Use for withholding on payments for use of scientific, technical, industrial or commercial knowledge or information. Only where the income comes from operations outside Singapore: with operations in Singapore the rate is the corporate rate (17%), or 24% for an individual (22% from 2016 to 2022)."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "sg-wht-movable-rent",
-      "rule": "Use for withholding on rent or other payments for use of movable property paid to a non-resident."
+      "rule": "Use for withholding on rent or other payments for use of movable property paid to a non-resident. Only where the income comes from operations outside Singapore: with operations in Singapore the rate is the corporate rate (17%), or 24% for an individual (22% from 2016 to 2022)."
     },
     {
       "semantic_code": "withholding",
@@ -193,7 +305,7 @@
     {
       "semantic_code": "withholding",
       "treatment_id": "sg-wht-aircraft-charter",
-      "rule": "Use for withholding on time or voyage charter fees for aircraft paid to a non-resident without treaty relief. Ship charter fees are nil and bareboat aircraft charters are not encoded."
+      "rule": "Use for withholding on time or voyage charter fees for aircraft paid to a non-resident without treaty relief. Ship charter fees are nil and bareboat aircraft charters are not encoded. Only where the income comes from operations outside Singapore: with operations in Singapore the rate is the corporate rate (17%), or 24% for an individual (22% from 2016 to 2022)."
     }
   ],
   "taxes": [
@@ -226,7 +338,7 @@
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
               "effective_to": "2002-12-31",
               "notes": "IRAS historical table only; GST Act s 16 as currently printed starts at 4% (2003).",
@@ -259,7 +371,7 @@
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
               "effective_to": "2003-12-31",
               "successor_of": "sg-gst-standard-3",
@@ -292,7 +404,7 @@
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
               "effective_to": "2007-06-30",
               "successor_of": "sg-gst-standard-4",
@@ -325,7 +437,7 @@
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
               "effective_to": "2022-12-31",
               "successor_of": "sg-gst-standard-5",
@@ -358,7 +470,7 @@
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
               "effective_to": "2023-12-31",
               "successor_of": "sg-gst-standard-7",
@@ -391,7 +503,7 @@
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
               "successor_of": "sg-gst-standard-8"
             }
@@ -1277,7 +1389,8 @@
                   "instrument": "IRAS webpage; Income Tax Act 1947 s 45 (withholding) and s 12(6)/12(7) source rules",
                   "instrument_id": "ita-1947",
                   "url": "https://www.iras.gov.sg/taxes/withholding-tax/basics-of-withholding-tax/types-of-payment-and-withholding-tax-rates",
-                  "publisher": "IRAS"
+                  "publisher": "IRAS",
+                  "pinpoint": "footnote 1: operations outside Singapore, gross payment, final tax"
                 },
                 {
                   "title": "Withholding tax rates for individuals",
@@ -1292,7 +1405,7 @@
                 "reviewed_on": "2026-12-30",
                 "notes": "The rate is on the live IRAS page. The start bound rests on an undated IRAS table for individuals."
               },
-              "notes": "Interest, commissions and fees in connection with any loan or indebtedness. IRAS footnote: final tax on the gross amount where the non-resident operates outside Singapore; a DTA may reduce the rate. The table still shows 20% for directors, a rate IRAS replaced on 1 January 2016, so the rate was in force by then."
+              "notes": "Interest, commissions and fees in connection with any loan or indebtedness. The rate holds where the non-resident earns the income through operations outside Singapore; the tax is then final on the gross payment. With operations in Singapore the rate on the gross payment is the corporate rate (17%), or for an individual 24% (22% for income due and payable from 1 January 2016 to 31 December 2022). A DTA may reduce the rate. The table still shows 20% for directors, a rate IRAS replaced on 1 January 2016, so the rate was in force by then."
             }
           ],
           "chargeability": "final_withheld",
@@ -1321,7 +1434,8 @@
                   "instrument": "IRAS webpage; Income Tax Act 1947 s 45 (withholding) and s 12(6)/12(7) source rules",
                   "instrument_id": "ita-1947",
                   "url": "https://www.iras.gov.sg/taxes/withholding-tax/basics-of-withholding-tax/types-of-payment-and-withholding-tax-rates",
-                  "publisher": "IRAS"
+                  "publisher": "IRAS",
+                  "pinpoint": "footnote 1: operations outside Singapore, gross payment, final tax"
                 },
                 {
                   "title": "Withholding tax rates for individuals",
@@ -1344,10 +1458,10 @@
                 "reviewed_on": "2026-12-30",
                 "notes": "The rate is on the live IRAS pages. The 2005 date is stated in the IRAS table for individuals and was not read in a source for companies."
               },
-              "notes": "Royalties or lump sum for use of movable property, for example intellectual property. IRAS dates the 10% rate to payments due and payable on or after 1 January 2005."
+              "notes": "Royalties or lump sum for use of movable property, for example intellectual property. IRAS dates the 10% rate to payments due and payable on or after 1 January 2005. The rate holds where the non-resident earns the income through operations outside Singapore; the tax is then final on the gross payment. With operations in Singapore the rate on the gross payment is the corporate rate (17%), or for an individual 24% (22% for income due and payable from 1 January 2016 to 31 December 2022)."
             }
           ],
-          "chargeability": "withheld",
+          "chargeability": "final_withheld",
           "input_credit": "not_applicable",
           "collection": {
             "method": "withholding"
@@ -1369,8 +1483,9 @@
               "effective_from_bound": "exact",
               "effective_to": "2022-12-31",
               "rate": {
-                "kind": "ad_valorem",
-                "value": "0.22"
+                "kind": "formula",
+                "statutory_value": "0.22",
+                "base_formula": "the lower of net royalties and 10% of gross royalties"
               },
               "legal_citations": [
                 {
@@ -1378,7 +1493,14 @@
                   "instrument": "IRAS webpage; Income Tax Act 1947 s 45 (withholding) and s 12(6)/12(7) source rules",
                   "instrument_id": "ita-1947",
                   "url": "https://www.iras.gov.sg/taxes/withholding-tax/basics-of-withholding-tax/types-of-payment-and-withholding-tax-rates",
-                  "pinpoint": "Royalties and other payments to an author, composer or choreographer: 24% (22% from 01 Jan 2016 to 31 Dec 2022)",
+                  "pinpoint": "Royalties and other payments to an author, composer or choreographer: 24% (22% from 01 Jan 2016 to 31 Dec 2022); footnote 2: the lower of net royalties and a share of gross royalties, 10% up to YA 2026, 40% for YA 2027, 70% for YA 2028; net royalties from YA 2029",
+                  "publisher": "IRAS"
+                },
+                {
+                  "title": "IRAS | Royalty",
+                  "instrument": "IRAS webpage, share of gross royalties taxed by year of assessment",
+                  "url": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/what-is-taxable-what-is-not/royalty",
+                  "pinpoint": "Lower of net royalties and 10% of gross royalties; share of gross 40% for YA 2027, 70% for YA 2028, concession withdrawn from YA 2029",
                   "publisher": "IRAS"
                 }
               ],
@@ -1386,15 +1508,17 @@
               "verification": {
                 "status": "verified",
                 "reviewed_on": "2026-12-30"
-              }
+              },
+              "notes": "Never more than 2.2% of the gross royalty."
             },
             {
               "id": "sg-wht-author-royalty-24",
               "effective_from": "2023-01-01",
               "effective_from_bound": "exact",
               "rate": {
-                "kind": "ad_valorem",
-                "value": "0.24"
+                "kind": "formula",
+                "statutory_value": "0.24",
+                "base_formula": "the lower of net royalties and 10% of gross royalties"
               },
               "legal_citations": [
                 {
@@ -1402,7 +1526,14 @@
                   "instrument": "IRAS webpage; Income Tax Act 1947 s 45 (withholding) and s 12(6)/12(7) source rules",
                   "instrument_id": "ita-1947",
                   "url": "https://www.iras.gov.sg/taxes/withholding-tax/basics-of-withholding-tax/types-of-payment-and-withholding-tax-rates",
-                  "pinpoint": "Royalties and other payments to an author, composer or choreographer: 24% (22% from 01 Jan 2016 to 31 Dec 2022)",
+                  "pinpoint": "Royalties and other payments to an author, composer or choreographer: 24% (22% from 01 Jan 2016 to 31 Dec 2022); footnote 2: the lower of net royalties and a share of gross royalties, 10% up to YA 2026, 40% for YA 2027, 70% for YA 2028; net royalties from YA 2029",
+                  "publisher": "IRAS"
+                },
+                {
+                  "title": "IRAS | Royalty",
+                  "instrument": "IRAS webpage, share of gross royalties taxed by year of assessment",
+                  "url": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/what-is-taxable-what-is-not/royalty",
+                  "pinpoint": "Lower of net royalties and 10% of gross royalties; share of gross 40% for YA 2027, 70% for YA 2028, concession withdrawn from YA 2029",
                   "publisher": "IRAS"
                 }
               ],
@@ -1410,10 +1541,119 @@
               "verification": {
                 "status": "verified",
                 "reviewed_on": "2026-12-30"
-              }
+              },
+              "effective_to": "2025-12-31",
+              "superseded_by": "sg-wht-author-royalty-24-2026",
+              "notes": "Never more than 2.4% of the gross royalty. The last income year at 10% is 2025, which is YA 2026."
+            },
+            {
+              "id": "sg-wht-author-royalty-24-2026",
+              "effective_from": "2026-01-01",
+              "effective_from_bound": "exact",
+              "effective_to": "2026-12-31",
+              "rate": {
+                "kind": "formula",
+                "statutory_value": "0.24",
+                "base_formula": "the lower of net royalties and 40% of gross royalties"
+              },
+              "legal_citations": [
+                {
+                  "title": "IRAS | Types of Payment & the Applicable Withholding Tax Rates",
+                  "instrument": "IRAS webpage; Income Tax Act 1947 s 45 (withholding) and s 12(6)/12(7) source rules",
+                  "instrument_id": "ita-1947",
+                  "url": "https://www.iras.gov.sg/taxes/withholding-tax/basics-of-withholding-tax/types-of-payment-and-withholding-tax-rates",
+                  "pinpoint": "Royalties and other payments to an author, composer or choreographer: 24% (22% from 01 Jan 2016 to 31 Dec 2022); footnote 2: the lower of net royalties and a share of gross royalties, 10% up to YA 2026, 40% for YA 2027, 70% for YA 2028; net royalties from YA 2029",
+                  "publisher": "IRAS"
+                },
+                {
+                  "title": "IRAS | Royalty",
+                  "instrument": "IRAS webpage, share of gross royalties taxed by year of assessment",
+                  "url": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/what-is-taxable-what-is-not/royalty",
+                  "pinpoint": "Lower of net royalties and 10% of gross royalties; share of gross 40% for YA 2027, 70% for YA 2028, concession withdrawn from YA 2029",
+                  "publisher": "IRAS"
+                }
+              ],
+              "successor_of": "sg-wht-author-royalty-24",
+              "superseded_by": "sg-wht-author-royalty-24-2027",
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "IRAS gives the share by year of assessment, not by payment date. The dates here take a year of assessment as the income of the calendar year before it."
+              },
+              "notes": "Income of 2026, YA 2027. Never more than 9.6% of the gross royalty."
+            },
+            {
+              "id": "sg-wht-author-royalty-24-2027",
+              "effective_from": "2027-01-01",
+              "effective_from_bound": "exact",
+              "effective_to": "2027-12-31",
+              "rate": {
+                "kind": "formula",
+                "statutory_value": "0.24",
+                "base_formula": "the lower of net royalties and 70% of gross royalties"
+              },
+              "legal_citations": [
+                {
+                  "title": "IRAS | Types of Payment & the Applicable Withholding Tax Rates",
+                  "instrument": "IRAS webpage; Income Tax Act 1947 s 45 (withholding) and s 12(6)/12(7) source rules",
+                  "instrument_id": "ita-1947",
+                  "url": "https://www.iras.gov.sg/taxes/withholding-tax/basics-of-withholding-tax/types-of-payment-and-withholding-tax-rates",
+                  "pinpoint": "Royalties and other payments to an author, composer or choreographer: 24% (22% from 01 Jan 2016 to 31 Dec 2022); footnote 2: the lower of net royalties and a share of gross royalties, 10% up to YA 2026, 40% for YA 2027, 70% for YA 2028; net royalties from YA 2029",
+                  "publisher": "IRAS"
+                },
+                {
+                  "title": "IRAS | Royalty",
+                  "instrument": "IRAS webpage, share of gross royalties taxed by year of assessment",
+                  "url": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/what-is-taxable-what-is-not/royalty",
+                  "pinpoint": "Lower of net royalties and 10% of gross royalties; share of gross 40% for YA 2027, 70% for YA 2028, concession withdrawn from YA 2029",
+                  "publisher": "IRAS"
+                }
+              ],
+              "successor_of": "sg-wht-author-royalty-24-2026",
+              "superseded_by": "sg-wht-author-royalty-24-2028",
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "IRAS gives the share by year of assessment, not by payment date. The dates here take a year of assessment as the income of the calendar year before it."
+              },
+              "notes": "Income of 2027, YA 2028. Never more than 16.8% of the gross royalty."
+            },
+            {
+              "id": "sg-wht-author-royalty-24-2028",
+              "effective_from": "2028-01-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "formula",
+                "statutory_value": "0.24",
+                "base_formula": "net royalties: gross royalties less allowable deductions and capital allowances"
+              },
+              "legal_citations": [
+                {
+                  "title": "IRAS | Types of Payment & the Applicable Withholding Tax Rates",
+                  "instrument": "IRAS webpage; Income Tax Act 1947 s 45 (withholding) and s 12(6)/12(7) source rules",
+                  "instrument_id": "ita-1947",
+                  "url": "https://www.iras.gov.sg/taxes/withholding-tax/basics-of-withholding-tax/types-of-payment-and-withholding-tax-rates",
+                  "pinpoint": "Royalties and other payments to an author, composer or choreographer: 24% (22% from 01 Jan 2016 to 31 Dec 2022); footnote 2: the lower of net royalties and a share of gross royalties, 10% up to YA 2026, 40% for YA 2027, 70% for YA 2028; net royalties from YA 2029",
+                  "publisher": "IRAS"
+                },
+                {
+                  "title": "IRAS | Royalty",
+                  "instrument": "IRAS webpage, share of gross royalties taxed by year of assessment",
+                  "url": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/what-is-taxable-what-is-not/royalty",
+                  "pinpoint": "Lower of net royalties and 10% of gross royalties; share of gross 40% for YA 2027, 70% for YA 2028, concession withdrawn from YA 2029",
+                  "publisher": "IRAS"
+                }
+              ],
+              "successor_of": "sg-wht-author-royalty-24-2027",
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "IRAS gives the share by year of assessment, not by payment date. The dates here take a year of assessment as the income of the calendar year before it."
+              },
+              "notes": "Income of 2028 and later, from YA 2029. The concession has ended."
             }
           ],
-          "notes": "A separate line of the IRAS table. Other royalties are at 10%: sg-wht-royalty."
+          "notes": "A separate line of the IRAS table. Other royalties are at 10%: sg-wht-royalty. The rate applies to a reduced base, so it is not a rate on the full payment. The royalties must be for a literary, dramatic, musical or artistic work. IRAS gives the share by year of assessment, not by payment date. The dates here take a year of assessment as the income of the calendar year before it."
         },
         {
           "id": "sg-wht-knowhow",
@@ -1434,17 +1674,18 @@
                   "instrument": "IRAS webpage; Income Tax Act 1947 s 45 (withholding) and s 12(6)/12(7) source rules",
                   "instrument_id": "ita-1947",
                   "url": "https://www.iras.gov.sg/taxes/withholding-tax/basics-of-withholding-tax/types-of-payment-and-withholding-tax-rates",
-                  "publisher": "IRAS"
+                  "publisher": "IRAS",
+                  "pinpoint": "footnote 1: operations outside Singapore, gross payment, final tax"
                 }
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
-              "notes": "Use of scientific, technical, industrial or commercial knowledge or information. Legal commencement was not pinned on the fetched page."
+              "notes": "Use of scientific, technical, industrial or commercial knowledge or information. Legal commencement was not pinned on the fetched page. The rate holds where the non-resident earns the income through operations outside Singapore; the tax is then final on the gross payment. With operations in Singapore the rate on the gross payment is the corporate rate (17%), or for an individual 24% (22% for income due and payable from 1 January 2016 to 31 December 2022)."
             }
           ],
-          "chargeability": "withheld",
+          "chargeability": "final_withheld",
           "input_credit": "not_applicable",
           "collection": {
             "method": "withholding"
@@ -1469,17 +1710,18 @@
                   "instrument": "IRAS webpage; Income Tax Act 1947 s 45 (withholding) and s 12(6)/12(7) source rules",
                   "instrument_id": "ita-1947",
                   "url": "https://www.iras.gov.sg/taxes/withholding-tax/basics-of-withholding-tax/types-of-payment-and-withholding-tax-rates",
-                  "publisher": "IRAS"
+                  "publisher": "IRAS",
+                  "pinpoint": "footnote 1: operations outside Singapore, gross payment, final tax"
                 }
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
-              "notes": "Rent or other payments for use of movable property. Legal commencement was not pinned on the fetched page."
+              "notes": "Rent or other payments for use of movable property. Legal commencement was not pinned on the fetched page. The rate holds where the non-resident earns the income through operations outside Singapore; the tax is then final on the gross payment. With operations in Singapore the rate on the gross payment is the corporate rate (17%), or for an individual 24% (22% for income due and payable from 1 January 2016 to 31 December 2022)."
             }
           ],
-          "chargeability": "withheld",
+          "chargeability": "final_withheld",
           "input_credit": "not_applicable",
           "collection": {
             "method": "withholding"
@@ -1517,9 +1759,9 @@
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
-              "notes": "IRAS table does not state a fixed statutory percentage; it refers to the prevailing corporate income tax rate (currently 17%). Encoded as 0.17 with that qualification. Legal commencement of this charging rule was not pinned on the fetched page."
+              "notes": "IRAS table does not state a fixed statutory percentage; it refers to the prevailing corporate income tax rate (currently 17%). Encoded as 0.17 with that qualification. Legal commencement of this charging rule was not pinned on the fetched page. For a company the rate is that of the year in which the service was provided, even when it is paid in another year (footnote 3). The company may file accounts to be taxed on net income and get the excess back."
             }
           ],
           "chargeability": "withheld",
@@ -1560,7 +1802,7 @@
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
               "effective_to": "2022-12-31",
               "notes": "22% for income due and payable from 1 January 2016 through 31 December 2022, as stated on the IRAS non-resident director page and the WHT rates table. The e-Tax Guide's '22% since YA 2017' describes the personal-tax schedule; it does not extend this withholding rate through 2023.",
@@ -1600,7 +1842,7 @@
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
               "notes": "24% for income due and payable on or after 1 January 2023. YA 2024 in the e-Tax Guide is the assessment year for 2023 income, not a 1 January 2024 withholding start. The IRAS non-resident director page and the WHT rates table both date the 24% rate from the end of the 22% window on 31 December 2022.",
               "successor_of": "sg-wht-director-22"
@@ -1754,7 +1996,7 @@
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
               "notes": "Legal commencement was not pinned on the fetched page."
             }
@@ -1849,7 +2091,7 @@
           "id": "sg-wht-aircraft-charter",
           "name": "Withholding on aircraft time and voyage charter fees",
           "semantic_code": "withholding",
-          "chargeability": "withheld",
+          "chargeability": "final_withheld",
           "input_credit": "not_applicable",
           "collection": {
             "method": "withholding"
@@ -1869,7 +2111,7 @@
                   "instrument": "IRAS webpage; Income Tax Act 1947 s 45 (withholding) and s 12(6)/12(7) source rules",
                   "instrument_id": "ita-1947",
                   "url": "https://www.iras.gov.sg/taxes/withholding-tax/basics-of-withholding-tax/types-of-payment-and-withholding-tax-rates",
-                  "pinpoint": "Time and voyage charter fees for aircraft, paid to a resident of a country without a DTA: 2%",
+                  "pinpoint": "Time and voyage charter fees for aircraft, paid to a resident of a country without a DTA: 2%; footnote 1: operations outside Singapore, gross payment, final tax",
                   "publisher": "IRAS"
                 }
               ],
@@ -1877,7 +2119,7 @@
                 "status": "verified",
                 "reviewed_on": "2026-12-30"
               },
-              "notes": "2% is the rate without a treaty. IRAS shows nil where a treaty exempts the income in full, 1% where it exempts half, and otherwise the lower of 2% and the treaty rate."
+              "notes": "2% is the rate without a treaty. IRAS shows nil where a treaty exempts the income in full, 1% where it exempts half, and otherwise the lower of 2% and the treaty rate. The rate holds where the non-resident earns the income through operations outside Singapore; the tax is then final on the gross payment. With operations in Singapore the rate on the gross payment is the corporate rate (17%), or for an individual 24% (22% for income due and payable from 1 January 2016 to 31 December 2022)."
             }
           ]
         }

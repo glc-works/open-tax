@@ -17,12 +17,15 @@ First reviewed against the cited IRAS, AGC (Singapore Statutes Online), and MOF 
 | Corporate income tax, flat 17% from YA 2010 | `standard` | Cited to the IRAS e-Tax Guide of 9 Sep 2024, para 4.2(i), and the current-rate pages. |
 | Partial tax exemption (PTE): 4.25% on the first S$10,000, 8.5% on the next S$190,000, 17% above (YA 2020+; the second band was S$290,000 for YA 2010 to 2019) | `reduced` | Tax rates after the exemption. The exempt shares, 75% and 50%, are in the notes. |
 | Start-up tax exemption (SUTE), first 3 YAs: 4.25% on the first S$100,000, 8.5% on the next S$100,000, 17% above (YA 2020+), and the YA 2019 schedule | `reduced` | Tax rates after the exemption, with the IRAS conditions in the notes. |
-| S 45 withholding: interest 15%; royalties 10%, but 22% then 24% for authors, composers and choreographers; know-how 10%; movable-property rent 15%; technical assistance and management fees 17%; non-resident director 22% to 31 Dec 2022, then 24%; professionals 15%; public entertainers 10% (22 Feb 2010–31 Mar 2022), then 15%; property traders 15%; casino international market agents 3%; aircraft time and voyage charters 2% without a treaty | `withholding` | Rates as stated on the IRAS WHT page. Know-how, movable-property rent, management fees, property traders and aircraft charters start on the day the page was read, because no earlier dated text was found. |
+| S 45 withholding: interest 15%; royalties 10%; know-how 10%; movable-property rent 15%; technical assistance and management fees 17%; non-resident director 22% to 31 Dec 2022, then 24%; professionals 15%; public entertainers 10% (22 Feb 2010–31 Mar 2022), then 15%; property traders 15%; casino international market agents 3%; aircraft time and voyage charters 2% without a treaty | `withholding` | Rates as stated on the IRAS WHT page. Know-how, movable-property rent, management fees, property traders and aircraft charters start on the day the page was read, because no earlier dated text was found. |
+| S 45 withholding on royalties of authors, composers and choreographers: 22% (2016–2022), then 24%, of a reduced base | `withholding` (`sg-wht-author-royalty`) | The base is the lower of net royalties and a share of gross royalties: 10% up to YA 2026, 40% for YA 2027, 70% for YA 2028. From YA 2029 it is net royalties. The rate is in `statutory_value`; there is no `value`, because the tax is not a fixed share of the payment. IRAS dates the steps by year of assessment; the pack takes that as income of the calendar year before, so the step versions are `verified_starter`. |
 | S-REIT distributions to non-resident non-individuals 10%, 18 Feb 2005–31 Dec 2030 | `final` | IRAS e-Tax Guide on REITs, twelfth edition, para 7.1. |
+
+The rates for interest, royalties, know-how, movable-property rent and aircraft charters are final taxes on the gross payment, for income earned through operations outside Singapore.
 
 An `in_force_by` start is the earliest dated official reading, not the start of the rate. A lookup before it returns nothing, which does not mean that no tax was due.
 
-The `instruments` list gives the status of the GST Act and the Income Tax Act as far as it could be read.
+The `instruments` list gives the status of the GST Act and the Income Tax Act as shown in the version timeline of Singapore Statutes Online on 30 December 2026.
 
 GST F5 boxes 1–14, in the numbering of the revised return, are in `dictionaries/gst-f5-boxes.json`.
 
@@ -35,6 +38,7 @@ GST F5 boxes 1–14, in the numbering of the revised return, are in `dictionarie
 - The 15% Domestic Top-up Tax and Multinational Enterprise Top-up Tax for groups with revenue of EUR 750 million or more, for financial years from 1 January 2025 ([IRAS guide](https://www.iras.gov.sg/docs/default-source/e-tax/e-tax-guide-mtt-and-dtt.pdf)).
 - Bareboat charters of aircraft, treaty rates for aircraft charters, and ship charter fees, which IRAS lists as nil.
 - Treaty (DTA) withholding rates.
+- The rates that replace 15%, 10% and 2% when the non-resident has operations in Singapore: the corporate rate (17%) for a company, 24% for an individual (22% from 2016 to 2022). They are in the notes of the treatments.
 - Individual income tax layers, other than the 22% / 24% highest marginal rates used to date director withholding.
 - Customer accounting, MES, A3PL, and other approved GST schemes as separate treatments (Box 9 records MES/A3PL import values only).
 - A full list of s 21(3) international services or Fourth Schedule lines.
@@ -56,9 +60,10 @@ If a field is missing, the pack is silent. Do not infer zero.
 - [IRAS | Corporate Income Tax Rate, Rebates & Tax Exemption Schemes](https://www.iras.gov.sg/taxes/corporate-income-tax/basics-of-corporate-income-tax/corporate-income-tax-rate-rebates-and-tax-exemption-schemes)
 - [MOF | Corporate Income Tax](https://www.mof.gov.sg/policies/taxes/corporate-income-tax/)
 - [IRAS | Types of Payment & the Applicable Withholding Tax Rates](https://www.iras.gov.sg/taxes/withholding-tax/basics-of-withholding-tax/types-of-payment-and-withholding-tax-rates)
+- [IRAS | Royalty](https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/what-is-taxable-what-is-not/royalty)
 - [IRAS e-Tax Guide: Income Tax Treatment of REITs and Approved Sub-Trusts](https://www.iras.gov.sg/media/docs/default-source/e-tax/e-taxguide_income-tax-treatment-of-reits-and-approved-sub-trusts.pdf?sfvrsn=69897e04_49)
 - [IRAS | Withholding tax rates for individuals](https://www.iras.gov.sg/media/docs/default-source/uploadedfiles/pdf/wht-rate-for-individuals.pdf?sfvrsn=60d832cd_2) (undated; used for the start bounds of interest, royalties and professionals)
 
 ## History
 
-Diffs in `diffs/` record the 1 January 2020 introduction of reverse charge and Overseas Vendor Registration, the 1 January 2023 move to 8% (and the low-value goods / remote non-digital extension), and the 1 January 2024 move to 9%. Earlier standard-rate steps (3%, 4%, 5%, 7%) stay in `regime.json` and point at their successor. Director withholding is versioned from 22% to 24% on 1 January 2023, the date IRAS uses for income due and payable. YA 2024 is the assessment year for that 2023 income, not the withholding start date.
+Diffs in `diffs/` record the 1 January 2020 introduction of reverse charge and Overseas Vendor Registration, the 1 January 2023 move to 8% (and the low-value goods / remote non-digital extension), the 1 January 2024 move to 9%, and the end in steps of the royalty concession for authors, composers and choreographers from 1 January 2026. Earlier standard-rate steps (3%, 4%, 5%, 7%) stay in `regime.json` and point at their successor. Director withholding is versioned from 22% to 24% on 1 January 2023, the date IRAS uses for income due and payable. YA 2024 is the assessment year for that 2023 income, not the withholding start date.
