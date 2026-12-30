@@ -114,13 +114,13 @@
       "semantic_code": "standard",
       "treatment_id": "daerah-pbjt-nightlife-discotheque-karaoke-club-bar",
       "local_name": "PBJT Hiburan Tertentu",
-      "rule": "Discotheques, karaoke, night clubs and bars. The regulation also names steam baths and spas where the line below says so; on 3 January 2025 the Constitutional Court (19/PUU-XXII/2024) limited that to spas outside traditional health services. For: diskotek, karaoke, kelab malam, bar."
+      "rule": "Discotheques, karaoke, night clubs and bars. The regulation also names steam baths and spas where the text after \"For:\" names them; on 3 January 2025 the Constitutional Court (19/PUU-XXII/2024) limited that to spas outside traditional health services. For: diskotek, karaoke, kelab malam, bar."
     },
     {
       "semantic_code": "standard",
       "treatment_id": "daerah-pbjt-nightlife-spa",
       "local_name": "PBJT Hiburan Tertentu",
-      "rule": "Discotheques, karaoke, night clubs and bars. The regulation also names steam baths and spas where the line below says so; on 3 January 2025 the Constitutional Court (19/PUU-XXII/2024) limited that to spas outside traditional health services. For: mandi uap/spa."
+      "rule": "Discotheques, karaoke, night clubs and bars. The regulation also names steam baths and spas where the text after \"For:\" names them; on 3 January 2025 the Constitutional Court (19/PUU-XXII/2024) limited that to spas outside traditional health services. For: mandi uap/spa."
     },
     {
       "semantic_code": "standard",

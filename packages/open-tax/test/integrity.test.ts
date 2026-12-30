@@ -49,7 +49,7 @@ test("a percentage typed as a whole number is an error", () => {
 });
 
 test("a customs or excise duty may be above 100%, another tax may not", () => {
-  const duty = (kind: "customs" | "vat", value: string) => {
+  const duty = (kind: "customs" | "excise" | "vat", value: string) => {
     const regime = structuredClone(loadPack("id"));
     const tax = regime.taxes.find((item) => item.id === "bea-masuk")!;
     tax.kind = kind;
@@ -57,6 +57,7 @@ test("a customs or excise duty may be above 100%, another tax may not", () => {
     return validatePack(regime).issues.filter((item) => item.level === "error");
   };
   assert.deepEqual(duty("customs", "1.5"), []);
+  assert.deepEqual(duty("excise", "1.5"), []);
   // 5% or 2.5% typed as a whole number is still caught.
   for (const typed of ["5", "2.5"]) expectIssue(duty("customs", typed), "error", /above 2/);
   expectIssue(duty("vat", "1.5"), "error", /above 1/);

@@ -108,7 +108,7 @@ const line = lines.find(
     (!item.effective_to || date <= item.effective_to), // the last day is included
 );
 const { tax_id: taxId, treatment_id: treatmentId } = line!.maps_to!;
-resolveTaxAtDate(loadPack("id"), { date, taxId, treatmentId })[0].rate; // 0%; 10% before 2026-10-09 and again from 2027-04-09
+resolveTaxAtDate(loadPack("id"), { date, taxId, treatmentId })[0]!.rate; // 0%; 10% before 2026-10-09, and from 2027-04-09 unless extended
 ```
 
 - An `ad_valorem` rate is a share of the customs value. A `specific` rate is an amount per kg, litre or minute.
@@ -140,8 +140,9 @@ open-tax resolve id-3578 --date 2026-12-30 --treatment daerah-pbjt-food
 ```
 
 More than a third of the rates were read in the copy of a legal database, not in the official file. A second reader
-compared the rates of every pack with the regulation on 30 December 2026. In Kabupaten Gowa the swallow nest rate could not be read, nor in Kota Bitung
-the rates for groundwater, minerals and swallow nests, so those packs have no row for them. The README of
+compared the rates of every pack with the regulation on 30 December 2026, except five rates in Maluku and Kota
+Ternate that were read once. Some rates could not be read, so those packs have no row for them: swallow nests in
+Kabupaten Gowa, and groundwater, minerals and swallow nests in Kota Bitung, Kabupaten Sukabumi and Kota Pangkalpinang. The README of
 each pack says how it was read, and names the Perda, the amendments that were found and the limits. The
 packs start from the rates in force on 30 December 2026; rates that an amendment replaced are mostly not encoded. Where a Perda gives only a
 highest rate, the pack has no row and its README names that rate.
@@ -172,7 +173,7 @@ city or regency.
 Old rate versions stay in `regime.json` and point at their successor. Records in
 `diffs/` describe selected law changes. For PPN, PPnBM, stamp duty and regional
 taxes there is a record for every encoded version with a known start date from
-2020 on, and a test checks this. Older income-tax rules do not all have one.
+2020 on, and a test checks this. Older income-tax rules do not all have one, and import duty has none: its dates are on the lines of `hs-import-duty.json`.
 
 ## Monthly TER schedules
 
@@ -490,7 +491,7 @@ Read the status together with its date:
   amendments could not be read; Kota Pontianak, whose amendment was read only as an abstract; and the
   amendments that Kabupaten Serang, Pasuruan, Jember and Banyuwangi were preparing.
 - The rest of the annex of PER-12/PJ/2026: only its new tax object codes were compared.
-- Before 28 January 2027: whether the 0% import duty on LPG, and until 8 April 2027 on six plastics, is extended.
+- Whether the 0% import duty is extended: on LPG (ends 27 January 2027) and on six plastics (ends 8 April 2027).
   The government announced it on 10 December 2026; no regulation was found.
 - Early 2027: the planned government regulation on a 1.5% final tax on authors'
   royalties (payment code 411128-423, tax object code 28-103-01), according to news reports. Until then PPh 23 applies:

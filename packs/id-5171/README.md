@@ -10,7 +10,7 @@ Regional taxes of this Indonesian city: 16 treatments. The national limits and t
 ## Limits
 
 - Reviewed on 2026-12-30. All rates were read in the official file of the Perda. A second reader compared the current rates with the regulation on 2026-12-30. Check the cited article before you charge a tax with it.
-- Discotheques, karaoke, night clubs, bars and spas: news of January 2024 reported a cut to 15% by the mayor. The regulation was not found. The pack holds the 40% of the Perda.
+- Discotheques, karaoke, night clubs, bars and spas: news of January 2024 reported that the mayor would cut the tax to 15%. The regulation was not found. The pack holds the 40% of the Perda.
 - The opsen that cities and regencies collect on the vehicle taxes (66%) are the same everywhere and are in [`packs/id`](../id/README.md).
 - Not found or not levied: Swallow nest tax; Non-metal minerals and rock tax.
 - Temporary reductions and amnesties by the head of the region are not encoded.

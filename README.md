@@ -154,6 +154,6 @@ Open-Tax does not copy these projects. They shaped the design, and they keep the
 - India's HSN and SAC codes: commodity and service identifiers that a notification then attaches to a slab.
 - WCO Harmonized System correlations, including Indonesia's BTKI. The code classifies the good. A regulation, not the code, sets the tax.
 - [OpenFisca](https://openfisca.org/): parameters that carry a start date and a legal reference. Open-Tax keeps that idea in JSON and does not ship an executable formula engine.
-- [datasets/harmonized-system](https://github.com/datasets/harmonized-system): an open HS dataset. Open-Tax lists only the HS codes that a tax regulation names, from that regulation, and does not vendor the nomenclature.
+- [datasets/harmonized-system](https://github.com/datasets/harmonized-system): an open HS dataset. Open-Tax does not copy it. The Indonesian tariff book is taken from the regulation itself.
 
 The comparison is written out in [benchmarks/global-comparison.md](benchmarks/global-comparison.md).

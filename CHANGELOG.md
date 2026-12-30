@@ -7,7 +7,7 @@ Versions of the [`open-tax`](https://www.npmjs.com/package/open-tax) package. Th
 ### Data
 
 - Indonesia: import duty. The new tax `bea-masuk` holds 22 rates and amounts, and `hs-import-duty.json` gives all 11,702 lines of the tariff book BTKI 2022 with their general duty and dates. `hs-headings.json` lists the 1,273 headings. Preferential and additional duties are not included.
-- Regional taxes of Indonesia: 36 more cities and regencies, Kabupaten Badung among them, so 119 packs in all. A second reader compared all packs with the regulations. Corrected: the vehicle transfer duty of Maluku is 7% from 14 July 2026, not 12%; the land-tax base of Kota Jayapura; four missing taxes of Kota Ternate; start dates in Kalimantan Selatan, Bengkulu and Nusa Tenggara Timur; some limits by one rupiah.
+- Regional taxes of Indonesia: 36 more cities and regencies, Kabupaten Badung among them, so 119 packs in all. A second reader compared the packs with the regulations, except five rates in Maluku and Kota Ternate that were read once. Corrected: the vehicle transfer duty of Maluku is 7% from 14 July 2026, not 12%; the land-tax base of Kota Jayapura; four missing taxes of Kota Ternate; start dates in Kalimantan Selatan, Bengkulu and Nusa Tenggara Timur; some limits by one rupiah.
 - Rows that rested on a highest rate, not a fixed one, are gone in Kota Serang and Kabupaten Sleman: `daerah-pbjt-electricity-industry` and `daerah-pbjt-electricity-own`.
 - Indonesia: the tax object code for book royalties (28-103-01) and the official names of the other codes that PER-12/PJ/2026 added. Code 21-100-39 had a wrong name from the press. 39 unit codes of the tax invoice, marked `unverified`.
 

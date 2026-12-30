@@ -19,7 +19,7 @@
     "github": "glc-works/open-tax",
     "url": "https://github.com/glc-works/open-tax"
   },
-  "notes": "Cited Indonesian tax rates and rules for software. Regional taxes carry only the national limits here; the rates of 83 regions are in packs of their own, such as id-31. This is not a filing position and not a complete rate engine. PPh 4(2) percentages are encoded only for the separately named families; the general pph4-2 treatment carries none. Silence means not encoded, not zero. Windows marked in_force_by are verified on that date; the legal start may be earlier.",
+  "notes": "Cited Indonesian tax rates and rules for software. Regional taxes carry only the national limits here; the rates of 119 regions are in packs of their own, such as id-31. This is not a filing position and not a complete rate engine. PPh 4(2) percentages are encoded only for the separately named families; the general pph4-2 treatment carries none. Silence means not encoded, not zero. Windows marked in_force_by are verified on that date; the legal start may be earlier.",
   "instruments": [
     {
       "id": "uu-11-2020",
@@ -19770,7 +19770,7 @@
           }
         }
       ],
-      "notes": "Limits and fixed percentages of UU 1/2022. The rate that applies is in the regulation (Perda) of each province, regency or city. 83 of them have their own pack: id- and the region code, such as id-31 for DKI Jakarta and id-3578 for Kota Surabaya."
+      "notes": "Limits and fixed percentages of UU 1/2022. The rate that applies is in the regulation (Perda) of each province, regency or city. 119 regions have their own pack: id- and the region code, such as id-31 for DKI Jakarta and id-3578 for Kota Surabaya."
     }
   ]
 }
