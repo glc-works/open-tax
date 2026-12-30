@@ -1,6 +1,6 @@
 # Nusa Tenggara Timur
 
-Regional taxes of this Indonesian province: 7 treatments. The national limits and the central taxes are in [`packs/id`](../id/README.md). City and regency taxes, such as the restaurant tax, are in the pack of each city.
+Regional taxes of this Indonesian province: 12 treatments. The national limits and the central taxes are in [`packs/id`](../id/README.md). City and regency taxes, such as the restaurant tax, are in the pack of each city.
 
 ## Regulation
 
@@ -9,7 +9,7 @@ Regional taxes of this Indonesian province: 7 treatments. The national limits an
 
 ## Limits
 
-- Reviewed on 2026-12-30. 4 of 7 treatments were read in a legal-database copy, the others in the official file. Check the cited article before you charge a tax with it.
-- An amendment set or replaced these rates, and the earlier ones are not encoded, so an earlier date gives no result: `daerah-pkb`, `daerah-pkb-public-transport-and-social`, `daerah-fuel`.
+- Reviewed on 2026-12-30. 9 of 12 treatments were read in a legal-database copy, the others in the official file. A second reader compared every rate with the regulation on 2026-12-30. Check the cited article before you charge a tax with it.
 - The cigarette tax (10%) and the opsen on PKB and BBNKB (66%) are the same everywhere and are in [`packs/id`](../id/README.md).
+- Ended rates, kept for earlier dates: `daerah-pkb-second-vehicle`, `daerah-pkb-third-vehicle`, `daerah-pkb-fourth-vehicle`, `daerah-pkb-fifth-vehicle`, `daerah-fuel-public-transport`.
 - Temporary reductions and amnesties by the head of the region are not encoded.

@@ -98,7 +98,7 @@ test("main() with no arguments validates the repository from the working directo
     process.chdir(join(repoRoot, "packs/id"));
     const captured = capture(() => main([]));
     assert.equal(captured.result.valid, true, captured.logs.join("\n"));
-    assert.match(summary(captured.logs), /Validated [2-9]\d* pack\(s\), 0 error\(s\)/);
+    assert.match(summary(captured.logs), /Validated (?:[2-9]|[1-9]\d+) pack\(s\), 0 error\(s\)/);
     assert.ok(captured.result.issues);
   } finally {
     process.chdir(previous);
@@ -119,7 +119,7 @@ test("validate accepts a repository root, a pack folder, and regime.json", () =>
   }
 
   const repository = capture(() => runCli(["validate", repoRoot]));
-  assert.match(summary(repository.logs), /Validated [2-9]\d* pack\(s\)/);
+  assert.match(summary(repository.logs), /Validated (?:[2-9]|[1-9]\d+) pack\(s\)/);
   const onePack = capture(() => runCli(["validate", join(repoRoot, "packs/id")]));
   assert.match(summary(onePack.logs), /Validated 1 pack\(s\)/);
 });
@@ -457,7 +457,7 @@ test("a direct run and a symlink both execute help, version, validate, and resol
 
     const validated = runProcess(link, ["validate", repoRoot]);
     assert.equal(validated.status, 0, validated.stderr);
-    assert.match(validated.stdout, /Validated [2-9]\d* pack\(s\), 0 error\(s\)/);
+    assert.match(validated.stdout, /Validated (?:[2-9]|[1-9]\d+) pack\(s\), 0 error\(s\)/);
 
     const resolved = runProcess(cliSource, [
       "resolve",

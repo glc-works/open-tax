@@ -84,7 +84,7 @@
       "semantic_code": "standard",
       "treatment_id": "daerah-pbjt-food",
       "local_name": "PBJT Makanan dan/atau Minuman",
-      "rule": "Food and drink served by restaurants and caterers. This replaces PPN on the same supply; do not charge both. For: turnover above the limit, per month."
+      "rule": "Food and drink served by restaurants and caterers. This replaces PPN on the same supply; do not charge both. For: turnover at or above the limit, per month."
     },
     {
       "semantic_code": "standard",
@@ -108,25 +108,13 @@
       "semantic_code": "standard",
       "treatment_id": "daerah-pbjt-nightlife",
       "local_name": "PBJT Hiburan Tertentu",
-      "rule": "Discotheques, karaoke, night clubs and bars. The regulation also names steam baths and spas where the line below says so; on 3 January 2025 the Constitutional Court (19/PUU-XXII/2024) limited that to spas outside traditional health services. For: diskotek, karaoke, kelab malam, bar, mandi uap/spa."
+      "rule": "Discotheques, karaoke, night clubs and bars. The regulation also names steam baths and spas where the text after \"For:\" names them; on 3 January 2025 the Constitutional Court (19/PUU-XXII/2024) limited that to spas outside traditional health services. For: diskotek, karaoke, kelab malam, bar, mandi uap/spa."
     },
     {
       "semantic_code": "standard",
       "treatment_id": "daerah-pbjt-electricity",
       "local_name": "PBJT Tenaga Listrik",
       "rule": "Electricity from PLN or another source, other than use by industry and oil and gas mining, and other than own generation. For: electricity not listed at another rate."
-    },
-    {
-      "semantic_code": "standard",
-      "treatment_id": "daerah-pbjt-electricity-industry",
-      "local_name": "PBJT Tenaga Listrik, industri",
-      "rule": "Electricity bought from another source, such as PLN, and used by industry or by oil and gas mining."
-    },
-    {
-      "semantic_code": "standard",
-      "treatment_id": "daerah-pbjt-electricity-own",
-      "local_name": "PBJT Tenaga Listrik, dihasilkan sendiri",
-      "rule": "Self-generated electricity (PBJT). For: self-generated."
     },
     {
       "semantic_code": "standard",
@@ -191,14 +179,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -238,14 +226,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -285,14 +273,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -332,14 +320,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -352,7 +340,7 @@
           "parameters": [
             {
               "id": "turnover-limit",
-              "name": "Sellers with a turnover up to this amount are outside the tax",
+              "name": "Sellers with a turnover below this amount are outside the tax",
               "value": "10000000",
               "unit": "IDR per month"
             }
@@ -379,14 +367,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -418,14 +406,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -457,14 +445,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -496,14 +484,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -535,14 +523,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -574,92 +562,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
-          }
-        },
-        {
-          "id": "daerah-pbjt-electricity-industry",
-          "name": "Electricity used by industry and oil and gas mining (PBJT)",
-          "local_name": "PBJT Tenaga Listrik, industri",
-          "semantic_code": "standard",
-          "chargeability": "charged",
-          "input_credit": "not_applicable",
-          "rates": [
-            {
-              "id": "daerah-pbjt-electricity-industry-20240101",
-              "effective_from": "2024-01-01",
-              "rate": {
-                "kind": "ad_valorem",
-                "value": "0.03",
-                "base_formula": "amount paid for electricity"
-              },
-              "legal_citations": [
-                {
-                  "title": "Pajak Daerah dan Retribusi Daerah",
-                  "instrument": "Perda Kabupaten Sleman 7/2023",
-                  "instrument_id": "perda-7-2023",
-                  "url": "https://peraturan.bpk.go.id/Download/336252/Perda%20Sleman%20Nomor%207%20Tahun%202023.pdf",
-                  "pinpoint": "Pasal 31 ayat (4) (\"paling tinggi\")",
-                  "publisher": "Pemerintah Kabupaten Sleman"
-                }
-              ],
-              "verification": {
-                "status": "verified_starter",
-                "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
-              }
-            }
-          ],
-          "verification": {
-            "status": "verified_starter",
-            "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
-          }
-        },
-        {
-          "id": "daerah-pbjt-electricity-own",
-          "name": "Self-generated electricity (PBJT)",
-          "local_name": "PBJT Tenaga Listrik, dihasilkan sendiri",
-          "semantic_code": "standard",
-          "chargeability": "charged",
-          "input_credit": "not_applicable",
-          "rates": [
-            {
-              "id": "daerah-pbjt-electricity-own-20240101",
-              "effective_from": "2024-01-01",
-              "rate": {
-                "kind": "ad_valorem",
-                "value": "0.015",
-                "base_formula": "value of the electricity generated"
-              },
-              "legal_citations": [
-                {
-                  "title": "Pajak Daerah dan Retribusi Daerah",
-                  "instrument": "Perda Kabupaten Sleman 7/2023",
-                  "instrument_id": "perda-7-2023",
-                  "url": "https://peraturan.bpk.go.id/Download/336252/Perda%20Sleman%20Nomor%207%20Tahun%202023.pdf",
-                  "pinpoint": "Pasal 31 ayat (4) (\"paling tinggi\")",
-                  "publisher": "Pemerintah Kabupaten Sleman"
-                }
-              ],
-              "verification": {
-                "status": "verified_starter",
-                "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
-              }
-            }
-          ],
-          "verification": {
-            "status": "verified_starter",
-            "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -691,14 +601,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -730,14 +640,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -769,14 +679,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         }
       ]

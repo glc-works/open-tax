@@ -119,7 +119,7 @@ npm run validate
 
 Copy [`packs/_template`](packs/_template) to `packs/<iso>/`. The step-by-step maintainer guide is [CONTRIBUTING.md](CONTRIBUTING.md#become-a-country-pack-maintainer). How a local rule lands on a universal key is [benchmarks/global-comparison.md](benchmarks/global-comparison.md).
 
-The deepest pack is [Indonesia](packs/id/README.md): PPN and PPnBM with their history, PPh 4(2), 15, 21 (including the full TER tables), 22, 23, 26 and corporate income tax, stamp duty, regional-tax ceilings, the DJP code lists and the HS codes that a tax regulation names. The rates that 35 provinces and 48 cities and regencies set themselves, such as the restaurant tax (PBJT, once PB1), are in packs such as [`id-31`](packs/id-31/README.md) for Jakarta and [`id-3578`](packs/id-3578/README.md) for Surabaya. What is left out, such as treaty rates and import duty, is listed there. A gap is never filled with an invented number.
+The deepest pack is [Indonesia](packs/id/README.md): PPN and PPnBM with their history, PPh 4(2), 15, 21 (including the full TER tables), 22, 23, 26 and corporate income tax, import duty for every line of the tariff book, stamp duty, regional-tax ceilings, the DJP code lists and the HS codes that a tax regulation names. The rates that 35 provinces and 84 cities and regencies set themselves, such as the restaurant tax (PBJT, once PB1), are in packs such as [`id-31`](packs/id-31/README.md) for Jakarta and [`id-3578`](packs/id-3578/README.md) for Surabaya. What is left out, such as treaty rates and preferential duties, is listed there. A gap is never filled with an invented number.
 
 Starter packs cover [Singapore](packs/sg/README.md), [Malaysia](packs/my/README.md), [China](packs/cn/README.md) and [India](packs/in/README.md): the main consumption-tax rates and, except for India, headline income tax.
 
@@ -154,6 +154,6 @@ Open-Tax does not copy these projects. They shaped the design, and they keep the
 - India's HSN and SAC codes: commodity and service identifiers that a notification then attaches to a slab.
 - WCO Harmonized System correlations, including Indonesia's BTKI. The code classifies the good. A regulation, not the code, sets the tax.
 - [OpenFisca](https://openfisca.org/): parameters that carry a start date and a legal reference. Open-Tax keeps that idea in JSON and does not ship an executable formula engine.
-- [datasets/harmonized-system](https://github.com/datasets/harmonized-system): an open HS dataset. Open-Tax lists only the HS codes that a tax regulation names, from that regulation, and does not vendor the nomenclature.
+- [datasets/harmonized-system](https://github.com/datasets/harmonized-system): an open HS dataset. Open-Tax does not copy it. The Indonesian tariff book is taken from the regulation itself.
 
 The comparison is written out in [benchmarks/global-comparison.md](benchmarks/global-comparison.md).

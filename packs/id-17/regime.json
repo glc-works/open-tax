@@ -39,7 +39,7 @@
         "reviewed_on": "2026-12-30",
         "notes": "Amendments were looked for in web searches and on the regional legal site. A late one may be missing."
       },
-      "notes": "PKB, BBNKB and opsen start on 2025-01-05."
+      "notes": "The opsen on the minerals tax starts on 2025-01-05 (Pasal 87). Pasal 86 kept the old rules for PKB and BBNKB for at most one year."
     },
     {
       "id": "perda-1-2026",
@@ -116,6 +116,33 @@
           "input_credit": "not_applicable",
           "rates": [
             {
+              "id": "daerah-pkb-20250105",
+              "effective_from": "2025-01-05",
+              "effective_from_bound": "in_force_by",
+              "effective_to": "2026-03-31",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.012",
+                "base_formula": "vehicle sale value (NJKB) times the weight factor"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi Bengkulu 7/2023",
+                  "instrument_id": "perda-7-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-provinsi-bengkulu-7-tahun-2023",
+                  "pinpoint": "Pasal 6 ayat (1) huruf a",
+                  "publisher": "Pemerintah Provinsi Bengkulu"
+                }
+              ],
+              "superseded_by": "daerah-pkb-20260401",
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+              }
+            },
+            {
               "id": "daerah-pkb-20260401",
               "effective_from": "2026-04-01",
               "rate": {
@@ -136,16 +163,17 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
-              }
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+              },
+              "successor_of": "daerah-pkb-20250105"
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           },
-          "notes": "Was 1.2 percent until 31 March 2026."
+          "notes": "The 1% rate is for payments made after enactment for tax year 2026 and later (Perda 1/2026 Pasal II huruf b). Pasal 86 of the first text kept the old rules for PKB and BBNKB for at most one year, so the first rate may have started some days before 5 January 2025."
         },
         {
           "id": "daerah-pkb-public-transport-and-social",
@@ -155,6 +183,33 @@
           "chargeability": "charged",
           "input_credit": "not_applicable",
           "rates": [
+            {
+              "id": "daerah-pkb-public-transport-and-social-20250105",
+              "effective_from": "2025-01-05",
+              "effective_from_bound": "in_force_by",
+              "effective_to": "2026-03-31",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.005",
+                "base_formula": "vehicle sale value (NJKB) times the weight factor"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi Bengkulu 7/2023",
+                  "instrument_id": "perda-7-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-provinsi-bengkulu-7-tahun-2023",
+                  "pinpoint": "Pasal 6 ayat (1) huruf b",
+                  "publisher": "Pemerintah Provinsi Bengkulu"
+                }
+              ],
+              "superseded_by": "daerah-pkb-public-transport-and-social-20260401",
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+              }
+            },
             {
               "id": "daerah-pkb-public-transport-and-social-20260401",
               "effective_from": "2026-04-01",
@@ -176,16 +231,17 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
-              }
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+              },
+              "successor_of": "daerah-pkb-public-transport-and-social-20250105"
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           },
-          "notes": "Grouped label; the Perda lists the exact uses."
+          "notes": "Grouped label; the Perda lists the exact uses. Perda 1/2026 repeats the earlier rate. Pasal 86 of the first text kept the old rules for PKB and BBNKB for at most one year, so the first rate may have started some days before 5 January 2025."
         },
         {
           "id": "daerah-bbnkb",
@@ -195,6 +251,33 @@
           "chargeability": "charged",
           "input_credit": "not_applicable",
           "rates": [
+            {
+              "id": "daerah-bbnkb-20250105",
+              "effective_from": "2025-01-05",
+              "effective_from_bound": "in_force_by",
+              "effective_to": "2026-03-31",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.12",
+                "base_formula": "vehicle sale value (NJKB)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi Bengkulu 7/2023",
+                  "instrument_id": "perda-7-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-provinsi-bengkulu-7-tahun-2023",
+                  "pinpoint": "Pasal 13",
+                  "publisher": "Pemerintah Provinsi Bengkulu"
+                }
+              ],
+              "superseded_by": "daerah-bbnkb-20260401",
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+              }
+            },
             {
               "id": "daerah-bbnkb-20260401",
               "effective_from": "2026-04-01",
@@ -216,16 +299,17 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
-              }
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+              },
+              "successor_of": "daerah-bbnkb-20250105"
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           },
-          "notes": "Was 12 percent until 31 March 2026."
+          "notes": "Pasal 86 of the first text kept the old rules for PKB and BBNKB for at most one year, so the first rate may have started some days before 5 January 2025."
         },
         {
           "id": "daerah-heavy-equipment",
@@ -256,14 +340,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -295,14 +379,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -334,14 +418,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -373,15 +457,16 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
-          }
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+          },
+          "notes": "Fuel for public transport may be set at up to 50% of this rate (Pasal 25 ayat (2)). Whether the province does so was not read. Before 1 April 2026 the Perda gave only a maximum of 10%."
         }
       ]
     }

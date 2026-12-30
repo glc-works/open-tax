@@ -1,0 +1,908 @@
+{
+  "$schema": "../../schemas/regime.schema.json",
+  "schema_version": "1.1.0",
+  "pack_id": "id-3571",
+  "jurisdiction": {
+    "code": "ID",
+    "name": "Kota Kediri, Indonesia",
+    "official_name": "Kota Kediri",
+    "subdivision": "35.71"
+  },
+  "currency": "IDR",
+  "authority": {
+    "id": "id-3571-gov",
+    "name": "Pemerintah Kota Kediri"
+  },
+  "maintainer": {
+    "name": "Open-Tax contributors",
+    "github": "glc-works/open-tax",
+    "url": "https://github.com/glc-works/open-tax"
+  },
+  "instruments": [
+    {
+      "id": "perda-6-2023",
+      "instrument": "Perda Kota Kediri 6/2023",
+      "title": "Pajak Daerah dan Retribusi Daerah",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2024-01-03",
+      "source_url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-kediri-6-tahun-2023",
+      "verification": {
+        "status": "verified_starter",
+        "reviewed_on": "2026-12-30",
+        "notes": "Amendments were looked for in web searches and on the regional legal site. A late one may be missing."
+      }
+    }
+  ],
+  "semantic_mappings": [
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbb-p2",
+      "local_name": "PBB-P2",
+      "rule": "Rural and urban land and building tax (PBB-P2)."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbb-p2-food-land",
+      "local_name": "PBB-P2",
+      "rule": "Rural and urban land and building tax (PBB-P2). For: land for food production and livestock, NJOP tier."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-bphtb",
+      "local_name": "BPHTB",
+      "rule": "Acquisition of land and building rights (BPHTB). For: general; first acquisition by the taxpayer in the region."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-bphtb-inheritance",
+      "local_name": "BPHTB",
+      "rule": "Acquisition of land and building rights (BPHTB). For: inheritance or bequest within the family line set by the Perda, incl. spouse."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-food",
+      "local_name": "PBJT Makanan dan/atau Minuman",
+      "rule": "Food and drink served by restaurants and caterers. This replaces PPN on the same supply; do not charge both. For: turnover above the limit; the Perda does not say per month or per year."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-hotel",
+      "local_name": "PBJT Jasa Perhotelan",
+      "rule": "Accommodation and supporting hotel services. This replaces PPN on the same supply."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-parking",
+      "local_name": "PBJT Jasa Parkir",
+      "rule": "Provision of parking places and valet services outside the exclusions of Pasal 54 of UU 1/2022."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-entertainment",
+      "local_name": "PBJT Jasa Kesenian dan Hiburan",
+      "rule": "Arts and entertainment other than discotheques, karaoke, night clubs, bars and steam baths or spas. For: arts and entertainment not listed at another rate."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity",
+      "local_name": "PBJT Tenaga Listrik",
+      "rule": "Electricity from PLN or another source, other than use by industry and oil and gas mining, and other than own generation. For: electricity not listed at another rate."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-nightlife",
+      "local_name": "PBJT Hiburan Tertentu",
+      "rule": "Discotheques, karaoke, night clubs and bars. The regulation also names steam baths and spas where the text after \"For:\" names them; on 3 January 2025 the Constitutional Court (19/PUU-XXII/2024) limited that to spas outside traditional health services. For: diskotek, karaoke, kelab malam, bar, mandi uap/spa."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity-industry",
+      "local_name": "PBJT Tenaga Listrik, industri",
+      "rule": "Electricity bought from another source, such as PLN, and used by industry or by oil and gas mining."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity-own",
+      "local_name": "PBJT Tenaga Listrik, dihasilkan sendiri",
+      "rule": "Self-generated electricity (PBJT). For: self-generated."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-reklame",
+      "local_name": "Pajak Reklame",
+      "rule": "Advertising tax."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-groundwater-user-group-1",
+      "local_name": "Pajak Air Tanah",
+      "rule": "Groundwater tax. For: user group 1."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-groundwater-user-group-2",
+      "local_name": "Pajak Air Tanah",
+      "rule": "Groundwater tax. For: user group 2."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-groundwater-users-outside-groups-1-and-2",
+      "local_name": "Pajak Air Tanah",
+      "rule": "Groundwater tax. For: users outside groups 1 and 2."
+    }
+  ],
+  "taxes": [
+    {
+      "id": "pajak-daerah",
+      "name": "Regional taxes",
+      "local_name": "Pajak Daerah",
+      "kind": "other",
+      "treatments": [
+        {
+          "id": "daerah-pbb-p2",
+          "name": "Rural and urban land and building tax (PBB-P2)",
+          "local_name": "PBB-P2",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "parameters": [
+            {
+              "id": "njoptkp",
+              "name": "Non-taxable value (NJOPTKP)",
+              "value": "10000000",
+              "unit": "IDR"
+            }
+          ],
+          "rates": [
+            {
+              "id": "daerah-pbb-p2-20240103",
+              "effective_from": "2024-01-03",
+              "rate": {
+                "kind": "schedule",
+                "currency": "IDR",
+                "bracket_method": "whole_amount",
+                "base_formula": "(20%-100%, set by the head of the region) of (NJOP less NJOPTKP)",
+                "brackets": [
+                  {
+                    "up_to": "1000000000",
+                    "rate": "0.001"
+                  },
+                  {
+                    "over": "1000000000",
+                    "up_to": "1250000000",
+                    "rate": "0.00125"
+                  },
+                  {
+                    "over": "1250000000",
+                    "up_to": "1500000000",
+                    "rate": "0.0015"
+                  },
+                  {
+                    "over": "1500000000",
+                    "up_to": "1750000000",
+                    "rate": "0.00175"
+                  },
+                  {
+                    "over": "1750000000",
+                    "up_to": "2000000000",
+                    "rate": "0.002"
+                  },
+                  {
+                    "over": "2000000000",
+                    "up_to": "5000000000",
+                    "rate": "0.00225"
+                  },
+                  {
+                    "over": "5000000000",
+                    "up_to": "7500000000",
+                    "rate": "0.0025"
+                  },
+                  {
+                    "over": "7500000000",
+                    "up_to": "10000000000",
+                    "rate": "0.00275"
+                  },
+                  {
+                    "over": "10000000000",
+                    "rate": "0.003"
+                  }
+                ]
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Kediri 6/2023",
+                  "instrument_id": "perda-6-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-kediri-6-tahun-2023",
+                  "pinpoint": "Pasal 8 ayat (1); Pasal 6 ayat (3)",
+                  "publisher": "Pemerintah Kota Kediri"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+          },
+          "notes": "Take the band of the NJOP, then apply its rate to the base."
+        },
+        {
+          "id": "daerah-pbb-p2-food-land",
+          "name": "Rural and urban land and building tax (PBB-P2): land for food production and livestock, NJOP tier",
+          "local_name": "PBB-P2",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "parameters": [
+            {
+              "id": "njoptkp",
+              "name": "Non-taxable value (NJOPTKP)",
+              "value": "10000000",
+              "unit": "IDR"
+            }
+          ],
+          "rates": [
+            {
+              "id": "daerah-pbb-p2-food-land-20240103",
+              "effective_from": "2024-01-03",
+              "rate": {
+                "kind": "schedule",
+                "currency": "IDR",
+                "bracket_method": "whole_amount",
+                "base_formula": "(20%-100%, set by the head of the region) of (NJOP less NJOPTKP)",
+                "brackets": [
+                  {
+                    "up_to": "1000000000",
+                    "rate": "0.0005"
+                  },
+                  {
+                    "over": "1000000000",
+                    "up_to": "1250000000",
+                    "rate": "0.001"
+                  },
+                  {
+                    "over": "1250000000",
+                    "up_to": "1500000000",
+                    "rate": "0.00125"
+                  },
+                  {
+                    "over": "1500000000",
+                    "up_to": "1750000000",
+                    "rate": "0.0015"
+                  },
+                  {
+                    "over": "1750000000",
+                    "up_to": "2000000000",
+                    "rate": "0.00175"
+                  },
+                  {
+                    "over": "2000000000",
+                    "up_to": "5000000000",
+                    "rate": "0.002"
+                  },
+                  {
+                    "over": "5000000000",
+                    "up_to": "7500000000",
+                    "rate": "0.00225"
+                  },
+                  {
+                    "over": "7500000000",
+                    "up_to": "10000000000",
+                    "rate": "0.0025"
+                  },
+                  {
+                    "over": "10000000000",
+                    "rate": "0.00275"
+                  }
+                ]
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Kediri 6/2023",
+                  "instrument_id": "perda-6-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-kediri-6-tahun-2023",
+                  "pinpoint": "Pasal 8 ayat (2)",
+                  "publisher": "Pemerintah Kota Kediri"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+          },
+          "notes": "Take the band of the NJOP, then apply its rate to the base."
+        },
+        {
+          "id": "daerah-bphtb",
+          "name": "Acquisition of land and building rights (BPHTB)",
+          "local_name": "BPHTB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "parameters": [
+            {
+              "id": "npoptkp",
+              "name": "Non-taxable value (NPOPTKP)",
+              "value": "80000000",
+              "unit": "IDR"
+            }
+          ],
+          "rates": [
+            {
+              "id": "daerah-bphtb-20240103",
+              "effective_from": "2024-01-03",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.05",
+                "base_formula": "acquisition value (NPOP) less NPOPTKP"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Kediri 6/2023",
+                  "instrument_id": "perda-6-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-kediri-6-tahun-2023",
+                  "pinpoint": "Pasal 15; Pasal 14 ayat (1)-(2)",
+                  "publisher": "Pemerintah Kota Kediri"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+          }
+        },
+        {
+          "id": "daerah-bphtb-inheritance",
+          "name": "Acquisition of land and building rights (BPHTB): inheritance or bequest within the family line set by the Perda, incl. spouse",
+          "local_name": "BPHTB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "parameters": [
+            {
+              "id": "npoptkp",
+              "name": "Non-taxable value (NPOPTKP)",
+              "value": "300000000",
+              "unit": "IDR"
+            }
+          ],
+          "rates": [
+            {
+              "id": "daerah-bphtb-inheritance-20240103",
+              "effective_from": "2024-01-03",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.05",
+                "base_formula": "acquisition value (NPOP) less NPOPTKP"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Kediri 6/2023",
+                  "instrument_id": "perda-6-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-kediri-6-tahun-2023",
+                  "pinpoint": "Pasal 15; Pasal 14 ayat (1)-(2)",
+                  "publisher": "Pemerintah Kota Kediri"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+          }
+        },
+        {
+          "id": "daerah-pbjt-food",
+          "name": "Restaurant food and drink (PBJT)",
+          "local_name": "PBJT Makanan dan/atau Minuman",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "parameters": [
+            {
+              "id": "turnover-limit",
+              "name": "Sellers with a turnover up to this amount are outside the tax",
+              "value": "3000000",
+              "unit": "IDR"
+            }
+          ],
+          "rates": [
+            {
+              "id": "daerah-pbjt-food-20240103",
+              "effective_from": "2024-01-03",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Kediri 6/2023",
+                  "instrument_id": "perda-6-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-kediri-6-tahun-2023",
+                  "pinpoint": "Pasal 27 ayat (1); Pasal 19 ayat (2) huruf a",
+                  "publisher": "Pemerintah Kota Kediri"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+          },
+          "notes": "The Perda does not say whether this limit is per month or per year."
+        },
+        {
+          "id": "daerah-pbjt-hotel",
+          "name": "Hotel services (PBJT)",
+          "local_name": "PBJT Jasa Perhotelan",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-hotel-20240103",
+              "effective_from": "2024-01-03",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Kediri 6/2023",
+                  "instrument_id": "perda-6-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-kediri-6-tahun-2023",
+                  "pinpoint": "Pasal 27 ayat (1)",
+                  "publisher": "Pemerintah Kota Kediri"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+          }
+        },
+        {
+          "id": "daerah-pbjt-parking",
+          "name": "Parking services (PBJT)",
+          "local_name": "PBJT Jasa Parkir",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-parking-20240103",
+              "effective_from": "2024-01-03",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Kediri 6/2023",
+                  "instrument_id": "perda-6-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-kediri-6-tahun-2023",
+                  "pinpoint": "Pasal 27 ayat (1)",
+                  "publisher": "Pemerintah Kota Kediri"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+          }
+        },
+        {
+          "id": "daerah-pbjt-entertainment",
+          "name": "Arts and entertainment (PBJT)",
+          "local_name": "PBJT Jasa Kesenian dan Hiburan",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-entertainment-20240103",
+              "effective_from": "2024-01-03",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Kediri 6/2023",
+                  "instrument_id": "perda-6-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-kediri-6-tahun-2023",
+                  "pinpoint": "Pasal 27 ayat (1)",
+                  "publisher": "Pemerintah Kota Kediri"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity",
+          "name": "Electricity used by households and businesses (PBJT)",
+          "local_name": "PBJT Tenaga Listrik",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-20240103",
+              "effective_from": "2024-01-03",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid for electricity"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Kediri 6/2023",
+                  "instrument_id": "perda-6-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-kediri-6-tahun-2023",
+                  "pinpoint": "Pasal 27 ayat (1)",
+                  "publisher": "Pemerintah Kota Kediri"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+          }
+        },
+        {
+          "id": "daerah-pbjt-nightlife",
+          "name": "Discotheques, karaoke, night clubs and bars (PBJT): diskotek, karaoke, kelab malam, bar, mandi uap/spa",
+          "local_name": "PBJT Hiburan Tertentu",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-nightlife-20240103",
+              "effective_from": "2024-01-03",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.50",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Kediri 6/2023",
+                  "instrument_id": "perda-6-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-kediri-6-tahun-2023",
+                  "pinpoint": "Pasal 27 ayat (2)",
+                  "publisher": "Pemerintah Kota Kediri"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity-industry",
+          "name": "Electricity used by industry and oil and gas mining (PBJT)",
+          "local_name": "PBJT Tenaga Listrik, industri",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-industry-20240103",
+              "effective_from": "2024-01-03",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.03",
+                "base_formula": "amount paid for electricity"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Kediri 6/2023",
+                  "instrument_id": "perda-6-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-kediri-6-tahun-2023",
+                  "pinpoint": "Pasal 27 ayat (3)",
+                  "publisher": "Pemerintah Kota Kediri"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity-own",
+          "name": "Self-generated electricity (PBJT)",
+          "local_name": "PBJT Tenaga Listrik, dihasilkan sendiri",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-own-20240103",
+              "effective_from": "2024-01-03",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.015",
+                "base_formula": "value of the electricity generated"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Kediri 6/2023",
+                  "instrument_id": "perda-6-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-kediri-6-tahun-2023",
+                  "pinpoint": "Pasal 27 ayat (3)",
+                  "publisher": "Pemerintah Kota Kediri"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+          }
+        },
+        {
+          "id": "daerah-reklame",
+          "name": "Advertising tax",
+          "local_name": "Pajak Reklame",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-reklame-20240103",
+              "effective_from": "2024-01-03",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.25",
+                "base_formula": "rental value of the advertisement (NSR)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Kediri 6/2023",
+                  "instrument_id": "perda-6-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-kediri-6-tahun-2023",
+                  "pinpoint": "Pasal 33",
+                  "publisher": "Pemerintah Kota Kediri"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+          }
+        },
+        {
+          "id": "daerah-groundwater-user-group-1",
+          "name": "Groundwater tax: user group 1",
+          "local_name": "Pajak Air Tanah",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-groundwater-user-group-1-20240103",
+              "effective_from": "2024-01-03",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "acquisition value of the groundwater (NPA)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Kediri 6/2023",
+                  "instrument_id": "perda-6-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-kediri-6-tahun-2023",
+                  "pinpoint": "Pasal 39 ayat (1) huruf a; Pasal 39 ayat (2)",
+                  "publisher": "Pemerintah Kota Kediri"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+          },
+          "notes": "Group 1 sells water as a product. Group 2 makes products other than water and uses a large volume. Groups 3, 4 and 5 use a medium volume, a small volume, or water for basic needs."
+        },
+        {
+          "id": "daerah-groundwater-user-group-2",
+          "name": "Groundwater tax: user group 2",
+          "local_name": "Pajak Air Tanah",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-groundwater-user-group-2-20240103",
+              "effective_from": "2024-01-03",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.05",
+                "base_formula": "acquisition value of the groundwater (NPA)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Kediri 6/2023",
+                  "instrument_id": "perda-6-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-kediri-6-tahun-2023",
+                  "pinpoint": "Pasal 39 ayat (1) huruf b; Pasal 39 ayat (2)",
+                  "publisher": "Pemerintah Kota Kediri"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+          },
+          "notes": "Group 1 sells water as a product. Group 2 makes products other than water and uses a large volume. Groups 3, 4 and 5 use a medium volume, a small volume, or water for basic needs."
+        },
+        {
+          "id": "daerah-groundwater-users-outside-groups-1-and-2",
+          "name": "Groundwater tax: users outside groups 1 and 2",
+          "local_name": "Pajak Air Tanah",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-groundwater-users-outside-groups-1-and-2-20240103",
+              "effective_from": "2024-01-03",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.03",
+                "base_formula": "acquisition value of the groundwater (NPA)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Kediri 6/2023",
+                  "instrument_id": "perda-6-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-kediri-6-tahun-2023",
+                  "pinpoint": "Pasal 39 ayat (1) huruf c; Pasal 39 ayat (2)",
+                  "publisher": "Pemerintah Kota Kediri"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+          },
+          "notes": "Group 1 sells water as a product. Group 2 makes products other than water and uses a large volume. Groups 3, 4 and 5 use a medium volume, a small volume, or water for basic needs."
+        }
+      ]
+    }
+  ],
+  "notes": "Regional taxes of Kota Kediri, from its own regulation (Perda). National taxes are in the pack id. Silence means not encoded, not zero. Temporary reductions and amnesties by the head of the region are not encoded."
+}

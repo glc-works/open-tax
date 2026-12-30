@@ -9,7 +9,7 @@ Regional taxes of this Indonesian province: 11 treatments. The national limits a
 
 ## Limits
 
-- Reviewed on 2026-12-30. 1 of 11 treatments were read in a legal-database copy, the others in the official file. Check the cited article before you charge a tax with it.
+- Reviewed on 2026-12-30. 1 of 11 treatments were read in a legal-database copy, the others in the official file. A second reader compared the current rates with the regulation on 2026-12-30. Check the cited article before you charge a tax with it.
 - The cigarette tax (10%) and the opsen on PKB and BBNKB (66%) are the same everywhere and are in [`packs/id`](../id/README.md).
 - Heavy equipment tax: levied at 0.2% until 14 July 2026, then ended by Perda 3/2026.
 - Temporary reductions and amnesties by the head of the region are not encoded.

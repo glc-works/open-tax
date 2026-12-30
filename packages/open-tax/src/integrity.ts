@@ -168,14 +168,19 @@ function checkChargeability(treatment: Treatment, path: string): ValidationIssue
   ];
 }
 
-function checkBrackets(rate: Rate, brackets: readonly Bracket[], path: string): ValidationIssue[] {
+function checkBrackets(
+  rate: Rate,
+  brackets: readonly Bracket[],
+  path: string,
+  highest: string,
+): ValidationIssue[] {
   const issues: ValidationIssue[] = [];
   const fail = (index: number, message: string): void => {
     issues.push(issue("error", `${path}/brackets/${index}`, message));
   };
   brackets.forEach((bracket, index) => {
-    if (compareDecimals(bracket.rate, "1") > 0) {
-      fail(index, `Rate ${bracket.rate} is above 1. Write 11% as 0.11.`);
+    if (compareDecimals(bracket.rate, highest) > 0) {
+      fail(index, `Rate ${bracket.rate} is above ${highest}. Write 11% as 0.11.`);
     }
     if (
       bracket.over !== undefined &&
@@ -243,9 +248,12 @@ function checkRate(
   version: RateVersion,
   path: string,
   schemaVersion: SchemaVersion,
+  taxKind: Tax["kind"] | undefined,
 ): ValidationIssue[] {
   const issues: ValidationIssue[] = [];
   const { rate } = version;
+  // Import and excise duties above 100% exist, such as 150% on spirits.
+  const highest = taxKind === "customs" || taxKind === "excise" ? "2" : "1";
   const fail = (field: string, message: string): void => {
     issues.push(issue("error", field ? `${path}/${field}` : path, message));
   };
@@ -254,8 +262,8 @@ function checkRate(
   if (rate.kind === "ad_valorem" || rate.kind === "formula") {
     for (const field of ["value", "statutory_value"] as const) {
       const value = rate[field];
-      if (value !== undefined && compareDecimals(value, "1") > 0) {
-        fail(field, `Rate ${value} is above 1. Write 11% as 0.11.`);
+      if (value !== undefined && compareDecimals(value, highest) > 0) {
+        fail(field, `Rate ${value} is above ${highest}. Write 11% as 0.11.`);
       }
     }
   }
@@ -329,7 +337,7 @@ function checkRate(
   if ((rate.kind === "ad_valorem" || rate.kind === "none") && rate.currency !== undefined) {
     fail("currency", `A rate of kind ${rate.kind} has no currency.`);
   }
-  issues.push(...checkBrackets(rate, brackets, path));
+  issues.push(...checkBrackets(rate, brackets, path, highest));
   return issues;
 }
 
@@ -396,12 +404,13 @@ export function checkTreatment(
   treatment: Treatment,
   path: string,
   schemaVersion: SchemaVersion,
+  taxKind?: Tax["kind"],
 ): ValidationIssue[] {
   return [
     ...checkChargeability(treatment, path),
     ...checkParameters(treatment.parameters ?? [], `${path}/parameters`),
     ...treatment.rates.flatMap((version, index) =>
-      checkRate(treatment, version, `${path}/rates/${index}/rate`, schemaVersion),
+      checkRate(treatment, version, `${path}/rates/${index}/rate`, schemaVersion, taxKind),
     ),
     ...checkSequence(treatment, path),
     ...checkReviewDate(treatment.verification, path),
