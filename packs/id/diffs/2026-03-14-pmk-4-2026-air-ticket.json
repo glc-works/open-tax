@@ -1,0 +1,51 @@
+{
+  "$schema": "../../../schemas/policy-diff.schema.json",
+  "schema_version": "1.0.0",
+  "id": "2026-03-14-pmk-4-2026-air-ticket",
+  "jurisdiction": "ID",
+  "pack_id": "id",
+  "title": "PMK 4/2026: PPN on air tickets, Lebaran 2026",
+  "summary": "The government bears all PPN on the base fare and fuel surcharge of domestic economy tickets for flights from 2026-03-14 to 2026-03-29. Ticket bought from 10 February to 29 March 2026.",
+  "legal_basis": [
+    {
+      "title": "PMK 4/2026",
+      "instrument": "PMK 4/2026",
+      "url": "https://jdih.kemenkeu.go.id/api/download/11fe2e94-4af0-422b-9253-4a9bf80d3ab1/2026pmkeuangan04.pdf",
+      "pinpoint": "Pasal 2, 3 dan 6",
+      "publisher": "Kementerian Keuangan",
+      "instrument_id": "pmk-4-2026"
+    }
+  ],
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-30",
+    "notes": "Read in the official instrument text through a text extraction of the PDF."
+  },
+  "changes": [
+    {
+      "id": "2026-03-14-pmk-4-2026-air-ticket-coverage",
+      "effective_from": "2026-03-14",
+      "change_type": "treatment_added",
+      "summary": "The government bears all PPN on the base fare and fuel surcharge of domestic economy tickets for flights from 2026-03-14 to 2026-03-29. Ticket bought from 10 February to 29 March 2026.",
+      "affected": {
+        "tax_ids": [
+          "ppn"
+        ],
+        "treatment_ids": [
+          "ppn-dtp-air-ticket"
+        ],
+        "semantic_codes": [
+          "standard"
+        ]
+      },
+      "migration_impact": {
+        "severity": "medium",
+        "summary": "Check both the purchase date and the flight date. Add-ons keep ordinary PPN.",
+        "systems": [
+          "invoicing",
+          "filing"
+        ]
+      }
+    }
+  ]
+}

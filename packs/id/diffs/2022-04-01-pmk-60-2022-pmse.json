@@ -1,0 +1,51 @@
+{
+  "$schema": "../../../schemas/policy-diff.schema.json",
+  "schema_version": "1.0.0",
+  "id": "2022-04-01-pmk-60-2022-pmse",
+  "jurisdiction": "ID",
+  "pack_id": "id",
+  "title": "PMK 60/2022: PMSE at 11%",
+  "summary": "PMK 60/2022 restates the PMSE rules at the 11% rate.",
+  "legal_basis": [
+    {
+      "title": "PMK 60/PMK.03/2022",
+      "instrument": "PMK 60/PMK.03/2022",
+      "url": "https://jdih.kemenkeu.go.id/download/1bfe41fc-a312-41f0-b107-70e55b69767a/60~PMK.03~2022Per.pdf",
+      "pinpoint": "Pasal 6 dan 14: 11%, berlaku 1 April 2022",
+      "publisher": "Kementerian Keuangan",
+      "instrument_id": "pmk-60-03-2022"
+    }
+  ],
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-30",
+    "notes": "Read in the official instrument text through a text extraction of the PDF."
+  },
+  "changes": [
+    {
+      "id": "2022-04-01-pmk-60-2022-pmse-coverage",
+      "effective_from": "2022-04-01",
+      "change_type": "rate_change",
+      "summary": "PMK 60/2022 restates the PMSE rules at the 11% rate.",
+      "affected": {
+        "tax_ids": [
+          "ppn"
+        ],
+        "treatment_ids": [
+          "ppn-pmse"
+        ],
+        "semantic_codes": [
+          "standard"
+        ]
+      },
+      "migration_impact": {
+        "severity": "medium",
+        "summary": "Change the PMSE rate from 10% to 11%.",
+        "systems": [
+          "invoicing",
+          "filing"
+        ]
+      }
+    }
+  ]
+}

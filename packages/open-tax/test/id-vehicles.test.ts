@@ -8,6 +8,8 @@ import type { PolicyDiff, Regime } from "../src/types.js";
 const root = join(dirname(fileURLToPath(import.meta.url)), "../../..");
 const regime = JSON.parse(readFileSync(join(root, "packs/id/regime.json"), "utf8")) as Regime;
 const on = (id: string, date = "2022-04-01") => resolveTaxAtDate(regime, { treatmentId: `ppnbm-${id}`, date });
+const rules = new Map(regime.semantic_mappings.map((item) => [item.treatment_id, item.rule]));
+const text = (row: { treatmentId: string; notes?: string | undefined }) => `${rules.get(row.treatmentId)} ${row.notes ?? ""}`;
 
 test("passenger CO2 branches distinguish capacity, exact boundary conditions and the amended-annex date", () => {
   for (const [capacity, values] of [
@@ -21,20 +23,20 @@ test("passenger CO2 branches distinguish capacity, exact boundary conditions and
       assert.equal(row.rate.value, values[i]);
       assert.equal(row.taxId, "ppnbm");
       assert.equal(row.effectiveFromBound, "in_force_by");
-      assert.match(row.notes!, /fewer than 10 persons including the driver/);
-      assert.match(row.notes!, /Only the CO2 branch/);
-      assert.match(row.notes!, /not the first legal introduction/);
+      assert.match(text(row), /fewer than 10 persons including the driver/);
+      assert.match(text(row), /Only the CO2 branch/);
+      assert.match(text(row), /not the first legal introduction/);
     }
   }
-  assert.match(on("passenger-upto-3000-under-150")[0]!.notes!, /CO2 < 150/);
-  assert.match(on("passenger-upto-3000-150-200")[0]!.notes!, /150 <= CO2 <= 200/);
-  assert.match(on("passenger-upto-3000-200-250")[0]!.notes!, /200 < CO2 <= 250/);
+  assert.match(text(on("passenger-upto-3000-under-150")[0]!), /CO2 < 150/);
+  assert.match(text(on("passenger-upto-3000-150-200")[0]!), /150 <= CO2 <= 200/);
+  assert.match(text(on("passenger-upto-3000-200-250")[0]!), /200 < CO2 <= 250/);
 });
 
 test("classification preserves evidence and program overrides rather than assuming a favourable row", () => {
   const row = on("passenger-upto-3000-under-150")[0]!;
-  assert.match(row.notes!, /highest class rate.*required test evidence is missing/);
-  assert.match(row.notes!, /before any separately qualifying low-carbon program/);
+  assert.match(text(row), /highest class rate.*required test evidence is missing/);
+  assert.match(text(row), /before any separately qualifying low-carbon program/);
   assert.match(row.rate.base_formula!, /Nilai Impor.*Harga Jual/);
 });
 
@@ -45,8 +47,8 @@ test("other vehicle classes keep engine-capacity boundaries and independent PPnB
     assert.equal(row.semanticCode, "luxury");
     assert.equal(row.taxId, "ppnbm");
   }
-  assert.match(on("vehicle-motorcycle-250-500")[0]!.notes!, /over 250 and at most 500 cc/);
-  assert.match(on("vehicle-motorcycle-over-500")[0]!.notes!, /over 500 cc/);
+  assert.match(text(on("vehicle-motorcycle-250-500")[0]!), /over 250 and at most 500 cc/);
+  assert.match(text(on("vehicle-motorcycle-over-500")[0]!), /over 500 cc/);
 });
 
 test("vehicle policy record covers the 14 explicit classes without inventing double-cab or program data", () => {

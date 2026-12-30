@@ -1,0 +1,59 @@
+{
+  "$schema": "../../../schemas/policy-diff.schema.json",
+  "schema_version": "1.0.0",
+  "id": "2022-01-12-pp-3-2022-stamp-duty",
+  "jurisdiction": "ID",
+  "pack_id": "id",
+  "title": "PP 3/2022: exemptions from stamp duty",
+  "summary": "Four groups of documents are exempt from stamp duty. Securities documents have value limits of IDR 5 million or IDR 10 million.",
+  "legal_basis": [
+    {
+      "title": "PP 3/2022",
+      "instrument": "PP 3/2022",
+      "url": "https://jdih.kemenkeu.go.id/download/97c90dd1-11b4-4c79-9690-c62d71bb0f98/3TAHUN2022PP.pdf",
+      "pinpoint": "Pasal 2-7: berlaku 12 Januari 2022",
+      "publisher": "Kementerian Keuangan",
+      "instrument_id": "pp-3-2022"
+    },
+    {
+      "title": "UU 10/2020",
+      "instrument": "UU 10/2020",
+      "url": "https://jdih.setkab.go.id/PUUdoc/176264/UU_Nomor_10_Tahun_2020.pdf",
+      "pinpoint": "Pasal 22: dasar pemberian fasilitas",
+      "publisher": "Sekretariat Kabinet",
+      "instrument_id": "uu-10-2020"
+    }
+  ],
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-30",
+    "notes": "Read in the official instrument text through a text extraction of the PDF."
+  },
+  "changes": [
+    {
+      "id": "2022-01-12-pp-3-2022-stamp-duty-coverage",
+      "effective_from": "2022-01-12",
+      "change_type": "treatment_added",
+      "summary": "Four groups of documents are exempt from stamp duty. Securities documents have value limits of IDR 5 million or IDR 10 million.",
+      "affected": {
+        "tax_ids": [
+          "bea-meterai"
+        ],
+        "treatment_ids": [
+          "meterai-exempt-facility"
+        ],
+        "semantic_codes": [
+          "exempt"
+        ]
+      },
+      "migration_impact": {
+        "severity": "medium",
+        "summary": "Compare each securities document with its limit before adding stamp duty.",
+        "systems": [
+          "invoicing",
+          "filing"
+        ]
+      }
+    }
+  ]
+}

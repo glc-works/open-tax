@@ -12,7 +12,8 @@
       "instrument": "Peraturan Menteri Keuangan Nomor 131 Tahun 2024",
       "url": "https://jdih.kemenkeu.go.id/api/download/f128868e-3cf6-4596-8407-c34eeca0e7be/2024pmkeuangan131.pdf",
       "pinpoint": "Pasal 2, Pasal 3, Pasal 5, dan Pasal 6",
-      "publisher": "Kementerian Keuangan"
+      "publisher": "Kementerian Keuangan",
+      "instrument_id": "pmk-131-2024"
     },
     {
       "title": "PMK 131/2024: Tarif PPN Sebelas-Dua Belas",
@@ -25,7 +26,8 @@
       "instrument": "UU No. 7 Tahun 2021, Pasal 7 ayat (1) huruf b UU PPN",
       "url": "https://www.pajak.go.id/id/uu-hpp",
       "pinpoint": "Tarif 12% paling lambat 1 Januari 2025",
-      "publisher": "Direktorat Jenderal Pajak"
+      "publisher": "Direktorat Jenderal Pajak",
+      "instrument_id": "uu-7-2021"
     }
   ],
   "verification": {

@@ -1,0 +1,97 @@
+{
+  "$schema": "../../../schemas/policy-diff.schema.json",
+  "schema_version": "1.0.0",
+  "id": "2025-01-01-pmk-11-2025-crypto-gold",
+  "jurisdiction": "ID",
+  "pack_id": "id",
+  "title": "PMK 11/2025: crypto and gold on the 11/12 base",
+  "summary": "The formulas for crypto assets and gold jewellery gain the factor 11/12, so the effective percentages stay the same at the 12% rate.",
+  "legal_basis": [
+    {
+      "title": "PMK 11/2025",
+      "instrument": "PMK 11/2025",
+      "url": "https://jdih.kemenkeu.go.id/api/download/52955502-8733-4fdd-98ce-bb03c31cda0b/2025pmkeuangan11.pdf",
+      "pinpoint": "Pasal 20, mengubah Pasal 343 ayat (2) huruf a PMK 81/2024; Pasal 22: sejak 1 Januari 2025",
+      "publisher": "Kementerian Keuangan",
+      "instrument_id": "pmk-11-2025"
+    },
+    {
+      "title": "PMK 53/2025",
+      "instrument": "PMK 53/2025",
+      "url": "https://jdih.kemenkeu.go.id/download/f5252d58-c4a6-45c3-87b7-cb3b6c3abbf9/2025pmkeuangan053.pdf",
+      "pinpoint": "Pasal I: Pasal 343 dan 354 dihapus sejak 1 Agustus 2025",
+      "publisher": "Kementerian Keuangan",
+      "instrument_id": "pmk-53-2025"
+    },
+    {
+      "title": "PMK 11/2025",
+      "instrument": "PMK 11/2025",
+      "url": "https://jdih.kemenkeu.go.id/api/download/52955502-8733-4fdd-98ce-bb03c31cda0b/2025pmkeuangan11.pdf",
+      "pinpoint": "Pasal 20, mengubah Pasal 343 ayat (2) huruf b PMK 81/2024; Pasal 22: sejak 1 Januari 2025",
+      "publisher": "Kementerian Keuangan",
+      "instrument_id": "pmk-11-2025"
+    },
+    {
+      "title": "PMK 11/2025",
+      "instrument": "PMK 11/2025",
+      "url": "https://jdih.kemenkeu.go.id/api/download/52955502-8733-4fdd-98ce-bb03c31cda0b/2025pmkeuangan11.pdf",
+      "pinpoint": "Pasal 20, mengubah Pasal 354 ayat (2) PMK 81/2024; Pasal 22: sejak 1 Januari 2025",
+      "publisher": "Kementerian Keuangan",
+      "instrument_id": "pmk-11-2025"
+    },
+    {
+      "title": "PMK 11/2025",
+      "instrument": "PMK 11/2025",
+      "url": "https://jdih.kemenkeu.go.id/api/download/52955502-8733-4fdd-98ce-bb03c31cda0b/2025pmkeuangan11.pdf",
+      "pinpoint": "Pasal 19, mengubah Pasal 14 dan 15 PMK 48/2023; Pasal 22: sejak 1 Januari 2025",
+      "publisher": "Kementerian Keuangan",
+      "instrument_id": "pmk-11-2025"
+    },
+    {
+      "title": "PMK 11/2025",
+      "instrument": "PMK 11/2025",
+      "url": "https://jdih.kemenkeu.go.id/api/download/52955502-8733-4fdd-98ce-bb03c31cda0b/2025pmkeuangan11.pdf",
+      "pinpoint": "Pasal 19, mengubah Pasal 14 ayat (4) huruf c PMK 48/2023; Pasal 22: sejak 1 Januari 2025",
+      "publisher": "Kementerian Keuangan",
+      "instrument_id": "pmk-11-2025"
+    }
+  ],
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-30",
+    "notes": "Read in the official instrument text through a text extraction of the PDF."
+  },
+  "changes": [
+    {
+      "id": "2025-01-01-pmk-11-2025-crypto-gold-coverage",
+      "effective_from": "2025-01-01",
+      "change_type": "base_change",
+      "summary": "The formulas for crypto assets and gold jewellery gain the factor 11/12, so the effective percentages stay the same at the 12% rate.",
+      "affected": {
+        "tax_ids": [
+          "ppn"
+        ],
+        "treatment_ids": [
+          "ppn-crypto-registered",
+          "ppn-crypto-unregistered",
+          "ppn-crypto-mining-service",
+          "ppn-gold-jewellery-10",
+          "ppn-gold-jewellery-15",
+          "ppn-gold-trader-to-manufacturer"
+        ],
+        "semantic_codes": [
+          "standard",
+          "zero"
+        ]
+      },
+      "migration_impact": {
+        "severity": "low",
+        "summary": "Update the printed formula. The amount does not change.",
+        "systems": [
+          "invoicing",
+          "filing"
+        ]
+      }
+    }
+  ]
+}

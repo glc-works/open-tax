@@ -12,14 +12,16 @@
       "instrument": "PP 73/2019",
       "url": "https://jdih.kemenkeu.go.id/FullText/2019/73TAHUN2019PP.pdf",
       "pinpoint": "Pasal 12-24, 25-34, 44 dan Pasal 47: berlaku 16 Oktober 2021",
-      "publisher": "Kementerian Keuangan"
+      "publisher": "Kementerian Keuangan",
+      "instrument_id": "pp-73-2019"
     },
     {
       "title": "PP 74/2021, perubahan PP 73/2019",
       "instrument": "PP 74/2021, perubahan PP 73/2019",
       "url": "https://peraturan.go.id/files/pp74-2021bt.pdf",
       "pinpoint": "Pasal 26, 27, 36, 36A, 36B: berlaku 16 Oktober 2021",
-      "publisher": "Kementerian Keuangan"
+      "publisher": "Kementerian Keuangan",
+      "instrument_id": "pp-74-2021"
     }
   ],
   "verification": {

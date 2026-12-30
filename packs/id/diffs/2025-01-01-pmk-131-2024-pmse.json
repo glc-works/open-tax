@@ -1,0 +1,59 @@
+{
+  "$schema": "../../../schemas/policy-diff.schema.json",
+  "schema_version": "1.0.0",
+  "id": "2025-01-01-pmk-131-2024-pmse",
+  "jurisdiction": "ID",
+  "pack_id": "id",
+  "title": "PMK 131/2024: PMSE on the 11/12 base",
+  "summary": "PMSE collectors use 12% times 11/12, so the effective rate stays 11%.",
+  "legal_basis": [
+    {
+      "title": "PMK 131/2024",
+      "instrument": "PMK 131/2024",
+      "url": "https://jdih.kemenkeu.go.id/api/download/f128868e-3cf6-4596-8407-c34eeca0e7be/2024pmkeuangan131.pdf",
+      "pinpoint": "Pasal 3 dan 6: 12% x 11/12",
+      "publisher": "Kementerian Keuangan",
+      "instrument_id": "pmk-131-2024"
+    },
+    {
+      "title": "PER-12/PJ/2025",
+      "instrument": "PER-12/PJ/2025",
+      "url": "https://perpajakan.ddtc.co.id/sumber-hukum/peraturan-pusat/peraturan-direktur-jenderal-pajak-per-12pj2025",
+      "pinpoint": "Pasal 4 dan 9",
+      "publisher": "DDTC (mirror)",
+      "instrument_id": "per-12-2025"
+    }
+  ],
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-30",
+    "notes": "Read in the official instrument text through a text extraction of the PDF."
+  },
+  "changes": [
+    {
+      "id": "2025-01-01-pmk-131-2024-pmse-coverage",
+      "effective_from": "2025-01-01",
+      "change_type": "base_change",
+      "summary": "PMSE collectors use 12% times 11/12, so the effective rate stays 11%.",
+      "affected": {
+        "tax_ids": [
+          "ppn"
+        ],
+        "treatment_ids": [
+          "ppn-pmse"
+        ],
+        "semantic_codes": [
+          "standard"
+        ]
+      },
+      "migration_impact": {
+        "severity": "low",
+        "summary": "Print the 12% rate and the 11/12 base. The amount does not change.",
+        "systems": [
+          "invoicing",
+          "filing"
+        ]
+      }
+    }
+  ]
+}

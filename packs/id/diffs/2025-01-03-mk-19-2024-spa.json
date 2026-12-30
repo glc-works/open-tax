@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/policy-diff.schema.json",
+  "schema_version": "1.0.0",
+  "id": "2025-01-03-mk-19-2024-spa",
+  "jurisdiction": "ID",
+  "pack_id": "id",
+  "title": "Constitutional Court 19/PUU-XXII/2024: spas",
+  "summary": "The Constitutional Court reads steam baths and spas in Pasal 55 as part of traditional health services. It left the 40-75% band of Pasal 58 unchanged.",
+  "legal_basis": [
+    {
+      "title": "Putusan MK 19/PUU-XXII/2024",
+      "instrument": "Putusan MK 19/PUU-XXII/2024",
+      "url": "https://www.mkri.id/berita/-22033",
+      "pinpoint": "3 Januari 2025: Pasal 55 ayat (1) huruf l dikabulkan sebagian, Pasal 58 ayat (2) ditolak",
+      "publisher": "Mahkamah Konstitusi"
+    }
+  ],
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-30",
+    "notes": "Read in the official instrument text through a text extraction of the PDF."
+  },
+  "changes": [
+    {
+      "id": "2025-01-03-mk-19-2024-spa-coverage",
+      "effective_from": "2025-01-03",
+      "change_type": "clarification",
+      "summary": "The Constitutional Court reads steam baths and spas in Pasal 55 as part of traditional health services. It left the 40-75% band of Pasal 58 unchanged.",
+      "affected": {
+        "tax_ids": [
+          "pajak-daerah"
+        ],
+        "treatment_ids": [
+          "daerah-pbjt-nightlife"
+        ],
+        "semantic_codes": [
+          "standard"
+        ]
+      },
+      "migration_impact": {
+        "severity": "medium",
+        "summary": "Do not send spas to the nightlife row. Check the Perda of the region.",
+        "systems": [
+          "invoicing",
+          "filing"
+        ]
+      }
+    }
+  ]
+}

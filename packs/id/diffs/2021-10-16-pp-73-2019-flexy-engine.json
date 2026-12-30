@@ -1,0 +1,51 @@
+{
+  "$schema": "../../../schemas/policy-diff.schema.json",
+  "schema_version": "1.0.0",
+  "id": "2021-10-16-pp-73-2019-flexy-engine",
+  "jurisdiction": "ID",
+  "pack_id": "id",
+  "title": "PP 73/2019: flexy-engine vehicles",
+  "summary": "The reduced PPnBM base for flexy-engine vehicles in the low-carbon programme, on condition that Bio Fuel 100 is available nationwide.",
+  "legal_basis": [
+    {
+      "title": "PP 73/2019",
+      "instrument": "PP 73/2019",
+      "url": "https://jdih.kemenkeu.go.id/FullText/2019/73TAHUN2019PP.pdf",
+      "pinpoint": "Pasal 35 dan Pasal 47: berlaku 16 Oktober 2021",
+      "publisher": "Kementerian Keuangan",
+      "instrument_id": "pp-73-2019"
+    }
+  ],
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-30",
+    "notes": "Read in the official instrument text through a text extraction of the PDF."
+  },
+  "changes": [
+    {
+      "id": "2021-10-16-pp-73-2019-flexy-engine-coverage",
+      "effective_from": "2021-10-16",
+      "change_type": "treatment_added",
+      "summary": "The reduced PPnBM base for flexy-engine vehicles in the low-carbon programme, on condition that Bio Fuel 100 is available nationwide.",
+      "affected": {
+        "tax_ids": [
+          "ppnbm"
+        ],
+        "treatment_ids": [
+          "ppnbm-programme-flexy-engine"
+        ],
+        "semantic_codes": [
+          "luxury"
+        ]
+      },
+      "migration_impact": {
+        "severity": "low",
+        "summary": "Do not apply it before the fuel condition is met.",
+        "systems": [
+          "invoicing",
+          "filing"
+        ]
+      }
+    }
+  ]
+}
