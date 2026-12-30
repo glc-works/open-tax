@@ -57,7 +57,8 @@ test("a customs or excise duty may be above 100%, another tax may not", () => {
     return validatePack(regime).issues.filter((item) => item.level === "error");
   };
   assert.deepEqual(duty("customs", "1.5"), []);
-  expectIssue(duty("customs", "15"), "error", /above 5/);
+  // 5% or 2.5% typed as a whole number is still caught.
+  for (const typed of ["5", "2.5"]) expectIssue(duty("customs", typed), "error", /above 2/);
   expectIssue(duty("vat", "1.5"), "error", /above 1/);
 });
 

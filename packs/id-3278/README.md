@@ -9,7 +9,8 @@ Regional taxes of this Indonesian city: 14 treatments. The national limits and t
 
 ## Limits
 
-- Reviewed on 2026-12-30. All rates were read in a copy of the Perda. Every rate was read once; no second copy or second reader confirmed it. Check the cited article before you charge a tax with it.
+- Reviewed on 2026-12-30. All rates were read in a legal-database copy of the Perda. A second reader compared every rate with the regulation on 2026-12-30. Check the cited article before you charge a tax with it.
+- Perwal 41/2024 sets land and building tax rates of 0.26%, 0.29%, 0.32%, 0.38% and 0.42%. It is older than Perda 1/2025, which gives only a highest rate; whether it still applies was not found.
 - The minerals tax of this Perda starts on 2025-01-05; the earlier rate is not encoded.
 - The opsen that cities and regencies collect on the vehicle taxes (66%) are the same everywhere and are in [`packs/id`](../id/README.md).
 - Not found or not levied: Swallow nest tax.

@@ -93,8 +93,31 @@ Missing: the goods and services codes and the facility codes (TD) of e-Faktur, w
 partly be confirmed, and withdrawn tax object codes. The goods codes appear to be the heading of the
 tariff book followed by 00; `correlates_to` in `hs-headings.json` marks where that was confirmed.
 
-To find the import duty of a good, look up its line in `hs-import-duty.json` for the import date.
-`maps_to.treatment_id` names the treatment that holds the rate. All 11,552 lines of 2022 were read in
+To find the import duty of a good, take its line in `hs-import-duty.json` for the import date, then the
+rate of the treatment that the line names:
+
+```ts
+import { loadDictionaries, loadPack, resolveTaxAtDate } from "open-tax";
+
+const date = "2026-12-30";
+const lines = loadDictionaries("id").find((list) => list.dictionary_id === "id-hs-import-duty")!.entries;
+const line = lines.find(
+  (item) =>
+    item.code === "39011012" && // 8 digits, no dots
+    item.effective_from! <= date &&
+    (!item.effective_to || date <= item.effective_to), // the last day is included
+);
+const { tax_id: taxId, treatment_id: treatmentId } = line!.maps_to!;
+resolveTaxAtDate(loadPack("id"), { date, taxId, treatmentId })[0].rate; // 0%; 10% before 2026-10-09 and again from 2027-04-09
+```
+
+- An `ad_valorem` rate is a share of the customs value. A `specific` rate is an amount per kg, litre or minute.
+- Nine codes have a row per period, so always filter by date. A code without a row has no answer here; that is not 0%.
+- The 283 lines of chapter 98, nearly all at 0%, are only for importers that the notes to the chapter designate, such as
+  shipyards and aircraft maintenance companies. `maps_to.notes` says who. Everyone else uses chapters 1 to 97.
+- PPN, PPnBM and PPh 22 on import are charged on the customs value plus this duty.
+
+All 11,552 lines of 2022 were read in
 page images of the regulation and compared with the MFN rates of 2025 in the tariff schedule that the
 [US Trade Representative published](https://ustr.gov/sites/default/files/files/Press/Releases/2026/02.19.26%20US-IDN%20ART%20Schedules%201%20and%202%20-%20As%20Printed%20and%20for%20Website%20sanitized.pdf)
 in February 2026: 11,549 agree, and for three beer lines the regulation is followed.
@@ -116,12 +139,15 @@ addition where a region has more than one rate.
 open-tax resolve id-3578 --date 2026-12-30 --treatment daerah-pbjt-food
 ```
 
-More than a third of the rates were read in the copy of a legal database, not in the official file. For 83 packs a second
-reader compared the rates with the regulation on 30 December 2026. The other 36, all of cities and
-regencies, were read once or in two copies that agree. The README of each pack says which, and
-names the Perda, the amendments that were found and the limits. The packs start from the rates in force on
-30 December 2026; rates that an amendment replaced are mostly not encoded. Where a Perda gives only a
+More than a third of the rates were read in the copy of a legal database, not in the official file. A second reader
+compared the rates of every pack with the regulation on 30 December 2026. In Kabupaten Gowa the swallow nest rate could not be read, nor in Kota Bitung
+the rates for groundwater, minerals and swallow nests, so those packs have no row for them. The README of
+each pack says how it was read, and names the Perda, the amendments that were found and the limits. The
+packs start from the rates in force on 30 December 2026; rates that an amendment replaced are mostly not encoded. Where a Perda gives only a
 highest rate, the pack has no row and its README names that rate.
+
+Mayors and regents can cut a tax by decree. The packs do not encode that. It matters most for nightlife and
+spas: Badung cut that tax from 40% to 15% in February 2024, and the notes of that row say so.
 
 The other cities and regencies, more than 420, have no pack yet. Nor have Maluku Utara, Papua
 Pegunungan and Papua Barat Daya, because the text of their Perda could not be read.

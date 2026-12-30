@@ -49,6 +49,12 @@ test("the tariff book is complete and every line has a heading", () => {
   for (const entry of entries) assert.ok(headings.has(entry.code.slice(0, 4)), entry.code);
 });
 
+test("every line of chapter 98 says who may use it", () => {
+  for (const entry of entries) {
+    if (entry.code.startsWith("98")) assert.match(entry.maps_to?.notes ?? "", /^Only for /, entry.code);
+  }
+});
+
 test("the HS lists of other taxes use lines of the tariff book", () => {
   const lines = new Set(entries.map((entry) => entry.code));
   // Two feed ingredients follow an older edition of the book.

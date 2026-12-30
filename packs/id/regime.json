@@ -2088,7 +2088,7 @@
         "reviewed_on": "2026-12-30",
         "notes": "Closing articles read in the official text; status seen on the JDIH page of the regulation."
       },
-      "notes": "Adds 150 lines at 0% to chapter 98: 148 for aircraft maintenance and two for LPG."
+      "notes": "Adds 150 lines at 0% to chapter 98: 148 for designated aircraft maintenance companies and two for LPG imported by named petrochemical companies."
     },
     {
       "id": "pmk-68-2026",
@@ -17222,7 +17222,7 @@
       "name": "Import duty",
       "local_name": "Bea Masuk",
       "kind": "customs",
-      "notes": "General (MFN) import duty of the tariff book BTKI 2022. Look up the tariff line in dictionaries/hs-import-duty.json; it names the treatment that carries the rate. Not covered: preferential rates under trade agreements, anti-dumping, safeguard and other additional duties, exemptions, and the rates for consignments and passengers. PPN, PPnBM and PPh 22 on import come on top.",
+      "notes": "General (MFN) import duty of the tariff book BTKI 2022. Look up the tariff line in dictionaries/hs-import-duty.json; it names the treatment that carries the rate. The lines of chapter 98 are only for importers that the chapter notes designate. Not covered: preferential rates under trade agreements, anti-dumping, safeguard and other additional duties, exemptions, and the rates for consignments and passengers. PPN, PPnBM and PPh 22 on import are charged on the customs value plus this duty, so work out the duty first.",
       "treatments": [
         {
           "id": "bea-masuk-0",

@@ -31,7 +31,8 @@
         "status": "verified_starter",
         "reviewed_on": "2026-12-30",
         "notes": "Amendments were looked for in web searches and on the regional legal site. A late one may be missing."
-      }
+      },
+      "notes": "The start date comes from a legal database; the start clause was not read in the official file."
     }
   ],
   "semantic_mappings": [
@@ -164,6 +165,7 @@
             {
               "id": "daerah-pbb-p2-20240104",
               "effective_from": "2024-01-04",
+              "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "schedule",
                 "currency": "IDR",
@@ -266,23 +268,23 @@
                   "instrument": "Perda Kabupaten Deli Serdang 1/2024",
                   "instrument_id": "perda-1-2024",
                   "url": "https://peraturan.bpk.go.id/Download/345056/Perda%20No.%201%20Tahun%202024_ok.pdf",
-                  "pinpoint": "Pasal 11 huruf a-r; Pasal 9 ayat (3)",
+                  "pinpoint": "Pasal 11 huruf a-r; Pasal 8 ayat (3)",
                   "publisher": "Pemerintah Kabupaten Deli Serdang"
                 }
               ],
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in two copies of the Perda that agree, one of them the official file."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in two copies of the Perda that agree, one of them the official file."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           },
-          "notes": "Take the band of the NJOP, then apply its rate to the base. In the scan the rates for the bands above IDR 7 billion and above IDR 75 billion are damaged; they were read from the series."
+          "notes": "Take the band of the NJOP, then apply its rate to the base. In the scan the rates for the bands above IDR 7 billion and above IDR 75 billion are damaged; they were read from the series. The article labels in the BPK scan are shuffled; the number follows the calculation articles and the pasal.id copy."
         },
         {
           "id": "daerah-pbb-p2-food-land",
@@ -303,6 +305,7 @@
             {
               "id": "daerah-pbb-p2-food-land-20240104",
               "effective_from": "2024-01-04",
+              "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.0008",
@@ -314,22 +317,23 @@
                   "instrument": "Perda Kabupaten Deli Serdang 1/2024",
                   "instrument_id": "perda-1-2024",
                   "url": "https://peraturan.bpk.go.id/Download/345056/Perda%20No.%201%20Tahun%202024_ok.pdf",
-                  "pinpoint": "Pasal 11 huruf s",
+                  "pinpoint": "Pasal 11 huruf s; Pasal 8 ayat (3)",
                   "publisher": "Pemerintah Kabupaten Deli Serdang"
                 }
               ],
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in two copies of the Perda that agree, one of them the official file."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in two copies of the Perda that agree, one of them the official file."
-          }
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+          },
+          "notes": "The article labels in the BPK scan are shuffled; the number follows the calculation articles and the pasal.id copy."
         },
         {
           "id": "daerah-bphtb",
@@ -350,6 +354,7 @@
             {
               "id": "daerah-bphtb-20240104",
               "effective_from": "2024-01-04",
+              "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.05",
@@ -361,22 +366,23 @@
                   "instrument": "Perda Kabupaten Deli Serdang 1/2024",
                   "instrument_id": "perda-1-2024",
                   "url": "https://peraturan.bpk.go.id/Download/345056/Perda%20No.%201%20Tahun%202024_ok.pdf",
-                  "pinpoint": "Pasal 17; Pasal 15 ayat (4)-(6)",
+                  "pinpoint": "Pasal 16; Pasal 15 ayat (4)-(6)",
                   "publisher": "Pemerintah Kabupaten Deli Serdang"
                 }
               ],
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in two copies of the Perda that agree, one of them the official file."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in two copies of the Perda that agree, one of them the official file."
-          }
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+          },
+          "notes": "The article labels in the BPK scan are shuffled; the number follows the calculation articles and the pasal.id copy."
         },
         {
           "id": "daerah-bphtb-inheritance",
@@ -397,6 +403,7 @@
             {
               "id": "daerah-bphtb-inheritance-20240104",
               "effective_from": "2024-01-04",
+              "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.05",
@@ -408,22 +415,23 @@
                   "instrument": "Perda Kabupaten Deli Serdang 1/2024",
                   "instrument_id": "perda-1-2024",
                   "url": "https://peraturan.bpk.go.id/Download/345056/Perda%20No.%201%20Tahun%202024_ok.pdf",
-                  "pinpoint": "Pasal 17; Pasal 15 ayat (4)-(6)",
+                  "pinpoint": "Pasal 16; Pasal 15 ayat (4)-(6)",
                   "publisher": "Pemerintah Kabupaten Deli Serdang"
                 }
               ],
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in two copies of the Perda that agree, one of them the official file."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in two copies of the Perda that agree, one of them the official file."
-          }
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+          },
+          "notes": "The article labels in the BPK scan are shuffled; the number follows the calculation articles and the pasal.id copy."
         },
         {
           "id": "daerah-bphtb-inheritance-other-relatives",
@@ -444,6 +452,7 @@
             {
               "id": "daerah-bphtb-inheritance-other-relatives-20240104",
               "effective_from": "2024-01-04",
+              "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.05",
@@ -455,22 +464,23 @@
                   "instrument": "Perda Kabupaten Deli Serdang 1/2024",
                   "instrument_id": "perda-1-2024",
                   "url": "https://peraturan.bpk.go.id/Download/345056/Perda%20No.%201%20Tahun%202024_ok.pdf",
-                  "pinpoint": "Pasal 17; Pasal 15 ayat (4)-(6)",
+                  "pinpoint": "Pasal 16; Pasal 15 ayat (4)-(6)",
                   "publisher": "Pemerintah Kabupaten Deli Serdang"
                 }
               ],
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in two copies of the Perda that agree, one of them the official file."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in two copies of the Perda that agree, one of them the official file."
-          }
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+          },
+          "notes": "The article labels in the BPK scan are shuffled; the number follows the calculation articles and the pasal.id copy."
         },
         {
           "id": "daerah-pbjt-food",
@@ -491,6 +501,7 @@
             {
               "id": "daerah-pbjt-food-20240104",
               "effective_from": "2024-01-04",
+              "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.10",
@@ -502,22 +513,23 @@
                   "instrument": "Perda Kabupaten Deli Serdang 1/2024",
                   "instrument_id": "perda-1-2024",
                   "url": "https://peraturan.bpk.go.id/Download/345056/Perda%20No.%201%20Tahun%202024_ok.pdf",
-                  "pinpoint": "Pasal 31 ayat (1); Pasal 21 ayat (2) huruf a",
+                  "pinpoint": "Pasal 30 ayat (1); Pasal 22 ayat (2) huruf a",
                   "publisher": "Pemerintah Kabupaten Deli Serdang"
                 }
               ],
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in two copies of the Perda that agree, one of them the official file."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in two copies of the Perda that agree, one of them the official file."
-          }
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+          },
+          "notes": "The article labels in the BPK scan are shuffled; the number follows the calculation articles and the pasal.id copy."
         },
         {
           "id": "daerah-pbjt-hotel",
@@ -530,6 +542,7 @@
             {
               "id": "daerah-pbjt-hotel-20240104",
               "effective_from": "2024-01-04",
+              "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.10",
@@ -541,22 +554,23 @@
                   "instrument": "Perda Kabupaten Deli Serdang 1/2024",
                   "instrument_id": "perda-1-2024",
                   "url": "https://peraturan.bpk.go.id/Download/345056/Perda%20No.%201%20Tahun%202024_ok.pdf",
-                  "pinpoint": "Pasal 31 ayat (1), (3)",
+                  "pinpoint": "Pasal 30 ayat (1), (3)",
                   "publisher": "Pemerintah Kabupaten Deli Serdang"
                 }
               ],
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in two copies of the Perda that agree, one of them the official file."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in two copies of the Perda that agree, one of them the official file."
-          }
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+          },
+          "notes": "The article labels in the BPK scan are shuffled; the number follows the calculation articles and the pasal.id copy."
         },
         {
           "id": "daerah-pbjt-parking",
@@ -569,6 +583,7 @@
             {
               "id": "daerah-pbjt-parking-20240104",
               "effective_from": "2024-01-04",
+              "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.10",
@@ -580,22 +595,23 @@
                   "instrument": "Perda Kabupaten Deli Serdang 1/2024",
                   "instrument_id": "perda-1-2024",
                   "url": "https://peraturan.bpk.go.id/Download/345056/Perda%20No.%201%20Tahun%202024_ok.pdf",
-                  "pinpoint": "Pasal 31 ayat (1), (3)",
+                  "pinpoint": "Pasal 30 ayat (1), (3)",
                   "publisher": "Pemerintah Kabupaten Deli Serdang"
                 }
               ],
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in two copies of the Perda that agree, one of them the official file."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in two copies of the Perda that agree, one of them the official file."
-          }
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+          },
+          "notes": "The article labels in the BPK scan are shuffled; the number follows the calculation articles and the pasal.id copy."
         },
         {
           "id": "daerah-pbjt-entertainment",
@@ -608,6 +624,7 @@
             {
               "id": "daerah-pbjt-entertainment-20240104",
               "effective_from": "2024-01-04",
+              "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.10",
@@ -619,22 +636,23 @@
                   "instrument": "Perda Kabupaten Deli Serdang 1/2024",
                   "instrument_id": "perda-1-2024",
                   "url": "https://peraturan.bpk.go.id/Download/345056/Perda%20No.%201%20Tahun%202024_ok.pdf",
-                  "pinpoint": "Pasal 31 ayat (1), (3)",
+                  "pinpoint": "Pasal 30 ayat (1), (3)",
                   "publisher": "Pemerintah Kabupaten Deli Serdang"
                 }
               ],
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in two copies of the Perda that agree, one of them the official file."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in two copies of the Perda that agree, one of them the official file."
-          }
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+          },
+          "notes": "The article labels in the BPK scan are shuffled; the number follows the calculation articles and the pasal.id copy."
         },
         {
           "id": "daerah-pbjt-electricity",
@@ -647,6 +665,7 @@
             {
               "id": "daerah-pbjt-electricity-20240104",
               "effective_from": "2024-01-04",
+              "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.10",
@@ -658,22 +677,23 @@
                   "instrument": "Perda Kabupaten Deli Serdang 1/2024",
                   "instrument_id": "perda-1-2024",
                   "url": "https://peraturan.bpk.go.id/Download/345056/Perda%20No.%201%20Tahun%202024_ok.pdf",
-                  "pinpoint": "Pasal 31 ayat (2) huruf c",
+                  "pinpoint": "Pasal 30 ayat (2) huruf c",
                   "publisher": "Pemerintah Kabupaten Deli Serdang"
                 }
               ],
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in two copies of the Perda that agree, one of them the official file."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in two copies of the Perda that agree, one of them the official file."
-          }
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+          },
+          "notes": "The article labels in the BPK scan are shuffled; the number follows the calculation articles and the pasal.id copy."
         },
         {
           "id": "daerah-pbjt-nightlife",
@@ -686,6 +706,7 @@
             {
               "id": "daerah-pbjt-nightlife-20240104",
               "effective_from": "2024-01-04",
+              "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.50",
@@ -697,22 +718,23 @@
                   "instrument": "Perda Kabupaten Deli Serdang 1/2024",
                   "instrument_id": "perda-1-2024",
                   "url": "https://peraturan.bpk.go.id/Download/345056/Perda%20No.%201%20Tahun%202024_ok.pdf",
-                  "pinpoint": "Pasal 31 ayat (3) huruf i",
+                  "pinpoint": "Pasal 30 ayat (3) huruf i",
                   "publisher": "Pemerintah Kabupaten Deli Serdang"
                 }
               ],
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in two copies of the Perda that agree, one of them the official file."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in two copies of the Perda that agree, one of them the official file."
-          }
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+          },
+          "notes": "The article labels in the BPK scan are shuffled; the number follows the calculation articles and the pasal.id copy."
         },
         {
           "id": "daerah-pbjt-electricity-industry",
@@ -725,6 +747,7 @@
             {
               "id": "daerah-pbjt-electricity-industry-20240104",
               "effective_from": "2024-01-04",
+              "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.03",
@@ -736,22 +759,23 @@
                   "instrument": "Perda Kabupaten Deli Serdang 1/2024",
                   "instrument_id": "perda-1-2024",
                   "url": "https://peraturan.bpk.go.id/Download/345056/Perda%20No.%201%20Tahun%202024_ok.pdf",
-                  "pinpoint": "Pasal 31 ayat (2) huruf a",
+                  "pinpoint": "Pasal 30 ayat (2) huruf a",
                   "publisher": "Pemerintah Kabupaten Deli Serdang"
                 }
               ],
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in two copies of the Perda that agree, one of them the official file."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in two copies of the Perda that agree, one of them the official file."
-          }
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+          },
+          "notes": "The article labels in the BPK scan are shuffled; the number follows the calculation articles and the pasal.id copy."
         },
         {
           "id": "daerah-pbjt-electricity-own",
@@ -764,6 +788,7 @@
             {
               "id": "daerah-pbjt-electricity-own-20240104",
               "effective_from": "2024-01-04",
+              "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.015",
@@ -775,22 +800,23 @@
                   "instrument": "Perda Kabupaten Deli Serdang 1/2024",
                   "instrument_id": "perda-1-2024",
                   "url": "https://peraturan.bpk.go.id/Download/345056/Perda%20No.%201%20Tahun%202024_ok.pdf",
-                  "pinpoint": "Pasal 31 ayat (2) huruf b",
+                  "pinpoint": "Pasal 30 ayat (2) huruf b",
                   "publisher": "Pemerintah Kabupaten Deli Serdang"
                 }
               ],
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in two copies of the Perda that agree, one of them the official file."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in two copies of the Perda that agree, one of them the official file."
-          }
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+          },
+          "notes": "The article labels in the BPK scan are shuffled; the number follows the calculation articles and the pasal.id copy."
         },
         {
           "id": "daerah-reklame",
@@ -803,6 +829,7 @@
             {
               "id": "daerah-reklame-20240104",
               "effective_from": "2024-01-04",
+              "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.25",
@@ -821,14 +848,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -842,6 +869,7 @@
             {
               "id": "daerah-groundwater-20240104",
               "effective_from": "2024-01-04",
+              "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.20",
@@ -853,22 +881,23 @@
                   "instrument": "Perda Kabupaten Deli Serdang 1/2024",
                   "instrument_id": "perda-1-2024",
                   "url": "https://peraturan.bpk.go.id/Download/345056/Perda%20No.%201%20Tahun%202024_ok.pdf",
-                  "pinpoint": "Pasal 51",
+                  "pinpoint": "Pasal 50",
                   "publisher": "Pemerintah Kabupaten Deli Serdang"
                 }
               ],
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
-          }
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+          },
+          "notes": "The article labels in the BPK scan are shuffled; the number follows the calculation article."
         },
         {
           "id": "daerah-mblb",
@@ -881,6 +910,7 @@
             {
               "id": "daerah-mblb-20250105",
               "effective_from": "2025-01-05",
+              "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.20",
@@ -892,23 +922,23 @@
                   "instrument": "Perda Kabupaten Deli Serdang 1/2024",
                   "instrument_id": "perda-1-2024",
                   "url": "https://peraturan.bpk.go.id/Download/345056/Perda%20No.%201%20Tahun%202024_ok.pdf",
-                  "pinpoint": "Pasal 36",
+                  "pinpoint": "Pasal 35",
                   "publisher": "Pemerintah Kabupaten Deli Serdang"
                 }
               ],
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           },
-          "notes": "The start clause of the Perda for this tax was not read. 5 January 2025 is the start that UU 1/2022 Pasal 191 sets, as a Ministry of Finance module cited in pack id reports it."
+          "notes": "The start clause of the Perda for this tax was not read. 5 January 2025 is the start that UU 1/2022 Pasal 191 sets, as a Ministry of Finance module cited in pack id reports it. The article labels in the BPK scan are shuffled; the number follows the calculation article."
         },
         {
           "id": "daerah-swallow-nest",
@@ -921,6 +951,7 @@
             {
               "id": "daerah-swallow-nest-20240104",
               "effective_from": "2024-01-04",
+              "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.10",
@@ -932,22 +963,23 @@
                   "instrument": "Perda Kabupaten Deli Serdang 1/2024",
                   "instrument_id": "perda-1-2024",
                   "url": "https://peraturan.bpk.go.id/Download/345056/Perda%20No.%201%20Tahun%202024_ok.pdf",
-                  "pinpoint": "Pasal 41",
+                  "pinpoint": "Pasal 40",
                   "publisher": "Pemerintah Kabupaten Deli Serdang"
                 }
               ],
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
-          }
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+          },
+          "notes": "The article labels in the BPK scan are shuffled; the number follows the calculation article."
         }
       ]
     }

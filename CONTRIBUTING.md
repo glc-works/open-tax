@@ -38,7 +38,7 @@ and official source publications retain their own licenses and rights.
     - verified versions include a URL
     - date ranges inside one treatment do not overlap
     - versions that follow each other are linked, without a gap between linked ones
-    - a rate is a share, so 11% is `0.11`, and nothing is above 1, except customs and excise duties (up to 5)
+    - a rate is a share, so 11% is `0.11`, and nothing is above 1, except customs and excise duties (up to 2)
     - a taxable treatment has a rate, and an amount has a `unit`
     - with `statutory_value` alone, `base_formula` describes the base without the rate
     - brackets are in order, carry `bracket_method`, and start at 0 and end open unless the `notes` of the band say why

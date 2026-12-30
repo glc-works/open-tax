@@ -9,8 +9,9 @@ Regional taxes of this Indonesian regency: 15 treatments. The national limits an
 
 ## Limits
 
-- Reviewed on 2026-12-30. 12 of 15 treatments were read in a copy, the others in the official file. 3 of 15 were read in two copies that agree, the others once. No second reader has compared this pack. Check the cited article before you charge a tax with it.
-- An amendment set or replaced these rates, and the earlier ones are not encoded, so an earlier date gives no result: `daerah-pbb-p2`, `daerah-pbb-p2-food-land`, `daerah-mblb`.
+- Reviewed on 2026-12-30. 12 of 15 treatments were read in a legal-database copy, the others in the official file. A second reader compared every rate with the regulation on 2026-12-30. Check the cited article before you charge a tax with it.
+- The minerals tax of this Perda starts on 2025-01-05; the earlier rate is not encoded.
+- An amendment set or replaced these rates, and the earlier ones are not encoded, so an earlier date gives no result: `daerah-pbb-p2`, `daerah-pbb-p2-food-land`.
 - The opsen that cities and regencies collect on the vehicle taxes (66%) are the same everywhere and are in [`packs/id`](../id/README.md).
 - Not found or not levied: Swallow nest tax.
 - Temporary reductions and amnesties by the head of the region are not encoded.

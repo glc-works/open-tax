@@ -9,7 +9,9 @@ Regional taxes of this Indonesian regency: 15 treatments. The national limits an
 
 ## Limits
 
-- Reviewed on 2026-12-30. All rates were read in a copy of the Perda. Every rate was read once; no second copy or second reader confirmed it. Check the cited article before you charge a tax with it.
+- Reviewed on 2026-12-30. All rates were read in a scan of the signed Perda. A second reader compared every rate with the regulation on 2026-12-30. Check the cited article before you charge a tax with it.
+- The scan of the signed Perda is on a document-sharing site; no official copy could be opened.
+- Discotheques, karaoke, night clubs, bars and spas: Perbup Badung 3/2024 cuts the tax due by 62.5% from 2 February 2024, which leaves 15%. It names no end date; whether it still applies was not established. The pack holds the 40% of the Perda.
 - The minerals tax of this Perda starts on 2025-01-05; the earlier rate is not encoded.
 - The opsen that cities and regencies collect on the vehicle taxes (66%) are the same everywhere and are in [`packs/id`](../id/README.md).
 - Not found or not levied: Swallow nest tax.

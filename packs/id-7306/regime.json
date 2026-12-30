@@ -112,9 +112,21 @@
     },
     {
       "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-nightlife",
+      "local_name": "PBJT Hiburan Tertentu",
+      "rule": "Discotheques, karaoke, night clubs and bars. The regulation also names steam baths and spas where the line below says so; on 3 January 2025 the Constitutional Court (19/PUU-XXII/2024) limited that to spas outside traditional health services. For: diskotek, karaoke, kelab malam, bar, mandi uap/spa."
+    },
+    {
+      "semantic_code": "standard",
       "treatment_id": "daerah-pbjt-electricity-industry",
       "local_name": "PBJT Tenaga Listrik, industri",
       "rule": "Electricity bought from another source, such as PLN, and used by industry or by oil and gas mining."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity-own",
+      "local_name": "PBJT Tenaga Listrik, dihasilkan sendiri",
+      "rule": "Self-generated electricity (PBJT). For: self-generated."
     },
     {
       "semantic_code": "standard",
@@ -179,14 +191,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in two copies of the Perda that agree, neither of them the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in two copies of the Perda that agree, neither of them the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -226,14 +238,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in two copies of the Perda that agree, neither of them the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in two copies of the Perda that agree, neither of them the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -273,14 +285,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in two copies of the Perda that agree, neither of them the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in two copies of the Perda that agree, neither of them the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -320,14 +332,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in two copies of the Perda that agree, neither of them the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in two copies of the Perda that agree, neither of them the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -346,6 +358,32 @@
             }
           ],
           "rates": [
+            {
+              "id": "daerah-pbjt-food-20240105",
+              "effective_from": "2024-01-05",
+              "effective_to": "2025-09-17",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kabupaten Gowa 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://pasal.id/peraturan/perda/perda-kab-gowa-1-2024",
+                  "pinpoint": "Pasal 21 ayat (4); Pasal 20 ayat (2) huruf a",
+                  "publisher": "Pemerintah Kabupaten Gowa"
+                }
+              ],
+              "superseded_by": "daerah-pbjt-food-20250918",
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+              }
+            },
             {
               "id": "daerah-pbjt-food-20250918",
               "effective_from": "2025-09-18",
@@ -367,14 +405,15 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
-              }
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+              },
+              "successor_of": "daerah-pbjt-food-20240105"
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -385,6 +424,32 @@
           "chargeability": "charged",
           "input_credit": "not_applicable",
           "rates": [
+            {
+              "id": "daerah-pbjt-hotel-20240105",
+              "effective_from": "2024-01-05",
+              "effective_to": "2025-09-17",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kabupaten Gowa 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://pasal.id/peraturan/perda/perda-kab-gowa-1-2024",
+                  "pinpoint": "Pasal 26 ayat (4)",
+                  "publisher": "Pemerintah Kabupaten Gowa"
+                }
+              ],
+              "superseded_by": "daerah-pbjt-hotel-20250918",
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+              }
+            },
             {
               "id": "daerah-pbjt-hotel-20250918",
               "effective_from": "2025-09-18",
@@ -406,14 +471,15 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
-              }
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+              },
+              "successor_of": "daerah-pbjt-hotel-20240105"
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -424,6 +490,32 @@
           "chargeability": "charged",
           "input_credit": "not_applicable",
           "rates": [
+            {
+              "id": "daerah-pbjt-parking-20240105",
+              "effective_from": "2024-01-05",
+              "effective_to": "2025-09-17",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kabupaten Gowa 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://pasal.id/peraturan/perda/perda-kab-gowa-1-2024",
+                  "pinpoint": "Pasal 29 ayat (3)",
+                  "publisher": "Pemerintah Kabupaten Gowa"
+                }
+              ],
+              "superseded_by": "daerah-pbjt-parking-20250918",
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+              }
+            },
             {
               "id": "daerah-pbjt-parking-20250918",
               "effective_from": "2025-09-18",
@@ -445,15 +537,17 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
-              }
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+              },
+              "successor_of": "daerah-pbjt-parking-20240105"
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
-          }
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+          },
+          "notes": "The copy of Perda 1/2024 that was read also calls parking \"not levied\" (Pasal 3 ayat (2)), which clashes with its Pasal 29."
         },
         {
           "id": "daerah-pbjt-entertainment",
@@ -463,6 +557,32 @@
           "chargeability": "charged",
           "input_credit": "not_applicable",
           "rates": [
+            {
+              "id": "daerah-pbjt-entertainment-20240105",
+              "effective_from": "2024-01-05",
+              "effective_to": "2025-09-17",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kabupaten Gowa 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://pasal.id/peraturan/perda/perda-kab-gowa-1-2024",
+                  "pinpoint": "Pasal 28 ayat (4)",
+                  "publisher": "Pemerintah Kabupaten Gowa"
+                }
+              ],
+              "superseded_by": "daerah-pbjt-entertainment-20250918",
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+              }
+            },
             {
               "id": "daerah-pbjt-entertainment-20250918",
               "effective_from": "2025-09-18",
@@ -484,16 +604,17 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
-              }
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+              },
+              "successor_of": "daerah-pbjt-entertainment-20240105"
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           },
-          "notes": "For discotheques, karaoke, night clubs, bars and spas the Perda gives only a range of 40% to 75%, so they have no row."
+          "notes": "Since 18 September 2025 the Perda gives only a range of 40% to 75% for discotheques, karaoke, night clubs, bars and spas, so they have no row from that date."
         },
         {
           "id": "daerah-pbjt-electricity",
@@ -503,6 +624,32 @@
           "chargeability": "charged",
           "input_credit": "not_applicable",
           "rates": [
+            {
+              "id": "daerah-pbjt-electricity-20240105",
+              "effective_from": "2024-01-05",
+              "effective_to": "2025-09-17",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid for electricity"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kabupaten Gowa 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://pasal.id/peraturan/perda/perda-kab-gowa-1-2024",
+                  "pinpoint": "Pasal 23 ayat (4)",
+                  "publisher": "Pemerintah Kabupaten Gowa"
+                }
+              ],
+              "superseded_by": "daerah-pbjt-electricity-20250918",
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+              }
+            },
             {
               "id": "daerah-pbjt-electricity-20250918",
               "effective_from": "2025-09-18",
@@ -524,15 +671,57 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+              },
+              "successor_of": "daerah-pbjt-electricity-20240105"
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+          }
+        },
+        {
+          "id": "daerah-pbjt-nightlife",
+          "name": "Discotheques, karaoke, night clubs and bars (PBJT): diskotek, karaoke, kelab malam, bar, mandi uap/spa",
+          "local_name": "PBJT Hiburan Tertentu",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-nightlife-20240105",
+              "effective_from": "2024-01-05",
+              "effective_to": "2025-09-17",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.40",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kabupaten Gowa 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://pasal.id/peraturan/perda/perda-kab-gowa-1-2024",
+                  "pinpoint": "Pasal 28 ayat (5)",
+                  "publisher": "Pemerintah Kabupaten Gowa"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
-          }
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+          },
+          "notes": "Perda 3/2025 replaced this rate by a range of 40% to 75%. The rate that applies since 18 September 2025 was not read."
         },
         {
           "id": "daerah-pbjt-electricity-industry",
@@ -542,6 +731,32 @@
           "chargeability": "charged",
           "input_credit": "not_applicable",
           "rates": [
+            {
+              "id": "daerah-pbjt-electricity-industry-20240105",
+              "effective_from": "2024-01-05",
+              "effective_to": "2025-09-17",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.03",
+                "base_formula": "amount paid for electricity"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kabupaten Gowa 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://pasal.id/peraturan/perda/perda-kab-gowa-1-2024",
+                  "pinpoint": "Pasal 23 ayat (5) huruf a",
+                  "publisher": "Pemerintah Kabupaten Gowa"
+                }
+              ],
+              "superseded_by": "daerah-pbjt-electricity-industry-20250918",
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+              }
+            },
             {
               "id": "daerah-pbjt-electricity-industry-20250918",
               "effective_from": "2025-09-18",
@@ -563,15 +778,57 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+              },
+              "successor_of": "daerah-pbjt-electricity-industry-20240105"
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity-own",
+          "name": "Self-generated electricity (PBJT)",
+          "local_name": "PBJT Tenaga Listrik, dihasilkan sendiri",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-own-20240105",
+              "effective_from": "2024-01-05",
+              "effective_to": "2025-09-17",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.015",
+                "base_formula": "value of the electricity generated"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kabupaten Gowa 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://pasal.id/peraturan/perda/perda-kab-gowa-1-2024",
+                  "pinpoint": "Pasal 23 ayat (5) huruf b",
+                  "publisher": "Pemerintah Kabupaten Gowa"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
-          }
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+          },
+          "notes": "Perda 3/2025 replaced this rate by a maximum of 1.5%. The rate that applies since 18 September 2025 was not read."
         },
         {
           "id": "daerah-reklame",
@@ -602,14 +859,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -641,14 +898,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -680,14 +937,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           },
           "notes": "The start clause of the Perda for this tax was not read. 5 January 2025 is the start that UU 1/2022 Pasal 191 sets, as a Ministry of Finance module cited in pack id reports it."
         }

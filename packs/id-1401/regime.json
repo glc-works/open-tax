@@ -25,7 +25,7 @@
       "title": "Pajak Daerah dan Retribusi Daerah",
       "status": "amended",
       "status_as_of": "2026-12-30",
-      "in_force_from": "2023-12-29",
+      "in_force_from": "2024-01-02",
       "amended_by": [
         {
           "instrument": "Perda Kabupaten Kampar 1/2026",
@@ -38,7 +38,8 @@
         "status": "verified_starter",
         "reviewed_on": "2026-12-30",
         "notes": "Amendments were looked for in web searches and on the regional legal site. A late one may be missing."
-      }
+      },
+      "notes": "Promulgated on 29 December 2023; Pasal 106 sets the start on 2 January 2024."
     },
     {
       "id": "perda-1-2026",
@@ -183,8 +184,8 @@
           ],
           "rates": [
             {
-              "id": "daerah-pbb-p2-20231229",
-              "effective_from": "2023-12-29",
+              "id": "daerah-pbb-p2-20240102",
+              "effective_from": "2024-01-02",
               "rate": {
                 "kind": "schedule",
                 "currency": "IDR",
@@ -219,14 +220,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           },
           "notes": "Take the band of the NJOP, then apply its rate to the base. In the scan the figure of the 0.1% rate is damaged; its words are clear."
         },
@@ -247,8 +248,8 @@
           ],
           "rates": [
             {
-              "id": "daerah-pbb-p2-food-land-20231229",
-              "effective_from": "2023-12-29",
+              "id": "daerah-pbb-p2-food-land-20240102",
+              "effective_from": "2024-01-02",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.0008",
@@ -267,14 +268,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -294,8 +295,8 @@
           ],
           "rates": [
             {
-              "id": "daerah-bphtb-20231229",
-              "effective_from": "2023-12-29",
+              "id": "daerah-bphtb-20240102",
+              "effective_from": "2024-01-02",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.05",
@@ -314,14 +315,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -341,8 +342,8 @@
           ],
           "rates": [
             {
-              "id": "daerah-bphtb-inheritance-20231229",
-              "effective_from": "2023-12-29",
+              "id": "daerah-bphtb-inheritance-20240102",
+              "effective_from": "2024-01-02",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.05",
@@ -361,14 +362,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -388,8 +389,8 @@
           ],
           "rates": [
             {
-              "id": "daerah-bphtb-inheritance-other-20231229",
-              "effective_from": "2023-12-29",
+              "id": "daerah-bphtb-inheritance-other-20240102",
+              "effective_from": "2024-01-02",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.05",
@@ -408,14 +409,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           },
           "notes": "The Perda does not define these inheritances."
         },
@@ -436,8 +437,8 @@
           ],
           "rates": [
             {
-              "id": "daerah-pbjt-food-20231229",
-              "effective_from": "2023-12-29",
+              "id": "daerah-pbjt-food-20240102",
+              "effective_from": "2024-01-02",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.10",
@@ -456,14 +457,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -475,8 +476,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-hotel-20231229",
-              "effective_from": "2023-12-29",
+              "id": "daerah-pbjt-hotel-20240102",
+              "effective_from": "2024-01-02",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.10",
@@ -495,14 +496,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -514,8 +515,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-parking-20231229",
-              "effective_from": "2023-12-29",
+              "id": "daerah-pbjt-parking-20240102",
+              "effective_from": "2024-01-02",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.10",
@@ -534,14 +535,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -553,8 +554,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-entertainment-20231229",
-              "effective_from": "2023-12-29",
+              "id": "daerah-pbjt-entertainment-20240102",
+              "effective_from": "2024-01-02",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.10",
@@ -573,14 +574,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -592,8 +593,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-electricity-20231229",
-              "effective_from": "2023-12-29",
+              "id": "daerah-pbjt-electricity-20240102",
+              "effective_from": "2024-01-02",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.10",
@@ -612,14 +613,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -631,8 +632,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-nightlife-20231229",
-              "effective_from": "2023-12-29",
+              "id": "daerah-pbjt-nightlife-20240102",
+              "effective_from": "2024-01-02",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.75",
@@ -651,14 +652,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -670,8 +671,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-electricity-industry-20231229",
-              "effective_from": "2023-12-29",
+              "id": "daerah-pbjt-electricity-industry-20240102",
+              "effective_from": "2024-01-02",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.03",
@@ -690,14 +691,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -709,8 +710,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-electricity-own-20231229",
-              "effective_from": "2023-12-29",
+              "id": "daerah-pbjt-electricity-own-20240102",
+              "effective_from": "2024-01-02",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.015",
@@ -729,14 +730,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -748,8 +749,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-reklame-20231229",
-              "effective_from": "2023-12-29",
+              "id": "daerah-reklame-20240102",
+              "effective_from": "2024-01-02",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.25",
@@ -768,14 +769,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -787,8 +788,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-groundwater-20231229",
-              "effective_from": "2023-12-29",
+              "id": "daerah-groundwater-20240102",
+              "effective_from": "2024-01-02",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.20",
@@ -807,14 +808,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -846,16 +847,16 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           },
-          "notes": "The start clause of the Perda for this tax was not read. 5 January 2025 is the start that UU 1/2022 Pasal 191 sets, as a Ministry of Finance module cited in pack id reports it."
+          "notes": "The Perda itself sets this start date (Pasal 103)."
         },
         {
           "id": "daerah-swallow-nest",
@@ -866,8 +867,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-swallow-nest-20231229",
-              "effective_from": "2023-12-29",
+              "id": "daerah-swallow-nest-20240102",
+              "effective_from": "2024-01-02",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.05",
@@ -886,14 +887,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         }
       ]

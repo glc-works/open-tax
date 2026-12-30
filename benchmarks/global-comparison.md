@@ -124,7 +124,7 @@ The working sample is [`packs/id`](../packs/id/README.md). The distinctions that
 - The 12% full base on luxury goods that are also subject to PPnBM is `luxury`.
 - PPh 21, non-final PPh 22, PPh 23 and PPh 26 use `withholding`. PPh 21's monthly TER is interim. Final PPh 22 fuel/gas to distributors/agents and PPh 4 ayat (2) use `final`.
 
-KAP/KJS codes are dictionary entries. KBLI and BTKI are not rates; the Indonesia pack lists KBLI codes only where a regulation does (the PPh 21 DTP annex) and explains BTKI in a note so nobody backfills a heading from memory.
+KAP/KJS codes are dictionary entries. KBLI and BTKI codes are not rates. The Indonesia pack lists KBLI codes only where a regulation does (the PPh 21 DTP annex). Its `hs-import-duty.json` leads from each BTKI line to the treatment that holds the import duty.
 
 Sources for the encoded path include UU No. 7 Tahun 2021 (UU HPP), PMK 131/2024, and PP 58/2023. The pack README lists the URLs.
 

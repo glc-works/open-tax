@@ -26,7 +26,7 @@
       "status": "in_force",
       "status_as_of": "2026-12-30",
       "in_force_from": "2024-01-30",
-      "source_url": "https://pasal.id/peraturan/perda/perda-kab-bintan-1-2024",
+      "source_url": "https://peraturan.bpk.go.id/Download/354082/Perda%20Bintan%20No%201%20Tahun%202024.pdf",
       "verification": {
         "status": "verified_starter",
         "reviewed_on": "2026-12-30",
@@ -118,6 +118,24 @@
       "treatment_id": "daerah-reklame",
       "local_name": "Pajak Reklame",
       "rule": "Advertising tax."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-groundwater",
+      "local_name": "Pajak Air Tanah",
+      "rule": "Groundwater tax."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-mblb",
+      "local_name": "Pajak MBLB",
+      "rule": "Non-metal minerals and rock tax."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-swallow-nest",
+      "local_name": "Pajak Sarang Burung Walet",
+      "rule": "Swallow nest tax."
     }
   ],
   "taxes": [
@@ -167,7 +185,7 @@
                   "title": "Pajak Daerah dan Retribusi Daerah",
                   "instrument": "Perda Kabupaten Bintan 1/2024",
                   "instrument_id": "perda-1-2024",
-                  "url": "https://pasal.id/peraturan/perda/perda-kab-bintan-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354082/Perda%20Bintan%20No%201%20Tahun%202024.pdf",
                   "pinpoint": "Pasal 8 huruf a-b; Pasal 6 ayat (3)",
                   "publisher": "Pemerintah Kabupaten Bintan"
                 }
@@ -175,14 +193,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           },
           "notes": "Take the band of the NJOP, then apply its rate to the base."
         },
@@ -226,7 +244,7 @@
                   "title": "Pajak Daerah dan Retribusi Daerah",
                   "instrument": "Perda Kabupaten Bintan 1/2024",
                   "instrument_id": "perda-1-2024",
-                  "url": "https://pasal.id/peraturan/perda/perda-kab-bintan-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354082/Perda%20Bintan%20No%201%20Tahun%202024.pdf",
                   "pinpoint": "Pasal 8 huruf c-d",
                   "publisher": "Pemerintah Kabupaten Bintan"
                 }
@@ -234,14 +252,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           },
           "notes": "Take the band of the NJOP, then apply its rate to the base."
         },
@@ -285,7 +303,7 @@
                   "title": "Pajak Daerah dan Retribusi Daerah",
                   "instrument": "Perda Kabupaten Bintan 1/2024",
                   "instrument_id": "perda-1-2024",
-                  "url": "https://pasal.id/peraturan/perda/perda-kab-bintan-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354082/Perda%20Bintan%20No%201%20Tahun%202024.pdf",
                   "pinpoint": "Pasal 14 huruf a; Pasal 13 ayat (4)-(5)",
                   "publisher": "Pemerintah Kabupaten Bintan"
                 },
@@ -293,7 +311,7 @@
                   "title": "Pajak Daerah dan Retribusi Daerah",
                   "instrument": "Perda Kabupaten Bintan 1/2024",
                   "instrument_id": "perda-1-2024",
-                  "url": "https://pasal.id/peraturan/perda/perda-kab-bintan-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354082/Perda%20Bintan%20No%201%20Tahun%202024.pdf",
                   "pinpoint": "Pasal 14 huruf b; Pasal 13 ayat (4)-(5)",
                   "publisher": "Pemerintah Kabupaten Bintan"
                 }
@@ -301,14 +319,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           },
           "notes": "The text does not say whether the 5% applies to the whole value or only to the part above IDR 250,000,000."
         },
@@ -352,7 +370,7 @@
                   "title": "Pajak Daerah dan Retribusi Daerah",
                   "instrument": "Perda Kabupaten Bintan 1/2024",
                   "instrument_id": "perda-1-2024",
-                  "url": "https://pasal.id/peraturan/perda/perda-kab-bintan-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354082/Perda%20Bintan%20No%201%20Tahun%202024.pdf",
                   "pinpoint": "Pasal 14 huruf a; Pasal 13 ayat (4)-(5)",
                   "publisher": "Pemerintah Kabupaten Bintan"
                 },
@@ -360,7 +378,7 @@
                   "title": "Pajak Daerah dan Retribusi Daerah",
                   "instrument": "Perda Kabupaten Bintan 1/2024",
                   "instrument_id": "perda-1-2024",
-                  "url": "https://pasal.id/peraturan/perda/perda-kab-bintan-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354082/Perda%20Bintan%20No%201%20Tahun%202024.pdf",
                   "pinpoint": "Pasal 14 huruf b; Pasal 13 ayat (4)-(5)",
                   "publisher": "Pemerintah Kabupaten Bintan"
                 }
@@ -368,14 +386,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           },
           "notes": "The text does not say whether the 5% applies to the whole value or only to the part above IDR 250,000,000."
         },
@@ -408,7 +426,7 @@
                   "title": "Pajak Daerah dan Retribusi Daerah",
                   "instrument": "Perda Kabupaten Bintan 1/2024",
                   "instrument_id": "perda-1-2024",
-                  "url": "https://pasal.id/peraturan/perda/perda-kab-bintan-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354082/Perda%20Bintan%20No%201%20Tahun%202024.pdf",
                   "pinpoint": "Pasal 24 ayat (1); Pasal 22 ayat (2) huruf a",
                   "publisher": "Pemerintah Kabupaten Bintan"
                 }
@@ -416,14 +434,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -447,7 +465,7 @@
                   "title": "Pajak Daerah dan Retribusi Daerah",
                   "instrument": "Perda Kabupaten Bintan 1/2024",
                   "instrument_id": "perda-1-2024",
-                  "url": "https://pasal.id/peraturan/perda/perda-kab-bintan-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354082/Perda%20Bintan%20No%201%20Tahun%202024.pdf",
                   "pinpoint": "Pasal 24 ayat (1)",
                   "publisher": "Pemerintah Kabupaten Bintan"
                 }
@@ -455,14 +473,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -486,7 +504,7 @@
                   "title": "Pajak Daerah dan Retribusi Daerah",
                   "instrument": "Perda Kabupaten Bintan 1/2024",
                   "instrument_id": "perda-1-2024",
-                  "url": "https://pasal.id/peraturan/perda/perda-kab-bintan-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354082/Perda%20Bintan%20No%201%20Tahun%202024.pdf",
                   "pinpoint": "Pasal 24 ayat (1)",
                   "publisher": "Pemerintah Kabupaten Bintan"
                 }
@@ -494,14 +512,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -525,7 +543,7 @@
                   "title": "Pajak Daerah dan Retribusi Daerah",
                   "instrument": "Perda Kabupaten Bintan 1/2024",
                   "instrument_id": "perda-1-2024",
-                  "url": "https://pasal.id/peraturan/perda/perda-kab-bintan-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354082/Perda%20Bintan%20No%201%20Tahun%202024.pdf",
                   "pinpoint": "Pasal 24 ayat (1)",
                   "publisher": "Pemerintah Kabupaten Bintan"
                 }
@@ -533,14 +551,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -564,7 +582,7 @@
                   "title": "Pajak Daerah dan Retribusi Daerah",
                   "instrument": "Perda Kabupaten Bintan 1/2024",
                   "instrument_id": "perda-1-2024",
-                  "url": "https://pasal.id/peraturan/perda/perda-kab-bintan-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354082/Perda%20Bintan%20No%201%20Tahun%202024.pdf",
                   "pinpoint": "Pasal 24 ayat (2)",
                   "publisher": "Pemerintah Kabupaten Bintan"
                 }
@@ -572,14 +590,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -603,7 +621,7 @@
                   "title": "Pajak Daerah dan Retribusi Daerah",
                   "instrument": "Perda Kabupaten Bintan 1/2024",
                   "instrument_id": "perda-1-2024",
-                  "url": "https://pasal.id/peraturan/perda/perda-kab-bintan-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354082/Perda%20Bintan%20No%201%20Tahun%202024.pdf",
                   "pinpoint": "Pasal 24 ayat (2)",
                   "publisher": "Pemerintah Kabupaten Bintan"
                 }
@@ -611,14 +629,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -642,7 +660,7 @@
                   "title": "Pajak Daerah dan Retribusi Daerah",
                   "instrument": "Perda Kabupaten Bintan 1/2024",
                   "instrument_id": "perda-1-2024",
-                  "url": "https://pasal.id/peraturan/perda/perda-kab-bintan-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354082/Perda%20Bintan%20No%201%20Tahun%202024.pdf",
                   "pinpoint": "Pasal 24 ayat (3)",
                   "publisher": "Pemerintah Kabupaten Bintan"
                 }
@@ -650,14 +668,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -681,7 +699,7 @@
                   "title": "Pajak Daerah dan Retribusi Daerah",
                   "instrument": "Perda Kabupaten Bintan 1/2024",
                   "instrument_id": "perda-1-2024",
-                  "url": "https://pasal.id/peraturan/perda/perda-kab-bintan-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354082/Perda%20Bintan%20No%201%20Tahun%202024.pdf",
                   "pinpoint": "Pasal 24 ayat (4) huruf a",
                   "publisher": "Pemerintah Kabupaten Bintan"
                 }
@@ -689,14 +707,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -720,7 +738,7 @@
                   "title": "Pajak Daerah dan Retribusi Daerah",
                   "instrument": "Perda Kabupaten Bintan 1/2024",
                   "instrument_id": "perda-1-2024",
-                  "url": "https://pasal.id/peraturan/perda/perda-kab-bintan-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354082/Perda%20Bintan%20No%201%20Tahun%202024.pdf",
                   "pinpoint": "Pasal 24 ayat (4) huruf b",
                   "publisher": "Pemerintah Kabupaten Bintan"
                 }
@@ -728,14 +746,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -759,7 +777,7 @@
                   "title": "Pajak Daerah dan Retribusi Daerah",
                   "instrument": "Perda Kabupaten Bintan 1/2024",
                   "instrument_id": "perda-1-2024",
-                  "url": "https://pasal.id/peraturan/perda/perda-kab-bintan-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354082/Perda%20Bintan%20No%201%20Tahun%202024.pdf",
                   "pinpoint": "Pasal 35",
                   "publisher": "Pemerintah Kabupaten Bintan"
                 }
@@ -767,14 +785,132 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+          }
+        },
+        {
+          "id": "daerah-groundwater",
+          "name": "Groundwater tax",
+          "local_name": "Pajak Air Tanah",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-groundwater-20240130",
+              "effective_from": "2024-01-30",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.20",
+                "base_formula": "acquisition value of the groundwater (NPA)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kabupaten Bintan 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354082/Perda%20Bintan%20No%201%20Tahun%202024.pdf",
+                  "pinpoint": "Pasal 41",
+                  "publisher": "Pemerintah Kabupaten Bintan"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+          }
+        },
+        {
+          "id": "daerah-mblb",
+          "name": "Non-metal minerals and rock tax",
+          "local_name": "Pajak MBLB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-mblb-20250105",
+              "effective_from": "2025-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.20",
+                "base_formula": "sale value of the minerals"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kabupaten Bintan 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354082/Perda%20Bintan%20No%201%20Tahun%202024.pdf",
+                  "pinpoint": "Pasal 47",
+                  "publisher": "Pemerintah Kabupaten Bintan"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+          },
+          "notes": "The Perda delays only the three opsen, not this tax (Pasal 131). 5 January 2025 is the start that UU 1/2022 Pasal 191 sets, as a Ministry of Finance module cited in pack id reports it."
+        },
+        {
+          "id": "daerah-swallow-nest",
+          "name": "Swallow nest tax",
+          "local_name": "Pajak Sarang Burung Walet",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-swallow-nest-20240130",
+              "effective_from": "2024-01-30",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "sale value of the nests"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kabupaten Bintan 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354082/Perda%20Bintan%20No%201%20Tahun%202024.pdf",
+                  "pinpoint": "Pasal 53",
+                  "publisher": "Pemerintah Kabupaten Bintan"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         }
       ]

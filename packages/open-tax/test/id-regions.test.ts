@@ -65,10 +65,16 @@ test("an amended regional rate keeps the earlier one", () => {
   assert.equal(rate("id-63", "2024-12-31", "daerah-pkb"), "0.015");
   assert.equal(rate("id-53", "2026-05-03", "daerah-fuel"), "0.10");
   assert.equal(rate("id-53", "2026-05-04", "daerah-fuel"), "0.05");
+  assert.equal(rate("id-3402", "2025-07-30", "daerah-mblb"), "0.20");
+  assert.equal(rate("id-3402", "2025-07-31", "daerah-mblb"), "0.16");
+  // Kabupaten Gowa replaced its fixed nightlife rate by a range, so the later date has no rate.
+  assert.equal(rate("id-7306", "2025-09-17", "daerah-pbjt-nightlife"), "0.40");
+  assert.equal(rate("id-7306", "2025-09-18", "daerah-pbjt-nightlife"), undefined);
 });
 
 test("a Perda that gives only a highest rate has no row for it", () => {
-  const ids = (pack: string) => listTreatments(loadPack(pack), { date: "2026-12-30" }).map((row) => row.treatmentId);
+  const ids = (pack: string) => listTreatments(loadPack(pack), { date: "2026-12-30" })
+    .filter((row) => row.rate).map((row) => row.treatmentId);
   assert.ok(!ids("id-3278").some((id) => id.startsWith("daerah-pbb-p2")));
   assert.ok(!ids("id-3214").some((id) => id.startsWith("daerah-pbjt-nightlife")));
   assert.ok(!ids("id-7306").some((id) => id.startsWith("daerah-pbjt-nightlife")));

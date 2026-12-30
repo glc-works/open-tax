@@ -8,8 +8,8 @@ Regional taxes of this Indonesian regency: 15 treatments. The national limits an
 
 ## Limits
 
-- Reviewed on 2026-12-30. All rates were read in the official file of the Perda. Every rate was read once; no second copy or second reader confirmed it. Check the cited article before you charge a tax with it.
-- A first amendment was before the regional parliament in June 2026. It was not found as enacted.
+- Reviewed on 2026-12-30. All rates were read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30. Check the cited article before you charge a tax with it.
+- In June 2026 the regional parliament agreed to discuss a first amendment further. The regent says that no tax rate goes up. It was not found as enacted.
 - The minerals tax of this Perda starts on 2025-01-05; the earlier rate is not encoded.
 - The opsen that cities and regencies collect on the vehicle taxes (66%) are the same everywhere and are in [`packs/id`](../id/README.md).
 - Not found or not levied: Swallow nest tax.
