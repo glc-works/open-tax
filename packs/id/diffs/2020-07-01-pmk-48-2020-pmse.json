@@ -1,6 +1,6 @@
 {
   "$schema": "../../../schemas/policy-diff.schema.json",
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "id": "2020-07-01-pmk-48-2020-pmse",
   "jurisdiction": "ID",
   "pack_id": "id",

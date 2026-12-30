@@ -1,6 +1,6 @@
 {
   "$schema": "../../../schemas/policy-diff.schema.json",
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "id": "2023-03-01-pmk-15-2023-luxury-housing",
   "jurisdiction": "ID",
   "pack_id": "id",

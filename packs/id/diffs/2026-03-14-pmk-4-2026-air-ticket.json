@@ -1,6 +1,6 @@
 {
   "$schema": "../../../schemas/policy-diff.schema.json",
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "id": "2026-03-14-pmk-4-2026-air-ticket",
   "jurisdiction": "ID",
   "pack_id": "id",

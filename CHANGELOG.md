@@ -19,7 +19,16 @@ Versions of the [`open-tax`](https://www.npmjs.com/package/open-tax) package. Th
 
 ### Data
 
-<!-- To be completed before the release: new packs and corrected rates. -->
+The first version with tax data. 314 treatments, each with citations and a history of rates:
+
+- Indonesia: 249 treatments and the status of 95 laws and regulations, with dictionaries for payment codes, PTKP statuses, PPh 23 services and the PPh 21 incentive.
+- Singapore 22, Malaysia 21, China 13 and India 9 treatments, as starters.
+
+What each pack leaves out is listed in its README. If you used the packs from the repository before this version:
+
+- China: withholding on non-residents is 10% (Implementation Regulations, Art. 91), not the statutory 20%.
+- Singapore: the brackets of the partial and start-up exemptions hold tax rates (0.0425, 0.085, 0.17), not the exempt share.
+- Renamed: `meterai-exempt` is `meterai-non-objek`, `in-gst-zero` is `in-gst-nil-rated` with the code `exempt`, and `in-gst-demerit-deferred` is `in-gst-tobacco-pan-masala`.
 
 ### Format 1.1.0
 

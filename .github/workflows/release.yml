@@ -67,7 +67,7 @@ jobs:
         run: npm test
 
       - name: Schema and pack integrity
-        run: npm run validate
+        run: npm run validate -- --strict
 
       - name: Pack the npm tarball
         run: |

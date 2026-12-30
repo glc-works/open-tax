@@ -61,7 +61,7 @@ The packs are `cn`, `id`, `in`, `my` and `sg`. Rates change with new versions of
 
 `parameters` holds the thresholds and caps in force on the date, and `verification` says how far the entry was checked.
 
-`instruments` gives the legal status of the cited laws: `in_force`, `amended`, `partly_revoked`, `revoked`, `lapsed` or `unknown`. A status was true on its `status_as_of`, so show that date next to it. A past rate often cites a law that has since been revoked. A pack without this list has no `instruments` in its rows; Indonesia has the list. `getInstrument(regime, id)` looks one up by the `instrument_id` of a citation.
+`instruments` gives the legal status of the cited laws: `in_force`, `amended`, `partly_revoked`, `revoked`, `lapsed` or `unknown`. A status was true on its `status_as_of`, so show that date next to it. A past rate often cites a law that has since been revoked. Indonesia lists every law it relies on. The starter packs list only those whose status was established, so a missing entry means not checked. `getInstrument(regime, id)` looks one up by the `instrument_id` of a citation.
 
 ## Command line
 

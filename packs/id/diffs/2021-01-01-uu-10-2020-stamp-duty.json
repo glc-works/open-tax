@@ -1,6 +1,6 @@
 {
   "$schema": "../../../schemas/policy-diff.schema.json",
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "id": "2021-01-01-uu-10-2020-stamp-duty",
   "jurisdiction": "ID",
   "pack_id": "id",

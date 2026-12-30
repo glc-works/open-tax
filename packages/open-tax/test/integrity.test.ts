@@ -288,7 +288,7 @@ test("a dictionary code repeats only for other dates, and its citations link to 
 
 test("an instrument that only a diff cites is in use", () => {
   const regime = { ...exampleRegime(), instruments: [act] };
-  expectIssue(checkUnusedInstruments(regime, [], []), "warning", /Nothing cites act-1/);
+  expectIssue(checkUnusedInstruments(regime, [], []), "info", /Nothing cites act-1/);
   const diff = diffWith({}, { legal_basis: [{ title: "A", instrument: "A", instrument_id: "act-1" }] });
   assert.deepEqual(checkUnusedInstruments(regime, [diff], []), []);
 });

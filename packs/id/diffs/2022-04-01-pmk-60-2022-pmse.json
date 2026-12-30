@@ -1,6 +1,6 @@
 {
   "$schema": "../../../schemas/policy-diff.schema.json",
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "id": "2022-04-01-pmk-60-2022-pmse",
   "jurisdiction": "ID",
   "pack_id": "id",

@@ -1,6 +1,6 @@
 {
   "$schema": "../../../schemas/dictionary-entry.schema.json",
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "dictionary_id": "id-kap-kjs",
   "jurisdiction": "ID",
   "pack_id": "id",
@@ -3505,6 +3505,7 @@
         {
           "title": "Kode Akun Pajak dan Kode Jenis Setoran",
           "instrument": "PER-10/PJ/2024",
+          "instrument_id": "per-10-2024",
           "url": "https://pajak.go.id/sites/default/files/Lampiran_PER_10_PJ_2024.pdf",
           "pinpoint": "Lampiran huruf B, berlaku 1 Januari 2025",
           "publisher": "Direktorat Jenderal Pajak"
@@ -3533,6 +3534,7 @@
         {
           "title": "Kode Akun Pajak dan Kode Jenis Setoran",
           "instrument": "PER-10/PJ/2024",
+          "instrument_id": "per-10-2024",
           "url": "https://pajak.go.id/sites/default/files/Lampiran_PER_10_PJ_2024.pdf",
           "pinpoint": "Lampiran huruf B, berlaku 1 Januari 2025",
           "publisher": "Direktorat Jenderal Pajak"
@@ -3561,6 +3563,7 @@
         {
           "title": "Kode Akun Pajak dan Kode Jenis Setoran",
           "instrument": "PER-10/PJ/2024",
+          "instrument_id": "per-10-2024",
           "url": "https://pajak.go.id/sites/default/files/Lampiran_PER_10_PJ_2024.pdf",
           "pinpoint": "Lampiran huruf B, berlaku 1 Januari 2025",
           "publisher": "Direktorat Jenderal Pajak"
@@ -3589,6 +3592,7 @@
         {
           "title": "Kode Akun Pajak dan Kode Jenis Setoran",
           "instrument": "PER-10/PJ/2024",
+          "instrument_id": "per-10-2024",
           "url": "https://pajak.go.id/sites/default/files/Lampiran_PER_10_PJ_2024.pdf",
           "pinpoint": "Lampiran huruf B, berlaku 1 Januari 2025",
           "publisher": "Direktorat Jenderal Pajak"
@@ -3617,6 +3621,7 @@
         {
           "title": "Kode Akun Pajak dan Kode Jenis Setoran",
           "instrument": "PER-10/PJ/2024",
+          "instrument_id": "per-10-2024",
           "url": "https://pajak.go.id/sites/default/files/Lampiran_PER_10_PJ_2024.pdf",
           "pinpoint": "Lampiran huruf B, berlaku 1 Januari 2025",
           "publisher": "Direktorat Jenderal Pajak"
@@ -3646,6 +3651,7 @@
         {
           "title": "Kode Akun Pajak dan Kode Jenis Setoran",
           "instrument": "PER-10/PJ/2024",
+          "instrument_id": "per-10-2024",
           "url": "https://pajak.go.id/sites/default/files/Lampiran_PER_10_PJ_2024.pdf",
           "pinpoint": "Lampiran huruf B, berlaku 1 Januari 2025",
           "publisher": "Direktorat Jenderal Pajak"

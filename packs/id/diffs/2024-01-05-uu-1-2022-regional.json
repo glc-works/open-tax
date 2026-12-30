@@ -1,6 +1,6 @@
 {
   "$schema": "../../../schemas/policy-diff.schema.json",
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "id": "2024-01-05-uu-1-2022-regional",
   "jurisdiction": "ID",
   "pack_id": "id",

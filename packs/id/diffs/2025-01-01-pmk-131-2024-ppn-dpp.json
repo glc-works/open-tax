@@ -1,6 +1,6 @@
 {
   "$schema": "../../../schemas/policy-diff.schema.json",
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "id": "2025-01-01-pmk-131-2024-ppn-dpp",
   "jurisdiction": "ID",
   "pack_id": "id",
@@ -42,10 +42,24 @@
       "change_type": "rate_change",
       "summary": "The statutory PPN rate applied by PMK 131 is 12%, the rate UU HPP required by 1 January 2025 at the latest.",
       "affected": {
-        "semantic_codes": ["standard", "luxury", "reverse_charge"],
-        "treatment_ids": ["ppn-standard", "ppn-inbound", "ppn-luxury", "ppn-luxury-final-consumer"],
-        "tax_ids": ["ppn"],
-        "authority_codes": ["411211", "411212"]
+        "semantic_codes": [
+          "standard",
+          "luxury",
+          "reverse_charge"
+        ],
+        "treatment_ids": [
+          "ppn-standard",
+          "ppn-inbound",
+          "ppn-luxury",
+          "ppn-luxury-final-consumer"
+        ],
+        "tax_ids": [
+          "ppn"
+        ],
+        "authority_codes": [
+          "411211",
+          "411212"
+        ]
       },
       "computation": {
         "statutory_rate": "0.12",
@@ -54,10 +68,20 @@
       "migration_impact": {
         "severity": "high",
         "summary": "Invoice tax engines must store 12% as the statutory rate from 1 January 2025 and must not keep writing 11% as the statutory rate.",
-        "systems": ["invoicing", "filing", "reporting"]
+        "systems": [
+          "invoicing",
+          "filing",
+          "reporting"
+        ]
       },
-      "before": { "statutory_rate": "0.11", "description": "Pasal 7 ayat (1) huruf a, in force through 31 December 2024." },
-      "after": { "statutory_rate": "0.12", "description": "PMK 131 Pasal 2 ayat (2) and Pasal 3 ayat (2)." }
+      "before": {
+        "statutory_rate": "0.11",
+        "description": "Pasal 7 ayat (1) huruf a, in force through 31 December 2024."
+      },
+      "after": {
+        "statutory_rate": "0.12",
+        "description": "PMK 131 Pasal 2 ayat (2) and Pasal 3 ayat (2)."
+      }
     },
     {
       "id": "pmk131-dpp-nilai-lain",
@@ -65,9 +89,17 @@
       "change_type": "base_change",
       "summary": "For imports and supplies of non-luxury BKP, supplies of JKP, and use of offshore intangible BKP or offshore JKP, the DPP is nilai lain of 11/12 of the import value, selling price, or compensation. 12% times 11/12 is an 11% effective charge.",
       "affected": {
-        "semantic_codes": ["standard", "reverse_charge"],
-        "treatment_ids": ["ppn-standard", "ppn-inbound"],
-        "tax_ids": ["ppn"]
+        "semantic_codes": [
+          "standard",
+          "reverse_charge"
+        ],
+        "treatment_ids": [
+          "ppn-standard",
+          "ppn-inbound"
+        ],
+        "tax_ids": [
+          "ppn"
+        ]
       },
       "computation": {
         "statutory_rate": "0.12",
@@ -78,7 +110,11 @@
       "migration_impact": {
         "severity": "high",
         "summary": "A system that multiplies 12% by the full invoice amount will overcharge non-luxury supplies. Persist both the 11/12 base and the stated 11% equivalent, and keep them off luxury invoices that use the full base.",
-        "systems": ["invoicing", "ecommerce", "reporting"]
+        "systems": [
+          "invoicing",
+          "ecommerce",
+          "reporting"
+        ]
       },
       "before": {
         "statutory_rate": "0.11",
@@ -97,9 +133,15 @@
       "change_type": "base_change",
       "summary": "Luxury BKP that are subject to PPnBM are charged at 12% of harga jual or nilai impor, not of an 11/12 base. This does not set the PPnBM amount.",
       "affected": {
-        "semantic_codes": ["luxury"],
-        "treatment_ids": ["ppn-luxury"],
-        "tax_ids": ["ppn"]
+        "semantic_codes": [
+          "luxury"
+        ],
+        "treatment_ids": [
+          "ppn-luxury"
+        ],
+        "tax_ids": [
+          "ppn"
+        ]
       },
       "computation": {
         "statutory_rate": "0.12",
@@ -110,7 +152,10 @@
       "migration_impact": {
         "severity": "high",
         "summary": "Product masters need a luxury-and-PPnBM flag. Final-consumer sales in January 2025 must use the transitional treatment instead of this one.",
-        "systems": ["invoicing", "ecommerce"]
+        "systems": [
+          "invoicing",
+          "ecommerce"
+        ]
       },
       "after": {
         "statutory_rate": "0.12",
@@ -125,9 +170,15 @@
       "change_type": "base_change",
       "summary": "A luxury BKP supplied to a final consumer from 1 January 2025 through 31 January 2025 still uses 12% times nilai lain of 11/12 of the selling price.",
       "affected": {
-        "semantic_codes": ["luxury"],
-        "treatment_ids": ["ppn-luxury-final-consumer"],
-        "tax_ids": ["ppn"]
+        "semantic_codes": [
+          "luxury"
+        ],
+        "treatment_ids": [
+          "ppn-luxury-final-consumer"
+        ],
+        "tax_ids": [
+          "ppn"
+        ]
       },
       "computation": {
         "statutory_rate": "0.12",
@@ -137,7 +188,10 @@
       "migration_impact": {
         "severity": "high",
         "summary": "Point-of-sale systems need a buyer characteristic for konsumen akhir and a hard end date of 31 January 2025.",
-        "systems": ["invoicing", "ecommerce"]
+        "systems": [
+          "invoicing",
+          "ecommerce"
+        ]
       },
       "after": {
         "statutory_rate": "0.12",
@@ -152,9 +206,15 @@
       "change_type": "rate_change",
       "summary": "From 1 February 2025 a luxury BKP supplied to a final consumer uses Pasal 2 ayat (2): 12% of the selling price.",
       "affected": {
-        "semantic_codes": ["luxury"],
-        "treatment_ids": ["ppn-luxury-final-consumer"],
-        "tax_ids": ["ppn"]
+        "semantic_codes": [
+          "luxury"
+        ],
+        "treatment_ids": [
+          "ppn-luxury-final-consumer"
+        ],
+        "tax_ids": [
+          "ppn"
+        ]
       },
       "computation": {
         "statutory_rate": "0.12",
@@ -164,7 +224,10 @@
       "migration_impact": {
         "severity": "medium",
         "summary": "Remove the January nilai lain path for final-consumer luxury goods on 1 February 2025.",
-        "systems": ["invoicing", "ecommerce"]
+        "systems": [
+          "invoicing",
+          "ecommerce"
+        ]
       },
       "before": {
         "effective_rate": "0.11",

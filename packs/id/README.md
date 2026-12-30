@@ -348,15 +348,15 @@ text still names them. Which rate a spa pays is a question for the Perda.
 
 ## Status of laws and regulations
 
-`instruments` lists the 88 laws and regulations the pack relies on, checked on
+`instruments` lists the 95 laws and regulations the pack relies on, checked on
 2026-12-29 or 2026-12-30. Citations on rates point there with `instrument_id`.
 
 | Status | Count | Meaning |
 | --- | --- | --- |
-| `in_force` | 46 | No later change found |
-| `amended` | 21 | In force, as changed by `amended_by` |
-| `partly_revoked` | 8 | Some provisions revoked, the rest in force |
-| `revoked` | 7 | Replaced as a whole. Kept because older rates cite it |
+| `in_force` | 49 | No later change found |
+| `amended` | 22 | In force, as changed by `amended_by` |
+| `partly_revoked` | 10 | Some provisions revoked, the rest in force |
+| `revoked` | 8 | Replaced as a whole. Kept because older rates cite it |
 | `lapsed` | 6 | Incentives whose period ended without a revocation |
 
 Read the status together with its date:

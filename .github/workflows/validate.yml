@@ -35,7 +35,7 @@ jobs:
         run: npm test
 
       - name: Schema and pack integrity
-        run: npm run validate
+        run: npm run validate -- --strict
 
   # Branch protection on main requires a check named exactly "validate".
   # Keep this name. It passes only when every Node.js version passed.

@@ -228,7 +228,7 @@ export function checkUnusedInstruments(
   const issues = (regime.instruments ?? []).flatMap((instrument, index) =>
     used.has(instrument.id)
       ? []
-      : [issue("warning", `/instruments/${index}`, `Nothing cites ${instrument.id}.`)],
+      : [issue("info", `/instruments/${index}`, `Nothing cites ${instrument.id}.`)],
   );
   return nameIssues(regime, issues);
 }

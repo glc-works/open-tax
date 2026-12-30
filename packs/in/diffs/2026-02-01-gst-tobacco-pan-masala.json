@@ -105,15 +105,13 @@
     {
       "id": "in-gst-bidi-18",
       "effective_from": "2026-02-01",
-      "change_type": "rate_change",
+      "change_type": "scope_change",
       "summary": "Beedi (2403 19 21 and 2403 19 29) moves from 28% to 18%.",
       "affected": {
         "semantic_codes": [
-          "luxury",
           "standard"
         ],
         "treatment_ids": [
-          "in-gst-tobacco-pan-masala",
           "in-gst-standard"
         ],
         "tax_ids": [
