@@ -2,6 +2,19 @@
 
 Versions of the [`open-tax`](https://www.npmjs.com/package/open-tax) package. The package holds the packs, so a corrected rate reaches users with a new version. The compatibility policy is in [CONTRIBUTING.md](https://github.com/glc-works/open-tax/blob/main/CONTRIBUTING.md#versions-and-compatibility).
 
+## 0.3.0 (2026-12-30)
+
+Version 0.2.0 was not published on npm. If you come from 0.1.0, read its section below too: it changes the licence to MPL-2.0 and has breaking changes.
+
+### Data
+
+- Regional taxes of Indonesia: 83 new packs for 35 provinces and 48 cities and regencies, such as `id-31` (DKI Jakarta) and `id-3578` (Kota Surabaya). They hold the rates that each region sets: restaurants (PBJT, once PB1), hotels, parking, entertainment, electricity, land and buildings, vehicles, fuel, advertising and more.
+- Indonesia: 288 tax object codes for withholding slips, 10 transaction codes of the tax invoice, and seven lists with the HS codes that a regulation ties to PPh 22, PPnBM or a PPN exemption.
+
+### Changed
+
+- `listPacks()` also returns the regional packs. The message for an unknown pack id names the country packs and counts the regional ones.
+
 ## 0.2.0 (2026-12-30)
 
 ### Licence

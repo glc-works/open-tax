@@ -1,0 +1,645 @@
+{
+  "$schema": "../../schemas/regime.schema.json",
+  "schema_version": "1.1.0",
+  "pack_id": "id-32",
+  "jurisdiction": {
+    "code": "ID",
+    "name": "Jawa Barat, Indonesia",
+    "official_name": "Provinsi Jawa Barat",
+    "subdivision": "ID-JB"
+  },
+  "currency": "IDR",
+  "authority": {
+    "id": "id-32-gov",
+    "name": "Pemerintah Provinsi Jawa Barat"
+  },
+  "maintainer": {
+    "name": "Open-Tax contributors",
+    "github": "glc-works/open-tax",
+    "url": "https://github.com/glc-works/open-tax"
+  },
+  "instruments": [
+    {
+      "id": "perda-9-2023",
+      "instrument": "Perda Provinsi Jawa Barat 9/2023",
+      "title": "Pajak Daerah dan Retribusi Daerah",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2024-01-01",
+      "source_url": "https://bapenda.jabarprov.go.id/wp-content/uploads/2024/07/PERDA_NO_9_TAHUN_2023_TTG_PAJAK_DAERAH_DAN_RETRIBUSI_DAERAH.pdf",
+      "verification": {
+        "status": "verified_starter",
+        "reviewed_on": "2026-12-30",
+        "notes": "Amendments were looked for in web searches and on the regional legal site. A late one may be missing."
+      },
+      "notes": "PKB, BBNKB and opsen start on 2025-01-05."
+    }
+  ],
+  "semantic_mappings": [
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pkb",
+      "local_name": "PKB",
+      "rule": "Motor vehicle tax (PKB). For: First vehicle of an individual, every vehicle of an entity."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pkb-second-vehicle",
+      "local_name": "PKB",
+      "rule": "Motor vehicle tax (PKB). For: Second vehicle, private individual."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pkb-third-vehicle",
+      "local_name": "PKB",
+      "rule": "Motor vehicle tax (PKB). For: Third vehicle, private individual."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pkb-fourth-vehicle",
+      "local_name": "PKB",
+      "rule": "Motor vehicle tax (PKB). For: Fourth vehicle, private individual."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pkb-fifth-vehicle",
+      "local_name": "PKB",
+      "rule": "Motor vehicle tax (PKB). For: Fifth vehicle and later, private individual."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pkb-public-transport-and-social",
+      "local_name": "PKB",
+      "rule": "Motor vehicle tax (PKB). For: Public transport, employee and school transport, ambulance, fire service, social and religious use, government."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-bbnkb",
+      "local_name": "BBNKB",
+      "rule": "Vehicle ownership transfer duty. For: First transfer."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-bbnkb-public-transport",
+      "local_name": "BBNKB",
+      "rule": "Vehicle ownership transfer duty. For: First transfer, public transport vehicle."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-heavy-equipment",
+      "local_name": "Pajak Alat Berat",
+      "rule": "Heavy equipment tax. For: Ownership or control of heavy equipment."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-surface-water",
+      "local_name": "Pajak Air Permukaan",
+      "rule": "Surface water tax. For: All taxable use of surface water."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-opsen-mblb",
+      "local_name": "Opsen Pajak MBLB",
+      "rule": "Surcharge for the province, on top of the minerals tax. For: Opsen on MBLB tax."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-fuel",
+      "local_name": "PBBKB",
+      "rule": "Motor fuel tax."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-fuel-public-transport",
+      "local_name": "PBBKB",
+      "rule": "Motor fuel tax. For: Fuel for public transport vehicles."
+    }
+  ],
+  "taxes": [
+    {
+      "id": "pajak-daerah",
+      "name": "Regional taxes",
+      "local_name": "Pajak Daerah",
+      "kind": "other",
+      "treatments": [
+        {
+          "id": "daerah-pkb",
+          "name": "Motor vehicle tax (PKB): First vehicle of an individual, every vehicle of an entity",
+          "local_name": "PKB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pkb-20250105",
+              "effective_from": "2025-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.0112",
+                "base_formula": "vehicle sale value (NJKB) times the weight factor"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi Jawa Barat 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://bapenda.jabarprov.go.id/wp-content/uploads/2024/07/PERDA_NO_9_TAHUN_2023_TTG_PAJAK_DAERAH_DAN_RETRIBUSI_DAERAH.pdf",
+                  "pinpoint": "Pasal 7 ayat (1)",
+                  "publisher": "Pemerintah Provinsi Jawa Barat"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          },
+          "notes": "Pasal 119 ayat (1) names 2025-01-01 for this tariff and ayat (2) 2025-01-05 for the PKB and BBNKB provisions."
+        },
+        {
+          "id": "daerah-pkb-second-vehicle",
+          "name": "Motor vehicle tax (PKB): Second vehicle, private individual",
+          "local_name": "PKB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pkb-second-vehicle-20250105",
+              "effective_from": "2025-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.0162",
+                "base_formula": "vehicle sale value (NJKB) times the weight factor"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi Jawa Barat 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://bapenda.jabarprov.go.id/wp-content/uploads/2024/07/PERDA_NO_9_TAHUN_2023_TTG_PAJAK_DAERAH_DAN_RETRIBUSI_DAERAH.pdf",
+                  "pinpoint": "Pasal 7 ayat (2)",
+                  "publisher": "Pemerintah Provinsi Jawa Barat"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          },
+          "notes": "Not for entities (Pasal 7 ayat (5))"
+        },
+        {
+          "id": "daerah-pkb-third-vehicle",
+          "name": "Motor vehicle tax (PKB): Third vehicle, private individual",
+          "local_name": "PKB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pkb-third-vehicle-20250105",
+              "effective_from": "2025-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.0212",
+                "base_formula": "vehicle sale value (NJKB) times the weight factor"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi Jawa Barat 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://bapenda.jabarprov.go.id/wp-content/uploads/2024/07/PERDA_NO_9_TAHUN_2023_TTG_PAJAK_DAERAH_DAN_RETRIBUSI_DAERAH.pdf",
+                  "pinpoint": "Pasal 7 ayat (2)",
+                  "publisher": "Pemerintah Provinsi Jawa Barat"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          },
+          "notes": "Not for entities (Pasal 7 ayat (5))"
+        },
+        {
+          "id": "daerah-pkb-fourth-vehicle",
+          "name": "Motor vehicle tax (PKB): Fourth vehicle, private individual",
+          "local_name": "PKB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pkb-fourth-vehicle-20250105",
+              "effective_from": "2025-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.0262",
+                "base_formula": "vehicle sale value (NJKB) times the weight factor"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi Jawa Barat 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://bapenda.jabarprov.go.id/wp-content/uploads/2024/07/PERDA_NO_9_TAHUN_2023_TTG_PAJAK_DAERAH_DAN_RETRIBUSI_DAERAH.pdf",
+                  "pinpoint": "Pasal 7 ayat (2)",
+                  "publisher": "Pemerintah Provinsi Jawa Barat"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          },
+          "notes": "Not for entities (Pasal 7 ayat (5))"
+        },
+        {
+          "id": "daerah-pkb-fifth-vehicle",
+          "name": "Motor vehicle tax (PKB): Fifth vehicle and later, private individual",
+          "local_name": "PKB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pkb-fifth-vehicle-20250105",
+              "effective_from": "2025-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.0312",
+                "base_formula": "vehicle sale value (NJKB) times the weight factor"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi Jawa Barat 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://bapenda.jabarprov.go.id/wp-content/uploads/2024/07/PERDA_NO_9_TAHUN_2023_TTG_PAJAK_DAERAH_DAN_RETRIBUSI_DAERAH.pdf",
+                  "pinpoint": "Pasal 7 ayat (2)",
+                  "publisher": "Pemerintah Provinsi Jawa Barat"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          },
+          "notes": "Not for entities (Pasal 7 ayat (5))"
+        },
+        {
+          "id": "daerah-pkb-public-transport-and-social",
+          "name": "Motor vehicle tax (PKB): Public transport, employee and school transport, ambulance, fire service, social and religious use, government",
+          "local_name": "PKB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pkb-public-transport-and-social-20250105",
+              "effective_from": "2025-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.005",
+                "base_formula": "vehicle sale value (NJKB) times the weight factor"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi Jawa Barat 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://bapenda.jabarprov.go.id/wp-content/uploads/2024/07/PERDA_NO_9_TAHUN_2023_TTG_PAJAK_DAERAH_DAN_RETRIBUSI_DAERAH.pdf",
+                  "pinpoint": "Pasal 7 ayat (4)",
+                  "publisher": "Pemerintah Provinsi Jawa Barat"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          },
+          "notes": "Grouped label; the Perda lists the exact uses."
+        },
+        {
+          "id": "daerah-bbnkb",
+          "name": "Vehicle ownership transfer duty",
+          "local_name": "BBNKB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-bbnkb-20250105",
+              "effective_from": "2025-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.12",
+                "base_formula": "vehicle sale value (NJKB)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi Jawa Barat 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://bapenda.jabarprov.go.id/wp-content/uploads/2024/07/PERDA_NO_9_TAHUN_2023_TTG_PAJAK_DAERAH_DAN_RETRIBUSI_DAERAH.pdf",
+                  "pinpoint": "Pasal 14 ayat (1) huruf a",
+                  "publisher": "Pemerintah Provinsi Jawa Barat"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          },
+          "notes": "Pasal 119 ayat (1) names 2025-01-01 for this tariff and ayat (2) 2025-01-05 for the PKB and BBNKB provisions."
+        },
+        {
+          "id": "daerah-bbnkb-public-transport",
+          "name": "Vehicle ownership transfer duty: First transfer, public transport vehicle",
+          "local_name": "BBNKB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-bbnkb-public-transport-20250105",
+              "effective_from": "2025-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.088",
+                "base_formula": "vehicle sale value (NJKB)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi Jawa Barat 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://bapenda.jabarprov.go.id/wp-content/uploads/2024/07/PERDA_NO_9_TAHUN_2023_TTG_PAJAK_DAERAH_DAN_RETRIBUSI_DAERAH.pdf",
+                  "pinpoint": "Pasal 14 ayat (1) huruf b",
+                  "publisher": "Pemerintah Provinsi Jawa Barat"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          },
+          "notes": "Pasal 119 ayat (1) names 2025-01-01 for this tariff and ayat (2) 2025-01-05 for the PKB and BBNKB provisions."
+        },
+        {
+          "id": "daerah-heavy-equipment",
+          "name": "Heavy equipment tax",
+          "local_name": "Pajak Alat Berat",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-heavy-equipment-20240101",
+              "effective_from": "2024-01-01",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.002",
+                "base_formula": "equipment sale value"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi Jawa Barat 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://bapenda.jabarprov.go.id/wp-content/uploads/2024/07/PERDA_NO_9_TAHUN_2023_TTG_PAJAK_DAERAH_DAN_RETRIBUSI_DAERAH.pdf",
+                  "pinpoint": "Pasal 20",
+                  "publisher": "Pemerintah Provinsi Jawa Barat"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-surface-water",
+          "name": "Surface water tax",
+          "local_name": "Pajak Air Permukaan",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-surface-water-20240101",
+              "effective_from": "2024-01-01",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "acquisition value of the surface water (NPAP)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi Jawa Barat 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://bapenda.jabarprov.go.id/wp-content/uploads/2024/07/PERDA_NO_9_TAHUN_2023_TTG_PAJAK_DAERAH_DAN_RETRIBUSI_DAERAH.pdf",
+                  "pinpoint": "Pasal 32",
+                  "publisher": "Pemerintah Provinsi Jawa Barat"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-opsen-mblb",
+          "name": "Surcharge on non-metal minerals tax",
+          "local_name": "Opsen Pajak MBLB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-opsen-mblb-20250105",
+              "effective_from": "2025-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.25",
+                "base_formula": "minerals tax payable"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi Jawa Barat 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://bapenda.jabarprov.go.id/wp-content/uploads/2024/07/PERDA_NO_9_TAHUN_2023_TTG_PAJAK_DAERAH_DAN_RETRIBUSI_DAERAH.pdf",
+                  "pinpoint": "Pasal 43",
+                  "publisher": "Pemerintah Provinsi Jawa Barat"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-fuel",
+          "name": "Motor fuel tax",
+          "local_name": "PBBKB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-fuel-20240101",
+              "effective_from": "2024-01-01",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.05",
+                "base_formula": "fuel sale value before PPN"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi Jawa Barat 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://bapenda.jabarprov.go.id/wp-content/uploads/2024/07/PERDA_NO_9_TAHUN_2023_TTG_PAJAK_DAERAH_DAN_RETRIBUSI_DAERAH.pdf",
+                  "pinpoint": "Pasal 27 ayat (1)",
+                  "publisher": "Pemerintah Provinsi Jawa Barat"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-fuel-public-transport",
+          "name": "Motor fuel tax: Fuel for public transport vehicles",
+          "local_name": "PBBKB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-fuel-public-transport-20240101",
+              "effective_from": "2024-01-01",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.025",
+                "base_formula": "fuel sale value before PPN"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi Jawa Barat 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://bapenda.jabarprov.go.id/wp-content/uploads/2024/07/PERDA_NO_9_TAHUN_2023_TTG_PAJAK_DAERAH_DAN_RETRIBUSI_DAERAH.pdf",
+                  "pinpoint": "Pasal 27 ayat (2)",
+                  "publisher": "Pemerintah Provinsi Jawa Barat"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          },
+          "notes": "The Perda states 50 percent of the rate for private vehicles; the figure is that half."
+        }
+      ]
+    }
+  ],
+  "notes": "Regional taxes of Jawa Barat, from its own regulation (Perda). National taxes are in the pack id. Silence means not encoded, not zero. Temporary reductions and amnesties by the head of the region are not encoded."
+}

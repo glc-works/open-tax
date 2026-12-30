@@ -1,0 +1,922 @@
+{
+  "$schema": "../../schemas/regime.schema.json",
+  "schema_version": "1.1.0",
+  "pack_id": "id-3674",
+  "jurisdiction": {
+    "code": "ID",
+    "name": "Kota Tangerang Selatan, Indonesia",
+    "official_name": "Kota Tangerang Selatan",
+    "subdivision": "36.74"
+  },
+  "currency": "IDR",
+  "authority": {
+    "id": "id-3674-gov",
+    "name": "Pemerintah Kota Tangerang Selatan"
+  },
+  "maintainer": {
+    "name": "Open-Tax contributors",
+    "github": "glc-works/open-tax",
+    "url": "https://github.com/glc-works/open-tax"
+  },
+  "instruments": [
+    {
+      "id": "perda-10-2023",
+      "instrument": "Perda Kota Tangerang Selatan 10/2023",
+      "title": "Pajak Daerah dan Retribusi Daerah",
+      "status": "amended",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2024-01-01",
+      "amended_by": [
+        {
+          "instrument": "Perda Kota Tangerang Selatan 1/2025",
+          "instrument_id": "perda-1-2025",
+          "effective_from": "2025-03-04"
+        }
+      ],
+      "source_url": "https://peraturan.bpk.go.id/Download/349197/PERDA%20NOMOR%2010%20TAHUN%202023.pdf",
+      "verification": {
+        "status": "verified_starter",
+        "reviewed_on": "2026-12-30",
+        "notes": "Amendments were looked for in web searches and on the regional legal site. A late one may be missing."
+      }
+    },
+    {
+      "id": "perda-1-2025",
+      "instrument": "Perda Kota Tangerang Selatan 1/2025",
+      "title": "Pajak Daerah dan Retribusi Daerah, perubahan",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2025-03-04",
+      "source_url": "https://peraturan.bpk.go.id/Download/383271/perda-1-tahun-2025-bt-lamp-ok.pdf?embed=True",
+      "verification": {
+        "status": "verified_starter",
+        "reviewed_on": "2026-12-30",
+        "notes": "Amendments were looked for in web searches and on the regional legal site. A late one may be missing."
+      }
+    }
+  ],
+  "semantic_mappings": [
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbb-p2",
+      "local_name": "PBB-P2",
+      "rule": "Rural and urban land and building tax (PBB-P2)."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbb-p2-food-land",
+      "local_name": "PBB-P2",
+      "rule": "Rural and urban land and building tax (PBB-P2). For: land for food production and livestock."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-bphtb",
+      "local_name": "BPHTB",
+      "rule": "Acquisition of land and building rights (BPHTB). For: general; first acquisition by the taxpayer in the region."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-bphtb-inheritance",
+      "local_name": "BPHTB",
+      "rule": "Acquisition of land and building rights (BPHTB). For: inheritance or bequest within the family line set by the Perda, incl. spouse."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-bphtb-final-court-decision",
+      "local_name": "BPHTB",
+      "rule": "Acquisition of land and building rights (BPHTB). For: final court decision."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-food",
+      "local_name": "PBJT Makanan dan/atau Minuman",
+      "rule": "Food and drink served by restaurants and caterers. This replaces PPN on the same supply; do not charge both. For: turnover above the limit, per month."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-hotel",
+      "local_name": "PBJT Jasa Perhotelan",
+      "rule": "Accommodation and supporting hotel services. This replaces PPN on the same supply."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-parking",
+      "local_name": "PBJT Jasa Parkir",
+      "rule": "Provision of parking places and valet services outside the exclusions of Pasal 54 of UU 1/2022."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-entertainment",
+      "local_name": "PBJT Jasa Kesenian dan Hiburan",
+      "rule": "Arts and entertainment other than discotheques, karaoke, night clubs, bars and steam baths or spas. For: arts and entertainment not listed at another rate."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-nightlife-discotheque-club-bar",
+      "local_name": "PBJT Hiburan Tertentu",
+      "rule": "Discotheques, karaoke, night clubs and bars. The regulation also names steam baths and spas where the line below says so; on 3 January 2025 the Constitutional Court (19/PUU-XXII/2024) limited that to spas outside traditional health services. For: diskotek, kelab malam, bar."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-nightlife-karaoke-spa",
+      "local_name": "PBJT Hiburan Tertentu",
+      "rule": "Discotheques, karaoke, night clubs and bars. The regulation also names steam baths and spas where the line below says so; on 3 January 2025 the Constitutional Court (19/PUU-XXII/2024) limited that to spas outside traditional health services. For: karaoke, mandi uap/spa."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity-450-va",
+      "local_name": "PBJT Tenaga Listrik",
+      "rule": "Electricity from PLN or another source, other than use by industry and oil and gas mining, and other than own generation. For: 450 VA."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity-900-1300-va",
+      "local_name": "PBJT Tenaga Listrik",
+      "rule": "Electricity from PLN or another source, other than use by industry and oil and gas mining, and other than own generation. For: 900-1,300 VA."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity-2200-va-and-above",
+      "local_name": "PBJT Tenaga Listrik",
+      "rule": "Electricity from PLN or another source, other than use by industry and oil and gas mining, and other than own generation. For: 2,200 VA and above."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity-industry",
+      "local_name": "PBJT Tenaga Listrik, industri",
+      "rule": "Electricity bought from another source, such as PLN, and used by industry or by oil and gas mining."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity-own",
+      "local_name": "PBJT Tenaga Listrik, dihasilkan sendiri",
+      "rule": "Self-generated electricity (PBJT). For: self-generated."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-reklame",
+      "local_name": "Pajak Reklame",
+      "rule": "Advertising tax."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-groundwater",
+      "local_name": "Pajak Air Tanah",
+      "rule": "Groundwater tax."
+    }
+  ],
+  "taxes": [
+    {
+      "id": "pajak-daerah",
+      "name": "Regional taxes",
+      "local_name": "Pajak Daerah",
+      "kind": "other",
+      "treatments": [
+        {
+          "id": "daerah-pbb-p2",
+          "name": "Rural and urban land and building tax (PBB-P2)",
+          "local_name": "PBB-P2",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "parameters": [
+            {
+              "id": "njoptkp",
+              "name": "Non-taxable value (NJOPTKP)",
+              "value": "10000000",
+              "unit": "IDR"
+            }
+          ],
+          "rates": [
+            {
+              "id": "daerah-pbb-p2-20260101",
+              "effective_from": "2026-01-01",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.003",
+                "base_formula": "(20%-100%, set by the head of the region) of (NJOP less NJOPTKP)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Tangerang Selatan 1/2025",
+                  "instrument_id": "perda-1-2025",
+                  "url": "https://peraturan.bpk.go.id/Download/383271/perda-1-tahun-2025-bt-lamp-ok.pdf?embed=True",
+                  "pinpoint": "Pasal 7 ayat (1) and Pasal 171 ayat (7) as amended; Pasal 5 ayat (3) of Perda 10/2023",
+                  "publisher": "Pemerintah Kota Tangerang Selatan"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbb-p2-food-land",
+          "name": "Rural and urban land and building tax (PBB-P2): land for food production and livestock",
+          "local_name": "PBB-P2",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "parameters": [
+            {
+              "id": "njoptkp",
+              "name": "Non-taxable value (NJOPTKP)",
+              "value": "10000000",
+              "unit": "IDR"
+            }
+          ],
+          "rates": [
+            {
+              "id": "daerah-pbb-p2-food-land-20260101",
+              "effective_from": "2026-01-01",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.0015",
+                "base_formula": "(20%-100%, set by the head of the region) of (NJOP less NJOPTKP)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Tangerang Selatan 1/2025",
+                  "instrument_id": "perda-1-2025",
+                  "url": "https://peraturan.bpk.go.id/Download/383271/perda-1-tahun-2025-bt-lamp-ok.pdf?embed=True",
+                  "pinpoint": "Pasal 7 ayat (2) as amended",
+                  "publisher": "Pemerintah Kota Tangerang Selatan"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-bphtb",
+          "name": "Acquisition of land and building rights (BPHTB)",
+          "local_name": "BPHTB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "parameters": [
+            {
+              "id": "npoptkp",
+              "name": "Non-taxable value (NPOPTKP)",
+              "value": "80000000",
+              "unit": "IDR"
+            }
+          ],
+          "rates": [
+            {
+              "id": "daerah-bphtb-20240101",
+              "effective_from": "2024-01-01",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.05",
+                "base_formula": "acquisition value (NPOP) less NPOPTKP"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Tangerang Selatan 10/2023",
+                  "instrument_id": "perda-10-2023",
+                  "url": "https://peraturan.bpk.go.id/Download/349197/PERDA%20NOMOR%2010%20TAHUN%202023.pdf",
+                  "pinpoint": "Pasal 13; Pasal 12 ayat (4)-(5)",
+                  "publisher": "Pemerintah Kota Tangerang Selatan"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-bphtb-inheritance",
+          "name": "Acquisition of land and building rights (BPHTB): inheritance or bequest within the family line set by the Perda, incl. spouse",
+          "local_name": "BPHTB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "parameters": [
+            {
+              "id": "npoptkp",
+              "name": "Non-taxable value (NPOPTKP)",
+              "value": "300000000",
+              "unit": "IDR"
+            }
+          ],
+          "rates": [
+            {
+              "id": "daerah-bphtb-inheritance-20240101",
+              "effective_from": "2024-01-01",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.025",
+                "base_formula": "acquisition value (NPOP) less NPOPTKP"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Tangerang Selatan 10/2023",
+                  "instrument_id": "perda-10-2023",
+                  "url": "https://peraturan.bpk.go.id/Download/349197/PERDA%20NOMOR%2010%20TAHUN%202023.pdf",
+                  "pinpoint": "Pasal 13; Pasal 12 ayat (4)-(5)",
+                  "publisher": "Pemerintah Kota Tangerang Selatan"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-bphtb-final-court-decision",
+          "name": "Acquisition of land and building rights (BPHTB): final court decision",
+          "local_name": "BPHTB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-bphtb-final-court-decision-20240101",
+              "effective_from": "2024-01-01",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.001",
+                "base_formula": "acquisition value (NPOP) less NPOPTKP"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Tangerang Selatan 10/2023",
+                  "instrument_id": "perda-10-2023",
+                  "url": "https://peraturan.bpk.go.id/Download/349197/PERDA%20NOMOR%2010%20TAHUN%202023.pdf",
+                  "pinpoint": "Pasal 13 ayat (2) huruf b",
+                  "publisher": "Pemerintah Kota Tangerang Selatan"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          },
+          "notes": "The NPOPTKP was not found in the text read."
+        },
+        {
+          "id": "daerah-pbjt-food",
+          "name": "Restaurant food and drink (PBJT)",
+          "local_name": "PBJT Makanan dan/atau Minuman",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "parameters": [
+            {
+              "id": "turnover-limit",
+              "name": "Sellers with a turnover below this amount are outside the tax",
+              "value": "15000000",
+              "unit": "IDR per month"
+            }
+          ],
+          "rates": [
+            {
+              "id": "daerah-pbjt-food-20240101",
+              "effective_from": "2024-01-01",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Tangerang Selatan 10/2023",
+                  "instrument_id": "perda-10-2023",
+                  "url": "https://peraturan.bpk.go.id/Download/349197/PERDA%20NOMOR%2010%20TAHUN%202023.pdf",
+                  "pinpoint": "Pasal 26 ayat (1); Pasal 18 ayat (2) huruf a",
+                  "publisher": "Pemerintah Kota Tangerang Selatan"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-hotel",
+          "name": "Hotel services (PBJT)",
+          "local_name": "PBJT Jasa Perhotelan",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-hotel-20240101",
+              "effective_from": "2024-01-01",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Tangerang Selatan 10/2023",
+                  "instrument_id": "perda-10-2023",
+                  "url": "https://peraturan.bpk.go.id/Download/349197/PERDA%20NOMOR%2010%20TAHUN%202023.pdf",
+                  "pinpoint": "Pasal 26 ayat (1)",
+                  "publisher": "Pemerintah Kota Tangerang Selatan"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-parking",
+          "name": "Parking services (PBJT)",
+          "local_name": "PBJT Jasa Parkir",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-parking-20240101",
+              "effective_from": "2024-01-01",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Tangerang Selatan 10/2023",
+                  "instrument_id": "perda-10-2023",
+                  "url": "https://peraturan.bpk.go.id/Download/349197/PERDA%20NOMOR%2010%20TAHUN%202023.pdf",
+                  "pinpoint": "Pasal 26 ayat (1)",
+                  "publisher": "Pemerintah Kota Tangerang Selatan"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-entertainment",
+          "name": "Arts and entertainment (PBJT)",
+          "local_name": "PBJT Jasa Kesenian dan Hiburan",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-entertainment-20240101",
+              "effective_from": "2024-01-01",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Tangerang Selatan 10/2023",
+                  "instrument_id": "perda-10-2023",
+                  "url": "https://peraturan.bpk.go.id/Download/349197/PERDA%20NOMOR%2010%20TAHUN%202023.pdf",
+                  "pinpoint": "Pasal 26 ayat (1)",
+                  "publisher": "Pemerintah Kota Tangerang Selatan"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-nightlife-discotheque-club-bar",
+          "name": "Discotheques, karaoke, night clubs and bars (PBJT): diskotek, kelab malam, bar",
+          "local_name": "PBJT Hiburan Tertentu",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-nightlife-discotheque-club-bar-20240101",
+              "effective_from": "2024-01-01",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.50",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Tangerang Selatan 10/2023",
+                  "instrument_id": "perda-10-2023",
+                  "url": "https://peraturan.bpk.go.id/Download/349197/PERDA%20NOMOR%2010%20TAHUN%202023.pdf",
+                  "pinpoint": "Pasal 26 ayat (2)",
+                  "publisher": "Pemerintah Kota Tangerang Selatan"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-nightlife-karaoke-spa",
+          "name": "Discotheques, karaoke, night clubs and bars (PBJT): karaoke, mandi uap/spa",
+          "local_name": "PBJT Hiburan Tertentu",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-nightlife-karaoke-spa-20240101",
+              "effective_from": "2024-01-01",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.40",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Tangerang Selatan 10/2023",
+                  "instrument_id": "perda-10-2023",
+                  "url": "https://peraturan.bpk.go.id/Download/349197/PERDA%20NOMOR%2010%20TAHUN%202023.pdf",
+                  "pinpoint": "Pasal 26 ayat (2)",
+                  "publisher": "Pemerintah Kota Tangerang Selatan"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity-450-va",
+          "name": "Electricity used by households and businesses (PBJT): 450 VA",
+          "local_name": "PBJT Tenaga Listrik",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-450-va-20240101",
+              "effective_from": "2024-01-01",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0",
+                "base_formula": "amount paid for electricity"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Tangerang Selatan 10/2023",
+                  "instrument_id": "perda-10-2023",
+                  "url": "https://peraturan.bpk.go.id/Download/349197/PERDA%20NOMOR%2010%20TAHUN%202023.pdf",
+                  "pinpoint": "Pasal 26 ayat (3) huruf a",
+                  "publisher": "Pemerintah Kota Tangerang Selatan"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity-900-1300-va",
+          "name": "Electricity used by households and businesses (PBJT): 900-1,300 VA",
+          "local_name": "PBJT Tenaga Listrik",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-900-1300-va-20240101",
+              "effective_from": "2024-01-01",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.03",
+                "base_formula": "amount paid for electricity"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Tangerang Selatan 10/2023",
+                  "instrument_id": "perda-10-2023",
+                  "url": "https://peraturan.bpk.go.id/Download/349197/PERDA%20NOMOR%2010%20TAHUN%202023.pdf",
+                  "pinpoint": "Pasal 26 ayat (3) huruf a",
+                  "publisher": "Pemerintah Kota Tangerang Selatan"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity-2200-va-and-above",
+          "name": "Electricity used by households and businesses (PBJT): 2,200 VA and above",
+          "local_name": "PBJT Tenaga Listrik",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-2200-va-and-above-20240101",
+              "effective_from": "2024-01-01",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.06",
+                "base_formula": "amount paid for electricity"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Tangerang Selatan 10/2023",
+                  "instrument_id": "perda-10-2023",
+                  "url": "https://peraturan.bpk.go.id/Download/349197/PERDA%20NOMOR%2010%20TAHUN%202023.pdf",
+                  "pinpoint": "Pasal 26 ayat (3) huruf a",
+                  "publisher": "Pemerintah Kota Tangerang Selatan"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity-industry",
+          "name": "Electricity used by industry and oil and gas mining (PBJT)",
+          "local_name": "PBJT Tenaga Listrik, industri",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-industry-20240101",
+              "effective_from": "2024-01-01",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.025",
+                "base_formula": "amount paid for electricity"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Tangerang Selatan 10/2023",
+                  "instrument_id": "perda-10-2023",
+                  "url": "https://peraturan.bpk.go.id/Download/349197/PERDA%20NOMOR%2010%20TAHUN%202023.pdf",
+                  "pinpoint": "Pasal 26 ayat (3)",
+                  "publisher": "Pemerintah Kota Tangerang Selatan"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity-own",
+          "name": "Self-generated electricity (PBJT)",
+          "local_name": "PBJT Tenaga Listrik, dihasilkan sendiri",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-own-20240101",
+              "effective_from": "2024-01-01",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.015",
+                "base_formula": "value of the electricity generated"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Tangerang Selatan 10/2023",
+                  "instrument_id": "perda-10-2023",
+                  "url": "https://peraturan.bpk.go.id/Download/349197/PERDA%20NOMOR%2010%20TAHUN%202023.pdf",
+                  "pinpoint": "Pasal 26 ayat (3)",
+                  "publisher": "Pemerintah Kota Tangerang Selatan"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-reklame",
+          "name": "Advertising tax",
+          "local_name": "Pajak Reklame",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-reklame-20240101",
+              "effective_from": "2024-01-01",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.25",
+                "base_formula": "rental value of the advertisement (NSR)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Tangerang Selatan 10/2023",
+                  "instrument_id": "perda-10-2023",
+                  "url": "https://peraturan.bpk.go.id/Download/349197/PERDA%20NOMOR%2010%20TAHUN%202023.pdf",
+                  "pinpoint": "Pasal 32",
+                  "publisher": "Pemerintah Kota Tangerang Selatan"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-groundwater",
+          "name": "Groundwater tax",
+          "local_name": "Pajak Air Tanah",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-groundwater-20240101",
+              "effective_from": "2024-01-01",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.20",
+                "base_formula": "acquisition value of the groundwater (NPA)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Tangerang Selatan 10/2023",
+                  "instrument_id": "perda-10-2023",
+                  "url": "https://peraturan.bpk.go.id/Download/349197/PERDA%20NOMOR%2010%20TAHUN%202023.pdf",
+                  "pinpoint": "Pasal 38",
+                  "publisher": "Pemerintah Kota Tangerang Selatan"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        }
+      ]
+    }
+  ],
+  "notes": "Regional taxes of Kota Tangerang Selatan, from its own regulation (Perda). National taxes are in the pack id. Silence means not encoded, not zero. Temporary reductions and amnesties by the head of the region are not encoded."
+}

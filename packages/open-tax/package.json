@@ -1,6 +1,6 @@
 {
   "name": "open-tax",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Open-Tax jurisdiction packs with a loader, a date lookup and a validator: effective-dated tax treatments, policy diffs, and filing dictionaries.",
   "license": "MPL-2.0",
   "private": false,

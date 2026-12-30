@@ -1,0 +1,1221 @@
+{
+  "$schema": "../../schemas/regime.schema.json",
+  "schema_version": "1.1.0",
+  "pack_id": "id-31",
+  "jurisdiction": {
+    "code": "ID",
+    "name": "DKI Jakarta, Indonesia",
+    "official_name": "Provinsi DKI Jakarta",
+    "subdivision": "ID-JK"
+  },
+  "currency": "IDR",
+  "authority": {
+    "id": "id-31-gov",
+    "name": "Pemerintah Provinsi DKI Jakarta"
+  },
+  "maintainer": {
+    "name": "Open-Tax contributors",
+    "github": "glc-works/open-tax",
+    "url": "https://github.com/glc-works/open-tax"
+  },
+  "instruments": [
+    {
+      "id": "perda-1-2024",
+      "instrument": "Perda Provinsi DKI Jakarta 1/2024",
+      "title": "Pajak Daerah dan Retribusi Daerah",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2024-01-05",
+      "source_url": "https://api-rsudbudhiasih.jakarta.go.id/filemanagement/media/website/PDF/E.%20Keputusan%20Gubernur/E.4%20Perda%20Nomor%201%20Tahun%202024%20Tentang%20Pajak%20Dan%20Retribusi%20Daerah.pdf",
+      "verification": {
+        "status": "verified_starter",
+        "reviewed_on": "2026-12-30",
+        "notes": "Amendments were looked for in web searches and on the regional legal site. A late one may be missing."
+      },
+      "notes": "PKB, BBNKB and opsen start on 2025-01-05."
+    }
+  ],
+  "semantic_mappings": [
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pkb",
+      "local_name": "PKB",
+      "rule": "Motor vehicle tax (PKB). For: First vehicle, private individual."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pkb-second-vehicle",
+      "local_name": "PKB",
+      "rule": "Motor vehicle tax (PKB). For: Second vehicle, private individual."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pkb-third-vehicle",
+      "local_name": "PKB",
+      "rule": "Motor vehicle tax (PKB). For: Third vehicle, private individual."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pkb-fourth-vehicle",
+      "local_name": "PKB",
+      "rule": "Motor vehicle tax (PKB). For: Fourth vehicle, private individual."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pkb-fifth-vehicle",
+      "local_name": "PKB",
+      "rule": "Motor vehicle tax (PKB). For: Fifth vehicle and later, private individual."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pkb-entity",
+      "local_name": "PKB",
+      "rule": "Motor vehicle tax (PKB). For: Entity (badan), every vehicle."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pkb-public-transport-and-social",
+      "local_name": "PKB",
+      "rule": "Motor vehicle tax (PKB). For: Public transport, employee and school transport, ambulance, fire service, social and religious use, government."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-bbnkb",
+      "local_name": "BBNKB",
+      "rule": "Vehicle ownership transfer duty. For: First transfer."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-heavy-equipment",
+      "local_name": "Pajak Alat Berat",
+      "rule": "Heavy equipment tax. For: Ownership or control of heavy equipment."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-fuel",
+      "local_name": "PBBKB",
+      "rule": "Motor fuel tax."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-fuel-public-transport",
+      "local_name": "PBBKB",
+      "rule": "Motor fuel tax. For: Fuel for public transport vehicles."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-cigarette",
+      "local_name": "Pajak Rokok",
+      "rule": "Collected with the cigarette excise, on top of it. For: Cigarettes."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbb-p2",
+      "local_name": "PBB-P2",
+      "rule": "Rural and urban land and building tax (PBB-P2). For: Land and buildings, general."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbb-p2-food-land",
+      "local_name": "PBB-P2",
+      "rule": "Rural and urban land and building tax (PBB-P2). For: Land for food production and livestock."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-bphtb",
+      "local_name": "BPHTB",
+      "rule": "Acquisition of land and building rights (BPHTB). For: All acquisitions."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-food",
+      "local_name": "PBJT Makanan dan/atau Minuman",
+      "rule": "Food and drink served by restaurants and caterers. This replaces PPN on the same supply; do not charge both. For: Food and drink."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-hotel",
+      "local_name": "PBJT Jasa Perhotelan",
+      "rule": "Accommodation and supporting hotel services. This replaces PPN on the same supply. For: Hotel services."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-parking",
+      "local_name": "PBJT Jasa Parkir",
+      "rule": "Provision of parking places and valet services outside the exclusions of Pasal 54 of UU 1/2022. For: Parking services."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-entertainment",
+      "local_name": "PBJT Jasa Kesenian dan Hiburan",
+      "rule": "Arts and entertainment other than discotheques, karaoke, night clubs, bars and steam baths or spas. For: Arts and entertainment, all kinds other than nightlife."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-nightlife",
+      "local_name": "PBJT Hiburan Tertentu",
+      "rule": "Discotheques, karaoke, night clubs and bars. The regulation also names steam baths and spas where the line below says so; on 3 January 2025 the Constitutional Court (19/PUU-XXII/2024) limited that to spas outside traditional health services. For: Discotheque, karaoke, night club, bar, steam bath and spa."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity-industry",
+      "local_name": "PBJT Tenaga Listrik, industri",
+      "rule": "Electricity bought from another source, such as PLN, and used by industry or by oil and gas mining. For: Electricity from another source used by industry and by oil and gas mining."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity",
+      "local_name": "PBJT Tenaga Listrik",
+      "rule": "Electricity from PLN or another source, other than use by industry and oil and gas mining, and other than own generation. For: Electricity from another source, other users."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity-own",
+      "local_name": "PBJT Tenaga Listrik, dihasilkan sendiri",
+      "rule": "Self-generated electricity (PBJT). For: Self-generated electricity."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-reklame",
+      "local_name": "Pajak Reklame",
+      "rule": "Advertising tax. For: All advertisements."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-groundwater",
+      "local_name": "Pajak Air Tanah",
+      "rule": "Groundwater tax. For: Groundwater."
+    }
+  ],
+  "taxes": [
+    {
+      "id": "pajak-daerah",
+      "name": "Regional taxes",
+      "local_name": "Pajak Daerah",
+      "kind": "other",
+      "treatments": [
+        {
+          "id": "daerah-pkb",
+          "name": "Motor vehicle tax (PKB): First vehicle, private individual",
+          "local_name": "PKB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pkb-20250105",
+              "effective_from": "2025-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.02",
+                "base_formula": "vehicle sale value (NJKB) times the weight factor"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi DKI Jakarta 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://api-rsudbudhiasih.jakarta.go.id/filemanagement/media/website/PDF/E.%20Keputusan%20Gubernur/E.4%20Perda%20Nomor%201%20Tahun%202024%20Tentang%20Pajak%20Dan%20Retribusi%20Daerah.pdf",
+                  "pinpoint": "Pasal 7 ayat (1)",
+                  "publisher": "Pemerintah Provinsi DKI Jakarta"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pkb-second-vehicle",
+          "name": "Motor vehicle tax (PKB): Second vehicle, private individual",
+          "local_name": "PKB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pkb-second-vehicle-20250105",
+              "effective_from": "2025-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.03",
+                "base_formula": "vehicle sale value (NJKB) times the weight factor"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi DKI Jakarta 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://api-rsudbudhiasih.jakarta.go.id/filemanagement/media/website/PDF/E.%20Keputusan%20Gubernur/E.4%20Perda%20Nomor%201%20Tahun%202024%20Tentang%20Pajak%20Dan%20Retribusi%20Daerah.pdf",
+                  "pinpoint": "Pasal 7 ayat (1)",
+                  "publisher": "Pemerintah Provinsi DKI Jakarta"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pkb-third-vehicle",
+          "name": "Motor vehicle tax (PKB): Third vehicle, private individual",
+          "local_name": "PKB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pkb-third-vehicle-20250105",
+              "effective_from": "2025-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.04",
+                "base_formula": "vehicle sale value (NJKB) times the weight factor"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi DKI Jakarta 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://api-rsudbudhiasih.jakarta.go.id/filemanagement/media/website/PDF/E.%20Keputusan%20Gubernur/E.4%20Perda%20Nomor%201%20Tahun%202024%20Tentang%20Pajak%20Dan%20Retribusi%20Daerah.pdf",
+                  "pinpoint": "Pasal 7 ayat (1)",
+                  "publisher": "Pemerintah Provinsi DKI Jakarta"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pkb-fourth-vehicle",
+          "name": "Motor vehicle tax (PKB): Fourth vehicle, private individual",
+          "local_name": "PKB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pkb-fourth-vehicle-20250105",
+              "effective_from": "2025-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.05",
+                "base_formula": "vehicle sale value (NJKB) times the weight factor"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi DKI Jakarta 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://api-rsudbudhiasih.jakarta.go.id/filemanagement/media/website/PDF/E.%20Keputusan%20Gubernur/E.4%20Perda%20Nomor%201%20Tahun%202024%20Tentang%20Pajak%20Dan%20Retribusi%20Daerah.pdf",
+                  "pinpoint": "Pasal 7 ayat (1)",
+                  "publisher": "Pemerintah Provinsi DKI Jakarta"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pkb-fifth-vehicle",
+          "name": "Motor vehicle tax (PKB): Fifth vehicle and later, private individual",
+          "local_name": "PKB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pkb-fifth-vehicle-20250105",
+              "effective_from": "2025-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.06",
+                "base_formula": "vehicle sale value (NJKB) times the weight factor"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi DKI Jakarta 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://api-rsudbudhiasih.jakarta.go.id/filemanagement/media/website/PDF/E.%20Keputusan%20Gubernur/E.4%20Perda%20Nomor%201%20Tahun%202024%20Tentang%20Pajak%20Dan%20Retribusi%20Daerah.pdf",
+                  "pinpoint": "Pasal 7 ayat (1)",
+                  "publisher": "Pemerintah Provinsi DKI Jakarta"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pkb-entity",
+          "name": "Motor vehicle tax (PKB): Entity (badan), every vehicle",
+          "local_name": "PKB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pkb-entity-20250105",
+              "effective_from": "2025-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.02",
+                "base_formula": "vehicle sale value (NJKB) times the weight factor"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi DKI Jakarta 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://api-rsudbudhiasih.jakarta.go.id/filemanagement/media/website/PDF/E.%20Keputusan%20Gubernur/E.4%20Perda%20Nomor%201%20Tahun%202024%20Tentang%20Pajak%20Dan%20Retribusi%20Daerah.pdf",
+                  "pinpoint": "Pasal 7 ayat (3)",
+                  "publisher": "Pemerintah Provinsi DKI Jakarta"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          },
+          "notes": "No progressive rate for entities."
+        },
+        {
+          "id": "daerah-pkb-public-transport-and-social",
+          "name": "Motor vehicle tax (PKB): Public transport, employee and school transport, ambulance, fire service, social and religious use, government",
+          "local_name": "PKB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pkb-public-transport-and-social-20250105",
+              "effective_from": "2025-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.005",
+                "base_formula": "vehicle sale value (NJKB) times the weight factor"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi DKI Jakarta 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://api-rsudbudhiasih.jakarta.go.id/filemanagement/media/website/PDF/E.%20Keputusan%20Gubernur/E.4%20Perda%20Nomor%201%20Tahun%202024%20Tentang%20Pajak%20Dan%20Retribusi%20Daerah.pdf",
+                  "pinpoint": "Pasal 7 ayat (2)",
+                  "publisher": "Pemerintah Provinsi DKI Jakarta"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          },
+          "notes": "Grouped label; the Perda lists the exact uses."
+        },
+        {
+          "id": "daerah-bbnkb",
+          "name": "Vehicle ownership transfer duty",
+          "local_name": "BBNKB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-bbnkb-20250105",
+              "effective_from": "2025-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.125",
+                "base_formula": "vehicle sale value (NJKB)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi DKI Jakarta 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://api-rsudbudhiasih.jakarta.go.id/filemanagement/media/website/PDF/E.%20Keputusan%20Gubernur/E.4%20Perda%20Nomor%201%20Tahun%202024%20Tentang%20Pajak%20Dan%20Retribusi%20Daerah.pdf",
+                  "pinpoint": "Pasal 13",
+                  "publisher": "Pemerintah Provinsi DKI Jakarta"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          },
+          "notes": "No regency or city, so the 20 percent ceiling applies."
+        },
+        {
+          "id": "daerah-heavy-equipment",
+          "name": "Heavy equipment tax",
+          "local_name": "Pajak Alat Berat",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-heavy-equipment-20240105",
+              "effective_from": "2024-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.002",
+                "base_formula": "equipment sale value"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi DKI Jakarta 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://api-rsudbudhiasih.jakarta.go.id/filemanagement/media/website/PDF/E.%20Keputusan%20Gubernur/E.4%20Perda%20Nomor%201%20Tahun%202024%20Tentang%20Pajak%20Dan%20Retribusi%20Daerah.pdf",
+                  "pinpoint": "Pasal 18",
+                  "publisher": "Pemerintah Provinsi DKI Jakarta"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-fuel",
+          "name": "Motor fuel tax",
+          "local_name": "PBBKB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-fuel-20240105",
+              "effective_from": "2024-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "fuel sale value before PPN"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi DKI Jakarta 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://api-rsudbudhiasih.jakarta.go.id/filemanagement/media/website/PDF/E.%20Keputusan%20Gubernur/E.4%20Perda%20Nomor%201%20Tahun%202024%20Tentang%20Pajak%20Dan%20Retribusi%20Daerah.pdf",
+                  "pinpoint": "Pasal 24 ayat (1)",
+                  "publisher": "Pemerintah Provinsi DKI Jakarta"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-fuel-public-transport",
+          "name": "Motor fuel tax: Fuel for public transport vehicles",
+          "local_name": "PBBKB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-fuel-public-transport-20240105",
+              "effective_from": "2024-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.05",
+                "base_formula": "fuel sale value before PPN"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi DKI Jakarta 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://api-rsudbudhiasih.jakarta.go.id/filemanagement/media/website/PDF/E.%20Keputusan%20Gubernur/E.4%20Perda%20Nomor%201%20Tahun%202024%20Tentang%20Pajak%20Dan%20Retribusi%20Daerah.pdf",
+                  "pinpoint": "Pasal 24 ayat (2)",
+                  "publisher": "Pemerintah Provinsi DKI Jakarta"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          },
+          "notes": "The Perda states 50 percent of the rate for private vehicles; the figure is that half."
+        },
+        {
+          "id": "daerah-cigarette",
+          "name": "Regional cigarette tax",
+          "local_name": "Pajak Rokok",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-cigarette-20240105",
+              "effective_from": "2024-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "cigarette excise"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi DKI Jakarta 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://api-rsudbudhiasih.jakarta.go.id/filemanagement/media/website/PDF/E.%20Keputusan%20Gubernur/E.4%20Perda%20Nomor%201%20Tahun%202024%20Tentang%20Pajak%20Dan%20Retribusi%20Daerah.pdf",
+                  "pinpoint": "Pasal 29",
+                  "publisher": "Pemerintah Provinsi DKI Jakarta"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbb-p2",
+          "name": "Rural and urban land and building tax (PBB-P2)",
+          "local_name": "PBB-P2",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "parameters": [
+            {
+              "id": "njoptkp",
+              "name": "Non-taxable value (NJOPTKP), one object per taxpayer",
+              "value": "60000000",
+              "unit": "IDR"
+            }
+          ],
+          "rates": [
+            {
+              "id": "daerah-pbb-p2-20240105",
+              "effective_from": "2024-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.005",
+                "base_formula": "(20%-100%, set by the head of the region) of (NJOP less NJOPTKP)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi DKI Jakarta 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://api-rsudbudhiasih.jakarta.go.id/filemanagement/media/website/PDF/E.%20Keputusan%20Gubernur/E.4%20Perda%20Nomor%201%20Tahun%202024%20Tentang%20Pajak%20Dan%20Retribusi%20Daerah.pdf",
+                  "pinpoint": "Pasal 34 ayat (1); Pasal 33 ayat (4)",
+                  "publisher": "Pemerintah Provinsi DKI Jakarta"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbb-p2-food-land",
+          "name": "Rural and urban land and building tax (PBB-P2): Land for food production and livestock",
+          "local_name": "PBB-P2",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "parameters": [
+            {
+              "id": "njoptkp",
+              "name": "Non-taxable value (NJOPTKP), one object per taxpayer",
+              "value": "60000000",
+              "unit": "IDR"
+            }
+          ],
+          "rates": [
+            {
+              "id": "daerah-pbb-p2-food-land-20240105",
+              "effective_from": "2024-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.0025",
+                "base_formula": "(20%-100%, set by the head of the region) of (NJOP less NJOPTKP)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi DKI Jakarta 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://api-rsudbudhiasih.jakarta.go.id/filemanagement/media/website/PDF/E.%20Keputusan%20Gubernur/E.4%20Perda%20Nomor%201%20Tahun%202024%20Tentang%20Pajak%20Dan%20Retribusi%20Daerah.pdf",
+                  "pinpoint": "Pasal 34 ayat (2); Pasal 33 ayat (4)",
+                  "publisher": "Pemerintah Provinsi DKI Jakarta"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-bphtb",
+          "name": "Acquisition of land and building rights (BPHTB)",
+          "local_name": "BPHTB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "parameters": [
+            {
+              "id": "npoptkp",
+              "name": "Non-taxable value (NPOPTKP), first acquisition in DKI Jakarta",
+              "value": "250000000",
+              "unit": "IDR"
+            },
+            {
+              "id": "npoptkp-inheritance",
+              "name": "Non-taxable value (NPOPTKP), will or inheritance in a direct line one degree, spouse included",
+              "value": "1000000000",
+              "unit": "IDR"
+            }
+          ],
+          "rates": [
+            {
+              "id": "daerah-bphtb-20240105",
+              "effective_from": "2024-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.05",
+                "base_formula": "acquisition value (NPOP) less NPOPTKP"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi DKI Jakarta 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://api-rsudbudhiasih.jakarta.go.id/filemanagement/media/website/PDF/E.%20Keputusan%20Gubernur/E.4%20Perda%20Nomor%201%20Tahun%202024%20Tentang%20Pajak%20Dan%20Retribusi%20Daerah.pdf",
+                  "pinpoint": "Pasal 40; Pasal 39 ayat (4)-(5)",
+                  "publisher": "Pemerintah Provinsi DKI Jakarta"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-food",
+          "name": "Restaurant food and drink (PBJT)",
+          "local_name": "PBJT Makanan dan/atau Minuman",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "parameters": [
+            {
+              "id": "turnover-limit",
+              "name": "Sellers with a turnover up to this amount are outside the tax",
+              "value": "42000000",
+              "unit": "IDR per month"
+            }
+          ],
+          "rates": [
+            {
+              "id": "daerah-pbjt-food-20240105",
+              "effective_from": "2024-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi DKI Jakarta 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://api-rsudbudhiasih.jakarta.go.id/filemanagement/media/website/PDF/E.%20Keputusan%20Gubernur/E.4%20Perda%20Nomor%201%20Tahun%202024%20Tentang%20Pajak%20Dan%20Retribusi%20Daerah.pdf",
+                  "pinpoint": "Pasal 53 ayat (1); Pasal 45 ayat (2) huruf a",
+                  "publisher": "Pemerintah Provinsi DKI Jakarta"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-hotel",
+          "name": "Hotel services (PBJT)",
+          "local_name": "PBJT Jasa Perhotelan",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-hotel-20240105",
+              "effective_from": "2024-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi DKI Jakarta 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://api-rsudbudhiasih.jakarta.go.id/filemanagement/media/website/PDF/E.%20Keputusan%20Gubernur/E.4%20Perda%20Nomor%201%20Tahun%202024%20Tentang%20Pajak%20Dan%20Retribusi%20Daerah.pdf",
+                  "pinpoint": "Pasal 53 ayat (1)",
+                  "publisher": "Pemerintah Provinsi DKI Jakarta"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-parking",
+          "name": "Parking services (PBJT)",
+          "local_name": "PBJT Jasa Parkir",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-parking-20240105",
+              "effective_from": "2024-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi DKI Jakarta 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://api-rsudbudhiasih.jakarta.go.id/filemanagement/media/website/PDF/E.%20Keputusan%20Gubernur/E.4%20Perda%20Nomor%201%20Tahun%202024%20Tentang%20Pajak%20Dan%20Retribusi%20Daerah.pdf",
+                  "pinpoint": "Pasal 53 ayat (1)",
+                  "publisher": "Pemerintah Provinsi DKI Jakarta"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-entertainment",
+          "name": "Arts and entertainment (PBJT)",
+          "local_name": "PBJT Jasa Kesenian dan Hiburan",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-entertainment-20240105",
+              "effective_from": "2024-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi DKI Jakarta 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://api-rsudbudhiasih.jakarta.go.id/filemanagement/media/website/PDF/E.%20Keputusan%20Gubernur/E.4%20Perda%20Nomor%201%20Tahun%202024%20Tentang%20Pajak%20Dan%20Retribusi%20Daerah.pdf",
+                  "pinpoint": "Pasal 53 ayat (1)",
+                  "publisher": "Pemerintah Provinsi DKI Jakarta"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          },
+          "notes": "One rate for film, performances, beauty and bodybuilding contests, exhibitions, circus and acrobatics, horse and vehicle racing, games of skill, sports, recreation, massage (kinds in Pasal 49 ayat (1))"
+        },
+        {
+          "id": "daerah-pbjt-nightlife",
+          "name": "Discotheques, karaoke, night clubs and bars (PBJT): Discotheque, karaoke, night club, bar, steam bath and spa",
+          "local_name": "PBJT Hiburan Tertentu",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-nightlife-20240105",
+              "effective_from": "2024-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.40",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi DKI Jakarta 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://api-rsudbudhiasih.jakarta.go.id/filemanagement/media/website/PDF/E.%20Keputusan%20Gubernur/E.4%20Perda%20Nomor%201%20Tahun%202024%20Tentang%20Pajak%20Dan%20Retribusi%20Daerah.pdf",
+                  "pinpoint": "Pasal 53 ayat (2)",
+                  "publisher": "Pemerintah Provinsi DKI Jakarta"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          },
+          "notes": "For spa see Putusan MK 19/PUU-XXII/2024."
+        },
+        {
+          "id": "daerah-pbjt-electricity-industry",
+          "name": "Electricity used by industry and oil and gas mining (PBJT)",
+          "local_name": "PBJT Tenaga Listrik, industri",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-industry-20240105",
+              "effective_from": "2024-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.03",
+                "base_formula": "amount paid for electricity"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi DKI Jakarta 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://api-rsudbudhiasih.jakarta.go.id/filemanagement/media/website/PDF/E.%20Keputusan%20Gubernur/E.4%20Perda%20Nomor%201%20Tahun%202024%20Tentang%20Pajak%20Dan%20Retribusi%20Daerah.pdf",
+                  "pinpoint": "Pasal 53 ayat (3) huruf a",
+                  "publisher": "Pemerintah Provinsi DKI Jakarta"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity",
+          "name": "Electricity used by households and businesses (PBJT)",
+          "local_name": "PBJT Tenaga Listrik",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-20240105",
+              "effective_from": "2024-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.024",
+                "base_formula": "amount paid for electricity"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi DKI Jakarta 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://api-rsudbudhiasih.jakarta.go.id/filemanagement/media/website/PDF/E.%20Keputusan%20Gubernur/E.4%20Perda%20Nomor%201%20Tahun%202024%20Tentang%20Pajak%20Dan%20Retribusi%20Daerah.pdf",
+                  "pinpoint": "Pasal 53 ayat (3) huruf b",
+                  "publisher": "Pemerintah Provinsi DKI Jakarta"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          },
+          "notes": "One rate for all other classes."
+        },
+        {
+          "id": "daerah-pbjt-electricity-own",
+          "name": "Self-generated electricity (PBJT)",
+          "local_name": "PBJT Tenaga Listrik, dihasilkan sendiri",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-own-20240105",
+              "effective_from": "2024-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.015",
+                "base_formula": "value of the electricity generated"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi DKI Jakarta 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://api-rsudbudhiasih.jakarta.go.id/filemanagement/media/website/PDF/E.%20Keputusan%20Gubernur/E.4%20Perda%20Nomor%201%20Tahun%202024%20Tentang%20Pajak%20Dan%20Retribusi%20Daerah.pdf",
+                  "pinpoint": "Pasal 53 ayat (3) huruf c",
+                  "publisher": "Pemerintah Provinsi DKI Jakarta"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-reklame",
+          "name": "Advertising tax",
+          "local_name": "Pajak Reklame",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-reklame-20240105",
+              "effective_from": "2024-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.25",
+                "base_formula": "rental value of the advertisement (NSR)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi DKI Jakarta 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://api-rsudbudhiasih.jakarta.go.id/filemanagement/media/website/PDF/E.%20Keputusan%20Gubernur/E.4%20Perda%20Nomor%201%20Tahun%202024%20Tentang%20Pajak%20Dan%20Retribusi%20Daerah.pdf",
+                  "pinpoint": "Pasal 58",
+                  "publisher": "Pemerintah Provinsi DKI Jakarta"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-groundwater",
+          "name": "Groundwater tax",
+          "local_name": "Pajak Air Tanah",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-groundwater-20240105",
+              "effective_from": "2024-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.20",
+                "base_formula": "acquisition value of the groundwater (NPA)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi DKI Jakarta 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://api-rsudbudhiasih.jakarta.go.id/filemanagement/media/website/PDF/E.%20Keputusan%20Gubernur/E.4%20Perda%20Nomor%201%20Tahun%202024%20Tentang%20Pajak%20Dan%20Retribusi%20Daerah.pdf",
+                  "pinpoint": "Pasal 63",
+                  "publisher": "Pemerintah Provinsi DKI Jakarta"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        }
+      ]
+    }
+  ],
+  "notes": "Regional taxes of DKI Jakarta, from its own regulation (Perda). National taxes are in the pack id. Silence means not encoded, not zero. Temporary reductions and amnesties by the head of the region are not encoded."
+}

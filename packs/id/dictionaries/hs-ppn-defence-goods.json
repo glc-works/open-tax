@@ -1,0 +1,1400 @@
+{
+  "$schema": "../../../schemas/dictionary-entry.schema.json",
+  "schema_version": "1.1.0",
+  "dictionary_id": "id-hs-ppn-defence-goods",
+  "jurisdiction": "ID",
+  "pack_id": "id",
+  "kind": "commodity",
+  "name": "Reference HS codes of defence goods exempt from PPN",
+  "authority": "Kementerian Keuangan",
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-30",
+    "notes": "Read from page images and compared with one text extraction."
+  },
+  "notes": "Codes are written without dots, as printed in the annex; later changes of the tariff book, such as PMK 50/2026, are not applied. The annex does not name the edition of the tariff book (BTKI). The regulation calls these reference codes, and some items end with \"and other suitable tariff lines\", so the list is open. Four-digit codes are headings. The exemption is for the use of the armed forces and police.",
+  "entries": [
+    {
+      "code": "36031000",
+      "name": "Amunisi: munisi kaliber kecil, kaliber besar dan khusus; ranjau, bom, roket, peluru kendali; torpedo, amunisi sistem pertahanan udara, amunisi senjata khusus; granat; gas air mata; suku cadang amunisi di atas",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 2.a-f, hlm. 24-25",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "36032000",
+      "name": "Amunisi: munisi kaliber kecil, kaliber besar dan khusus; ranjau, bom, roket, peluru kendali; torpedo, amunisi sistem pertahanan udara, amunisi senjata khusus; granat; gas air mata; suku cadang amunisi di atas",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 2.a-f, hlm. 24-25",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "36033000",
+      "name": "Amunisi: munisi kaliber kecil, kaliber besar dan khusus; ranjau, bom, roket, peluru kendali; torpedo, amunisi sistem pertahanan udara, amunisi senjata khusus; granat; gas air mata; suku cadang amunisi di atas",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 2.a-f, hlm. 24-25",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "36034000",
+      "name": "Amunisi: munisi kaliber kecil, kaliber besar dan khusus; ranjau, bom, roket, peluru kendali; torpedo, amunisi sistem pertahanan udara, amunisi senjata khusus; granat; gas air mata; suku cadang amunisi di atas",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 2.a-f, hlm. 24-25",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "36035000",
+      "name": "Amunisi: munisi kaliber kecil, kaliber besar dan khusus; ranjau, bom, roket, peluru kendali; torpedo, amunisi sistem pertahanan udara, amunisi senjata khusus; granat; gas air mata; suku cadang amunisi di atas",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 2.a-f, hlm. 24-25",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "36036000",
+      "name": "Amunisi: munisi kaliber kecil, kaliber besar dan khusus; ranjau, bom, roket, peluru kendali; torpedo, amunisi sistem pertahanan udara, amunisi senjata khusus; granat; gas air mata; suku cadang amunisi di atas",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 2.a-f, hlm. 24-25",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "6210",
+      "name": "Jaket atau rompi antipeluru",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 4, hlm. 25",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "6211",
+      "name": "Jaket atau rompi antipeluru",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 4, hlm. 25",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "65061030",
+      "name": "Helm antipeluru",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 3, hlm. 25",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "65061090",
+      "name": "Helm antipeluru",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 3, hlm. 25",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "83030000",
+      "name": "Senjata: senjata perorangan; senjata kelompok; senjata artileri, kavaleri, roket dan peluru kendali dan sistemnya; sistem senjata pesawat udara (yang tidak melekat di pesawat udara); sistem senjata pertahanan udara; sistem peralatan pengamanan persenjataan; flash bang bermesiu",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 45/2025, perubahan PMK 157/2023",
+          "instrument_id": "pmk-45-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/40240b63-2b79-468e-ae8b-a49aed57ab85/2025pmkeuangan045.pdf",
+          "pinpoint": "Lampiran I nomor 1.a-i, hlm. 5-6",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-07-24"
+    },
+    {
+      "code": "85261010",
+      "name": "Radar dan sistem radar di (darat, laut, udara)",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 6.a, hlm. 29",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "85261090",
+      "name": "Radar dan sistem radar di (darat, laut, udara)",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 6.a, hlm. 29",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "85269110",
+      "name": "Radar dan sistem radar di (darat, laut, udara)",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 6.a, hlm. 29",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "85269190",
+      "name": "Radar dan sistem radar di (darat, laut, udara)",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 6.a, hlm. 29",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "85269200",
+      "name": "Radar dan sistem radar di (darat, laut, udara)",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 6.a, hlm. 29",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "8529",
+      "name": "Suku cadang radar dan sistem radar [list is open: \"dan pos tarif lainnya yang sesuai\"]",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 6.b, hlm. 29",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "85437090",
+      "name": "Amunisi: munisi kaliber kecil, kaliber besar dan khusus; ranjau, bom, roket, peluru kendali; torpedo, amunisi sistem pertahanan udara, amunisi senjata khusus; granat; gas air mata; suku cadang amunisi di atas",
+      "description": "Also: Alat pendeteksi keberadaan objek. Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 2.a-f, hlm. 24-25; Lampiran I nomor 6.c, hlm. 29",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "8701",
+      "name": "Kendaraan khusus penarik alat utama sistem senjata",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 5.e, hlm. 26",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "8702",
+      "name": "Kendaraan khusus angkut personel pasukan (minimal bus sedang; tidak termasuk MPV dan/atau kendaraan jabatan)",
+      "description": "Also: Kendaraan khusus tahanan. Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 5.g, hlm. 27; Lampiran I nomor 5.i, hlm. 28",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "8703",
+      "name": "Kendaraan patroli dan pengawalan (kecuali kendaraan yang dirancang secara khusus untuk perjalanan di atas salju, mobil golf, gokart, all-terrain vehicle (ATV), ambulan, mobil jenazah, caravan, dan mobil lainnya (termasuk station wagon, mobil sport, dan van))",
+      "description": "Also: Kendaraan khusus penarik alat utama sistem senjata; Kendaraan khusus angkut personel pasukan (minimal bus sedang; tidak termasuk MPV dan/atau kendaraan jabatan); Kendaraan taktis baik antipeluru maupun tidak antipeluru; Kendaraan khusus tahanan; Kendaraan khusus olah tempat kejadian perkara (TKP). Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 5.a, hlm. 25; Lampiran I nomor 5.e, hlm. 26; Lampiran I nomor 5.g, hlm. 27; Lampiran I nomor 5.h, hlm. 28; Lampiran I nomor 5.i, hlm. 28; Lampiran I nomor 5.j, hlm. 28",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "8704",
+      "name": "Kendaraan khusus angkut alat utama sistem senjata",
+      "description": "Also: Kendaraan khusus angkut personel pasukan (minimal bus sedang; tidak termasuk MPV dan/atau kendaraan jabatan); Kendaraan khusus tahanan. Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 5.d, hlm. 26; Lampiran I nomor 5.g, hlm. 27; Lampiran I nomor 5.i, hlm. 28",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "87059060",
+      "name": "Kendaraan khusus angkut alat utama sistem senjata",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 5.d, hlm. 26",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "87059090",
+      "name": "Kendaraan khusus angkut alat utama sistem senjata",
+      "description": "Also: Kendaraan khusus penarik alat utama sistem senjata; Kendaraan khusus yang dilekati alat utama sistem senjata; Kendaraan taktis baik antipeluru maupun tidak antipeluru; Kendaraan khusus olah tempat kejadian perkara (TKP); Kendaraan darat khusus laboratorium forensik; Kendaraan darat khusus mobile tactical communication; Kendaraan darat khusus berperalatan khusus intelijen; Kendaraan darat khusus disaster victim identification (DVI); Kendaraan darat khusus explosive ordnance disposal (EOD), kendaraan penjinak bom dan/atau kendaraan penjinak ranjau. Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 5.d, hlm. 26; Lampiran I nomor 5.e, hlm. 26; Lampiran I nomor 5.f, hlm. 27; Lampiran I nomor 5.h, hlm. 28; Lampiran I nomor 5.j, hlm. 28; Lampiran I nomor 5.k, hlm. 28; Lampiran I nomor 5.l, hlm. 28; Lampiran I nomor 5.m, hlm. 28; Lampiran I nomor 5.n, hlm. 29; Lampiran I nomor 5.o, hlm. 29",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "8708",
+      "name": "Suku cadang kendaraan darat khusus di atas [list is open: \"dan pos tarif lainnya yang sesuai\"]",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 5.p, hlm. 29",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "8710",
+      "name": "Suku cadang kendaraan darat khusus di atas [list is open: \"dan pos tarif lainnya yang sesuai\"]",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 5.p, hlm. 29",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "87100000",
+      "name": "Tank; panser",
+      "description": "Also: Kendaraan taktis baik antipeluru maupun tidak antipeluru. Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 5.b-c, hlm. 25; Lampiran I nomor 5.h, hlm. 28",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "8711",
+      "name": "Kendaraan patroli dan pengawalan (kecuali kendaraan yang dirancang secara khusus untuk perjalanan di atas salju, mobil golf, gokart, all-terrain vehicle (ATV), ambulan, mobil jenazah, caravan, dan mobil lainnya (termasuk station wagon, mobil sport, dan van))",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 5.a, hlm. 25",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "8714",
+      "name": "Suku cadang kendaraan darat khusus di atas [list is open: \"dan pos tarif lainnya yang sesuai\"]",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 5.p, hlm. 29",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "90051000",
+      "name": "Kelengkapan utama yang melekat di senjata: termasuk alat optik yang digunakan oleh spotter (binoculars, monoculars) [list is open: \"dan pos tarif lainnya yang sesuai\"]",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 1, before the change by PMK 45/2025",
+          "publisher": "Kementerian Keuangan"
+        },
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 45/2025, perubahan PMK 157/2023",
+          "instrument_id": "pmk-45-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/40240b63-2b79-468e-ae8b-a49aed57ab85/2025pmkeuangan045.pdf",
+          "pinpoint": "Lampiran I nomor 1.j, hlm. 6",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "90058090",
+      "name": "Kelengkapan utama yang melekat di senjata: termasuk alat optik yang digunakan oleh spotter (binoculars, monoculars) [list is open: \"dan pos tarif lainnya yang sesuai\"]",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 1, before the change by PMK 45/2025",
+          "publisher": "Kementerian Keuangan"
+        },
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 45/2025, perubahan PMK 157/2023",
+          "instrument_id": "pmk-45-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/40240b63-2b79-468e-ae8b-a49aed57ab85/2025pmkeuangan045.pdf",
+          "pinpoint": "Lampiran I nomor 1.j, hlm. 6",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "90131010",
+      "name": "Kelengkapan utama yang melekat di senjata: kelengkapan utama yang terkait dengan fungsi senjata, tetapi bukan aksesoris",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 45/2025, perubahan PMK 157/2023",
+          "instrument_id": "pmk-45-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/40240b63-2b79-468e-ae8b-a49aed57ab85/2025pmkeuangan045.pdf",
+          "pinpoint": "Lampiran I nomor 1.j, hlm. 6",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-07-24"
+    },
+    {
+      "code": "90132000",
+      "name": "Kelengkapan utama yang melekat di senjata: kelengkapan utama yang terkait dengan fungsi senjata, tetapi bukan aksesoris",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 1, before the change by PMK 45/2025",
+          "publisher": "Kementerian Keuangan"
+        },
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 45/2025, perubahan PMK 157/2023",
+          "instrument_id": "pmk-45-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/40240b63-2b79-468e-ae8b-a49aed57ab85/2025pmkeuangan045.pdf",
+          "pinpoint": "Lampiran I nomor 1.j, hlm. 6",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "90148011",
+      "name": "Alat pendeteksi keberadaan objek",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 6.c, hlm. 29",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "90148090",
+      "name": "Alat pendeteksi keberadaan objek",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 6.c, hlm. 29",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "9015",
+      "name": "Peralatan data batas; peralatan hidrografi dan topografi; peralatan survei dan pemotretan udara; peralatan kartografi dan peralatan grafika",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 7.a-d, hlm. 29",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "90151090",
+      "name": "Alat pendeteksi keberadaan objek",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 6.c, hlm. 29",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "90159000",
+      "name": "Suku cadang peralatan di atas [list is open: \"dan pos tarif lainnya yang sesuai\"]",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 7.e, hlm. 30",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "9301",
+      "name": "Senjata: senjata perorangan; senjata kelompok; senjata artileri, kavaleri, roket dan peluru kendali dan sistemnya; sistem senjata pesawat udara (yang tidak melekat di pesawat udara); sistem senjata pertahanan udara; sistem peralatan pengamanan persenjataan; flash bang bermesiu",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 1, before the change by PMK 45/2025",
+          "publisher": "Kementerian Keuangan"
+        },
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 45/2025, perubahan PMK 157/2023",
+          "instrument_id": "pmk-45-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/40240b63-2b79-468e-ae8b-a49aed57ab85/2025pmkeuangan045.pdf",
+          "pinpoint": "Lampiran I nomor 1.a-i, hlm. 5-6",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "93020000",
+      "name": "Senjata: senjata perorangan; senjata kelompok; senjata artileri, kavaleri, roket dan peluru kendali dan sistemnya; sistem senjata pesawat udara (yang tidak melekat di pesawat udara); sistem senjata pertahanan udara; sistem peralatan pengamanan persenjataan; flash bang bermesiu",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 1, before the change by PMK 45/2025",
+          "publisher": "Kementerian Keuangan"
+        },
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 45/2025, perubahan PMK 157/2023",
+          "instrument_id": "pmk-45-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/40240b63-2b79-468e-ae8b-a49aed57ab85/2025pmkeuangan045.pdf",
+          "pinpoint": "Lampiran I nomor 1.a-i, hlm. 5-6",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "93031000",
+      "name": "Senjata: senjata perorangan; senjata kelompok; senjata artileri, kavaleri, roket dan peluru kendali dan sistemnya; sistem senjata pesawat udara (yang tidak melekat di pesawat udara); sistem senjata pertahanan udara; sistem peralatan pengamanan persenjataan; flash bang bermesiu",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 1, before the change by PMK 45/2025",
+          "publisher": "Kementerian Keuangan"
+        },
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 45/2025, perubahan PMK 157/2023",
+          "instrument_id": "pmk-45-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/40240b63-2b79-468e-ae8b-a49aed57ab85/2025pmkeuangan045.pdf",
+          "pinpoint": "Lampiran I nomor 1.a-i, hlm. 5-6",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "93039010",
+      "name": "Senjata: senjata perorangan; senjata kelompok; senjata artileri, kavaleri, roket dan peluru kendali dan sistemnya; sistem senjata pesawat udara (yang tidak melekat di pesawat udara); sistem senjata pertahanan udara; sistem peralatan pengamanan persenjataan; flash bang bermesiu",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 1, before the change by PMK 45/2025",
+          "publisher": "Kementerian Keuangan"
+        },
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 45/2025, perubahan PMK 157/2023",
+          "instrument_id": "pmk-45-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/40240b63-2b79-468e-ae8b-a49aed57ab85/2025pmkeuangan045.pdf",
+          "pinpoint": "Lampiran I nomor 1.a-i, hlm. 5-6",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "93039090",
+      "name": "Senjata: senjata perorangan; senjata kelompok; senjata artileri, kavaleri, roket dan peluru kendali dan sistemnya; sistem senjata pesawat udara (yang tidak melekat di pesawat udara); sistem senjata pertahanan udara; sistem peralatan pengamanan persenjataan; flash bang bermesiu",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 1, before the change by PMK 45/2025",
+          "publisher": "Kementerian Keuangan"
+        },
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 45/2025, perubahan PMK 157/2023",
+          "instrument_id": "pmk-45-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/40240b63-2b79-468e-ae8b-a49aed57ab85/2025pmkeuangan045.pdf",
+          "pinpoint": "Lampiran I nomor 1.a-i, hlm. 5-6",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "93051000",
+      "name": "Suku cadang senjata di atas [list is open: \"dan pos tarif lainnya yang sesuai\"]",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 1, before the change by PMK 45/2025",
+          "publisher": "Kementerian Keuangan"
+        },
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 45/2025, perubahan PMK 157/2023",
+          "instrument_id": "pmk-45-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/40240b63-2b79-468e-ae8b-a49aed57ab85/2025pmkeuangan045.pdf",
+          "pinpoint": "Lampiran I nomor 1.k, hlm. 6",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "93052000",
+      "name": "Suku cadang senjata di atas [list is open: \"dan pos tarif lainnya yang sesuai\"]",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 1, before the change by PMK 45/2025",
+          "publisher": "Kementerian Keuangan"
+        },
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 45/2025, perubahan PMK 157/2023",
+          "instrument_id": "pmk-45-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/40240b63-2b79-468e-ae8b-a49aed57ab85/2025pmkeuangan045.pdf",
+          "pinpoint": "Lampiran I nomor 1.k, hlm. 6",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "93059110",
+      "name": "Suku cadang senjata di atas [list is open: \"dan pos tarif lainnya yang sesuai\"]",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 1, before the change by PMK 45/2025",
+          "publisher": "Kementerian Keuangan"
+        },
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 45/2025, perubahan PMK 157/2023",
+          "instrument_id": "pmk-45-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/40240b63-2b79-468e-ae8b-a49aed57ab85/2025pmkeuangan045.pdf",
+          "pinpoint": "Lampiran I nomor 1.k, hlm. 6",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "93059190",
+      "name": "Suku cadang senjata di atas [list is open: \"dan pos tarif lainnya yang sesuai\"]",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 1, before the change by PMK 45/2025",
+          "publisher": "Kementerian Keuangan"
+        },
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 45/2025, perubahan PMK 157/2023",
+          "instrument_id": "pmk-45-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/40240b63-2b79-468e-ae8b-a49aed57ab85/2025pmkeuangan045.pdf",
+          "pinpoint": "Lampiran I nomor 1.k, hlm. 6",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "93059991",
+      "name": "Suku cadang senjata di atas [list is open: \"dan pos tarif lainnya yang sesuai\"]",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 1, before the change by PMK 45/2025",
+          "publisher": "Kementerian Keuangan"
+        },
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 45/2025, perubahan PMK 157/2023",
+          "instrument_id": "pmk-45-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/40240b63-2b79-468e-ae8b-a49aed57ab85/2025pmkeuangan045.pdf",
+          "pinpoint": "Lampiran I nomor 1.k, hlm. 6",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "93059999",
+      "name": "Suku cadang senjata di atas [list is open: \"dan pos tarif lainnya yang sesuai\"]",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 1, before the change by PMK 45/2025",
+          "publisher": "Kementerian Keuangan"
+        },
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 45/2025, perubahan PMK 157/2023",
+          "instrument_id": "pmk-45-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/40240b63-2b79-468e-ae8b-a49aed57ab85/2025pmkeuangan045.pdf",
+          "pinpoint": "Lampiran I nomor 1.k, hlm. 6",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "93062100",
+      "name": "Amunisi: munisi kaliber kecil, kaliber besar dan khusus; ranjau, bom, roket, peluru kendali; torpedo, amunisi sistem pertahanan udara, amunisi senjata khusus; granat; gas air mata; suku cadang amunisi di atas",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 2.a-f, hlm. 24-25",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "93062900",
+      "name": "Amunisi: munisi kaliber kecil, kaliber besar dan khusus; ranjau, bom, roket, peluru kendali; torpedo, amunisi sistem pertahanan udara, amunisi senjata khusus; granat; gas air mata; suku cadang amunisi di atas",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 2.a-f, hlm. 24-25",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "93063011",
+      "name": "Amunisi: munisi kaliber kecil, kaliber besar dan khusus; ranjau, bom, roket, peluru kendali; torpedo, amunisi sistem pertahanan udara, amunisi senjata khusus; granat; gas air mata; suku cadang amunisi di atas",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 2.a-f, hlm. 24-25",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "93063019",
+      "name": "Amunisi: munisi kaliber kecil, kaliber besar dan khusus; ranjau, bom, roket, peluru kendali; torpedo, amunisi sistem pertahanan udara, amunisi senjata khusus; granat; gas air mata; suku cadang amunisi di atas",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 2.a-f, hlm. 24-25",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "93063091",
+      "name": "Amunisi: munisi kaliber kecil, kaliber besar dan khusus; ranjau, bom, roket, peluru kendali; torpedo, amunisi sistem pertahanan udara, amunisi senjata khusus; granat; gas air mata; suku cadang amunisi di atas",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 2.a-f, hlm. 24-25",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "93063099",
+      "name": "Amunisi: munisi kaliber kecil, kaliber besar dan khusus; ranjau, bom, roket, peluru kendali; torpedo, amunisi sistem pertahanan udara, amunisi senjata khusus; granat; gas air mata; suku cadang amunisi di atas",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 2.a-f, hlm. 24-25",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "93069010",
+      "name": "Senjata: senjata perorangan; senjata kelompok; senjata artileri, kavaleri, roket dan peluru kendali dan sistemnya; sistem senjata pesawat udara (yang tidak melekat di pesawat udara); sistem senjata pertahanan udara; sistem peralatan pengamanan persenjataan; flash bang bermesiu",
+      "description": "Also: Amunisi: munisi kaliber kecil, kaliber besar dan khusus; ranjau, bom, roket, peluru kendali; torpedo, amunisi sistem pertahanan udara, amunisi senjata khusus; granat; gas air mata; suku cadang amunisi di atas. Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 45/2025, perubahan PMK 157/2023",
+          "instrument_id": "pmk-45-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/40240b63-2b79-468e-ae8b-a49aed57ab85/2025pmkeuangan045.pdf",
+          "pinpoint": "Lampiran I nomor 1.a-i, hlm. 5-6",
+          "publisher": "Kementerian Keuangan"
+        },
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 2.a-f, hlm. 24-25",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    },
+    {
+      "code": "93069090",
+      "name": "Senjata: senjata perorangan; senjata kelompok; senjata artileri, kavaleri, roket dan peluru kendali dan sistemnya; sistem senjata pesawat udara (yang tidak melekat di pesawat udara); sistem senjata pertahanan udara; sistem peralatan pengamanan persenjataan; flash bang bermesiu",
+      "description": "Also: Suku cadang senjata di atas [list is open: \"dan pos tarif lainnya yang sesuai\"]; Amunisi: munisi kaliber kecil, kaliber besar dan khusus; ranjau, bom, roket, peluru kendali; torpedo, amunisi sistem pertahanan udara, amunisi senjata khusus; granat; gas air mata; suku cadang amunisi di atas. Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 45/2025, perubahan PMK 157/2023",
+          "instrument_id": "pmk-45-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/40240b63-2b79-468e-ae8b-a49aed57ab85/2025pmkeuangan045.pdf",
+          "pinpoint": "Lampiran I nomor 1.a-i, hlm. 5-6; Lampiran I nomor 1.k, hlm. 6",
+          "publisher": "Kementerian Keuangan"
+        },
+        {
+          "title": "Senjata dan perlengkapan pertahanan yang dibebaskan dari PPN",
+          "instrument": "PMK 157/2023",
+          "instrument_id": "pmk-157-2023",
+          "url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+          "pinpoint": "Lampiran I nomor 2.a-f, hlm. 24-25",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2024-01-01"
+    }
+  ]
+}

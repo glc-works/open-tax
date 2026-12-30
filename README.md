@@ -35,7 +35,7 @@ row.rule; // when to use this treatment
 row.instruments[0].status; // "in_force", as of row.instruments[0].status_as_of
 ```
 
-The packs are `cn`, `id`, `in`, `my` and `sg`. Rates change with new versions of the package, so keep it up to date and see the [changelog](CHANGELOG.md).
+The country packs are `cn`, `id`, `in`, `my` and `sg`. Indonesia also has regional packs, such as `id-31` for Jakarta: `open-tax list` shows them all. Rates change with new versions of the package, so keep it up to date and see the [changelog](CHANGELOG.md).
 
 ## Reading a result
 
@@ -53,7 +53,7 @@ The packs are `cn`, `id`, `in`, `my` and `sg`. Rates change with new versions of
 | `ad_valorem` | `value`, a share of the full price, or of the base that `base_formula` names |
 | `formula` | `value` or `statutory_value`, as above. With neither, `base_formula` describes the whole calculation |
 | `specific` | `value`, an amount in `currency` per `unit` |
-| `schedule` | `brackets`, applied as `bracket_method` says to the base that `base_formula` names, if any. When brackets are absent, `notes` says what to use instead |
+| `schedule` | `brackets`, applied as `bracket_method` says to the base that `base_formula` names, if any. The notes say so when the band is chosen by another amount. When brackets are absent, `notes` says what to use instead |
 | `none` | no rate, for example an exempt supply. `rule` and the notes say why |
 
 `over` is exclusive and `up_to` is inclusive. `bracket_method` is one of:
@@ -119,7 +119,7 @@ npm run validate
 
 Copy [`packs/_template`](packs/_template) to `packs/<iso>/`. The step-by-step maintainer guide is [CONTRIBUTING.md](CONTRIBUTING.md#become-a-country-pack-maintainer). How a local rule lands on a universal key is [benchmarks/global-comparison.md](benchmarks/global-comparison.md).
 
-The deepest pack is [Indonesia](packs/id/README.md): PPN and PPnBM with their history, PPh 4(2), 15, 21 (including the full TER tables), 22, 23, 26 and corporate income tax, stamp duty, regional-tax ceilings, and the DJP payment-code dictionary. What it leaves out, such as treaty rates and actual regional rates, is listed there. A gap is never filled with an invented number.
+The deepest pack is [Indonesia](packs/id/README.md): PPN and PPnBM with their history, PPh 4(2), 15, 21 (including the full TER tables), 22, 23, 26 and corporate income tax, stamp duty, regional-tax ceilings, the DJP code lists and the HS codes that a tax regulation names. The rates that 35 provinces and 48 cities and regencies set themselves, such as the restaurant tax (PBJT, once PB1), are in packs such as [`id-31`](packs/id-31/README.md) for Jakarta and [`id-3578`](packs/id-3578/README.md) for Surabaya. What is left out, such as treaty rates and import duty, is listed there. A gap is never filled with an invented number.
 
 Starter packs cover [Singapore](packs/sg/README.md), [Malaysia](packs/my/README.md), [China](packs/cn/README.md) and [India](packs/in/README.md): the main consumption-tax rates and, except for India, headline income tax.
 
@@ -136,6 +136,7 @@ A pull request that changes a regulated rule must cite the source, keep `effecti
 | `schemas/` | JSON Schema draft 2020-12 for regimes, policy diffs, and dictionary entries |
 | `packs/_template/` | Copy-paste starter |
 | `packs/id/` | Indonesia |
+| `packs/id-<region>/` | Regional taxes of Indonesian provinces, cities and regencies |
 | `packs/sg/`, `packs/my/`, `packs/cn/`, `packs/in/` | Singapore, Malaysia, China and India starters |
 | `benchmarks/` | How other administrations and open projects relate to the four layers |
 | `packages/open-tax/` | TypeScript ESM and CJS library, and the `open-tax` command |
@@ -153,6 +154,6 @@ Open-Tax does not copy these projects. They shaped the design, and they keep the
 - India's HSN and SAC codes: commodity and service identifiers that a notification then attaches to a slab.
 - WCO Harmonized System correlations, including Indonesia's BTKI. The code classifies the good. A regulation, not the code, sets the tax.
 - [OpenFisca](https://openfisca.org/): parameters that carry a start date and a legal reference. Open-Tax keeps that idea in JSON and does not ship an executable formula engine.
-- [datasets/harmonized-system](https://github.com/datasets/harmonized-system): an open HS dataset. Open-Tax points at HS as a correlation target and does not vendor the nomenclature.
+- [datasets/harmonized-system](https://github.com/datasets/harmonized-system): an open HS dataset. Open-Tax lists only the HS codes that a tax regulation names, from that regulation, and does not vendor the nomenclature.
 
 The comparison is written out in [benchmarks/global-comparison.md](benchmarks/global-comparison.md).

@@ -1,0 +1,216 @@
+{
+  "$schema": "../../../schemas/dictionary-entry.schema.json",
+  "schema_version": "1.1.0",
+  "dictionary_id": "id-kode-transaksi-faktur",
+  "jurisdiction": "ID",
+  "pack_id": "id",
+  "kind": "authority_filing",
+  "name": "Kode transaksi faktur pajak",
+  "authority": "Direktorat Jenderal Pajak",
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-30",
+    "notes": "Annex D of PER-11/PJ/2025 was read once from page images."
+  },
+  "notes": "The first two digits of a tax invoice number. When several codes fit, annex D sets the order: 07 or 08, then 02 or 03, then 06 or 10, then 09, then 04 or 05, then 01, with exceptions stated there. The two digits that follow are the status: 00 for a normal invoice, 01 for the first replacement, 02 for the second and so on. The facility codes (TD), unit codes (UM) and goods and services codes of e-Faktur are not included, because only fragments could be read.",
+  "entries": [
+    {
+      "code": "01",
+      "name": "Supplies on which the seller collects PPN",
+      "description": "Digunakan untuk penyerahan Barang Kena Pajak dan/atau Jasa Kena Pajak yang Pajak Pertambahan Nilai atau Pajak Pertambahan Nilai dan Pajak Penjualan atas Barang Mewahnya dipungut oleh Pengusaha Kena Pajak yang melakukan penyerahan Barang Kena Pajak dan/atau Jasa Kena Pajak. Kode transaksi ini digunakan dalam hal bukan merupakan jenis penyerahan sebagaimana dimaksud pada kode transaksi 02 sampai dengan 10.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "notes": "Residual code; the pack treatment ppn-standard covers both 01 and 04 supplies."
+      },
+      "legal_citations": [
+        {
+          "title": "Kode transaksi faktur pajak",
+          "instrument": "PER-11/PJ/2025",
+          "instrument_id": "per-11-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/465612a0-fca6-4f3e-8c9f-b32970ad49af/Lampiran%20PER-11%20PJ%202025.pdf",
+          "pinpoint": "Lampiran huruf D angka 2 huruf b angka 1), hlm. 277",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "02",
+      "name": "Supplies to government agencies that collect PPN",
+      "description": "Digunakan untuk penyerahan Barang Kena Pajak dan/atau Jasa Kena Pajak kepada Pemungut Pajak Pertambahan Nilai Instansi Pemerintah sebagaimana diatur dalam Pasal 16A Undang-Undang Pajak Pertambahan Nilai yang Pajak Pertambahan Nilai atau Pajak Pertambahan Nilai dan Pajak Penjualan atas Barang Mewahnya dipungut oleh Pemungut Pajak Pertambahan Nilai Instansi Pemerintah dimaksud.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "notes": "Says who collects, not the VAT treatment."
+      },
+      "legal_citations": [
+        {
+          "title": "Kode transaksi faktur pajak",
+          "instrument": "PER-11/PJ/2025",
+          "instrument_id": "per-11-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/465612a0-fca6-4f3e-8c9f-b32970ad49af/Lampiran%20PER-11%20PJ%202025.pdf",
+          "pinpoint": "Lampiran huruf D angka 2 huruf b angka 1), hlm. 277",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "03",
+      "name": "Supplies to other PPN collectors",
+      "description": "Digunakan untuk penyerahan Barang Kena Pajak dan/atau Jasa Kena Pajak kepada: (1) pemungut Pajak Pertambahan Nilai lainnya (selain Instansi Pemerintah sebagaimana dimaksud pada kode transaksi 02) yang Pajak Pertambahan Nilai atau Pajak Pertambahan Nilai dan Pajak Penjualan atas Barang Mewahnya dipungut oleh pemungut Pajak Pertambahan Nilai lainnya dimaksud; dan (2) Pembeli Barang Kena Pajak atau Penerima Jasa Kena Pajak, termasuk yang berstatus sebagai Pemungut Pajak Pertambahan Nilai Instansi Pemerintah sebagaimana dimaksud pada kode transaksi 02 atau pemungut Pajak Pertambahan Nilai lainnya sebagaimana dimaksud pada angka (1), yang seluruh Pajak Pertambahan Nilai atau Pajak Pertambahan Nilai dan Pajak Penjualan atas Barang Mewahnya dipungut oleh Pihak Lain sebagaimana diatur dalam Pasal 32A Undang-Undang Ketentuan Umum dan Tata Cara Perpajakan. Pemungut Pajak Pertambahan Nilai lainnya yaitu: (1) Pemungut Pajak Pertambahan Nilai sebagaimana diatur dalam Pasal 16A Undang-Undang Pajak Pertambahan Nilai yang ditunjuk berdasarkan Peraturan Menteri Keuangan yang mengatur mengenai penunjukan Pemungut Pajak Pertambahan Nilai yang bersangkutan; dan (2) perusahaan yang tunduk terhadap perjanjian karya pengusahaan pertambangan batubara yang di dalam kontrak tersebut secara lex specialist ditunjuk sebagai pemungut Pajak Pertambahan Nilai.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "notes": "Says who collects, not the VAT treatment."
+      },
+      "legal_citations": [
+        {
+          "title": "Kode transaksi faktur pajak",
+          "instrument": "PER-11/PJ/2025",
+          "instrument_id": "per-11-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/465612a0-fca6-4f3e-8c9f-b32970ad49af/Lampiran%20PER-11%20PJ%202025.pdf",
+          "pinpoint": "Lampiran huruf D angka 2 huruf b angka 1), hlm. 277",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "04",
+      "name": "Supplies with a special base (DPP nilai lain)",
+      "description": "Digunakan untuk penyerahan Barang Kena Pajak dan/atau Jasa Kena Pajak yang dasar pengenaan pajaknya menggunakan nilai lain sebagaimana diatur dalam Pasal 8A ayat (1) Undang-Undang Pajak Pertambahan Nilai yang Pajak Pertambahan Nilai atau Pajak Pertambahan Nilai dan Pajak Penjualan atas Barang Mewahnya dipungut oleh Pengusaha Kena Pajak yang melakukan penyerahan Barang Kena Pajak dan/atau Jasa Kena Pajak.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "notes": "Covers ppn-standard with DPP nilai lain 11/12 and the ppn-nilai-lain-* treatments."
+      },
+      "legal_citations": [
+        {
+          "title": "Kode transaksi faktur pajak",
+          "instrument": "PER-11/PJ/2025",
+          "instrument_id": "per-11-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/465612a0-fca6-4f3e-8c9f-b32970ad49af/Lampiran%20PER-11%20PJ%202025.pdf",
+          "pinpoint": "Lampiran huruf D angka 2 huruf b angka 1), hlm. 277",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "05",
+      "name": "Supplies with a specific amount (besaran tertentu)",
+      "description": "Digunakan untuk penyerahan Barang Kena Pajak dan/atau Jasa Kena Pajak yang Pajak Pertambahan Nilainya dipungut dengan besaran tertentu sebagaimana diatur dalam Pasal 9A ayat (1) Undang-Undang Pajak Pertambahan Nilai yang Pajak Pertambahan Nilainya dipungut oleh Pengusaha Kena Pajak yang melakukan penyerahan Barang Kena Pajak dan/atau Jasa Kena Pajak. Kode transaksi ini juga digunakan dalam hal Pengusaha Kena Pajak yang memungut Pajak Pertambahan Nilai atas penyerahan Barang Kena Pajak dan/atau Jasa Kena Pajak dengan besaran tertentu melakukan pemakaian sendiri dan/atau pemberian cuma-cuma atas Barang Kena Pajak dan/atau Jasa Kena Pajak dimaksud yang dasar pengenaan pajaknya berupa nilai tertentu sebesar Rp0,00 (nol rupiah) sesuai dengan ketentuan peraturan perundang-undangan di bidang perpajakan.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "notes": "Covers the ppn-besaran-* family, several treatments."
+      },
+      "legal_citations": [
+        {
+          "title": "Kode transaksi faktur pajak",
+          "instrument": "PER-11/PJ/2025",
+          "instrument_id": "per-11-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/465612a0-fca6-4f3e-8c9f-b32970ad49af/Lampiran%20PER-11%20PJ%202025.pdf",
+          "pinpoint": "Lampiran huruf D angka 2 huruf b angka 1), hlm. 278",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "06",
+      "name": "Supplies to foreign tourists under the PPN refund scheme",
+      "description": "Digunakan untuk penyerahan Barang Kena Pajak kepada Turis Asing yang memberitahukan dan menunjukkan paspor luar negeri kepada Pengusaha Kena Pajak Toko Retail yang berpartisipasi dalam skema pengembalian Pajak Pertambahan Nilai kepada Turis Asing sesuai dengan ketentuan peraturan perundang-undangan di bidang perpajakan yang Pajak Pertambahan Nilainya dipungut oleh Pengusaha Kena Pajak Toko Retail yang melakukan penyerahan Barang Kena Pajak.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode transaksi faktur pajak",
+          "instrument": "PER-11/PJ/2025",
+          "instrument_id": "per-11-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/465612a0-fca6-4f3e-8c9f-b32970ad49af/Lampiran%20PER-11%20PJ%202025.pdf",
+          "pinpoint": "Lampiran huruf D angka 2 huruf b angka 1), hlm. 278",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "07",
+      "name": "PPN not collected or borne by the government",
+      "description": "Digunakan untuk penyerahan Barang Kena Pajak dan/atau Jasa Kena Pajak yang mendapat fasilitas Pajak Pertambahan Nilai atau Pajak Pertambahan Nilai dan Pajak Penjualan atas Barang Mewah tidak dipungut atau ditanggung pemerintah. The annex names the regulations that give the facility, as examples.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "notes": "Covers ppn-tidak-dipungut and the ppn-dtp-* treatments."
+      },
+      "legal_citations": [
+        {
+          "title": "Kode transaksi faktur pajak",
+          "instrument": "PER-11/PJ/2025",
+          "instrument_id": "per-11-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/465612a0-fca6-4f3e-8c9f-b32970ad49af/Lampiran%20PER-11%20PJ%202025.pdf",
+          "pinpoint": "Lampiran huruf D angka 2 huruf b angka 1), hlm. 278-279",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "08",
+      "name": "PPN exempt",
+      "description": "Digunakan untuk penyerahan Barang Kena Pajak dan/atau Jasa Kena Pajak yang mendapat fasilitas dibebaskan dari pengenaan Pajak Pertambahan Nilai atau Pajak Pertambahan Nilai dan Pajak Penjualan atas Barang Mewah. The annex names the regulations that give the facility, as examples.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode transaksi faktur pajak",
+          "instrument": "PER-11/PJ/2025",
+          "instrument_id": "per-11-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/465612a0-fca6-4f3e-8c9f-b32970ad49af/Lampiran%20PER-11%20PJ%202025.pdf",
+          "pinpoint": "Lampiran huruf D angka 2 huruf b angka 1), hlm. 279",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "09",
+      "name": "Assets not meant for resale (Article 16D)",
+      "description": "Digunakan untuk penyerahan Barang Kena Pajak berupa aktiva yang menurut tujuan semula tidak untuk diperjualbelikan sebagaimana diatur dalam Pasal 16D Undang-Undang Pajak Pertambahan Nilai yang Pajak Pertambahan Nilainya dipungut oleh Pengusaha Kena Pajak yang melakukan penyerahan Barang Kena Pajak. May use 05 instead when the besaran tertentu applies and the e-Faktur module cannot compute it under 09 (hlm. 280-281)",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode transaksi faktur pajak",
+          "instrument": "PER-11/PJ/2025",
+          "instrument_id": "per-11-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/465612a0-fca6-4f3e-8c9f-b32970ad49af/Lampiran%20PER-11%20PJ%202025.pdf",
+          "pinpoint": "Lampiran huruf D angka 2 huruf b angka 1), hlm. 279",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "10",
+      "name": "Other supplies",
+      "description": "Digunakan untuk penyerahan lainnya yang Pajak Pertambahan Nilai atau Pajak Pertambahan Nilai dan Pajak Penjualan atas Barang Mewahnya dipungut oleh Pengusaha Kena Pajak yang melakukan penyerahan Barang Kena Pajak dan/atau Jasa Kena Pajak. Kode transaksi ini digunakan atas penyerahan Barang Kena Pajak dan/atau Jasa Kena Pajak selain jenis penyerahan pada kode transaksi 01 sampai dengan 09, antara lain penyerahan yang menggunakan tarif selain tarif sebagaimana diatur dalam Pasal 7 ayat (1) Undang-Undang Pajak Pertambahan Nilai.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn"
+      },
+      "legal_citations": [
+        {
+          "title": "Kode transaksi faktur pajak",
+          "instrument": "PER-11/PJ/2025",
+          "instrument_id": "per-11-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/465612a0-fca6-4f3e-8c9f-b32970ad49af/Lampiran%20PER-11%20PJ%202025.pdf",
+          "pinpoint": "Lampiran huruf D angka 2 huruf b angka 1), hlm. 280",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    }
+  ]
+}

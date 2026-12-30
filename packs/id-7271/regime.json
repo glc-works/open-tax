@@ -1,0 +1,961 @@
+{
+  "$schema": "../../schemas/regime.schema.json",
+  "schema_version": "1.1.0",
+  "pack_id": "id-7271",
+  "jurisdiction": {
+    "code": "ID",
+    "name": "Kota Palu, Indonesia",
+    "official_name": "Kota Palu",
+    "subdivision": "72.71"
+  },
+  "currency": "IDR",
+  "authority": {
+    "id": "id-7271-gov",
+    "name": "Pemerintah Kota Palu"
+  },
+  "maintainer": {
+    "name": "Open-Tax contributors",
+    "github": "glc-works/open-tax",
+    "url": "https://github.com/glc-works/open-tax"
+  },
+  "instruments": [
+    {
+      "id": "perda-9-2023",
+      "instrument": "Perda Kota Palu 9/2023",
+      "title": "Pajak Daerah dan Retribusi Daerah",
+      "status": "amended",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2024-01-01",
+      "amended_by": [
+        {
+          "instrument": "Perda Kota Palu 2/2026",
+          "instrument_id": "perda-2-2026",
+          "effective_from": "2026-09-02"
+        }
+      ],
+      "source_url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-palu-9-tahun-2023",
+      "verification": {
+        "status": "verified_starter",
+        "reviewed_on": "2026-12-30",
+        "notes": "Amendments were looked for in web searches and on the regional legal site. A late one may be missing."
+      }
+    },
+    {
+      "id": "perda-2-2026",
+      "instrument": "Perda Kota Palu 2/2026",
+      "title": "Pajak Daerah dan Retribusi Daerah, perubahan",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2026-09-02",
+      "source_url": "https://pasal.id/peraturan/perda/perda-kota-palu-2-2026",
+      "verification": {
+        "status": "verified_starter",
+        "reviewed_on": "2026-12-30",
+        "notes": "Amendments were looked for in web searches and on the regional legal site. A late one may be missing."
+      }
+    }
+  ],
+  "semantic_mappings": [
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbb-p2",
+      "local_name": "PBB-P2",
+      "rule": "Rural and urban land and building tax (PBB-P2)."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbb-p2-food-land",
+      "local_name": "PBB-P2",
+      "rule": "Rural and urban land and building tax (PBB-P2). For: land for food production and livestock."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-bphtb",
+      "local_name": "BPHTB",
+      "rule": "Acquisition of land and building rights (BPHTB). For: general; first acquisition by the taxpayer in the region."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-bphtb-inheritance",
+      "local_name": "BPHTB",
+      "rule": "Acquisition of land and building rights (BPHTB). For: inheritance or bequest within the family line set by the Perda, incl. spouse."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-groundwater",
+      "local_name": "Pajak Air Tanah",
+      "rule": "Groundwater tax."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-swallow-nest",
+      "local_name": "Pajak Sarang Burung Walet",
+      "rule": "Swallow nest tax."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-mblb",
+      "local_name": "Pajak MBLB",
+      "rule": "Non-metal minerals and rock tax."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-food",
+      "local_name": "PBJT Makanan dan/atau Minuman",
+      "rule": "Food and drink served by restaurants and caterers. This replaces PPN on the same supply; do not charge both. For: turnover above the limit in the parameter."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-hotel",
+      "local_name": "PBJT Jasa Perhotelan",
+      "rule": "Accommodation and supporting hotel services. This replaces PPN on the same supply."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-parking",
+      "local_name": "PBJT Jasa Parkir",
+      "rule": "Provision of parking places and valet services outside the exclusions of Pasal 54 of UU 1/2022."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-entertainment",
+      "local_name": "PBJT Jasa Kesenian dan Hiburan",
+      "rule": "Arts and entertainment other than discotheques, karaoke, night clubs, bars and steam baths or spas. For: arts and entertainment not listed at another rate."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity",
+      "local_name": "PBJT Tenaga Listrik",
+      "rule": "Electricity from PLN or another source, other than use by industry and oil and gas mining, and other than own generation. For: electricity not listed at another rate."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-food-non-permanent",
+      "local_name": "PBJT Makanan dan/atau Minuman",
+      "rule": "Food and drink served by restaurants and caterers. This replaces PPN on the same supply; do not charge both. For: non-permanent business: tents, mobile sellers, sari laut stalls."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-nightlife",
+      "local_name": "PBJT Hiburan Tertentu",
+      "rule": "Discotheques, karaoke, night clubs and bars. The regulation also names steam baths and spas where the line below says so; on 3 January 2025 the Constitutional Court (19/PUU-XXII/2024) limited that to spas outside traditional health services. For: diskotek, karaoke, kelab malam, bar, mandi uap/spa."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity-industry",
+      "local_name": "PBJT Tenaga Listrik, industri",
+      "rule": "Electricity bought from another source, such as PLN, and used by industry or by oil and gas mining."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity-own",
+      "local_name": "PBJT Tenaga Listrik, dihasilkan sendiri",
+      "rule": "Self-generated electricity (PBJT). For: self-generated."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-reklame",
+      "local_name": "Pajak Reklame",
+      "rule": "Advertising tax."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-reklame-harmful-to-health",
+      "local_name": "Pajak Reklame",
+      "rule": "Advertising tax. For: advertising harmful to health."
+    }
+  ],
+  "taxes": [
+    {
+      "id": "pajak-daerah",
+      "name": "Regional taxes",
+      "local_name": "Pajak Daerah",
+      "kind": "other",
+      "treatments": [
+        {
+          "id": "daerah-pbb-p2",
+          "name": "Rural and urban land and building tax (PBB-P2)",
+          "local_name": "PBB-P2",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "parameters": [
+            {
+              "id": "njoptkp",
+              "name": "Non-taxable value (NJOPTKP)",
+              "value": "10000000",
+              "unit": "IDR"
+            }
+          ],
+          "rates": [
+            {
+              "id": "daerah-pbb-p2-20240101",
+              "effective_from": "2024-01-01",
+              "rate": {
+                "kind": "schedule",
+                "currency": "IDR",
+                "bracket_method": "whole_amount",
+                "base_formula": "(20%-100%, set by the head of the region) of (NJOP less NJOPTKP)",
+                "brackets": [
+                  {
+                    "up_to": "1999999999",
+                    "rate": "0.0011"
+                  },
+                  {
+                    "over": "1999999999",
+                    "rate": "0.002"
+                  }
+                ]
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Palu 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-palu-9-tahun-2023",
+                  "pinpoint": "Pasal 8; Pasal 6 ayat (3)",
+                  "publisher": "Pemerintah Kota Palu"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+          },
+          "notes": "Take the band of the NJOP, then apply its rate to the base."
+        },
+        {
+          "id": "daerah-pbb-p2-food-land",
+          "name": "Rural and urban land and building tax (PBB-P2): land for food production and livestock",
+          "local_name": "PBB-P2",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "parameters": [
+            {
+              "id": "njoptkp",
+              "name": "Non-taxable value (NJOPTKP)",
+              "value": "10000000",
+              "unit": "IDR"
+            }
+          ],
+          "rates": [
+            {
+              "id": "daerah-pbb-p2-food-land-20240101",
+              "effective_from": "2024-01-01",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.001",
+                "base_formula": "(20%-100%, set by the head of the region) of (NJOP less NJOPTKP)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Palu 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-palu-9-tahun-2023",
+                  "pinpoint": "Pasal 8 huruf c",
+                  "publisher": "Pemerintah Kota Palu"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+          }
+        },
+        {
+          "id": "daerah-bphtb",
+          "name": "Acquisition of land and building rights (BPHTB)",
+          "local_name": "BPHTB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "parameters": [
+            {
+              "id": "npoptkp",
+              "name": "Non-taxable value (NPOPTKP)",
+              "value": "80000000",
+              "unit": "IDR"
+            }
+          ],
+          "rates": [
+            {
+              "id": "daerah-bphtb-20240101",
+              "effective_from": "2024-01-01",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.05",
+                "base_formula": "acquisition value (NPOP) less NPOPTKP"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Palu 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-palu-9-tahun-2023",
+                  "pinpoint": "Pasal 15; Pasal 14 ayat (5)-(6)",
+                  "publisher": "Pemerintah Kota Palu"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+          }
+        },
+        {
+          "id": "daerah-bphtb-inheritance",
+          "name": "Acquisition of land and building rights (BPHTB): inheritance or bequest within the family line set by the Perda, incl. spouse",
+          "local_name": "BPHTB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "parameters": [
+            {
+              "id": "npoptkp",
+              "name": "Non-taxable value (NPOPTKP)",
+              "value": "300000000",
+              "unit": "IDR"
+            }
+          ],
+          "rates": [
+            {
+              "id": "daerah-bphtb-inheritance-20240101",
+              "effective_from": "2024-01-01",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.05",
+                "base_formula": "acquisition value (NPOP) less NPOPTKP"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Palu 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-palu-9-tahun-2023",
+                  "pinpoint": "Pasal 15; Pasal 14 ayat (5)-(6)",
+                  "publisher": "Pemerintah Kota Palu"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+          }
+        },
+        {
+          "id": "daerah-groundwater",
+          "name": "Groundwater tax",
+          "local_name": "Pajak Air Tanah",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-groundwater-20240101",
+              "effective_from": "2024-01-01",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.20",
+                "base_formula": "acquisition value of the groundwater (NPA)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Palu 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-palu-9-tahun-2023",
+                  "pinpoint": "Pasal 42",
+                  "publisher": "Pemerintah Kota Palu"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+          }
+        },
+        {
+          "id": "daerah-swallow-nest",
+          "name": "Swallow nest tax",
+          "local_name": "Pajak Sarang Burung Walet",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-swallow-nest-20240101",
+              "effective_from": "2024-01-01",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "sale value of the nests"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Palu 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-palu-9-tahun-2023",
+                  "pinpoint": "Pasal 56",
+                  "publisher": "Pemerintah Kota Palu"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+          }
+        },
+        {
+          "id": "daerah-mblb",
+          "name": "Non-metal minerals and rock tax",
+          "local_name": "Pajak MBLB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-mblb-20250105",
+              "effective_from": "2025-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.20",
+                "base_formula": "sale value of the minerals"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Palu 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-palu-9-tahun-2023",
+                  "pinpoint": "Pasal 49",
+                  "publisher": "Pemerintah Kota Palu"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+          }
+        },
+        {
+          "id": "daerah-pbjt-food",
+          "name": "Restaurant food and drink (PBJT)",
+          "local_name": "PBJT Makanan dan/atau Minuman",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "parameters": [
+            {
+              "id": "turnover-limit",
+              "name": "Sellers with a turnover up to this amount are outside the tax",
+              "value": "2000000",
+              "unit": "IDR per month",
+              "effective_to": "2026-09-01",
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Palu 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-palu-9-tahun-2023",
+                  "pinpoint": "Pasal 20 ayat (2) huruf a",
+                  "publisher": "Pemerintah Kota Palu"
+                }
+              ]
+            },
+            {
+              "id": "turnover-limit",
+              "name": "Sellers with a turnover up to this amount are outside the tax",
+              "value": "5000000",
+              "unit": "IDR per month",
+              "effective_from": "2026-09-02",
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Palu 2/2026",
+                  "instrument_id": "perda-2-2026",
+                  "url": "https://pasal.id/peraturan/perda/perda-kota-palu-2-2026",
+                  "pinpoint": "Pasal 20 ayat (2) huruf a",
+                  "publisher": "Pemerintah Kota Palu"
+                }
+              ]
+            }
+          ],
+          "rates": [
+            {
+              "id": "daerah-pbjt-food-20240101",
+              "effective_from": "2024-01-01",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Palu 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-palu-9-tahun-2023",
+                  "pinpoint": "Pasal 28; Pasal 20 ayat (2) huruf a",
+                  "publisher": "Pemerintah Kota Palu"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+          }
+        },
+        {
+          "id": "daerah-pbjt-hotel",
+          "name": "Hotel services (PBJT)",
+          "local_name": "PBJT Jasa Perhotelan",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-hotel-20240101",
+              "effective_from": "2024-01-01",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Palu 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-palu-9-tahun-2023",
+                  "pinpoint": "Pasal 28",
+                  "publisher": "Pemerintah Kota Palu"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+          }
+        },
+        {
+          "id": "daerah-pbjt-parking",
+          "name": "Parking services (PBJT)",
+          "local_name": "PBJT Jasa Parkir",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-parking-20240101",
+              "effective_from": "2024-01-01",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Palu 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-palu-9-tahun-2023",
+                  "pinpoint": "Pasal 28",
+                  "publisher": "Pemerintah Kota Palu"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+          }
+        },
+        {
+          "id": "daerah-pbjt-entertainment",
+          "name": "Arts and entertainment (PBJT)",
+          "local_name": "PBJT Jasa Kesenian dan Hiburan",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-entertainment-20240101",
+              "effective_from": "2024-01-01",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Palu 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-palu-9-tahun-2023",
+                  "pinpoint": "Pasal 28",
+                  "publisher": "Pemerintah Kota Palu"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity",
+          "name": "Electricity used by households and businesses (PBJT)",
+          "local_name": "PBJT Tenaga Listrik",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-20240101",
+              "effective_from": "2024-01-01",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid for electricity"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Palu 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-palu-9-tahun-2023",
+                  "pinpoint": "Pasal 28",
+                  "publisher": "Pemerintah Kota Palu"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+          }
+        },
+        {
+          "id": "daerah-pbjt-food-non-permanent",
+          "name": "Restaurant food and drink (PBJT): non-permanent business: tents, mobile sellers, sari laut stalls",
+          "local_name": "PBJT Makanan dan/atau Minuman",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-food-non-permanent-20260902",
+              "effective_from": "2026-09-02",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.05",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Palu 2/2026",
+                  "instrument_id": "perda-2-2026",
+                  "url": "https://pasal.id/peraturan/perda/perda-kota-palu-2-2026",
+                  "pinpoint": "Pasal 28 ayat (1a) huruf a as amended",
+                  "publisher": "Pemerintah Kota Palu"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+          }
+        },
+        {
+          "id": "daerah-pbjt-nightlife",
+          "name": "Discotheques, karaoke, night clubs and bars (PBJT): diskotek, karaoke, kelab malam, bar, mandi uap/spa",
+          "local_name": "PBJT Hiburan Tertentu",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-nightlife-20240101",
+              "effective_from": "2024-01-01",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.40",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Palu 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-palu-9-tahun-2023",
+                  "pinpoint": "Pasal 28",
+                  "publisher": "Pemerintah Kota Palu"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity-industry",
+          "name": "Electricity used by industry and oil and gas mining (PBJT)",
+          "local_name": "PBJT Tenaga Listrik, industri",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-industry-20240101",
+              "effective_from": "2024-01-01",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.03",
+                "base_formula": "amount paid for electricity"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Palu 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-palu-9-tahun-2023",
+                  "pinpoint": "Pasal 28",
+                  "publisher": "Pemerintah Kota Palu"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity-own",
+          "name": "Self-generated electricity (PBJT)",
+          "local_name": "PBJT Tenaga Listrik, dihasilkan sendiri",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-own-20240101",
+              "effective_from": "2024-01-01",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.015",
+                "base_formula": "value of the electricity generated"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Palu 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-palu-9-tahun-2023",
+                  "pinpoint": "Pasal 28",
+                  "publisher": "Pemerintah Kota Palu"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+          }
+        },
+        {
+          "id": "daerah-reklame",
+          "name": "Advertising tax",
+          "local_name": "Pajak Reklame",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-reklame-20260902",
+              "effective_from": "2026-09-02",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.20",
+                "base_formula": "rental value of the advertisement (NSR)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Palu 2/2026",
+                  "instrument_id": "perda-2-2026",
+                  "url": "https://pasal.id/peraturan/perda/perda-kota-palu-2-2026",
+                  "pinpoint": "Pasal 35 ayat (1) as amended",
+                  "publisher": "Pemerintah Kota Palu"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+          }
+        },
+        {
+          "id": "daerah-reklame-harmful-to-health",
+          "name": "Advertising tax: advertising harmful to health",
+          "local_name": "Pajak Reklame",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-reklame-harmful-to-health-20260902",
+              "effective_from": "2026-09-02",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.25",
+                "base_formula": "rental value of the advertisement (NSR)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Palu 2/2026",
+                  "instrument_id": "perda-2-2026",
+                  "url": "https://pasal.id/peraturan/perda/perda-kota-palu-2-2026",
+                  "pinpoint": "Pasal 35 ayat (2) as amended",
+                  "publisher": "Pemerintah Kota Palu"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+          }
+        }
+      ]
+    }
+  ],
+  "notes": "Regional taxes of Kota Palu, from its own regulation (Perda). National taxes are in the pack id. Silence means not encoded, not zero. Temporary reductions and amnesties by the head of the region are not encoded."
+}
