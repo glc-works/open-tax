@@ -15,7 +15,7 @@ First reviewed against official GST Council and Press Information Bureau release
 | Reduced GST 12%: general slab 1 July 2017–21 September 2025, then only listed bricks and tiles | `reduced` (`in-gst-reduced-12`) | The bricks and tiles were read in the Karnataka counterpart of Notification 14/2025. |
 | Bricks and tiles at 6% without input credit, from 1 April 2022 | `reduced` (`in-gst-bricks-6`) | Notification 02/2022-CT(Rate): the seller chooses between this and 12% with credit. |
 | De-merit / luxury goods and services: 28% (1 July 2017–21 September 2025), then 40% | `luxury` (`in-gst-luxury-28-40`) | Includes betting, casinos, online money gaming and events such as the IPL. `verified_starter`. |
-| Pan masala and tobacco goods: 28% (22 September 2025–31 January 2026), then 40% on the printed retail price | `luxury` (`in-gst-tobacco-pan-masala`) | `verified_starter`. Beedi went to 18% on 1 February 2026. |
+| Pan masala and tobacco goods: 28% (22 September 2025–31 January 2026), then 40% of the printed retail price less the GST in it (40/140 of the printed price) | `luxury` (`in-gst-tobacco-pan-masala`) | `verified_starter`. Beedi went to 18% on 1 February 2026. |
 | Exports and supplies to a Special Economic Zone, rate 0, from 1 July 2017 | `zero` (`in-gst-export-zero`) | IGST Act s 16. Input tax is creditable. From 1 October 2023 supplies to a zone must be for authorised operations. |
 | Exemption category, nil-rated goods included, 1 July 2017 then restated from 22 September 2025 | `exempt` (`in-gst-exempt`) | Category only. A nil-rated supply is an exempt supply by law, for example UHT milk from 22 September 2025. No input credit. Notification lists were not opened. |
 
@@ -52,4 +52,4 @@ Notification No. 9/2025-Central Tax (Rate) dated 17 September 2025, Notification
 
 ## History
 
-Diffs in `diffs/` record the 1 October 2023 limit on zero-rated supplies to a Special Economic Zone, the 22 September 2025 56th Council rationalisation (12% narrowed to bricks and tiles, 5% widened, 28% to 18% for most goods and to 40% for a few goods and services, some goods and insurance exempt), the 1 February 2026 move of pan masala and tobacco goods to 40% on the retail price, and the 1 November 2026 changes of the 57th Council. Old rate versions stay in `regime.json` and point at their successor.
+Diffs in `diffs/` record the 1 October 2023 limit on zero-rated supplies to a Special Economic Zone, the 22 September 2025 56th Council rationalisation (12% narrowed to bricks and tiles, 5% widened, 28% to 18% for most goods and to 40% for a few goods and services, some goods and insurance exempt), the 1 February 2026 move of pan masala and tobacco goods to 40% of the retail price less the GST in it, and the 1 November 2026 changes of the 57th Council. Old rate versions stay in `regime.json` and point at their successor.

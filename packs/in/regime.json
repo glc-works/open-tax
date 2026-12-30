@@ -645,7 +645,7 @@
         },
         {
           "id": "in-gst-tobacco-pan-masala",
-          "name": "Pan masala and tobacco goods (28%, then 40% on the retail price)",
+          "name": "Pan masala and tobacco goods (28%, then 40% of the retail price less GST)",
           "local_name": "GST de-merit rate, pan masala and tobacco",
           "semantic_code": "luxury",
           "chargeability": "charged",

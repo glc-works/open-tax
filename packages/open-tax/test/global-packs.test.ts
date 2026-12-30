@@ -540,10 +540,10 @@ test("a rate with both values says how the law's rate becomes value", () => {
     for (const version of loadRegime(packId).taxes.flatMap((tax) =>
       tax.treatments.flatMap((treatment) => treatment.rates),
     )) {
-      const { value, statutory_value: statutory, base_formula: base, notes } = version.rate;
+      const { value, statutory_value: statutory, notes } = version.rate;
       if (value === undefined || statutory === undefined) continue;
       const share = /(\d+)% x \d+% = \d/.exec(notes ?? "");
-      const target = /rate (?:is reduced )?to (\d+)%/.exec(base ?? "");
+      const target = /reduced? (?:it )?to (\d+)%/.exec(notes ?? "");
       assert.ok(share || target, version.id);
       const result = share
         ? (Number(statutory) * Number(share[1])) / 100
@@ -597,4 +597,14 @@ test("India HSN/SAC dictionary is present", () => {
   assert.equal(dictionary.dictionary_id, "in-hsn-sac");
   assert.ok(dictionary.entries.length > 0);
   assert.ok(dictionary.entries.some((entry) => entry.code === "0401"));
+});
+
+test("a marginal bracket table names its base", () => {
+  for (const packId of ["id", "sg", "my", "cn", "in"]) {
+    for (const { id, rate } of loadRegime(packId).taxes.flatMap((tax) => tax.treatments.flatMap((item) => item.rates))) {
+      if (rate.kind === "schedule" && rate.bracket_method === "marginal") {
+        assert.ok(rate.base_formula, `${id}: base_formula`);
+      }
+    }
+  }
 });

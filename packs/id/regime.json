@@ -5957,10 +5957,11 @@
               "effective_from": "2025-01-01",
               "effective_from_bound": "exact",
               "rate": {
-                "kind": "formula",
+                "kind": "ad_valorem",
                 "statutory_value": "0.12",
                 "value": "0.011",
-                "base_formula": "Tax due = 10% * 11/12 * 12% * Harga Jual Voucer"
+                "base_formula": "Selling price of the voucher (Harga Jual Voucer)",
+                "notes": "10% x 11/12 x 12% = 1.1%."
               },
               "legal_citations": [
                 {
@@ -7661,6 +7662,7 @@
                     "notes": "0.5% of daily gross income. Above Rp2,500,000 a day use pph21-daily-high."
                   }
                 ],
+                "base_formula": "Daily gross income (penghasilan bruto harian)",
                 "notes": "Bands as stated by DJP and the PMK 168/2023 explainer for TER harian. Currency is IDR. These bands are for a non-permanent employee who is not paid monthly."
               },
               "legal_citations": [
@@ -7938,6 +7940,7 @@
                     "over": "1400000000"
                   }
                 ],
+                "base_formula": "Monthly gross income (penghasilan bruto bulanan)",
                 "notes": "Monthly gross-income bands: over is exclusive; up_to is inclusive. A band selects a single rate on the whole gross amount. This is not the progressive Pasal 17 schedule. The library returns this table and does not compute withholding."
               },
               "legal_citations": [
@@ -8193,6 +8196,7 @@
                     "over": "1405000000"
                   }
                 ],
+                "base_formula": "Monthly gross income (penghasilan bruto bulanan)",
                 "notes": "Monthly gross-income bands: over is exclusive; up_to is inclusive. A band selects a single rate on the whole gross amount. This is not the progressive Pasal 17 schedule. The library returns this table and does not compute withholding."
               },
               "legal_citations": [
@@ -8453,6 +8457,7 @@
                     "over": "1419000000"
                   }
                 ],
+                "base_formula": "Monthly gross income (penghasilan bruto bulanan)",
                 "notes": "Monthly gross-income bands: over is exclusive; up_to is inclusive. A band selects a single rate on the whole gross amount. This is not the progressive Pasal 17 schedule. The library returns this table and does not compute withholding."
               },
               "legal_citations": [
@@ -11365,6 +11370,7 @@
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.15",
+                "base_formula": "Gross amount, excluding PPN",
                 "notes": "15% of the gross amount. A recipient without NPWP takes pph23-no-npwp-15. Royalties of an individual who uses the net-income norm take pph23-royalty-nppn."
               },
               "legal_citations": [
@@ -11580,6 +11586,7 @@
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.02",
+                "base_formula": "Gross amount, excluding PPN",
                 "notes": "2% of the gross amount for rent other than rent already taxed under Pasal 4 ayat (2), and for the service fees DJP lists. Construction can also be a Pasal 4 ayat (2) final tax; do not choose 2% for construction from this starter alone."
               },
               "legal_citations": [
@@ -11623,7 +11630,7 @@
                 "kind": "formula",
                 "statutory_value": "0.15",
                 "value": "0.30",
-                "base_formula": "2 * the ordinary Article 23 percentage * eligible gross amount",
+                "base_formula": "2 * the ordinary Article 23 percentage * gross amount, excluding PPN",
                 "notes": "The equivalent doubles the cited ordinary rate; no withholding amount is computed."
               },
               "legal_citations": [
@@ -11676,7 +11683,7 @@
                 "kind": "formula",
                 "statutory_value": "0.02",
                 "value": "0.04",
-                "base_formula": "2 * the ordinary Article 23 percentage * eligible gross amount",
+                "base_formula": "2 * the ordinary Article 23 percentage * gross amount, excluding PPN",
                 "notes": "The equivalent doubles the cited ordinary rate; no withholding amount is computed."
               },
               "legal_citations": [

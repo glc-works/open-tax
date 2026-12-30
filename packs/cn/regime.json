@@ -841,7 +841,8 @@
               "effective_from_bound": "exact",
               "rate": {
                 "kind": "ad_valorem",
-                "value": "0.03"
+                "value": "0.03",
+                "base_formula": "sales amount without VAT. Until 31 December 2027, for a sale of property that the seller did not build: (price with VAT less the original purchase price) / 1.03"
               },
               "legal_citations": [
                 {
@@ -872,7 +873,7 @@
                 "status": "verified",
                 "reviewed_on": "2026-12-30"
               },
-              "notes": "VAT Law Art. 11: 3% collection rate under the simplified method. From 1 January 2026 to 31 December 2027 general taxpayers may also elect it for the supplies in Announcement 2026 No. 10, item 3(1). Announcement 10 lowers 3% for some supplies: 1% for most supplies of small-scale taxpayers (cn-vat-small-scale-1), 2% for used fixed assets on which no input tax was taken and for second-hand goods, and 1.5% for individuals letting housing. Property of small-scale taxpayers moves here from 5% on 1 January 2026. The Jiangsu tax bureau says so for leasing; for sales it is a reading of Art. 11 and still to be confirmed. For a sale of property that the seller did not build, the purchase price may be deducted (item 4(8)).",
+              "notes": "VAT Law Art. 11: 3% collection rate under the simplified method. From 1 January 2026 to 31 December 2027 general taxpayers may also elect it for the supplies in Announcement 2026 No. 10, item 3(1). Announcement 10 lowers 3% for some supplies: 1% for most supplies of small-scale taxpayers (cn-vat-small-scale-1), 2% for used fixed assets on which no input tax was taken and for second-hand goods, and 1.5% for individuals letting housing. Property of small-scale taxpayers moves here from 5% on 1 January 2026. The Jiangsu tax bureau says so for leasing; for sales it is a reading of Art. 11 and still to be confirmed. For a sale of property that the seller did not build, the purchase price may be deducted from the price with VAT until 31 December 2027 (Announcement 10, item 4(8)).",
               "successor_of": "cn-vat-simplified-3-2009"
             }
           ]
@@ -1007,7 +1008,8 @@
                 "kind": "ad_valorem",
                 "value": "0.01",
                 "statutory_value": "0.03",
-                "base_formula": "sales amount without VAT; the 3% collection rate is reduced to 1%"
+                "base_formula": "sales amount without VAT",
+                "notes": "The 3% collection rate is reduced to 1%."
               },
               "legal_citations": [
                 {
@@ -1041,7 +1043,8 @@
                 "kind": "ad_valorem",
                 "value": "0.01",
                 "statutory_value": "0.03",
-                "base_formula": "sales amount without VAT; the 3% collection rate is reduced to 1%"
+                "base_formula": "sales amount without VAT",
+                "notes": "The 3% collection rate is reduced to 1%."
               },
               "legal_citations": [
                 {
@@ -1077,7 +1080,8 @@
                 "kind": "ad_valorem",
                 "value": "0.01",
                 "statutory_value": "0.03",
-                "base_formula": "sales amount without VAT; the 3% collection rate is reduced to 1%"
+                "base_formula": "sales amount without VAT",
+                "notes": "The 3% collection rate is reduced to 1%."
               },
               "legal_citations": [
                 {
@@ -1145,7 +1149,7 @@
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.05",
-                "base_formula": "sales amount without VAT; for a sale of property that the seller did not build, the price less the original purchase price"
+                "base_formula": "sales amount without VAT. For a sale of property that the seller did not build: (price with VAT less the original purchase price) / 1.05"
               },
               "legal_citations": [
                 {
@@ -1171,7 +1175,7 @@
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.05",
-                "base_formula": "sales amount without VAT; for a sale of property that the seller did not build, the price less the original purchase price"
+                "base_formula": "sales amount without VAT. For a sale of property that the seller did not build: (price with VAT less the original purchase price) / 1.05"
               },
               "legal_citations": [
                 {
@@ -1613,7 +1617,7 @@
                 "kind": "ad_valorem",
                 "value": "0.10",
                 "statutory_value": "0.20",
-                "base_formula": "gross income paid (for a transfer of property, the price less its net value); the Implementation Regulations reduce the 20% rate to 10%",
+                "base_formula": "gross income paid (for a transfer of property, the price less its net value)",
                 "notes": "20% is the rate in the Law. The Implementation Regulations reduce it to 10%."
               },
               "legal_citations": [
