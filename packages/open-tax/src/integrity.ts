@@ -382,7 +382,8 @@ function checkInstrument(
     fail("in_force_to is earlier than in_force_from.");
   }
   if (status !== "unknown" && from !== undefined && from > asOf) {
-    warn(`status ${status} on ${asOf}, but in_force_from is ${from}.`);
+    // The format has no status for a law that is enacted but has not started, so this is only a note.
+    issues.push(issue("info", path, `${instrument.id}: it starts on ${from}, after status_as_of ${asOf}.`));
   }
   const last = whole
     .map((change) => change.effective_from && dayBefore(change.effective_from))

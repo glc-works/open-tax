@@ -199,7 +199,7 @@ test("instrument dates, links and statuses that contradict each other are found"
   assert.deepEqual(withInstruments({ ...revoked, in_force_to: "2024-06-30", notes: "Why." }, second), []);
   expectIssue(withInstruments({ ...act, status_as_of: "2024-02-02", verification: { status: "unverified", reviewed_on: "2024-01-01" } }), "error", /later than verification\.reviewed_on/);
   expectIssue(withInstruments({ ...act, status_as_of: "2099-01-01", verification: { status: "unverified" } }), "error", /in the future/);
-  expectIssue(withInstruments({ ...act, in_force_from: "2025-06-01" }), "warning", /but in_force_from is/);
+  expectIssue(withInstruments({ ...act, in_force_from: "2025-06-01" }), "info", /starts on 2025-06-01, after status_as_of/);
   expectIssue(withInstruments({ ...act, status: "amended", amended_by: [{ instrument: "Act 2/2024", effective_from: "1990-01-01" }] }), "warning", /before in_force_from/);
   expectIssue(withInstruments({ ...act, status: "amended", amended_by: [{ instrument: "Act 2/2024" }], revoked_by: [{ instrument: "Act 3/2024", scope: "part" }] }), "error", /has the status partly_revoked/);
   expectIssue(withInstruments({ ...act, status: "unknown", amended_by: [{ instrument: "Act 2/2024" }] }), "error", /status unknown/);
