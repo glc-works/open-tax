@@ -23,9 +23,16 @@
       "id": "perda-2-2024",
       "instrument": "Perda Provinsi Maluku 2/2024",
       "title": "Pajak Daerah dan Retribusi Daerah",
-      "status": "in_force",
+      "status": "amended",
       "status_as_of": "2026-12-30",
       "in_force_from": "2024-01-12",
+      "amended_by": [
+        {
+          "instrument": "Perda Provinsi Maluku 5/2026",
+          "instrument_id": "perda-5-2026",
+          "effective_from": "2026-07-14"
+        }
+      ],
       "source_url": "https://peraturan.bpk.go.id/Read/365795/PERDA%20NO.%202%20TAHUN%202024.pdf",
       "verification": {
         "status": "verified_starter",
@@ -33,6 +40,20 @@
         "notes": "Amendments were looked for in web searches and on the regional legal site. A late one may be missing."
       },
       "notes": "PKB, BBNKB and opsen start on 2025-01-05."
+    },
+    {
+      "id": "perda-5-2026",
+      "instrument": "Perda Provinsi Maluku 5/2026",
+      "title": "Pajak Daerah dan Retribusi Daerah, perubahan",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2026-07-14",
+      "source_url": "https://dispora.malukuprov.go.id/storage/2026/08/PERATURAN-DAERAH-PROVINSI-MALUKU-NOMOR-5-TAHUN-2026-TENTANG-PERUBAHAN-ATAS-PERATURAN-DAERAH-NOMOR-2-TAHUN-2024-TENTANG-PAJAK-DAERAH-DAN-RETRIBUSI-DAERAH_compressed.pdf",
+      "verification": {
+        "status": "verified_starter",
+        "reviewed_on": "2026-12-30",
+        "notes": "Amendments were looked for in web searches and on the regional legal site. A late one may be missing."
+      }
     }
   ],
   "semantic_mappings": [
@@ -46,7 +67,7 @@
       "semantic_code": "standard",
       "treatment_id": "daerah-pkb-second-and-later-vehicle",
       "local_name": "PKB",
-      "rule": "Motor vehicle tax (PKB). For: Second and later vehicle, private individual."
+      "rule": "Motor vehicle tax (PKB). For: Second and later vehicle, individual or entity."
     },
     {
       "semantic_code": "standard",
@@ -127,20 +148,20 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           },
-          "notes": "Perda Provinsi Maluku 5/2026 amends this regulation. Its body was not read, so this rate may have changed. Amended by Perda 5/2026, whose body was not readable: confirm the rate."
+          "notes": "Perda 5/2026 restates this rate."
         },
         {
           "id": "daerah-pkb-second-and-later-vehicle",
-          "name": "Motor vehicle tax (PKB): Second and later vehicle, private individual",
+          "name": "Motor vehicle tax (PKB): Second and later vehicle, individual or entity",
           "local_name": "PKB",
           "semantic_code": "standard",
           "chargeability": "charged",
@@ -167,16 +188,16 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           },
-          "notes": "Perda Provinsi Maluku 5/2026 amends this regulation. Its body was not read, so this rate may have changed. At the national maximum for progressive rates. Amended by Perda 5/2026, whose body was not readable: confirm the rate."
+          "notes": "At the national maximum for progressive rates. Perda 5/2026 restates this rate."
         },
         {
           "id": "daerah-pkb-public-transport-and-social",
@@ -207,16 +228,16 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           },
-          "notes": "Perda Provinsi Maluku 5/2026 amends this regulation. Its body was not read, so this rate may have changed. Grouped label; the Perda lists the exact uses. Amended by Perda 5/2026, whose body was not readable: confirm the rate."
+          "notes": "Grouped label; the Perda lists the exact uses. Perda 5/2026 restates this rate."
         },
         {
           "id": "daerah-bbnkb",
@@ -229,6 +250,7 @@
             {
               "id": "daerah-bbnkb-20250105",
               "effective_from": "2025-01-05",
+              "effective_to": "2026-07-13",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.12",
@@ -239,24 +261,49 @@
                   "title": "Pajak Daerah dan Retribusi Daerah",
                   "instrument": "Perda Provinsi Maluku 2/2024",
                   "instrument_id": "perda-2-2024",
-                  "url": "https://pasal.id/peraturan/perda/perda-prov-maluku-2-2024",
+                  "url": "https://peraturan.bpk.go.id/Read/365795/PERDA%20NO.%202%20TAHUN%202024.pdf",
                   "pinpoint": "Pasal 13",
+                  "publisher": "Pemerintah Provinsi Maluku"
+                }
+              ],
+              "superseded_by": "daerah-bbnkb-20260714",
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            },
+            {
+              "id": "daerah-bbnkb-20260714",
+              "effective_from": "2026-07-14",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.07",
+                "base_formula": "vehicle sale value (NJKB)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi Maluku 5/2026",
+                  "instrument_id": "perda-5-2026",
+                  "url": "https://dispora.malukuprov.go.id/storage/2026/08/PERATURAN-DAERAH-PROVINSI-MALUKU-NOMOR-5-TAHUN-2026-TENTANG-PERUBAHAN-ATAS-PERATURAN-DAERAH-NOMOR-2-TAHUN-2024-TENTANG-PAJAK-DAERAH-DAN-RETRIBUSI-DAERAH_compressed.pdf",
+                  "pinpoint": "Pasal I angka 5 (Pasal 13)",
                   "publisher": "Pemerintah Provinsi Maluku"
                 }
               ],
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
-              }
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              },
+              "successor_of": "daerah-bbnkb-20250105"
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
-          },
-          "notes": "Perda Provinsi Maluku 5/2026 amends this regulation. Its body was not read, so this rate may have changed. Amended by Perda 5/2026, whose body was not readable: confirm the rate."
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
         },
         {
           "id": "daerah-heavy-equipment",
@@ -287,16 +334,16 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           },
-          "notes": "Perda Provinsi Maluku 5/2026 amends this regulation. Its body was not read, so this rate may have changed. Amended by Perda 5/2026, whose body was not readable: confirm the rate."
+          "notes": "Perda 5/2026 restates this rate."
         },
         {
           "id": "daerah-surface-water",
@@ -327,16 +374,16 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           },
-          "notes": "Perda Provinsi Maluku 5/2026 amends this regulation. Its body was not read, so this rate may have changed. Amended by Perda 5/2026, whose body was not readable: confirm the rate."
+          "notes": "Perda 5/2026 restates this rate."
         },
         {
           "id": "daerah-opsen-mblb",
@@ -367,16 +414,16 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           },
-          "notes": "Perda Provinsi Maluku 5/2026 amends this regulation. Its body was not read, so this rate may have changed. Amended by Perda 5/2026, whose body was not readable: confirm the rate."
+          "notes": "Perda 5/2026 restates this rate."
         },
         {
           "id": "daerah-fuel",
@@ -407,16 +454,16 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           },
-          "notes": "Perda Provinsi Maluku 5/2026 amends this regulation. Its body was not read, so this rate may have changed. Amended by Perda 5/2026, whose body was not readable: confirm the rate."
+          "notes": "Perda 5/2026 restates this rate."
         },
         {
           "id": "daerah-fuel-public-transport",
@@ -447,16 +494,16 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           },
-          "notes": "Perda Provinsi Maluku 5/2026 amends this regulation. Its body was not read, so this rate may have changed. The Perda states 50 percent of the rate for private vehicles; the figure is that half. Amended by Perda 5/2026, whose body was not readable: confirm the rate."
+          "notes": "The Perda states 50 percent of the rate for private vehicles; the figure is that half. Perda 5/2026 restates this rate."
         }
       ]
     }

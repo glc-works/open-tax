@@ -70,7 +70,7 @@
       "semantic_code": "standard",
       "treatment_id": "daerah-pbjt-food",
       "local_name": "PBJT Makanan dan/atau Minuman",
-      "rule": "Food and drink served by restaurants and caterers. This replaces PPN on the same supply; do not charge both. For: turnover above the limit, per year."
+      "rule": "Food and drink served by restaurants and caterers. This replaces PPN on the same supply; do not charge both. For: turnover at or above the limit, per year."
     },
     {
       "semantic_code": "standard",
@@ -119,6 +119,30 @@
       "treatment_id": "daerah-pbjt-electricity-own",
       "local_name": "PBJT Tenaga Listrik, dihasilkan sendiri",
       "rule": "Self-generated electricity (PBJT). For: self-generated."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-reklame",
+      "local_name": "Pajak Reklame",
+      "rule": "Advertising tax."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-groundwater",
+      "local_name": "Pajak Air Tanah",
+      "rule": "Groundwater tax."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-mblb",
+      "local_name": "Pajak MBLB",
+      "rule": "Non-metal minerals and rock tax."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-swallow-nest",
+      "local_name": "Pajak Sarang Burung Walet",
+      "rule": "Swallow nest tax."
     }
   ],
   "taxes": [
@@ -166,14 +190,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -214,14 +238,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -262,14 +286,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -310,14 +334,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -358,14 +382,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -378,7 +402,7 @@
           "parameters": [
             {
               "id": "turnover-limit",
-              "name": "Sellers with a turnover up to this amount are outside the tax",
+              "name": "Sellers with a turnover below this amount are outside the tax",
               "value": "36000000",
               "unit": "IDR per year"
             }
@@ -406,14 +430,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -446,14 +470,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -486,14 +510,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -526,14 +550,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -566,14 +590,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -606,14 +630,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -646,14 +670,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -686,14 +710,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -726,14 +750,175 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+          }
+        },
+        {
+          "id": "daerah-reklame",
+          "name": "Advertising tax",
+          "local_name": "Pajak Reklame",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-reklame-20240104",
+              "effective_from": "2024-01-04",
+              "effective_from_bound": "in_force_by",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.25",
+                "base_formula": "rental value of the advertisement (NSR)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Ternate 14/2023",
+                  "instrument_id": "perda-14-2023",
+                  "url": "https://distan.ternatekota.go.id//storage/files/peraturan_daerah_kota_ternate_no_14_tahun_2023.pdf",
+                  "pinpoint": "Pasal 37",
+                  "publisher": "Pemerintah Kota Ternate"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-groundwater",
+          "name": "Groundwater tax",
+          "local_name": "Pajak Air Tanah",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-groundwater-20240104",
+              "effective_from": "2024-01-04",
+              "effective_from_bound": "in_force_by",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.20",
+                "base_formula": "acquisition value of the groundwater (NPA)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Ternate 14/2023",
+                  "instrument_id": "perda-14-2023",
+                  "url": "https://distan.ternatekota.go.id//storage/files/peraturan_daerah_kota_ternate_no_14_tahun_2023.pdf",
+                  "pinpoint": "Pasal 44",
+                  "publisher": "Pemerintah Kota Ternate"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-mblb",
+          "name": "Non-metal minerals and rock tax",
+          "local_name": "Pajak MBLB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-mblb-20250105",
+              "effective_from": "2025-01-05",
+              "effective_from_bound": "in_force_by",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.20",
+                "base_formula": "sale value of the minerals"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Ternate 14/2023",
+                  "instrument_id": "perda-14-2023",
+                  "url": "https://distan.ternatekota.go.id//storage/files/peraturan_daerah_kota_ternate_no_14_tahun_2023.pdf",
+                  "pinpoint": "Pasal 50",
+                  "publisher": "Pemerintah Kota Ternate"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          },
+          "notes": "The clause of the Perda on the start of this tax was not read. 5 January 2025 is the start that UU 1/2022 Pasal 191 sets, as a Ministry of Finance module cited in pack id reports it."
+        },
+        {
+          "id": "daerah-swallow-nest",
+          "name": "Swallow nest tax",
+          "local_name": "Pajak Sarang Burung Walet",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-swallow-nest-20240104",
+              "effective_from": "2024-01-04",
+              "effective_from_bound": "in_force_by",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "sale value of the nests"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Ternate 14/2023",
+                  "instrument_id": "perda-14-2023",
+                  "url": "https://distan.ternatekota.go.id//storage/files/peraturan_daerah_kota_ternate_no_14_tahun_2023.pdf",
+                  "pinpoint": "Pasal 56",
+                  "publisher": "Pemerintah Kota Ternate"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
           }
         }
       ]

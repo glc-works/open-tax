@@ -1,0 +1,903 @@
+{
+  "$schema": "../../schemas/regime.schema.json",
+  "schema_version": "1.1.0",
+  "pack_id": "id-1401",
+  "jurisdiction": {
+    "code": "ID",
+    "name": "Kabupaten Kampar, Indonesia",
+    "official_name": "Kabupaten Kampar",
+    "subdivision": "14.01"
+  },
+  "currency": "IDR",
+  "authority": {
+    "id": "id-1401-gov",
+    "name": "Pemerintah Kabupaten Kampar"
+  },
+  "maintainer": {
+    "name": "Open-Tax contributors",
+    "github": "glc-works/open-tax",
+    "url": "https://github.com/glc-works/open-tax"
+  },
+  "instruments": [
+    {
+      "id": "perda-9-2023",
+      "instrument": "Perda Kabupaten Kampar 9/2023",
+      "title": "Pajak Daerah dan Retribusi Daerah",
+      "status": "amended",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2023-12-29",
+      "amended_by": [
+        {
+          "instrument": "Perda Kabupaten Kampar 1/2026",
+          "instrument_id": "perda-1-2026",
+          "effective_from": "2026-01-21"
+        }
+      ],
+      "source_url": "https://jnnqvmfhkqwfdlzevfao.supabase.co/storage/v1/object/public/regulation-pdfs/perda-kab-kampar-no-9-tahun-2023.pdf",
+      "verification": {
+        "status": "verified_starter",
+        "reviewed_on": "2026-12-30",
+        "notes": "Amendments were looked for in web searches and on the regional legal site. A late one may be missing."
+      }
+    },
+    {
+      "id": "perda-1-2026",
+      "instrument": "Perda Kabupaten Kampar 1/2026",
+      "title": "Pajak Daerah dan Retribusi Daerah, perubahan",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2026-01-21",
+      "source_url": "https://pasal.id/peraturan/perda/perda-kab-kampar-1-2026",
+      "verification": {
+        "status": "verified_starter",
+        "reviewed_on": "2026-12-30",
+        "notes": "Amendments were looked for in web searches and on the regional legal site. A late one may be missing."
+      }
+    }
+  ],
+  "semantic_mappings": [
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbb-p2",
+      "local_name": "PBB-P2",
+      "rule": "Rural and urban land and building tax (PBB-P2)."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbb-p2-food-land",
+      "local_name": "PBB-P2",
+      "rule": "Rural and urban land and building tax (PBB-P2). For: land for food production and livestock."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-bphtb",
+      "local_name": "BPHTB",
+      "rule": "Acquisition of land and building rights (BPHTB). For: general; first acquisition by the taxpayer in the region."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-bphtb-inheritance",
+      "local_name": "BPHTB",
+      "rule": "Acquisition of land and building rights (BPHTB). For: inheritance or bequest within the family line set by the Perda, incl. spouse."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-bphtb-inheritance-other",
+      "local_name": "BPHTB",
+      "rule": "Acquisition of land and building rights (BPHTB). For: other inheritance or bequest named in Pasal 13 ayat (6)."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-food",
+      "local_name": "PBJT Makanan dan/atau Minuman",
+      "rule": "Food and drink served by restaurants and caterers. This replaces PPN on the same supply; do not charge both. For: turnover above the limit, per month."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-hotel",
+      "local_name": "PBJT Jasa Perhotelan",
+      "rule": "Accommodation and supporting hotel services. This replaces PPN on the same supply."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-parking",
+      "local_name": "PBJT Jasa Parkir",
+      "rule": "Provision of parking places and valet services outside the exclusions of Pasal 54 of UU 1/2022."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-entertainment",
+      "local_name": "PBJT Jasa Kesenian dan Hiburan",
+      "rule": "Arts and entertainment other than discotheques, karaoke, night clubs, bars and steam baths or spas. For: arts and entertainment not listed at another rate."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity",
+      "local_name": "PBJT Tenaga Listrik",
+      "rule": "Electricity from PLN or another source, other than use by industry and oil and gas mining, and other than own generation. For: electricity not listed at another rate."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-nightlife",
+      "local_name": "PBJT Hiburan Tertentu",
+      "rule": "Discotheques, karaoke, night clubs and bars. The regulation also names steam baths and spas where the line below says so; on 3 January 2025 the Constitutional Court (19/PUU-XXII/2024) limited that to spas outside traditional health services. For: diskotek, karaoke, kelab malam, bar, mandi uap/spa."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity-industry",
+      "local_name": "PBJT Tenaga Listrik, industri",
+      "rule": "Electricity bought from another source, such as PLN, and used by industry or by oil and gas mining."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity-own",
+      "local_name": "PBJT Tenaga Listrik, dihasilkan sendiri",
+      "rule": "Self-generated electricity (PBJT). For: self-generated."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-reklame",
+      "local_name": "Pajak Reklame",
+      "rule": "Advertising tax."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-groundwater",
+      "local_name": "Pajak Air Tanah",
+      "rule": "Groundwater tax."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-mblb",
+      "local_name": "Pajak MBLB",
+      "rule": "Non-metal minerals and rock tax."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-swallow-nest",
+      "local_name": "Pajak Sarang Burung Walet",
+      "rule": "Swallow nest tax."
+    }
+  ],
+  "taxes": [
+    {
+      "id": "pajak-daerah",
+      "name": "Regional taxes",
+      "local_name": "Pajak Daerah",
+      "kind": "other",
+      "treatments": [
+        {
+          "id": "daerah-pbb-p2",
+          "name": "Rural and urban land and building tax (PBB-P2)",
+          "local_name": "PBB-P2",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "parameters": [
+            {
+              "id": "njoptkp",
+              "name": "Non-taxable value (NJOPTKP)",
+              "value": "10000000",
+              "unit": "IDR"
+            }
+          ],
+          "rates": [
+            {
+              "id": "daerah-pbb-p2-20231229",
+              "effective_from": "2023-12-29",
+              "rate": {
+                "kind": "schedule",
+                "currency": "IDR",
+                "bracket_method": "whole_amount",
+                "base_formula": "(20%-100%, set by the head of the region) of (NJOP less NJOPTKP)",
+                "brackets": [
+                  {
+                    "up_to": "999999999",
+                    "rate": "0.001"
+                  },
+                  {
+                    "over": "999999999",
+                    "up_to": "2000000000",
+                    "rate": "0.002"
+                  },
+                  {
+                    "over": "2000000000",
+                    "rate": "0.003"
+                  }
+                ]
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kabupaten Kampar 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://jnnqvmfhkqwfdlzevfao.supabase.co/storage/v1/object/public/regulation-pdfs/perda-kab-kampar-no-9-tahun-2023.pdf",
+                  "pinpoint": "Pasal 9; Pasal 7 ayat (3)",
+                  "publisher": "Pemerintah Kabupaten Kampar"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+          },
+          "notes": "Take the band of the NJOP, then apply its rate to the base. In the scan the figure of the 0.1% rate is damaged; its words are clear."
+        },
+        {
+          "id": "daerah-pbb-p2-food-land",
+          "name": "Rural and urban land and building tax (PBB-P2): land for food production and livestock",
+          "local_name": "PBB-P2",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "parameters": [
+            {
+              "id": "njoptkp",
+              "name": "Non-taxable value (NJOPTKP)",
+              "value": "10000000",
+              "unit": "IDR"
+            }
+          ],
+          "rates": [
+            {
+              "id": "daerah-pbb-p2-food-land-20231229",
+              "effective_from": "2023-12-29",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.0008",
+                "base_formula": "(20%-100%, set by the head of the region) of (NJOP less NJOPTKP)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kabupaten Kampar 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://jnnqvmfhkqwfdlzevfao.supabase.co/storage/v1/object/public/regulation-pdfs/perda-kab-kampar-no-9-tahun-2023.pdf",
+                  "pinpoint": "Pasal 9",
+                  "publisher": "Pemerintah Kabupaten Kampar"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+          }
+        },
+        {
+          "id": "daerah-bphtb",
+          "name": "Acquisition of land and building rights (BPHTB)",
+          "local_name": "BPHTB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "parameters": [
+            {
+              "id": "npoptkp",
+              "name": "Non-taxable value (NPOPTKP)",
+              "value": "80000000",
+              "unit": "IDR"
+            }
+          ],
+          "rates": [
+            {
+              "id": "daerah-bphtb-20231229",
+              "effective_from": "2023-12-29",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.05",
+                "base_formula": "acquisition value (NPOP) less NPOPTKP"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kabupaten Kampar 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://jnnqvmfhkqwfdlzevfao.supabase.co/storage/v1/object/public/regulation-pdfs/perda-kab-kampar-no-9-tahun-2023.pdf",
+                  "pinpoint": "Pasal 14; Pasal 13 ayat (4)-(6)",
+                  "publisher": "Pemerintah Kabupaten Kampar"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+          }
+        },
+        {
+          "id": "daerah-bphtb-inheritance",
+          "name": "Acquisition of land and building rights (BPHTB): inheritance or bequest within the family line set by the Perda, incl. spouse",
+          "local_name": "BPHTB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "parameters": [
+            {
+              "id": "npoptkp",
+              "name": "Non-taxable value (NPOPTKP)",
+              "value": "300000000",
+              "unit": "IDR"
+            }
+          ],
+          "rates": [
+            {
+              "id": "daerah-bphtb-inheritance-20231229",
+              "effective_from": "2023-12-29",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.05",
+                "base_formula": "acquisition value (NPOP) less NPOPTKP"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kabupaten Kampar 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://jnnqvmfhkqwfdlzevfao.supabase.co/storage/v1/object/public/regulation-pdfs/perda-kab-kampar-no-9-tahun-2023.pdf",
+                  "pinpoint": "Pasal 14; Pasal 13 ayat (4)-(6)",
+                  "publisher": "Pemerintah Kabupaten Kampar"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+          }
+        },
+        {
+          "id": "daerah-bphtb-inheritance-other",
+          "name": "Acquisition of land and building rights (BPHTB): other inheritance or bequest named in Pasal 13 ayat (6)",
+          "local_name": "BPHTB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "parameters": [
+            {
+              "id": "npoptkp",
+              "name": "Non-taxable value (NPOPTKP)",
+              "value": "350000000",
+              "unit": "IDR"
+            }
+          ],
+          "rates": [
+            {
+              "id": "daerah-bphtb-inheritance-other-20231229",
+              "effective_from": "2023-12-29",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.05",
+                "base_formula": "acquisition value (NPOP) less NPOPTKP"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kabupaten Kampar 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://jnnqvmfhkqwfdlzevfao.supabase.co/storage/v1/object/public/regulation-pdfs/perda-kab-kampar-no-9-tahun-2023.pdf",
+                  "pinpoint": "Pasal 14; Pasal 13 ayat (4)-(6)",
+                  "publisher": "Pemerintah Kabupaten Kampar"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+          },
+          "notes": "The Perda does not define these inheritances."
+        },
+        {
+          "id": "daerah-pbjt-food",
+          "name": "Restaurant food and drink (PBJT)",
+          "local_name": "PBJT Makanan dan/atau Minuman",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "parameters": [
+            {
+              "id": "turnover-limit",
+              "name": "Sellers with a turnover up to this amount are outside the tax",
+              "value": "10000000",
+              "unit": "IDR per month"
+            }
+          ],
+          "rates": [
+            {
+              "id": "daerah-pbjt-food-20231229",
+              "effective_from": "2023-12-29",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kabupaten Kampar 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://jnnqvmfhkqwfdlzevfao.supabase.co/storage/v1/object/public/regulation-pdfs/perda-kab-kampar-no-9-tahun-2023.pdf",
+                  "pinpoint": "Pasal 28 ayat (1); Pasal 20 ayat (2) huruf a",
+                  "publisher": "Pemerintah Kabupaten Kampar"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+          }
+        },
+        {
+          "id": "daerah-pbjt-hotel",
+          "name": "Hotel services (PBJT)",
+          "local_name": "PBJT Jasa Perhotelan",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-hotel-20231229",
+              "effective_from": "2023-12-29",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kabupaten Kampar 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://jnnqvmfhkqwfdlzevfao.supabase.co/storage/v1/object/public/regulation-pdfs/perda-kab-kampar-no-9-tahun-2023.pdf",
+                  "pinpoint": "Pasal 28 ayat (1)",
+                  "publisher": "Pemerintah Kabupaten Kampar"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+          }
+        },
+        {
+          "id": "daerah-pbjt-parking",
+          "name": "Parking services (PBJT)",
+          "local_name": "PBJT Jasa Parkir",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-parking-20231229",
+              "effective_from": "2023-12-29",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kabupaten Kampar 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://jnnqvmfhkqwfdlzevfao.supabase.co/storage/v1/object/public/regulation-pdfs/perda-kab-kampar-no-9-tahun-2023.pdf",
+                  "pinpoint": "Pasal 28 ayat (1)",
+                  "publisher": "Pemerintah Kabupaten Kampar"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+          }
+        },
+        {
+          "id": "daerah-pbjt-entertainment",
+          "name": "Arts and entertainment (PBJT)",
+          "local_name": "PBJT Jasa Kesenian dan Hiburan",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-entertainment-20231229",
+              "effective_from": "2023-12-29",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kabupaten Kampar 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://jnnqvmfhkqwfdlzevfao.supabase.co/storage/v1/object/public/regulation-pdfs/perda-kab-kampar-no-9-tahun-2023.pdf",
+                  "pinpoint": "Pasal 28 ayat (1)",
+                  "publisher": "Pemerintah Kabupaten Kampar"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity",
+          "name": "Electricity used by households and businesses (PBJT)",
+          "local_name": "PBJT Tenaga Listrik",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-20231229",
+              "effective_from": "2023-12-29",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid for electricity"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kabupaten Kampar 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://jnnqvmfhkqwfdlzevfao.supabase.co/storage/v1/object/public/regulation-pdfs/perda-kab-kampar-no-9-tahun-2023.pdf",
+                  "pinpoint": "Pasal 28 ayat (3) huruf c",
+                  "publisher": "Pemerintah Kabupaten Kampar"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+          }
+        },
+        {
+          "id": "daerah-pbjt-nightlife",
+          "name": "Discotheques, karaoke, night clubs and bars (PBJT): diskotek, karaoke, kelab malam, bar, mandi uap/spa",
+          "local_name": "PBJT Hiburan Tertentu",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-nightlife-20231229",
+              "effective_from": "2023-12-29",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.75",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kabupaten Kampar 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://jnnqvmfhkqwfdlzevfao.supabase.co/storage/v1/object/public/regulation-pdfs/perda-kab-kampar-no-9-tahun-2023.pdf",
+                  "pinpoint": "Pasal 28 ayat (2)",
+                  "publisher": "Pemerintah Kabupaten Kampar"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity-industry",
+          "name": "Electricity used by industry and oil and gas mining (PBJT)",
+          "local_name": "PBJT Tenaga Listrik, industri",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-industry-20231229",
+              "effective_from": "2023-12-29",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.03",
+                "base_formula": "amount paid for electricity"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kabupaten Kampar 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://jnnqvmfhkqwfdlzevfao.supabase.co/storage/v1/object/public/regulation-pdfs/perda-kab-kampar-no-9-tahun-2023.pdf",
+                  "pinpoint": "Pasal 28 ayat (3) huruf a",
+                  "publisher": "Pemerintah Kabupaten Kampar"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity-own",
+          "name": "Self-generated electricity (PBJT)",
+          "local_name": "PBJT Tenaga Listrik, dihasilkan sendiri",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-own-20231229",
+              "effective_from": "2023-12-29",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.015",
+                "base_formula": "value of the electricity generated"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kabupaten Kampar 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://jnnqvmfhkqwfdlzevfao.supabase.co/storage/v1/object/public/regulation-pdfs/perda-kab-kampar-no-9-tahun-2023.pdf",
+                  "pinpoint": "Pasal 28 ayat (3) huruf b",
+                  "publisher": "Pemerintah Kabupaten Kampar"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+          }
+        },
+        {
+          "id": "daerah-reklame",
+          "name": "Advertising tax",
+          "local_name": "Pajak Reklame",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-reklame-20231229",
+              "effective_from": "2023-12-29",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.25",
+                "base_formula": "rental value of the advertisement (NSR)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kabupaten Kampar 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://jnnqvmfhkqwfdlzevfao.supabase.co/storage/v1/object/public/regulation-pdfs/perda-kab-kampar-no-9-tahun-2023.pdf",
+                  "pinpoint": "Pasal 33",
+                  "publisher": "Pemerintah Kabupaten Kampar"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+          }
+        },
+        {
+          "id": "daerah-groundwater",
+          "name": "Groundwater tax",
+          "local_name": "Pajak Air Tanah",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-groundwater-20231229",
+              "effective_from": "2023-12-29",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.20",
+                "base_formula": "acquisition value of the groundwater (NPA)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kabupaten Kampar 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://jnnqvmfhkqwfdlzevfao.supabase.co/storage/v1/object/public/regulation-pdfs/perda-kab-kampar-no-9-tahun-2023.pdf",
+                  "pinpoint": "Pasal 38",
+                  "publisher": "Pemerintah Kabupaten Kampar"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+          }
+        },
+        {
+          "id": "daerah-mblb",
+          "name": "Non-metal minerals and rock tax",
+          "local_name": "Pajak MBLB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-mblb-20250105",
+              "effective_from": "2025-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.20",
+                "base_formula": "sale value of the minerals"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kabupaten Kampar 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://jnnqvmfhkqwfdlzevfao.supabase.co/storage/v1/object/public/regulation-pdfs/perda-kab-kampar-no-9-tahun-2023.pdf",
+                  "pinpoint": "Pasal 43",
+                  "publisher": "Pemerintah Kabupaten Kampar"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+          },
+          "notes": "The start clause of the Perda for this tax was not read. 5 January 2025 is the start that UU 1/2022 Pasal 191 sets, as a Ministry of Finance module cited in pack id reports it."
+        },
+        {
+          "id": "daerah-swallow-nest",
+          "name": "Swallow nest tax",
+          "local_name": "Pajak Sarang Burung Walet",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-swallow-nest-20231229",
+              "effective_from": "2023-12-29",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.05",
+                "base_formula": "sale value of the nests"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kabupaten Kampar 9/2023",
+                  "instrument_id": "perda-9-2023",
+                  "url": "https://jnnqvmfhkqwfdlzevfao.supabase.co/storage/v1/object/public/regulation-pdfs/perda-kab-kampar-no-9-tahun-2023.pdf",
+                  "pinpoint": "Pasal 48",
+                  "publisher": "Pemerintah Kabupaten Kampar"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in a copy of the Perda, not in the official file."
+          }
+        }
+      ]
+    }
+  ],
+  "notes": "Regional taxes of Kabupaten Kampar, from its own regulation (Perda). National taxes are in the pack id. Silence means not encoded, not zero. Temporary reductions and amnesties by the head of the region are not encoded."
+}

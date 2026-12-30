@@ -1946,7 +1946,7 @@
         "reviewed_on": "2026-12-30",
         "notes": "Status seen in a stored copy of the JDIH record or on a legal database; a late amendment may be missing."
       },
-      "notes": "The start date was read on Ortax. The official text could not be opened, so the names of its new codes come from the press."
+      "notes": "The start date was read on Ortax. The annex was read in a copy on the site of a tax consultancy, because the official file did not open."
     },
     {
       "id": "pmk-267-010-2015",
@@ -2023,6 +2023,87 @@
         "reviewed_on": "2026-12-30",
         "notes": "Status seen in a stored copy of the JDIH record or on a legal database; a late amendment may be missing."
       }
+    },
+    {
+      "id": "pmk-26-010-2022",
+      "instrument": "PMK 26/PMK.010/2022",
+      "title": "Sistem klasifikasi barang dan pembebanan tarif bea masuk atas barang impor (BTKI 2022)",
+      "status": "amended",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2022-04-01",
+      "amended_by": [
+        {
+          "instrument": "PMK 10/2024",
+          "effective_from": "2024-02-15"
+        },
+        {
+          "instrument": "PMK 62/2025",
+          "instrument_id": "pmk-62-2025",
+          "effective_from": "2025-09-15"
+        },
+        {
+          "instrument": "PMK 50/2026",
+          "instrument_id": "pmk-50-2026",
+          "effective_from": "2026-07-28"
+        },
+        {
+          "instrument": "PMK 68/2026",
+          "instrument_id": "pmk-68-2026",
+          "effective_from": "2026-10-09"
+        }
+      ],
+      "source_url": "https://jdih.kemenkeu.go.id/api/download/04d90736-33d5-4b72-92a3-0d2b7c6bb8bd/26~PMK.010~2022Per.pdf",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Closing articles read in the official text; status seen on the JDIH page of the regulation."
+      },
+      "notes": "Annex III is the tariff book with the general import duty of every line."
+    },
+    {
+      "id": "pmk-62-2025",
+      "instrument": "PMK 62/2025",
+      "title": "Perubahan kedua PMK 26/PMK.010/2022",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2025-09-15",
+      "source_url": "https://jdih.kemenkeu.go.id/api/download/68f2717a-1383-48a2-a7e0-8a624030550a/2025pmkeuangan062.pdf",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Closing articles read in the official text; status seen on the JDIH page of the regulation."
+      },
+      "notes": "Lowers three duties of heading 8517 to 0% and corrects translations."
+    },
+    {
+      "id": "pmk-50-2026",
+      "instrument": "PMK 50/2026",
+      "title": "Perubahan ketiga PMK 26/PMK.010/2022",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2026-07-28",
+      "source_url": "https://jdih.kemenkeu.go.id/api/download/11a0ec3c-7cde-4dac-a02a-9f06d7e650f0/2026pmkeuangan050.pdf",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Closing articles read in the official text; status seen on the JDIH page of the regulation."
+      },
+      "notes": "Adds 150 lines at 0% to chapter 98: 148 for aircraft maintenance and two for LPG."
+    },
+    {
+      "id": "pmk-68-2026",
+      "instrument": "PMK 68/2026",
+      "title": "Perubahan keempat PMK 26/PMK.010/2022",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2026-10-09",
+      "source_url": "https://jdih.kemenkeu.go.id/api/download/ad3eaf94-d53c-46c7-98c4-dddd0cc4c2d6/2026pmkeuangan068.pdf",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Closing articles read in the official text; status seen on the JDIH page of the regulation."
+      },
+      "notes": "0% for six plastic lines during six months."
     }
   ],
   "semantic_mappings": [
@@ -3714,6 +3795,160 @@
       "local_code": "daerah-cigarette",
       "local_name": "Pajak Rokok",
       "rule": "Collected with the cigarette excise, on top of it."
+    },
+    {
+      "semantic_code": "zero",
+      "treatment_id": "bea-masuk-0",
+      "local_code": "bea-masuk-0",
+      "local_name": "Bea masuk 0%",
+      "rule": "Goods on a tariff line that dictionaries/hs-import-duty.json maps to this treatment on the import date, when no preferential or additional duty applies."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "bea-masuk-2-5",
+      "local_code": "bea-masuk-2-5",
+      "local_name": "Bea masuk 2,5%",
+      "rule": "Goods on a tariff line that dictionaries/hs-import-duty.json maps to this treatment on the import date, when no preferential or additional duty applies."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "bea-masuk-5",
+      "local_code": "bea-masuk-5",
+      "local_name": "Bea masuk 5%",
+      "rule": "Goods on a tariff line that dictionaries/hs-import-duty.json maps to this treatment on the import date, when no preferential or additional duty applies."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "bea-masuk-7-5",
+      "local_code": "bea-masuk-7-5",
+      "local_name": "Bea masuk 7,5%",
+      "rule": "Goods on a tariff line that dictionaries/hs-import-duty.json maps to this treatment on the import date, when no preferential or additional duty applies."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "bea-masuk-10",
+      "local_code": "bea-masuk-10",
+      "local_name": "Bea masuk 10%",
+      "rule": "Goods on a tariff line that dictionaries/hs-import-duty.json maps to this treatment on the import date, when no preferential or additional duty applies."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "bea-masuk-12-5",
+      "local_code": "bea-masuk-12-5",
+      "local_name": "Bea masuk 12,5%",
+      "rule": "Goods on a tariff line that dictionaries/hs-import-duty.json maps to this treatment on the import date, when no preferential or additional duty applies."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "bea-masuk-15",
+      "local_code": "bea-masuk-15",
+      "local_name": "Bea masuk 15%",
+      "rule": "Goods on a tariff line that dictionaries/hs-import-duty.json maps to this treatment on the import date, when no preferential or additional duty applies."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "bea-masuk-17-5",
+      "local_code": "bea-masuk-17-5",
+      "local_name": "Bea masuk 17,5%",
+      "rule": "Goods on a tariff line that dictionaries/hs-import-duty.json maps to this treatment on the import date, when no preferential or additional duty applies."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "bea-masuk-20",
+      "local_code": "bea-masuk-20",
+      "local_name": "Bea masuk 20%",
+      "rule": "Goods on a tariff line that dictionaries/hs-import-duty.json maps to this treatment on the import date, when no preferential or additional duty applies."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "bea-masuk-22-5",
+      "local_code": "bea-masuk-22-5",
+      "local_name": "Bea masuk 22,5%",
+      "rule": "Goods on a tariff line that dictionaries/hs-import-duty.json maps to this treatment on the import date, when no preferential or additional duty applies."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "bea-masuk-25",
+      "local_code": "bea-masuk-25",
+      "local_name": "Bea masuk 25%",
+      "rule": "Goods on a tariff line that dictionaries/hs-import-duty.json maps to this treatment on the import date, when no preferential or additional duty applies."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "bea-masuk-30",
+      "local_code": "bea-masuk-30",
+      "local_name": "Bea masuk 30%",
+      "rule": "Goods on a tariff line that dictionaries/hs-import-duty.json maps to this treatment on the import date, when no preferential or additional duty applies."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "bea-masuk-35",
+      "local_code": "bea-masuk-35",
+      "local_name": "Bea masuk 35%",
+      "rule": "Goods on a tariff line that dictionaries/hs-import-duty.json maps to this treatment on the import date, when no preferential or additional duty applies."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "bea-masuk-40",
+      "local_code": "bea-masuk-40",
+      "local_name": "Bea masuk 40%",
+      "rule": "Goods on a tariff line that dictionaries/hs-import-duty.json maps to this treatment on the import date, when no preferential or additional duty applies."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "bea-masuk-50",
+      "local_code": "bea-masuk-50",
+      "local_name": "Bea masuk 50%",
+      "rule": "Goods on a tariff line that dictionaries/hs-import-duty.json maps to this treatment on the import date, when no preferential or additional duty applies."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "bea-masuk-90",
+      "local_code": "bea-masuk-90",
+      "local_name": "Bea masuk 90%",
+      "rule": "Goods on a tariff line that dictionaries/hs-import-duty.json maps to this treatment on the import date, when no preferential or additional duty applies."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "bea-masuk-150",
+      "local_code": "bea-masuk-150",
+      "local_name": "Bea masuk 150%",
+      "rule": "Goods on a tariff line that dictionaries/hs-import-duty.json maps to this treatment on the import date, when no preferential or additional duty applies."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "bea-masuk-rp-450-kg",
+      "local_code": "bea-masuk-rp-450-kg",
+      "local_name": "Bea masuk Rp450/kg",
+      "rule": "Goods on a tariff line that dictionaries/hs-import-duty.json maps to this treatment on the import date, when no preferential or additional duty applies."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "bea-masuk-rp-550-kg",
+      "local_code": "bea-masuk-rp-550-kg",
+      "local_name": "Bea masuk Rp550/kg",
+      "rule": "Goods on a tariff line that dictionaries/hs-import-duty.json maps to this treatment on the import date, when no preferential or additional duty applies."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "bea-masuk-rp-790-kg",
+      "local_code": "bea-masuk-rp-790-kg",
+      "local_name": "Bea masuk Rp790/kg",
+      "rule": "Goods on a tariff line that dictionaries/hs-import-duty.json maps to this treatment on the import date, when no preferential or additional duty applies."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "bea-masuk-rp-14000-liter",
+      "local_code": "bea-masuk-rp-14000-liter",
+      "local_name": "Bea masuk Rp14.000/liter",
+      "rule": "Goods on a tariff line that dictionaries/hs-import-duty.json maps to this treatment on the import date, when no preferential or additional duty applies."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "bea-masuk-rp-21450-minute",
+      "local_code": "bea-masuk-rp-21450-minute",
+      "local_name": "Bea masuk Rp21.450/menit",
+      "rule": "Goods on a tariff line that dictionaries/hs-import-duty.json maps to this treatment on the import date, when no preferential or additional duty applies."
     }
   ],
   "taxes": [
@@ -16978,6 +17213,988 @@
             "status": "verified_starter",
             "reviewed_on": "2026-12-29",
             "notes": "Read in the official instrument text through a text extraction of the PDF."
+          }
+        }
+      ]
+    },
+    {
+      "id": "bea-masuk",
+      "name": "Import duty",
+      "local_name": "Bea Masuk",
+      "kind": "customs",
+      "notes": "General (MFN) import duty of the tariff book BTKI 2022. Look up the tariff line in dictionaries/hs-import-duty.json; it names the treatment that carries the rate. Not covered: preferential rates under trade agreements, anti-dumping, safeguard and other additional duties, exemptions, and the rates for consignments and passengers. PPN, PPnBM and PPh 22 on import come on top.",
+      "treatments": [
+        {
+          "id": "bea-masuk-0",
+          "name": "Import duty, 0%",
+          "local_name": "Bea masuk 0%",
+          "local_code": "bea-masuk-0",
+          "semantic_code": "zero",
+          "chargeability": "zero_rated",
+          "input_credit": "not_applicable",
+          "collection": {
+            "method": "import"
+          },
+          "notes": "The tariff lines with this duty are in dictionaries/hs-import-duty.json, with their dates.",
+          "rates": [
+            {
+              "id": "bea-masuk-0-20220401",
+              "effective_from": "2022-04-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0",
+                "base_formula": "customs value (nilai pabean)"
+              },
+              "legal_citations": [
+                {
+                  "title": "BTKI 2022",
+                  "instrument": "PMK 26/PMK.010/2022",
+                  "instrument_id": "pmk-26-010-2022",
+                  "url": "https://jdih.kemenkeu.go.id/api/download/04d90736-33d5-4b72-92a3-0d2b7c6bb8bd/26~PMK.010~2022Per.pdf",
+                  "pinpoint": "Lampiran III kolom 5"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in page images of the regulation and compared line by line with a second source."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in page images of the regulation and compared line by line with a second source."
+          }
+        },
+        {
+          "id": "bea-masuk-2-5",
+          "name": "Import duty, 2.5%",
+          "local_name": "Bea masuk 2,5%",
+          "local_code": "bea-masuk-2-5",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "collection": {
+            "method": "import"
+          },
+          "notes": "The tariff lines with this duty are in dictionaries/hs-import-duty.json, with their dates.",
+          "rates": [
+            {
+              "id": "bea-masuk-2-5-20220401",
+              "effective_from": "2022-04-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.025",
+                "base_formula": "customs value (nilai pabean)"
+              },
+              "legal_citations": [
+                {
+                  "title": "BTKI 2022",
+                  "instrument": "PMK 26/PMK.010/2022",
+                  "instrument_id": "pmk-26-010-2022",
+                  "url": "https://jdih.kemenkeu.go.id/api/download/04d90736-33d5-4b72-92a3-0d2b7c6bb8bd/26~PMK.010~2022Per.pdf",
+                  "pinpoint": "Lampiran III kolom 5"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in page images of the regulation and compared line by line with a second source."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in page images of the regulation and compared line by line with a second source."
+          }
+        },
+        {
+          "id": "bea-masuk-5",
+          "name": "Import duty, 5%",
+          "local_name": "Bea masuk 5%",
+          "local_code": "bea-masuk-5",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "collection": {
+            "method": "import"
+          },
+          "notes": "The tariff lines with this duty are in dictionaries/hs-import-duty.json, with their dates.",
+          "rates": [
+            {
+              "id": "bea-masuk-5-20220401",
+              "effective_from": "2022-04-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.05",
+                "base_formula": "customs value (nilai pabean)"
+              },
+              "legal_citations": [
+                {
+                  "title": "BTKI 2022",
+                  "instrument": "PMK 26/PMK.010/2022",
+                  "instrument_id": "pmk-26-010-2022",
+                  "url": "https://jdih.kemenkeu.go.id/api/download/04d90736-33d5-4b72-92a3-0d2b7c6bb8bd/26~PMK.010~2022Per.pdf",
+                  "pinpoint": "Lampiran III kolom 5"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in page images of the regulation and compared line by line with a second source."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in page images of the regulation and compared line by line with a second source."
+          }
+        },
+        {
+          "id": "bea-masuk-7-5",
+          "name": "Import duty, 7.5%",
+          "local_name": "Bea masuk 7,5%",
+          "local_code": "bea-masuk-7-5",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "collection": {
+            "method": "import"
+          },
+          "notes": "The tariff lines with this duty are in dictionaries/hs-import-duty.json, with their dates.",
+          "rates": [
+            {
+              "id": "bea-masuk-7-5-20220401",
+              "effective_from": "2022-04-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.075",
+                "base_formula": "customs value (nilai pabean)"
+              },
+              "legal_citations": [
+                {
+                  "title": "BTKI 2022",
+                  "instrument": "PMK 26/PMK.010/2022",
+                  "instrument_id": "pmk-26-010-2022",
+                  "url": "https://jdih.kemenkeu.go.id/api/download/04d90736-33d5-4b72-92a3-0d2b7c6bb8bd/26~PMK.010~2022Per.pdf",
+                  "pinpoint": "Lampiran III kolom 5"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in page images of the regulation and compared line by line with a second source."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in page images of the regulation and compared line by line with a second source."
+          }
+        },
+        {
+          "id": "bea-masuk-10",
+          "name": "Import duty, 10%",
+          "local_name": "Bea masuk 10%",
+          "local_code": "bea-masuk-10",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "collection": {
+            "method": "import"
+          },
+          "notes": "The tariff lines with this duty are in dictionaries/hs-import-duty.json, with their dates.",
+          "rates": [
+            {
+              "id": "bea-masuk-10-20220401",
+              "effective_from": "2022-04-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.1",
+                "base_formula": "customs value (nilai pabean)"
+              },
+              "legal_citations": [
+                {
+                  "title": "BTKI 2022",
+                  "instrument": "PMK 26/PMK.010/2022",
+                  "instrument_id": "pmk-26-010-2022",
+                  "url": "https://jdih.kemenkeu.go.id/api/download/04d90736-33d5-4b72-92a3-0d2b7c6bb8bd/26~PMK.010~2022Per.pdf",
+                  "pinpoint": "Lampiran III kolom 5"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in page images of the regulation and compared line by line with a second source."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in page images of the regulation and compared line by line with a second source."
+          }
+        },
+        {
+          "id": "bea-masuk-12-5",
+          "name": "Import duty, 12.5%",
+          "local_name": "Bea masuk 12,5%",
+          "local_code": "bea-masuk-12-5",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "collection": {
+            "method": "import"
+          },
+          "notes": "The tariff lines with this duty are in dictionaries/hs-import-duty.json, with their dates.",
+          "rates": [
+            {
+              "id": "bea-masuk-12-5-20220401",
+              "effective_from": "2022-04-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.125",
+                "base_formula": "customs value (nilai pabean)"
+              },
+              "legal_citations": [
+                {
+                  "title": "BTKI 2022",
+                  "instrument": "PMK 26/PMK.010/2022",
+                  "instrument_id": "pmk-26-010-2022",
+                  "url": "https://jdih.kemenkeu.go.id/api/download/04d90736-33d5-4b72-92a3-0d2b7c6bb8bd/26~PMK.010~2022Per.pdf",
+                  "pinpoint": "Lampiran III kolom 5"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in page images of the regulation and compared line by line with a second source."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in page images of the regulation and compared line by line with a second source."
+          }
+        },
+        {
+          "id": "bea-masuk-15",
+          "name": "Import duty, 15%",
+          "local_name": "Bea masuk 15%",
+          "local_code": "bea-masuk-15",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "collection": {
+            "method": "import"
+          },
+          "notes": "The tariff lines with this duty are in dictionaries/hs-import-duty.json, with their dates.",
+          "rates": [
+            {
+              "id": "bea-masuk-15-20220401",
+              "effective_from": "2022-04-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.15",
+                "base_formula": "customs value (nilai pabean)"
+              },
+              "legal_citations": [
+                {
+                  "title": "BTKI 2022",
+                  "instrument": "PMK 26/PMK.010/2022",
+                  "instrument_id": "pmk-26-010-2022",
+                  "url": "https://jdih.kemenkeu.go.id/api/download/04d90736-33d5-4b72-92a3-0d2b7c6bb8bd/26~PMK.010~2022Per.pdf",
+                  "pinpoint": "Lampiran III kolom 5"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in page images of the regulation and compared line by line with a second source."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in page images of the regulation and compared line by line with a second source."
+          }
+        },
+        {
+          "id": "bea-masuk-17-5",
+          "name": "Import duty, 17.5%",
+          "local_name": "Bea masuk 17,5%",
+          "local_code": "bea-masuk-17-5",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "collection": {
+            "method": "import"
+          },
+          "notes": "The tariff lines with this duty are in dictionaries/hs-import-duty.json, with their dates.",
+          "rates": [
+            {
+              "id": "bea-masuk-17-5-20220401",
+              "effective_from": "2022-04-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.175",
+                "base_formula": "customs value (nilai pabean)"
+              },
+              "legal_citations": [
+                {
+                  "title": "BTKI 2022",
+                  "instrument": "PMK 26/PMK.010/2022",
+                  "instrument_id": "pmk-26-010-2022",
+                  "url": "https://jdih.kemenkeu.go.id/api/download/04d90736-33d5-4b72-92a3-0d2b7c6bb8bd/26~PMK.010~2022Per.pdf",
+                  "pinpoint": "Lampiran III kolom 5"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in page images of the regulation and compared line by line with a second source."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in page images of the regulation and compared line by line with a second source."
+          }
+        },
+        {
+          "id": "bea-masuk-20",
+          "name": "Import duty, 20%",
+          "local_name": "Bea masuk 20%",
+          "local_code": "bea-masuk-20",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "collection": {
+            "method": "import"
+          },
+          "notes": "The tariff lines with this duty are in dictionaries/hs-import-duty.json, with their dates.",
+          "rates": [
+            {
+              "id": "bea-masuk-20-20220401",
+              "effective_from": "2022-04-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.2",
+                "base_formula": "customs value (nilai pabean)"
+              },
+              "legal_citations": [
+                {
+                  "title": "BTKI 2022",
+                  "instrument": "PMK 26/PMK.010/2022",
+                  "instrument_id": "pmk-26-010-2022",
+                  "url": "https://jdih.kemenkeu.go.id/api/download/04d90736-33d5-4b72-92a3-0d2b7c6bb8bd/26~PMK.010~2022Per.pdf",
+                  "pinpoint": "Lampiran III kolom 5"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in page images of the regulation and compared line by line with a second source."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in page images of the regulation and compared line by line with a second source."
+          }
+        },
+        {
+          "id": "bea-masuk-22-5",
+          "name": "Import duty, 22.5%",
+          "local_name": "Bea masuk 22,5%",
+          "local_code": "bea-masuk-22-5",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "collection": {
+            "method": "import"
+          },
+          "notes": "The tariff lines with this duty are in dictionaries/hs-import-duty.json, with their dates.",
+          "rates": [
+            {
+              "id": "bea-masuk-22-5-20220401",
+              "effective_from": "2022-04-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.225",
+                "base_formula": "customs value (nilai pabean)"
+              },
+              "legal_citations": [
+                {
+                  "title": "BTKI 2022",
+                  "instrument": "PMK 26/PMK.010/2022",
+                  "instrument_id": "pmk-26-010-2022",
+                  "url": "https://jdih.kemenkeu.go.id/api/download/04d90736-33d5-4b72-92a3-0d2b7c6bb8bd/26~PMK.010~2022Per.pdf",
+                  "pinpoint": "Lampiran III kolom 5"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in page images of the regulation and compared line by line with a second source."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in page images of the regulation and compared line by line with a second source."
+          }
+        },
+        {
+          "id": "bea-masuk-25",
+          "name": "Import duty, 25%",
+          "local_name": "Bea masuk 25%",
+          "local_code": "bea-masuk-25",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "collection": {
+            "method": "import"
+          },
+          "notes": "The tariff lines with this duty are in dictionaries/hs-import-duty.json, with their dates.",
+          "rates": [
+            {
+              "id": "bea-masuk-25-20220401",
+              "effective_from": "2022-04-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.25",
+                "base_formula": "customs value (nilai pabean)"
+              },
+              "legal_citations": [
+                {
+                  "title": "BTKI 2022",
+                  "instrument": "PMK 26/PMK.010/2022",
+                  "instrument_id": "pmk-26-010-2022",
+                  "url": "https://jdih.kemenkeu.go.id/api/download/04d90736-33d5-4b72-92a3-0d2b7c6bb8bd/26~PMK.010~2022Per.pdf",
+                  "pinpoint": "Lampiran III kolom 5"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in page images of the regulation and compared line by line with a second source."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in page images of the regulation and compared line by line with a second source."
+          }
+        },
+        {
+          "id": "bea-masuk-30",
+          "name": "Import duty, 30%",
+          "local_name": "Bea masuk 30%",
+          "local_code": "bea-masuk-30",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "collection": {
+            "method": "import"
+          },
+          "notes": "The tariff lines with this duty are in dictionaries/hs-import-duty.json, with their dates.",
+          "rates": [
+            {
+              "id": "bea-masuk-30-20220401",
+              "effective_from": "2022-04-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.3",
+                "base_formula": "customs value (nilai pabean)"
+              },
+              "legal_citations": [
+                {
+                  "title": "BTKI 2022",
+                  "instrument": "PMK 26/PMK.010/2022",
+                  "instrument_id": "pmk-26-010-2022",
+                  "url": "https://jdih.kemenkeu.go.id/api/download/04d90736-33d5-4b72-92a3-0d2b7c6bb8bd/26~PMK.010~2022Per.pdf",
+                  "pinpoint": "Lampiran III kolom 5"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in page images of the regulation and compared line by line with a second source."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in page images of the regulation and compared line by line with a second source."
+          }
+        },
+        {
+          "id": "bea-masuk-35",
+          "name": "Import duty, 35%",
+          "local_name": "Bea masuk 35%",
+          "local_code": "bea-masuk-35",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "collection": {
+            "method": "import"
+          },
+          "notes": "The tariff lines with this duty are in dictionaries/hs-import-duty.json, with their dates.",
+          "rates": [
+            {
+              "id": "bea-masuk-35-20220401",
+              "effective_from": "2022-04-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.35",
+                "base_formula": "customs value (nilai pabean)"
+              },
+              "legal_citations": [
+                {
+                  "title": "BTKI 2022",
+                  "instrument": "PMK 26/PMK.010/2022",
+                  "instrument_id": "pmk-26-010-2022",
+                  "url": "https://jdih.kemenkeu.go.id/api/download/04d90736-33d5-4b72-92a3-0d2b7c6bb8bd/26~PMK.010~2022Per.pdf",
+                  "pinpoint": "Lampiran III kolom 5"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in page images of the regulation and compared line by line with a second source."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in page images of the regulation and compared line by line with a second source."
+          }
+        },
+        {
+          "id": "bea-masuk-40",
+          "name": "Import duty, 40%",
+          "local_name": "Bea masuk 40%",
+          "local_code": "bea-masuk-40",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "collection": {
+            "method": "import"
+          },
+          "notes": "The tariff lines with this duty are in dictionaries/hs-import-duty.json, with their dates.",
+          "rates": [
+            {
+              "id": "bea-masuk-40-20220401",
+              "effective_from": "2022-04-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.4",
+                "base_formula": "customs value (nilai pabean)"
+              },
+              "legal_citations": [
+                {
+                  "title": "BTKI 2022",
+                  "instrument": "PMK 26/PMK.010/2022",
+                  "instrument_id": "pmk-26-010-2022",
+                  "url": "https://jdih.kemenkeu.go.id/api/download/04d90736-33d5-4b72-92a3-0d2b7c6bb8bd/26~PMK.010~2022Per.pdf",
+                  "pinpoint": "Lampiran III kolom 5"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in page images of the regulation and compared line by line with a second source."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in page images of the regulation and compared line by line with a second source."
+          }
+        },
+        {
+          "id": "bea-masuk-50",
+          "name": "Import duty, 50%",
+          "local_name": "Bea masuk 50%",
+          "local_code": "bea-masuk-50",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "collection": {
+            "method": "import"
+          },
+          "notes": "The tariff lines with this duty are in dictionaries/hs-import-duty.json, with their dates.",
+          "rates": [
+            {
+              "id": "bea-masuk-50-20220401",
+              "effective_from": "2022-04-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.5",
+                "base_formula": "customs value (nilai pabean)"
+              },
+              "legal_citations": [
+                {
+                  "title": "BTKI 2022",
+                  "instrument": "PMK 26/PMK.010/2022",
+                  "instrument_id": "pmk-26-010-2022",
+                  "url": "https://jdih.kemenkeu.go.id/api/download/04d90736-33d5-4b72-92a3-0d2b7c6bb8bd/26~PMK.010~2022Per.pdf",
+                  "pinpoint": "Lampiran III kolom 5"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in page images of the regulation and compared line by line with a second source."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in page images of the regulation and compared line by line with a second source."
+          }
+        },
+        {
+          "id": "bea-masuk-90",
+          "name": "Import duty, 90%",
+          "local_name": "Bea masuk 90%",
+          "local_code": "bea-masuk-90",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "collection": {
+            "method": "import"
+          },
+          "notes": "The tariff lines with this duty are in dictionaries/hs-import-duty.json, with their dates.",
+          "rates": [
+            {
+              "id": "bea-masuk-90-20220401",
+              "effective_from": "2022-04-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.9",
+                "base_formula": "customs value (nilai pabean)"
+              },
+              "legal_citations": [
+                {
+                  "title": "BTKI 2022",
+                  "instrument": "PMK 26/PMK.010/2022",
+                  "instrument_id": "pmk-26-010-2022",
+                  "url": "https://jdih.kemenkeu.go.id/api/download/04d90736-33d5-4b72-92a3-0d2b7c6bb8bd/26~PMK.010~2022Per.pdf",
+                  "pinpoint": "Lampiran III kolom 5"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in page images of the regulation and compared line by line with a second source."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in page images of the regulation and compared line by line with a second source."
+          }
+        },
+        {
+          "id": "bea-masuk-150",
+          "name": "Import duty, 150%",
+          "local_name": "Bea masuk 150%",
+          "local_code": "bea-masuk-150",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "collection": {
+            "method": "import"
+          },
+          "notes": "The tariff lines with this duty are in dictionaries/hs-import-duty.json, with their dates.",
+          "rates": [
+            {
+              "id": "bea-masuk-150-20220401",
+              "effective_from": "2022-04-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "1.5",
+                "base_formula": "customs value (nilai pabean)"
+              },
+              "legal_citations": [
+                {
+                  "title": "BTKI 2022",
+                  "instrument": "PMK 26/PMK.010/2022",
+                  "instrument_id": "pmk-26-010-2022",
+                  "url": "https://jdih.kemenkeu.go.id/api/download/04d90736-33d5-4b72-92a3-0d2b7c6bb8bd/26~PMK.010~2022Per.pdf",
+                  "pinpoint": "Lampiran III kolom 5"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in page images of the regulation and compared line by line with a second source."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in page images of the regulation and compared line by line with a second source."
+          }
+        },
+        {
+          "id": "bea-masuk-rp-450-kg",
+          "name": "Import duty, IDR 450 per kg",
+          "local_name": "Bea masuk Rp450/kg",
+          "local_code": "bea-masuk-rp-450-kg",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "collection": {
+            "method": "import"
+          },
+          "notes": "The tariff lines with this duty are in dictionaries/hs-import-duty.json, with their dates.",
+          "rates": [
+            {
+              "id": "bea-masuk-rp-450-kg-20220401",
+              "effective_from": "2022-04-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "specific",
+                "value": "450",
+                "currency": "IDR",
+                "unit": "per kg"
+              },
+              "legal_citations": [
+                {
+                  "title": "BTKI 2022",
+                  "instrument": "PMK 26/PMK.010/2022",
+                  "instrument_id": "pmk-26-010-2022",
+                  "url": "https://jdih.kemenkeu.go.id/api/download/04d90736-33d5-4b72-92a3-0d2b7c6bb8bd/26~PMK.010~2022Per.pdf",
+                  "pinpoint": "Lampiran III kolom 5"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in page images of the regulation and compared line by line with a second source."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in page images of the regulation and compared line by line with a second source."
+          }
+        },
+        {
+          "id": "bea-masuk-rp-550-kg",
+          "name": "Import duty, IDR 550 per kg",
+          "local_name": "Bea masuk Rp550/kg",
+          "local_code": "bea-masuk-rp-550-kg",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "collection": {
+            "method": "import"
+          },
+          "notes": "The tariff lines with this duty are in dictionaries/hs-import-duty.json, with their dates.",
+          "rates": [
+            {
+              "id": "bea-masuk-rp-550-kg-20220401",
+              "effective_from": "2022-04-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "specific",
+                "value": "550",
+                "currency": "IDR",
+                "unit": "per kg"
+              },
+              "legal_citations": [
+                {
+                  "title": "BTKI 2022",
+                  "instrument": "PMK 26/PMK.010/2022",
+                  "instrument_id": "pmk-26-010-2022",
+                  "url": "https://jdih.kemenkeu.go.id/api/download/04d90736-33d5-4b72-92a3-0d2b7c6bb8bd/26~PMK.010~2022Per.pdf",
+                  "pinpoint": "Lampiran III kolom 5"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in page images of the regulation and compared line by line with a second source."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in page images of the regulation and compared line by line with a second source."
+          }
+        },
+        {
+          "id": "bea-masuk-rp-790-kg",
+          "name": "Import duty, IDR 790 per kg",
+          "local_name": "Bea masuk Rp790/kg",
+          "local_code": "bea-masuk-rp-790-kg",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "collection": {
+            "method": "import"
+          },
+          "notes": "The tariff lines with this duty are in dictionaries/hs-import-duty.json, with their dates.",
+          "rates": [
+            {
+              "id": "bea-masuk-rp-790-kg-20220401",
+              "effective_from": "2022-04-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "specific",
+                "value": "790",
+                "currency": "IDR",
+                "unit": "per kg"
+              },
+              "legal_citations": [
+                {
+                  "title": "BTKI 2022",
+                  "instrument": "PMK 26/PMK.010/2022",
+                  "instrument_id": "pmk-26-010-2022",
+                  "url": "https://jdih.kemenkeu.go.id/api/download/04d90736-33d5-4b72-92a3-0d2b7c6bb8bd/26~PMK.010~2022Per.pdf",
+                  "pinpoint": "Lampiran III kolom 5"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in page images of the regulation and compared line by line with a second source."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in page images of the regulation and compared line by line with a second source."
+          }
+        },
+        {
+          "id": "bea-masuk-rp-14000-liter",
+          "name": "Import duty, IDR 14,000 per liter",
+          "local_name": "Bea masuk Rp14.000/liter",
+          "local_code": "bea-masuk-rp-14000-liter",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "collection": {
+            "method": "import"
+          },
+          "notes": "The tariff lines with this duty are in dictionaries/hs-import-duty.json, with their dates.",
+          "rates": [
+            {
+              "id": "bea-masuk-rp-14000-liter-20220401",
+              "effective_from": "2022-04-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "specific",
+                "value": "14000",
+                "currency": "IDR",
+                "unit": "per liter"
+              },
+              "legal_citations": [
+                {
+                  "title": "BTKI 2022",
+                  "instrument": "PMK 26/PMK.010/2022",
+                  "instrument_id": "pmk-26-010-2022",
+                  "url": "https://jdih.kemenkeu.go.id/api/download/04d90736-33d5-4b72-92a3-0d2b7c6bb8bd/26~PMK.010~2022Per.pdf",
+                  "pinpoint": "Lampiran III kolom 5"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in page images of the regulation and compared line by line with a second source."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in page images of the regulation and compared line by line with a second source."
+          }
+        },
+        {
+          "id": "bea-masuk-rp-21450-minute",
+          "name": "Import duty, IDR 21,450 per minute",
+          "local_name": "Bea masuk Rp21.450/menit",
+          "local_code": "bea-masuk-rp-21450-minute",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "collection": {
+            "method": "import"
+          },
+          "notes": "The tariff lines with this duty are in dictionaries/hs-import-duty.json, with their dates.",
+          "rates": [
+            {
+              "id": "bea-masuk-rp-21450-minute-20220401",
+              "effective_from": "2022-04-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "specific",
+                "value": "21450",
+                "currency": "IDR",
+                "unit": "per minute"
+              },
+              "legal_citations": [
+                {
+                  "title": "BTKI 2022",
+                  "instrument": "PMK 26/PMK.010/2022",
+                  "instrument_id": "pmk-26-010-2022",
+                  "url": "https://jdih.kemenkeu.go.id/api/download/04d90736-33d5-4b72-92a3-0d2b7c6bb8bd/26~PMK.010~2022Per.pdf",
+                  "pinpoint": "Lampiran III kolom 5"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in page images of the regulation and compared line by line with a second source."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in page images of the regulation and compared line by line with a second source."
           }
         }
       ]

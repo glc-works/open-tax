@@ -9,7 +9,7 @@ Regional taxes of this Indonesian city: 27 treatments. The national limits and t
 
 ## Limits
 
-- Reviewed on 2026-12-30. 8 of 27 treatments were read in a legal-database copy, the others in the official file. Check the cited article before you charge a tax with it.
+- Reviewed on 2026-12-30. 8 of 27 treatments were read in a legal-database copy, the others in the official file. A second reader compared the current rates with the regulation on 2026-12-30. Check the cited article before you charge a tax with it.
 - The minerals tax of this Perda starts on 2025-01-05; the earlier rate is not encoded.
 - An amendment set or replaced these rates, and the earlier ones are not encoded, so an earlier date gives no result: `daerah-pbb-p2`, `daerah-pbjt-electricity-traction-bulk-special-service`.
 - The opsen that cities and regencies collect on the vehicle taxes (66%) are the same everywhere and are in [`packs/id`](../id/README.md).

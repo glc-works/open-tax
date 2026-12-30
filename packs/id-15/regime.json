@@ -32,7 +32,7 @@
         "reviewed_on": "2026-12-30",
         "notes": "Amendments were looked for in web searches and on the regional legal site. A late one may be missing."
       },
-      "notes": "The start date comes from a legal database; the start clause was not read in the official file. PKB, BBNKB and opsen start on 2025-01-05."
+      "notes": "In force on promulgation (Pasal 107). The DDTC text gives 19 July 2024 as that date; the BPK page shows 25 June 2024. PKB, BBNKB and opsen start on 2025-01-05."
     }
   ],
   "semantic_mappings": [
@@ -116,14 +116,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -156,14 +156,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           },
           "notes": "Grouped label; the Perda lists the exact uses."
         },
@@ -197,14 +197,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -237,14 +237,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -277,14 +277,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -317,14 +317,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -357,15 +357,16 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
-          }
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file. A second reader compared every rate with the regulation on 2026-12-30."
+          },
+          "notes": "Fuel for public transport may be set at 50% of this rate (Pasal 25 ayat (3)). Whether the province does so was not read."
         }
       ]
     }

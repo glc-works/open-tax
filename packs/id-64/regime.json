@@ -103,7 +103,7 @@
       "semantic_code": "standard",
       "treatment_id": "daerah-bbnkb-government",
       "local_name": "BBNKB",
-      "rule": "Vehicle ownership transfer duty. For: First transfer, vehicle of the government, TNI or Polri."
+      "rule": "Vehicle ownership transfer duty. For: First transfer, vehicle of the central or regional government."
     },
     {
       "semantic_code": "standard",
@@ -172,14 +172,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -211,14 +211,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -250,14 +250,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -289,14 +289,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -328,14 +328,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -367,14 +367,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           },
           "notes": "Grouped label; the Perda lists the exact uses."
         },
@@ -407,19 +407,19 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
           "id": "daerah-bbnkb-government",
-          "name": "Vehicle ownership transfer duty: First transfer, vehicle of the government, TNI or Polri",
+          "name": "Vehicle ownership transfer duty: First transfer, vehicle of the central or regional government",
           "local_name": "BBNKB",
           "semantic_code": "standard",
           "chargeability": "charged",
@@ -428,6 +428,7 @@
             {
               "id": "daerah-bbnkb-government-20250105",
               "effective_from": "2025-01-05",
+              "effective_to": "2026-04-01",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.03",
@@ -443,19 +444,45 @@
                   "publisher": "Pemerintah Provinsi Kalimantan Timur"
                 }
               ],
+              "superseded_by": "daerah-bbnkb-government-20260402",
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
+            },
+            {
+              "id": "daerah-bbnkb-government-20260402",
+              "effective_from": "2026-04-02",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.03",
+                "base_formula": "vehicle sale value (NJKB)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi Kalimantan Timur 2/2026",
+                  "instrument_id": "perda-2-2026",
+                  "url": "https://peraturan.bpk.go.id/Read/414934/PERATURAN%20DAERAH%20PROVINSI%20NOMOR%202.%20PERUBAHAN%20ATAS%20PERATURAN%20DAERAH%20NOMOR%201%20TAHUN%202024%20TENTANG%20PAJAK%20DAERAH%20DAN%20RETRIBUSI%20DAERAH.pdf",
+                  "pinpoint": "Pasal I angka 4 (Pasal 13 ayat (2))",
+                  "publisher": "Pemerintah Provinsi Kalimantan Timur"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+              },
+              "successor_of": "daerah-bbnkb-government-20250105"
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           },
-          "notes": "Wording refined by Perda 2/2026, rate still 3 percent."
+          "notes": "Until 1 April 2026 the article also named the TNI and Polri."
         },
         {
           "id": "daerah-heavy-equipment",
@@ -486,14 +513,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -525,14 +552,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -564,14 +591,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -603,14 +630,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -642,14 +669,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           },
           "notes": "The Perda states 50 percent of the rate for private vehicles; the figure is that half."
         }

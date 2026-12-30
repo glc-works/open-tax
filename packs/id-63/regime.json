@@ -32,7 +32,7 @@
         "reviewed_on": "2026-12-30",
         "notes": "Amendments were looked for in web searches and on the regional legal site. A late one may be missing."
       },
-      "notes": "PKB, BBNKB and opsen start on 2025-01-05."
+      "notes": "The Perda sets PKB and BBNKB rates for 2024 and others for 2025 and later. Only the opsen start on 2025-01-05 (Pasal 107)."
     }
   ],
   "semantic_mappings": [
@@ -53,6 +53,12 @@
       "treatment_id": "daerah-bbnkb",
       "local_name": "BBNKB",
       "rule": "Vehicle ownership transfer duty. For: First transfer."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-bbnkb-later-transfers",
+      "local_name": "BBNKB",
+      "rule": "Vehicle ownership transfer duty. For: Second and later transfers."
     },
     {
       "semantic_code": "standard",
@@ -101,8 +107,34 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pkb-20250105",
-              "effective_from": "2025-01-05",
+              "id": "daerah-pkb-20240104",
+              "effective_from": "2024-01-04",
+              "effective_to": "2024-12-31",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.015",
+                "base_formula": "vehicle sale value (NJKB) times the weight factor"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi Kalimantan Selatan 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/371002/Perda%20Kalsel%20no%201%20tahun%202024.pdf",
+                  "pinpoint": "Pasal 7 ayat (1) huruf a angka 1",
+                  "publisher": "Pemerintah Provinsi Kalimantan Selatan"
+                }
+              ],
+              "superseded_by": "daerah-pkb-20250101",
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+              }
+            },
+            {
+              "id": "daerah-pkb-20250101",
+              "effective_from": "2025-01-01",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.012",
@@ -114,23 +146,23 @@
                   "instrument": "Perda Provinsi Kalimantan Selatan 1/2024",
                   "instrument_id": "perda-1-2024",
                   "url": "https://peraturan.bpk.go.id/Download/371002/Perda%20Kalsel%20no%201%20tahun%202024.pdf",
-                  "pinpoint": "Pasal 7 ayat (1) huruf b",
+                  "pinpoint": "Pasal 7 ayat (1) huruf b angka 1",
                   "publisher": "Pemerintah Provinsi Kalimantan Selatan"
                 }
               ],
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
-              }
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+              },
+              "successor_of": "daerah-pkb-20240104"
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
-          },
-          "notes": "Rate for 2025 and later."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+          }
         },
         {
           "id": "daerah-pkb-public-transport-and-social",
@@ -141,8 +173,45 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pkb-public-transport-and-social-20250105",
-              "effective_from": "2025-01-05",
+              "id": "daerah-pkb-public-transport-and-social-20240104",
+              "effective_from": "2024-01-04",
+              "effective_to": "2024-12-31",
+              "rate": {
+                "kind": "schedule",
+                "currency": "IDR",
+                "bracket_method": "category",
+                "base_formula": "vehicle sale value (NJKB) times the weight factor",
+                "brackets": [
+                  {
+                    "label": "Public transport",
+                    "rate": "0.01"
+                  },
+                  {
+                    "label": "Social and religious use, government, TNI and Polri",
+                    "rate": "0.005"
+                  }
+                ]
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi Kalimantan Selatan 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/371002/Perda%20Kalsel%20no%201%20tahun%202024.pdf",
+                  "pinpoint": "Pasal 7 ayat (1) huruf a angka 2-3",
+                  "publisher": "Pemerintah Provinsi Kalimantan Selatan"
+                }
+              ],
+              "superseded_by": "daerah-pkb-public-transport-and-social-20250101",
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+              }
+            },
+            {
+              "id": "daerah-pkb-public-transport-and-social-20250101",
+              "effective_from": "2025-01-01",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.005",
@@ -154,21 +223,22 @@
                   "instrument": "Perda Provinsi Kalimantan Selatan 1/2024",
                   "instrument_id": "perda-1-2024",
                   "url": "https://peraturan.bpk.go.id/Download/371002/Perda%20Kalsel%20no%201%20tahun%202024.pdf",
-                  "pinpoint": "Pasal 7 ayat (1) huruf b",
+                  "pinpoint": "Pasal 7 ayat (1) huruf b angka 2",
                   "publisher": "Pemerintah Provinsi Kalimantan Selatan"
                 }
               ],
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
-              }
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+              },
+              "successor_of": "daerah-pkb-public-transport-and-social-20240104"
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           },
           "notes": "Grouped label; the Perda lists the exact uses."
         },
@@ -181,8 +251,34 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-bbnkb-20250105",
-              "effective_from": "2025-01-05",
+              "id": "daerah-bbnkb-20240104",
+              "effective_from": "2024-01-04",
+              "effective_to": "2024-12-31",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "vehicle sale value (NJKB)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi Kalimantan Selatan 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/371002/Perda%20Kalsel%20no%201%20tahun%202024.pdf",
+                  "pinpoint": "Pasal 14 huruf a angka 1",
+                  "publisher": "Pemerintah Provinsi Kalimantan Selatan"
+                }
+              ],
+              "superseded_by": "daerah-bbnkb-20250101",
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+              }
+            },
+            {
+              "id": "daerah-bbnkb-20250101",
+              "effective_from": "2025-01-01",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.12",
@@ -201,15 +297,58 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+              },
+              "successor_of": "daerah-bbnkb-20240104"
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+          },
+          "notes": "The text for 2025 and later does not name the first transfer."
+        },
+        {
+          "id": "daerah-bbnkb-later-transfers",
+          "name": "Vehicle ownership transfer duty: Second and later transfers",
+          "local_name": "BBNKB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-bbnkb-later-transfers-20240104",
+              "effective_from": "2024-01-04",
+              "effective_to": "2024-12-31",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.01",
+                "base_formula": "vehicle sale value (NJKB)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi Kalimantan Selatan 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/371002/Perda%20Kalsel%20no%201%20tahun%202024.pdf",
+                  "pinpoint": "Pasal 14 huruf a angka 2",
+                  "publisher": "Pemerintah Provinsi Kalimantan Selatan"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
-          }
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
+          },
+          "notes": "Set for 2024 only."
         },
         {
           "id": "daerah-heavy-equipment",
@@ -240,14 +379,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -279,14 +418,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -318,14 +457,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -357,14 +496,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           }
         },
         {
@@ -396,14 +535,14 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read once by one reviewer in the official file of the Perda."
+                "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read once by one reviewer in the official file of the Perda."
+            "notes": "Read in the official file of the Perda. A second reader compared every rate with the regulation on 2026-12-30."
           },
           "notes": "The Perda states 50 percent of the rate for private vehicles; the figure is that half."
         }

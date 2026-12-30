@@ -4,6 +4,7 @@ import {
   checkDictionaryAgainstPack,
   checkPolicyDiffAgainstPack,
   checkUnusedInstruments,
+  loadPack,
   validateDictionary,
   validatePack,
   validatePolicyDiff,
@@ -45,6 +46,19 @@ test("a percentage typed as a whole number is an error", () => {
   expectIssue(withRate({ kind: "formula", statutory_value: "12", base_formula: "x" }), "error", /above 1/);
   assert.deepEqual(withRate({ kind: "ad_valorem", value: "1.00" }), []);
   assert.deepEqual(withRate({ kind: "specific", value: "25", currency: "USD", unit: "per kg" }), []);
+});
+
+test("a customs or excise duty may be above 100%, another tax may not", () => {
+  const duty = (kind: "customs" | "vat", value: string) => {
+    const regime = structuredClone(loadPack("id"));
+    const tax = regime.taxes.find((item) => item.id === "bea-masuk")!;
+    tax.kind = kind;
+    tax.treatments.find((item) => item.id === "bea-masuk-150")!.rates[0]!.rate.value = value;
+    return validatePack(regime).issues.filter((item) => item.level === "error");
+  };
+  assert.deepEqual(duty("customs", "1.5"), []);
+  expectIssue(duty("customs", "15"), "error", /above 5/);
+  expectIssue(duty("vat", "1.5"), "error", /above 1/);
 });
 
 test("a rate that leaves its meaning open is reported", () => {

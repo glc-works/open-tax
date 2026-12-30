@@ -243,9 +243,12 @@ function checkRate(
   version: RateVersion,
   path: string,
   schemaVersion: SchemaVersion,
+  taxKind: Tax["kind"] | undefined,
 ): ValidationIssue[] {
   const issues: ValidationIssue[] = [];
   const { rate } = version;
+  // Import and excise duties above 100% exist, such as 150% on spirits.
+  const highest = taxKind === "customs" || taxKind === "excise" ? "5" : "1";
   const fail = (field: string, message: string): void => {
     issues.push(issue("error", field ? `${path}/${field}` : path, message));
   };
@@ -254,8 +257,8 @@ function checkRate(
   if (rate.kind === "ad_valorem" || rate.kind === "formula") {
     for (const field of ["value", "statutory_value"] as const) {
       const value = rate[field];
-      if (value !== undefined && compareDecimals(value, "1") > 0) {
-        fail(field, `Rate ${value} is above 1. Write 11% as 0.11.`);
+      if (value !== undefined && compareDecimals(value, highest) > 0) {
+        fail(field, `Rate ${value} is above ${highest}. Write 11% as 0.11.`);
       }
     }
   }
@@ -396,12 +399,13 @@ export function checkTreatment(
   treatment: Treatment,
   path: string,
   schemaVersion: SchemaVersion,
+  taxKind?: Tax["kind"],
 ): ValidationIssue[] {
   return [
     ...checkChargeability(treatment, path),
     ...checkParameters(treatment.parameters ?? [], `${path}/parameters`),
     ...treatment.rates.flatMap((version, index) =>
-      checkRate(treatment, version, `${path}/rates/${index}/rate`, schemaVersion),
+      checkRate(treatment, version, `${path}/rates/${index}/rate`, schemaVersion, taxKind),
     ),
     ...checkSequence(treatment, path),
     ...checkReviewDate(treatment.verification, path),

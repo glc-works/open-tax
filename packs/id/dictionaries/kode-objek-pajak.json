@@ -10,7 +10,7 @@
   "verification": {
     "status": "verified_starter",
     "reviewed_on": "2026-12-30",
-    "notes": "The annex of PER-11/PJ/2025 was read as page images, once for the unification codes. PER-12/PJ/2026 added codes; its official text could not be opened, so those names are press wording and its new code for book royalties is missing."
+    "notes": "The annex of PER-11/PJ/2025 was read as page images, once for the unification codes. The eight codes that PER-12/PJ/2026 added were read in a copy of its annex on the site of a tax consultancy; the rest of that annex was not compared."
   },
   "notes": "The code identifies the income on a withholding slip in Coretax. It does not set a rate: the annex prints none. maps_to is a proposal from comparing names. Withdrawn codes of older forms are not listed. PER-12/PJ/2026 replaced the annexes, so a name may have changed since. Codes without effective_from may be older than PER-11/PJ/2025.",
   "entries": [
@@ -5724,8 +5724,8 @@
     },
     {
       "code": "21-100-39",
-      "name": "Imbalan kepada Peserta Perlombaan dalam Segala Bidang",
-      "description": "Withholding slip BP21. Not final. Name from the press, not from the official annex.",
+      "name": "Penyesuaian Nilai Kompensasi Sehubungan dengan Insentif PPh Pasal 21 DTP",
+      "description": "Withholding slip BP21. Final. News reports gave this code another name; the annex is followed.",
       "status": "active",
       "maps_to": {
         "tax_id": "pph21"
@@ -5736,16 +5736,36 @@
           "title": "Kode objek pajak",
           "instrument": "PER-12/PJ/2026",
           "instrument_id": "per-12-2026",
-          "url": "https://news.ddtc.co.id/berita/nasional/1822990/djp-tambah-kode-objek-pajak-baru-ada-untuk-hadiah-perlombaan",
-          "pinpoint": "Lampiran huruf A (per DDTC News)",
+          "url": "https://www.ptgasi.co.id/wp-content/uploads/2026/10/Lampiran-Peraturan-Direktur-Jenderal-Pajak-Nomor-PER-12-PJ-2026.pdf",
+          "pinpoint": "Lampiran, hlm. 64, nomor 11",
+          "publisher": "Direktorat Jenderal Pajak"
+        }
+      ]
+    },
+    {
+      "code": "28-103-01",
+      "name": "Royalti Buku yang dikenai PPh final",
+      "description": "Withholding slip BPPU or BPNR. Final. The annex gives no rate. PER-8/PJ/2026 has payment code 411128-423 for it. No treatment is encoded.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph4-2"
+      },
+      "effective_from": "2026-10-01",
+      "legal_citations": [
+        {
+          "title": "Kode objek pajak",
+          "instrument": "PER-12/PJ/2026",
+          "instrument_id": "per-12-2026",
+          "url": "https://www.ptgasi.co.id/wp-content/uploads/2026/10/Lampiran-Peraturan-Direktur-Jenderal-Pajak-Nomor-PER-12-PJ-2026.pdf",
+          "pinpoint": "Lampiran, hlm. 135, nomor 138",
           "publisher": "Direktorat Jenderal Pajak"
         }
       ]
     },
     {
       "code": "28-408-02",
-      "name": "Pengalihan saham dengan cara hibah dalam rangka penatausahaan struktur kepemilikan BUMN",
-      "description": "Withholding slip BPPU or BPNR. Final. Name from the press. By its name this code belongs to PP 41/2026: a final tax of 0% from 19 October 2026 to 31 December 2029, on conditions. No treatment is encoded for it.",
+      "name": "Pengalihan saham dengan cara hibah dalam rangka penatausahaan struktur kepemilikan BUMN yang dikenai PPh final dengan tarif 0%",
+      "description": "Withholding slip BPPU or BPNR. Final. It belongs to the 0% final tax of PP 41/2026, 19 October 2026 to 31 December 2029, on conditions. No treatment is encoded for it.",
       "status": "active",
       "maps_to": {
         "tax_id": "pph4-2"
@@ -5756,16 +5776,16 @@
           "title": "Kode objek pajak",
           "instrument": "PER-12/PJ/2026",
           "instrument_id": "per-12-2026",
-          "url": "https://news.ddtc.co.id/berita/nasional/1823289/restrukturisasi-bumn-djp-tetapkan-kode-objek-pajak-pph-final-0",
-          "pinpoint": "Lampiran huruf B (per DDTC News)",
+          "url": "https://www.ptgasi.co.id/wp-content/uploads/2026/10/Lampiran-Peraturan-Direktur-Jenderal-Pajak-Nomor-PER-12-PJ-2026.pdf",
+          "pinpoint": "Lampiran, hlm. 137, nomor 175",
           "publisher": "Direktorat Jenderal Pajak"
         }
       ]
     },
     {
       "code": "28-408-03",
-      "name": "Penerimaan hibah saham dalam rangka penatausahaan struktur kepemilikan BUMN",
-      "description": "Withholding slip BPPU or BPNR. Final. Name from the press. By its name this code belongs to PP 41/2026: a final tax of 0% from 19 October 2026 to 31 December 2029, on conditions. No treatment is encoded for it.",
+      "name": "Penerimaan hibah saham dalam rangka penatausahaan struktur kepemilikan BUMN yang dikenai PPh final dengan tarif 0%",
+      "description": "Withholding slip BPPU or BPNR. Final. It belongs to the 0% final tax of PP 41/2026, 19 October 2026 to 31 December 2029, on conditions. No treatment is encoded for it.",
       "status": "active",
       "maps_to": {
         "tax_id": "pph4-2"
@@ -5776,16 +5796,16 @@
           "title": "Kode objek pajak",
           "instrument": "PER-12/PJ/2026",
           "instrument_id": "per-12-2026",
-          "url": "https://news.ddtc.co.id/berita/nasional/1823289/restrukturisasi-bumn-djp-tetapkan-kode-objek-pajak-pph-final-0",
-          "pinpoint": "Lampiran huruf B (per DDTC News)",
+          "url": "https://www.ptgasi.co.id/wp-content/uploads/2026/10/Lampiran-Peraturan-Direktur-Jenderal-Pajak-Nomor-PER-12-PJ-2026.pdf",
+          "pinpoint": "Lampiran, hlm. 138, nomor 176",
           "publisher": "Direktorat Jenderal Pajak"
         }
       ]
     },
     {
       "code": "28-408-04",
-      "name": "Transaksi restrukturisasi BUMN dan anak usaha BUMN yang dapat menggunakan nilai buku berupa pembelian kembali atau penarikan kembali saham nontunai",
-      "description": "Withholding slip BPPU or BPNR. Final. Name from the press. By its name this code belongs to PP 41/2026: a final tax of 0% from 19 October 2026 to 31 December 2029, on conditions. No treatment is encoded for it.",
+      "name": "Transaksi restrukturisasi BUMN dan Anak Usaha BUMN yang dapat menggunakan nilai buku berupa pembelian kembali saham nontunai atau penarikan kembali saham nontunai yang dikenai PPh final dengan tarif 0%",
+      "description": "Withholding slip BPPU or BPNR. Final. It belongs to the 0% final tax of PP 41/2026, 19 October 2026 to 31 December 2029, on conditions. No treatment is encoded for it.",
       "status": "active",
       "maps_to": {
         "tax_id": "pph4-2"
@@ -5796,16 +5816,16 @@
           "title": "Kode objek pajak",
           "instrument": "PER-12/PJ/2026",
           "instrument_id": "per-12-2026",
-          "url": "https://news.ddtc.co.id/berita/nasional/1823289/restrukturisasi-bumn-djp-tetapkan-kode-objek-pajak-pph-final-0",
-          "pinpoint": "Lampiran huruf B (per DDTC News)",
+          "url": "https://www.ptgasi.co.id/wp-content/uploads/2026/10/Lampiran-Peraturan-Direktur-Jenderal-Pajak-Nomor-PER-12-PJ-2026.pdf",
+          "pinpoint": "Lampiran, hlm. 138, nomor 177",
           "publisher": "Direktorat Jenderal Pajak"
         }
       ]
     },
     {
       "code": "28-408-05",
-      "name": "Transaksi restrukturisasi BUMN dan anak usaha BUMN yang dapat menggunakan nilai buku berupa penurunan nilai nominal saham nontunai",
-      "description": "Withholding slip BPPU or BPNR. Final. Name from the press. By its name this code belongs to PP 41/2026: a final tax of 0% from 19 October 2026 to 31 December 2029, on conditions. No treatment is encoded for it.",
+      "name": "Transaksi restrukturisasi BUMN dan Anak Usaha BUMN yang dapat menggunakan nilai buku berupa penurunan nilai nominal saham nontunai yang dikenai PPh final dengan tarif 0%",
+      "description": "Withholding slip BPPU or BPNR. Final. It belongs to the 0% final tax of PP 41/2026, 19 October 2026 to 31 December 2029, on conditions. No treatment is encoded for it.",
       "status": "active",
       "maps_to": {
         "tax_id": "pph4-2"
@@ -5816,16 +5836,16 @@
           "title": "Kode objek pajak",
           "instrument": "PER-12/PJ/2026",
           "instrument_id": "per-12-2026",
-          "url": "https://news.ddtc.co.id/berita/nasional/1823289/restrukturisasi-bumn-djp-tetapkan-kode-objek-pajak-pph-final-0",
-          "pinpoint": "Lampiran huruf B (per DDTC News)",
+          "url": "https://www.ptgasi.co.id/wp-content/uploads/2026/10/Lampiran-Peraturan-Direktur-Jenderal-Pajak-Nomor-PER-12-PJ-2026.pdf",
+          "pinpoint": "Lampiran, hlm. 138, nomor 178",
           "publisher": "Direktorat Jenderal Pajak"
         }
       ]
     },
     {
       "code": "28-408-06",
-      "name": "Transaksi restrukturisasi BUMN dan anak usaha BUMN yang dapat menggunakan nilai buku berupa pengalihan dan perolehan lini usaha dengan kas",
-      "description": "Withholding slip BPPU or BPNR. Final. Name from the press. By its name this code belongs to PP 41/2026: a final tax of 0% from 19 October 2026 to 31 December 2029, on conditions. No treatment is encoded for it.",
+      "name": "Transaksi restrukturisasi BUMN dan Anak Usaha BUMN yang dapat menggunakan nilai buku berupa pengalihan dan perolehan lini usaha dengan kas yang dikenai PPh final dengan tarif 0%",
+      "description": "Withholding slip BPPU or BPNR. Final. It belongs to the 0% final tax of PP 41/2026, 19 October 2026 to 31 December 2029, on conditions. No treatment is encoded for it.",
       "status": "active",
       "maps_to": {
         "tax_id": "pph4-2"
@@ -5836,16 +5856,16 @@
           "title": "Kode objek pajak",
           "instrument": "PER-12/PJ/2026",
           "instrument_id": "per-12-2026",
-          "url": "https://news.ddtc.co.id/berita/nasional/1823289/restrukturisasi-bumn-djp-tetapkan-kode-objek-pajak-pph-final-0",
-          "pinpoint": "Lampiran huruf B (per DDTC News)",
+          "url": "https://www.ptgasi.co.id/wp-content/uploads/2026/10/Lampiran-Peraturan-Direktur-Jenderal-Pajak-Nomor-PER-12-PJ-2026.pdf",
+          "pinpoint": "Lampiran, hlm. 138, nomor 179",
           "publisher": "Direktorat Jenderal Pajak"
         }
       ]
     },
     {
       "code": "28-408-07",
-      "name": "Keuntungan dari pembebasan utang yang diterima entitas restrukturisasi dalam rangka restrukturisasi BUMN dan anak usaha BUMN",
-      "description": "Withholding slip BPPU or BPNR. Final. Name from the press. By its name this code belongs to PP 41/2026: a final tax of 0% from 19 October 2026 to 31 December 2029, on conditions. No treatment is encoded for it.",
+      "name": "Keuntungan karena pembebasan utang yang diterima atau diperoleh Entitas Restrukturisasi dalam rangka restrukturisasi BUMN dan Anak Usaha BUMN yang dikenai PPh final dengan tarif 0%",
+      "description": "Withholding slip BPPU or BPNR. Final. It belongs to the 0% final tax of PP 41/2026, 19 October 2026 to 31 December 2029, on conditions. No treatment is encoded for it.",
       "status": "active",
       "maps_to": {
         "tax_id": "pph4-2"
@@ -5856,8 +5876,8 @@
           "title": "Kode objek pajak",
           "instrument": "PER-12/PJ/2026",
           "instrument_id": "per-12-2026",
-          "url": "https://news.ddtc.co.id/berita/nasional/1823289/restrukturisasi-bumn-djp-tetapkan-kode-objek-pajak-pph-final-0",
-          "pinpoint": "Lampiran huruf B (per DDTC News)",
+          "url": "https://www.ptgasi.co.id/wp-content/uploads/2026/10/Lampiran-Peraturan-Direktur-Jenderal-Pajak-Nomor-PER-12-PJ-2026.pdf",
+          "pinpoint": "Lampiran, hlm. 138, nomor 180",
           "publisher": "Direktorat Jenderal Pajak"
         }
       ]

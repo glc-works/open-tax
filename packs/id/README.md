@@ -1,6 +1,6 @@
 # Indonesia (`id`)
 
-National pack for PPN, PPnBM, PPh, stamp duty and the ceilings of regional taxes. The actual rates of 35 provinces and 48 cities and regencies are in [packs of their own](#regional-packs). It is a software reference. It is not a filing position and not a complete Indonesian tax engine.
+National pack for PPN, PPnBM, PPh, import duty, stamp duty and the ceilings of regional taxes. The actual rates of 35 provinces and 84 cities and regencies are in [packs of their own](#regional-packs). It is a software reference. It is not a filing position and not a complete Indonesian tax engine.
 
 Reviewed against the cited instruments between 2026-11-13 and 2026-12-30. Each row carries its own date in `reviewed_on`. Coverage remains partial as itemised below.
 
@@ -28,6 +28,7 @@ Reviewed against the cited instruments between 2026-11-13 and 2026-12-30. Each r
 | Government-borne tax (DTP) | see each row | Housing PPN, electric-vehicle PPN, air-ticket PPN in the two 2026 holiday windows, PPnBM on hybrids in 2025, and PPh 21 for listed industries and the graduate internship programme. Each has its end date. |
 | PPnBM | `luxury` on tax ID `ppnbm` | Seven PP 61 non-vehicle groups and 40 vehicle classes: passenger, bus, double cabin, electric, hybrid and the low-carbon programme, flexy engines included. Homes count as luxury from IDR 30 billion. Classification remains conditional. |
 | PPh 26 | `withholding` | General statutory 20% plus separately scoped bond interest, branch profit, unlisted and conduit shares, and insurance premiums; treaty rates remain external. |
+| Bea Masuk | `standard` / `zero` | The general import duty of every line of the tariff book BTKI 2022: 11,702 lines, 22 rates and amounts from 0% to 150%. The line-by-line list is `dictionaries/hs-import-duty.json`. |
 | Bea Meterai | `standard` / `out_of_scope` / `exempt` | IDR 10,000 per document from 2021-01-01, the documents of Pasal 7 that are outside the tax, and the exemptions of PP 3/2022 with their value limits. |
 | Pajak daerah | `standard` / `out_of_scope` | 23 regional tax rows under UU 1/2022, and two rows for vehicles based on renewable energy. The law sets ceilings, so most rows state the limit and **no rate**. |
 
@@ -37,7 +38,9 @@ The PTKP amounts are parameters of `pph21-last-period`, and the IDR 4.8 billion 
 
 Central taxes and duties that the pack does not cover at all:
 
-- Excise (cukai), and import duty, including import duty on consignments
+- Excise (cukai)
+- Import duty other than the general rate: preferential rates under trade agreements, anti-dumping, safeguard and
+  other additional duties, exemptions, and the rates for consignments and passengers. Export duty
 - Carbon tax (UU 7/2021)
 - Central land and building tax on plantation, forestry and mining land (PBB-P5L). Its payment codes are in the dictionary, its rates are not
 - Global minimum tax (PMK 136/2024)
@@ -45,12 +48,11 @@ Central taxes and duties that the pack does not cover at all:
 PPN, PPnBM and regional taxes:
 
 - The goods and services that PP 49/2022 exempts or leaves uncollected, item by item, such as medical services and education. Basic goods, feed ingredients and defence goods have HS lists
-- The tariff book (BTKI) itself: all HS lines with their import duty
 - Whether the government has switched on the higher PPnBM rates that PP 74/2021 ties to electric-vehicle investment. The rates encoded are those that apply before that decision
 - PPN borne by the government on garments donated for the Sumatra disaster, tax periods December 2025 to February 2026 (PMK 5/2026)
 - The 2025 air-ticket rounds, which covered part of the PPN (PMK 18/2025, PMK 36/2025, PMK 71/2025)
 - PPN rates before PMK 11/2025 for the special bases and specific amounts, and standard PPN before 2021
-- The rates of the regions without a pack of their own: 3 provinces and more than 460 cities and regencies
+- The rates of the regions without a pack of their own: 3 provinces and more than 420 cities and regencies
 
 Income tax:
 
@@ -73,8 +75,11 @@ If a field is missing, the pack is silent. Do not infer zero.
 | File in `dictionaries/` | Codes | Source |
 | --- | --- | --- |
 | `kap-kjs.json` | 203 payment codes (KAP-KJS), plus six retired ones marked as deprecated | PER-8/PJ/2026 |
-| `kode-objek-pajak.json` | 288 tax object codes for withholding slips | PER-11/PJ/2025, with 7 later codes named from press reports |
+| `kode-objek-pajak.json` | 289 tax object codes for withholding slips | PER-11/PJ/2025 and PER-12/PJ/2026 |
 | `kode-transaksi-faktur.json` | 10 transaction codes of the tax invoice | PER-11/PJ/2025 |
+| `satuan-faktur.json` | 39 unit codes of e-Faktur, marked `unverified` | Help pages and tax news; the tax office's own list did not open |
+| `hs-import-duty.json` | 11,702 tariff lines with their general import duty and dates | PMK 26/PMK.010/2022, changed by PMK 62/2025, PMK 50/2026 and PMK 68/2026 |
+| `hs-headings.json` | The 1,273 headings above those lines | the same |
 | `hs-pph22-import.json` | 1,912 HS codes with their own PPh 22 import rate | PMK 51/2025 |
 | `hs-pph22-export-minerals.json` | 70 HS codes, PPh 22 on exports | PMK 51/2025 |
 | `hs-ppnbm-goods.json`, `hs-ppnbm-vehicles.json` | 41 and 264 HS codes | PMK 15/PMK.03/2023, PMK 42/PMK.010/2022 |
@@ -84,8 +89,15 @@ If a field is missing, the pack is silent. Do not infer zero.
 | `kbli-pph21-dtp.json` | The 133 KBLI codes of the PPh 21 incentive, tourism from October 2025 and the rest from January 2025 | see the file |
 | `kbli-tax-hints.sample.json` | An empty, labelled structure | |
 
-Missing: the unit, goods and services codes and the facility codes (TD) of e-Faktur, the
-code for book royalties that PER-12/PJ/2026 added, and withdrawn tax object codes.
+Missing: the goods and services codes and the facility codes (TD) of e-Faktur, which could only
+partly be confirmed, and withdrawn tax object codes. The goods codes appear to be the heading of the
+tariff book followed by 00; `correlates_to` in `hs-headings.json` marks where that was confirmed.
+
+To find the import duty of a good, look up its line in `hs-import-duty.json` for the import date.
+`maps_to.treatment_id` names the treatment that holds the rate. All 11,552 lines of 2022 were read in
+page images of the regulation and compared with the MFN rates of 2025 in the tariff schedule that the
+[US Trade Representative published](https://ustr.gov/sites/default/files/files/Press/Releases/2026/02.19.26%20US-IDN%20ART%20Schedules%201%20and%202%20-%20As%20Printed%20and%20for%20Website%20sanitized.pdf)
+in February 2026: 11,549 agree, and for three beer lines the regulation is followed.
 
 A HS code rarely decides alone. A code marked `ex` covers only the goods described, and
 for many vehicles the rate depends on engine size, fuel use or CO2.
@@ -104,11 +116,14 @@ addition where a region has more than one rate.
 open-tax resolve id-3578 --date 2026-12-30 --treatment daerah-pbjt-food
 ```
 
-Most Perda were read once, about a third in the copy of a legal database. The README of each pack
+More than a third of the rates were read in the copy of a legal database, not in the official file. For 83 packs a second
+reader compared the rates with the regulation on 30 December 2026. The other 36, all of cities and
+regencies, were read once or in two copies that agree. The README of each pack says which, and
 names the Perda, the amendments that were found and the limits. The packs start from the rates in force on
-30 December 2026; rates that an amendment replaced are mostly not encoded.
+30 December 2026; rates that an amendment replaced are mostly not encoded. Where a Perda gives only a
+highest rate, the pack has no row and its README names that rate.
 
-The other cities and regencies, more than 460, have no pack yet. Nor have Maluku Utara, Papua
+The other cities and regencies, more than 420, have no pack yet. Nor have Maluku Utara, Papua
 Pegunungan and Papua Barat Daya, because the text of their Perda could not be read.
 `jurisdiction.subdivision` holds the ISO 3166-2 code for a province and the ministry's code for a
 city or regency.
@@ -407,13 +422,13 @@ text still names them. Which rate a spa pays is a question for the Perda.
 
 ## Status of laws and regulations
 
-`instruments` lists the 103 laws and regulations the pack relies on, checked on
+`instruments` lists the 107 laws and regulations the pack relies on, checked on
 2026-12-29 or 2026-12-30. Citations on rates point there with `instrument_id`.
 
 | Status | Count | Meaning |
 | --- | --- | --- |
-| `in_force` | 53 | No later change found |
-| `amended` | 24 | In force, as changed by `amended_by` |
+| `in_force` | 56 | No later change found |
+| `amended` | 25 | In force, as changed by `amended_by` |
 | `partly_revoked` | 12 | Some provisions revoked, the rest in force |
 | `revoked` | 8 | Replaced as a whole. Kept because older rates cite it |
 | `lapsed` | 6 | Incentives whose period ended without a revocation |
@@ -445,10 +460,13 @@ Read the status together with its date:
 - PP 41/2026 (Danantara) in the official text.
 - The 2027 Permendagri with the vehicle tax base, and further SPP-TDLN issuers.
 - UMKM: some individuals and single-person companies leave the 0.5% rate on 1 January 2027.
-- Regional rates: the regions without a pack, starting with Kabupaten Badung, and the amendments
-  of which only an abstract was read (Kota Pontianak, Kalimantan Timur, Maluku).
-- The official text of PER-12/PJ/2026, for the names of its new tax object codes.
+- Regional rates: the regions without a pack, such as Kabupaten Karawang and Kabupaten Malang, whose
+  amendments could not be read; Kota Pontianak, whose amendment was read only as an abstract; and the
+  amendments that Kabupaten Serang, Pasuruan, Jember and Banyuwangi were preparing.
+- The rest of the annex of PER-12/PJ/2026: only its new tax object codes were compared.
+- Before 28 January 2027: whether the 0% import duty on LPG, and until 8 April 2027 on six plastics, is extended.
+  The government announced it on 10 December 2026; no regulation was found.
 - Early 2027: the planned government regulation on a 1.5% final tax on authors'
-  royalties (code 411128-423), according to news reports. Until then PPh 23 applies:
+  royalties (payment code 411128-423, tax object code 28-103-01), according to news reports. Until then PPh 23 applies:
   `pph23-15` or `pph23-royalty-nppn`.
 - Treaty tables, one treaty at a time.

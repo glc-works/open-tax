@@ -8,7 +8,7 @@ Regional taxes of this Indonesian province: 12 treatments. The national limits a
 
 ## Limits
 
-- Reviewed on 2026-12-30. All rates were read in the official file of the Perda. Check the cited article before you charge a tax with it.
+- Reviewed on 2026-12-30. All rates were read in the official file of the Perda. A second reader compared the current rates with the regulation on 2026-12-30. Check the cited article before you charge a tax with it.
 - The cigarette tax (10%) and the opsen on PKB and BBNKB (66%) are the same everywhere and are in [`packs/id`](../id/README.md).
 - News of 31 October 2026 reports a revision without a change of rates; its number was not found.
 - Temporary reductions and amnesties by the head of the region are not encoded.

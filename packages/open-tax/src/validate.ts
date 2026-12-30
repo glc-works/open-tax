@@ -235,7 +235,7 @@ export function checkPackIntegrity(regime: Regime, options: ValidateOptions = {}
       }
       treatmentById.set(treatment.id, { taxId: tax.id, treatment, path: treatmentPath });
 
-      issues.push(...checkTreatment(treatment, treatmentPath, regime.schema_version));
+      issues.push(...checkTreatment(treatment, treatmentPath, regime.schema_version, tax.kind));
 
       const versionsById = new Map(treatment.rates.map((version) => [version.id, version]));
       const openEnded = treatment.rates.filter((version) => version.effective_to === undefined);

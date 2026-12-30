@@ -9,7 +9,7 @@ Regional taxes of this Indonesian city: 18 treatments. The national limits and t
 
 ## Limits
 
-- Reviewed on 2026-12-30. All rates were read in the official file of the Perda. Check the cited article before you charge a tax with it.
+- Reviewed on 2026-12-30. All rates were read in the official file of the Perda. A second reader compared the current rates with the regulation on 2026-12-30. Check the cited article before you charge a tax with it.
 - An amendment set or replaced these rates, and the earlier ones are not encoded, so an earlier date gives no result: `daerah-pbjt-electricity-class-s`, `daerah-pbjt-electricity-class-r`, `daerah-pbjt-electricity-class-b`, `daerah-pbjt-electricity-class-p`, `daerah-pbjt-electricity-class-t`, `daerah-pbjt-electricity-industry`, `daerah-pbjt-electricity-own`.
 - The opsen that cities and regencies collect on the vehicle taxes (66%) are the same everywhere and are in [`packs/id`](../id/README.md).
 - Not found or not levied: Swallow nest tax; Non-metal minerals and rock tax.
