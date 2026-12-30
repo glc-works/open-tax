@@ -4,7 +4,7 @@ Regional taxes of this Indonesian regency: 17 treatments. The national limits an
 
 ## Regulation
 
-- [Perda Kabupaten Gianyar 7/2023](https://pasal.id/peraturan/perda/perda-kab-gianyar-7-2023): in force, start date not read
+- [Perda Kabupaten Gianyar 7/2023](https://pasal.id/peraturan/perda/perda-kab-gianyar-7-2023): in force, from 2024-01-01
 
 ## Limits
 

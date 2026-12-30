@@ -84,7 +84,7 @@
       "semantic_code": "standard",
       "treatment_id": "daerah-pbjt-food",
       "local_name": "PBJT Makanan dan/atau Minuman",
-      "rule": "Food and drink served by restaurants and caterers. This replaces PPN on the same supply; do not charge both. For: turnover above the limit, per year."
+      "rule": "Food and drink served by restaurants and caterers. This replaces PPN on the same supply; do not charge both. For: turnover above the limit in the parameter."
     },
     {
       "semantic_code": "standard",
@@ -96,7 +96,7 @@
       "semantic_code": "standard",
       "treatment_id": "daerah-pbjt-parking",
       "local_name": "PBJT Jasa Parkir",
-      "rule": "Provision of parking places and valet services outside the exclusions of Pasal 54."
+      "rule": "Provision of parking places and valet services outside the exclusions of Pasal 54 of UU 1/2022."
     },
     {
       "semantic_code": "standard",
@@ -126,7 +126,7 @@
       "semantic_code": "standard",
       "treatment_id": "daerah-pbjt-electricity-industry",
       "local_name": "PBJT Tenaga Listrik, industri",
-      "rule": "Electricity used by industry and oil and gas mining (PBJT). For: industry, oil and gas mining, electricity from another source."
+      "rule": "Electricity bought from another source, such as PLN, and used by industry or by oil and gas mining."
     },
     {
       "semantic_code": "standard",
@@ -183,7 +183,7 @@
                 "kind": "schedule",
                 "currency": "IDR",
                 "bracket_method": "whole_amount",
-                "base_formula": "share of NJOP less NJOPTKP that the head of the region sets (20% to 100%)",
+                "base_formula": "(20%-100%, set by the head of the region) of (NJOP less NJOPTKP)",
                 "brackets": [
                   {
                     "up_to": "2000000000",
@@ -251,7 +251,7 @@
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.001",
-                "base_formula": "share of NJOP less NJOPTKP that the head of the region sets (20% to 100%)"
+                "base_formula": "(20%-100%, set by the head of the region) of (NJOP less NJOPTKP)"
               },
               "legal_citations": [
                 {
@@ -285,6 +285,7 @@
           "input_credit": "not_applicable",
           "parameters": [
             {
+              "effective_from": "2025-08-15",
               "id": "npoptkp",
               "name": "Non-taxable value (NPOPTKP)",
               "value": "80000000",
@@ -321,7 +322,8 @@
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
             "notes": "Read in a copy of the Perda on a legal database, not in the official file."
-          }
+          },
+          "notes": "The regulation set no NPOPTKP before 15 August 2025."
         },
         {
           "id": "daerah-bphtb-inheritance",
@@ -381,8 +383,36 @@
             {
               "id": "turnover-limit",
               "name": "Sellers with a turnover up to this amount are outside the tax",
+              "value": "60000000",
+              "unit": "IDR per year",
+              "effective_to": "2025-08-14",
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Qanun Kota Banda Aceh 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/qanun-kota-banda-aceh-1-tahun-2024",
+                  "pinpoint": "Pasal 24 ayat (2) huruf a",
+                  "publisher": "Pemerintah Kota Banda Aceh"
+                }
+              ]
+            },
+            {
+              "id": "turnover-limit",
+              "name": "Sellers with a turnover up to this amount are outside the tax",
               "value": "61000000",
-              "unit": "IDR per year"
+              "unit": "IDR per year",
+              "effective_from": "2025-08-15",
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Qanun Kota Banda Aceh 3/2025",
+                  "instrument_id": "perda-3-2025",
+                  "url": "https://jdih.bandaacehkota.go.id/dokumen/preview/PXyvszLcA1o6UYImgdZ7arUPfE6n2x-metaU0FMSU5BTiBRQU5VTiBOTyAzIFRBSFVOIDIwMjUucGRm-.pdf",
+                  "pinpoint": "Pasal 24 ayat (2) huruf a",
+                  "publisher": "Pemerintah Kota Banda Aceh"
+                }
+              ]
             }
           ],
           "rates": [
@@ -400,7 +430,7 @@
                   "instrument": "Qanun Kota Banda Aceh 1/2024",
                   "instrument_id": "perda-1-2024",
                   "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/qanun-kota-banda-aceh-1-tahun-2024",
-                  "pinpoint": "Pasal 31 ayat (1), (4)-(6); Pasal 24 ayat (2) huruf a as amended by Qanun 3/2025",
+                  "pinpoint": "Pasal 31 ayat (1), (4)-(6); Pasal 24 ayat (2) huruf a",
                   "publisher": "Pemerintah Kota Banda Aceh"
                 }
               ],
@@ -653,7 +683,7 @@
         },
         {
           "id": "daerah-pbjt-electricity-industry",
-          "name": "Electricity used by industry and oil and gas mining (PBJT): industry, oil and gas mining, electricity from another source",
+          "name": "Electricity used by industry and oil and gas mining (PBJT)",
           "local_name": "PBJT Tenaga Listrik, industri",
           "semantic_code": "standard",
           "chargeability": "charged",

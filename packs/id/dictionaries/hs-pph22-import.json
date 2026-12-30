@@ -58,7 +58,7 @@
     },
     {
       "code": "09012119",
-      "name": "Lain-lain (other goods of heading 0901)",
+      "name": "Lain-lain (other goods; line 0901.21.19 of heading 0901)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -163,7 +163,7 @@
     },
     {
       "code": "09023090",
-      "name": "Lain-lain (other goods of heading 0902)",
+      "name": "Lain-lain (other goods; line 0902.30.90 of heading 0902)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -205,7 +205,7 @@
     },
     {
       "code": "09024090",
-      "name": "Lain-lain (other goods of heading 0902)",
+      "name": "Lain-lain (other goods; line 0902.40.90 of heading 0902)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -387,7 +387,7 @@
     },
     {
       "code": "16010090",
-      "name": "Lain-lain (other goods of heading 1601)",
+      "name": "Lain-lain (other goods; line 1601.00.90 of heading 1601)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -429,7 +429,7 @@
     },
     {
       "code": "16021090",
-      "name": "Lain-lain (other goods of heading 1602)",
+      "name": "Lain-lain (other goods; line 1602.10.90 of heading 1602)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -513,7 +513,7 @@
     },
     {
       "code": "16023199",
-      "name": "Lain-lain (other goods of heading 1602)",
+      "name": "Lain-lain (other goods; line 1602.31.99 of heading 1602)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -555,7 +555,7 @@
     },
     {
       "code": "16023290",
-      "name": "Lain-lain (other goods of heading 1602)",
+      "name": "Lain-lain (other goods; line 1602.32.90 of heading 1602)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -576,7 +576,7 @@
     },
     {
       "code": "16023900",
-      "name": "Lain-lain (other goods of heading 1602)",
+      "name": "Lain-lain (other goods; line 1602.39.00 of heading 1602)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -618,7 +618,7 @@
     },
     {
       "code": "16024190",
-      "name": "Lain-lain (other goods of heading 1602)",
+      "name": "Lain-lain (other goods; line 1602.41.90 of heading 1602)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -660,7 +660,7 @@
     },
     {
       "code": "16024290",
-      "name": "Lain-lain (other goods of heading 1602)",
+      "name": "Lain-lain (other goods; line 1602.42.90 of heading 1602)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -702,7 +702,7 @@
     },
     {
       "code": "16024919",
-      "name": "Lain-lain (other goods of heading 1602)",
+      "name": "Lain-lain (other goods; line 1602.49.19 of heading 1602)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -744,7 +744,7 @@
     },
     {
       "code": "16024999",
-      "name": "Lain-lain (other goods of heading 1602)",
+      "name": "Lain-lain (other goods; line 1602.49.99 of heading 1602)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -786,7 +786,7 @@
     },
     {
       "code": "16025090",
-      "name": "Lain-lain (other goods of heading 1602)",
+      "name": "Lain-lain (other goods; line 1602.50.90 of heading 1602)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -849,7 +849,7 @@
     },
     {
       "code": "16029090",
-      "name": "Lain-lain (other goods of heading 1602)",
+      "name": "Lain-lain (other goods; line 1602.90.90 of heading 1602)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -891,7 +891,7 @@
     },
     {
       "code": "16041290",
-      "name": "Lain-lain (other goods of heading 1604)",
+      "name": "Lain-lain (other goods; line 1604.12.90 of heading 1604)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -933,7 +933,7 @@
     },
     {
       "code": "16041319",
-      "name": "Lain-lain (other goods of heading 1604)",
+      "name": "Lain-lain (other goods; line 1604.13.19 of heading 1604)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -975,7 +975,7 @@
     },
     {
       "code": "16041399",
-      "name": "Lain-lain (other goods of heading 1604)",
+      "name": "Lain-lain (other goods; line 1604.13.99 of heading 1604)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -1017,7 +1017,7 @@
     },
     {
       "code": "16041419",
-      "name": "Lain-lain (other goods of heading 1604)",
+      "name": "Lain-lain (other goods; line 1604.14.19 of heading 1604)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -1059,7 +1059,7 @@
     },
     {
       "code": "16041499",
-      "name": "Lain-lain (other goods of heading 1604)",
+      "name": "Lain-lain (other goods; line 1604.14.99 of heading 1604)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -1101,7 +1101,7 @@
     },
     {
       "code": "16041590",
-      "name": "Lain-lain (other goods of heading 1604)",
+      "name": "Lain-lain (other goods; line 1604.15.90 of heading 1604)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -1164,7 +1164,7 @@
     },
     {
       "code": "16041899",
-      "name": "Lain-lain (other goods of heading 1604)",
+      "name": "Lain-lain (other goods; line 1604.18.99 of heading 1604)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -1206,7 +1206,7 @@
     },
     {
       "code": "16041930",
-      "name": "Lain-lain (other goods of heading 1604)",
+      "name": "Lain-lain (other goods; line 1604.19.30 of heading 1604)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -1227,7 +1227,7 @@
     },
     {
       "code": "16041990",
-      "name": "Lain-lain (other goods of heading 1604)",
+      "name": "Lain-lain (other goods; line 1604.19.90 of heading 1604)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -1353,7 +1353,7 @@
     },
     {
       "code": "16051014",
-      "name": "Lain-lain (other goods of heading 1605)",
+      "name": "Lain-lain (other goods; line 1605.10.14 of heading 1605)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -1500,7 +1500,7 @@
     },
     {
       "code": "17049099",
-      "name": "Lain-lain (other goods of heading 1704)",
+      "name": "Lain-lain (other goods; line 1704.90.99 of heading 1704)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -1563,7 +1563,7 @@
     },
     {
       "code": "18062090",
-      "name": "Lain-lain (other goods of heading 1806)",
+      "name": "Lain-lain (other goods; line 1806.20.90 of heading 1806)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -1668,7 +1668,7 @@
     },
     {
       "code": "18069090",
-      "name": "Lain-lain (other goods of heading 1806)",
+      "name": "Lain-lain (other goods; line 1806.90.90 of heading 1806)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -1773,7 +1773,7 @@
     },
     {
       "code": "19021990",
-      "name": "Lain-lain (other goods of heading 1902)",
+      "name": "Lain-lain (other goods; line 1902.19.90 of heading 1902)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -1836,7 +1836,7 @@
     },
     {
       "code": "19022090",
-      "name": "Lain-lain (other goods of heading 1902)",
+      "name": "Lain-lain (other goods; line 1902.20.90 of heading 1902)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -1920,7 +1920,7 @@
     },
     {
       "code": "19023090",
-      "name": "Lain-lain (other goods of heading 1902)",
+      "name": "Lain-lain (other goods; line 1902.30.90 of heading 1902)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -1983,7 +1983,7 @@
     },
     {
       "code": "19041090",
-      "name": "Lain-lain (other goods of heading 1904)",
+      "name": "Lain-lain (other goods; line 1904.10.90 of heading 1904)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -2025,7 +2025,7 @@
     },
     {
       "code": "19042090",
-      "name": "Lain-lain (other goods of heading 1904)",
+      "name": "Lain-lain (other goods; line 1904.20.90 of heading 1904)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -2088,7 +2088,7 @@
     },
     {
       "code": "19049090",
-      "name": "Lain-lain (other goods of heading 1904)",
+      "name": "Lain-lain (other goods; line 1904.90.90 of heading 1904)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -2256,7 +2256,7 @@
     },
     {
       "code": "19054090",
-      "name": "Lain-lain (other goods of heading 1905)",
+      "name": "Lain-lain (other goods; line 1905.40.90 of heading 1905)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -2424,7 +2424,7 @@
     },
     {
       "code": "19059090",
-      "name": "Lain-lain (other goods of heading 1905)",
+      "name": "Lain-lain (other goods; line 1905.90.90 of heading 1905)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -2487,7 +2487,7 @@
     },
     {
       "code": "21011119",
-      "name": "Lain-lain (other goods of heading 2101)",
+      "name": "Lain-lain (other goods; line 2101.11.19 of heading 2101)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -2508,7 +2508,7 @@
     },
     {
       "code": "21011190",
-      "name": "Lain-lain (other goods of heading 2101)",
+      "name": "Lain-lain (other goods; line 2101.11.90 of heading 2101)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -2592,7 +2592,7 @@
     },
     {
       "code": "21011299",
-      "name": "Lain-lain (other goods of heading 2101)",
+      "name": "Lain-lain (other goods; line 2101.12.99 of heading 2101)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -2655,7 +2655,7 @@
     },
     {
       "code": "21012090",
-      "name": "Lain-lain (other goods of heading 2101)",
+      "name": "Lain-lain (other goods; line 2101.20.90 of heading 2101)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -2823,7 +2823,7 @@
     },
     {
       "code": "22021030",
-      "name": "Lain-lain (other goods of heading 2202)",
+      "name": "Lain-lain (other goods; line 2202.10.30 of heading 2202)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -2844,7 +2844,7 @@
     },
     {
       "code": "22021090",
-      "name": "Lain-lain (other goods of heading 2202)",
+      "name": "Lain-lain (other goods; line 2202.10.90 of heading 2202)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -2991,7 +2991,7 @@
     },
     {
       "code": "22029990",
-      "name": "Lain-lain (other goods of heading 2202)",
+      "name": "Lain-lain (other goods; line 2202.99.90 of heading 2202)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -3516,7 +3516,7 @@
     },
     {
       "code": "22060039",
-      "name": "Lain-lain (other goods of heading 2206)",
+      "name": "Lain-lain (other goods; line 2206.00.39 of heading 2206)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -3558,7 +3558,7 @@
     },
     {
       "code": "22060049",
-      "name": "Lain-lain (other goods of heading 2206)",
+      "name": "Lain-lain (other goods; line 2206.00.49 of heading 2206)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -3642,7 +3642,7 @@
     },
     {
       "code": "22060099",
-      "name": "Lain-lain (other goods of heading 2206)",
+      "name": "Lain-lain (other goods; line 2206.00.99 of heading 2206)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -3684,7 +3684,7 @@
     },
     {
       "code": "22082090",
-      "name": "Lain-lain (other goods of heading 2208)",
+      "name": "Lain-lain (other goods; line 2208.20.90 of heading 2208)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -3726,7 +3726,7 @@
     },
     {
       "code": "22083090",
-      "name": "Lain-lain (other goods of heading 2208)",
+      "name": "Lain-lain (other goods; line 2208.30.90 of heading 2208)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -3831,7 +3831,7 @@
     },
     {
       "code": "22087090",
-      "name": "Lain-lain (other goods of heading 2208)",
+      "name": "Lain-lain (other goods; line 2208.70.90 of heading 2208)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -4041,7 +4041,7 @@
     },
     {
       "code": "22089099",
-      "name": "Lain-lain (other goods of heading 2208)",
+      "name": "Lain-lain (other goods; line 2208.90.99 of heading 2208)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -4125,7 +4125,7 @@
     },
     {
       "code": "32139000",
-      "name": "Lain-lain (other goods of heading 3213)",
+      "name": "Lain-lain (other goods; line 3213.90.00 of heading 3213)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -4272,7 +4272,7 @@
     },
     {
       "code": "33049990",
-      "name": "Lain-lain (other goods of heading 3304)",
+      "name": "Lain-lain (other goods; line 3304.99.90 of heading 3304)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -4314,7 +4314,7 @@
     },
     {
       "code": "33051090",
-      "name": "Lain-lain (other goods of heading 3305)",
+      "name": "Lain-lain (other goods; line 3305.10.90 of heading 3305)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -4377,7 +4377,7 @@
     },
     {
       "code": "33059000",
-      "name": "Lain-lain (other goods of heading 3305)",
+      "name": "Lain-lain (other goods; line 3305.90.00 of heading 3305)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -4419,7 +4419,7 @@
     },
     {
       "code": "33061090",
-      "name": "Lain-lain (other goods of heading 3306)",
+      "name": "Lain-lain (other goods; line 3306.10.90 of heading 3306)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -4461,7 +4461,7 @@
     },
     {
       "code": "33069000",
-      "name": "Lain-lain (other goods of heading 3306)",
+      "name": "Lain-lain (other goods; line 3306.90.00 of heading 3306)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -4566,7 +4566,7 @@
     },
     {
       "code": "33074190",
-      "name": "Lain-lain (other goods of heading 3307)",
+      "name": "Lain-lain (other goods; line 3307.41.90 of heading 3307)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -4608,7 +4608,7 @@
     },
     {
       "code": "33074990",
-      "name": "Lain-lain (other goods of heading 3307)",
+      "name": "Lain-lain (other goods; line 3307.49.90 of heading 3307)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -4713,7 +4713,7 @@
     },
     {
       "code": "33079090",
-      "name": "Lain-lain (other goods of heading 3307)",
+      "name": "Lain-lain (other goods; line 3307.90.90 of heading 3307)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -4797,7 +4797,7 @@
     },
     {
       "code": "34011169",
-      "name": "Lain-lain (other goods of heading 3401)",
+      "name": "Lain-lain (other goods; line 3401.11.69 of heading 3401)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -4818,7 +4818,7 @@
     },
     {
       "code": "34011170",
-      "name": "Lain-lain (other goods of heading 3401)",
+      "name": "Lain-lain (other goods; line 3401.11.70 of heading 3401)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -4839,7 +4839,7 @@
     },
     {
       "code": "34011190",
-      "name": "Lain-lain (other goods of heading 3401)",
+      "name": "Lain-lain (other goods; line 3401.11.90 of heading 3401)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -4902,7 +4902,7 @@
     },
     {
       "code": "34011990",
-      "name": "Lain-lain (other goods of heading 3401)",
+      "name": "Lain-lain (other goods; line 3401.19.90 of heading 3401)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -4944,7 +4944,7 @@
     },
     {
       "code": "34012099",
-      "name": "Lain-lain (other goods of heading 3401)",
+      "name": "Lain-lain (other goods; line 3401.20.99 of heading 3401)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -5007,7 +5007,7 @@
     },
     {
       "code": "34025099",
-      "name": "Lain-lain (other goods of heading 3402)",
+      "name": "Lain-lain (other goods; line 3402.50.99 of heading 3402)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -5049,7 +5049,7 @@
     },
     {
       "code": "34031919",
-      "name": "Lain-lain (other goods of heading 3403)",
+      "name": "Lain-lain (other goods; line 3403.19.19 of heading 3403)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -5091,7 +5091,7 @@
     },
     {
       "code": "34039919",
-      "name": "Lain-lain (other goods of heading 3403)",
+      "name": "Lain-lain (other goods; line 3403.99.19 of heading 3403)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -5217,7 +5217,7 @@
     },
     {
       "code": "34059090",
-      "name": "Lain-lain (other goods of heading 3405)",
+      "name": "Lain-lain (other goods; line 3405.90.90 of heading 3405)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -5322,7 +5322,7 @@
     },
     {
       "code": "37025490",
-      "name": "Lain-lain (other goods of heading 3702)",
+      "name": "Lain-lain (other goods; line 3702.54.90 of heading 3702)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -5364,7 +5364,7 @@
     },
     {
       "code": "39221019",
-      "name": "Lain-lain (other goods of heading 3922)",
+      "name": "Lain-lain (other goods; line 3922.10.19 of heading 3922)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -5385,7 +5385,7 @@
     },
     {
       "code": "39221090",
-      "name": "Lain-lain (other goods of heading 3922)",
+      "name": "Lain-lain (other goods; line 3922.10.90 of heading 3922)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -5469,7 +5469,7 @@
     },
     {
       "code": "39241099",
-      "name": "Lain-lain (other goods of heading 3924)",
+      "name": "Lain-lain (other goods; line 3924.10.99 of heading 3924)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -5553,7 +5553,7 @@
     },
     {
       "code": "39249090",
-      "name": "Lain-lain (other goods of heading 3924)",
+      "name": "Lain-lain (other goods; line 3924.90.90 of heading 3924)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -5637,7 +5637,7 @@
     },
     {
       "code": "39259000",
-      "name": "Lain-lain (other goods of heading 3925)",
+      "name": "Lain-lain (other goods; line 3925.90.00 of heading 3925)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -5679,7 +5679,7 @@
     },
     {
       "code": "39262090",
-      "name": "Lain-lain (other goods of heading 3926)",
+      "name": "Lain-lain (other goods; line 3926.20.90 of heading 3926)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -5784,7 +5784,7 @@
     },
     {
       "code": "39269059",
-      "name": "Lain-lain (other goods of heading 3926)",
+      "name": "Lain-lain (other goods; line 3926.90.59 of heading 3926)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -5868,7 +5868,7 @@
     },
     {
       "code": "39269089",
-      "name": "Lain-lain (other goods of heading 3926)",
+      "name": "Lain-lain (other goods; line 3926.90.89 of heading 3926)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -5931,7 +5931,7 @@
     },
     {
       "code": "39269099",
-      "name": "Lain-lain (other goods of heading 3926)",
+      "name": "Lain-lain (other goods; line 3926.90.99 of heading 3926)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -6036,7 +6036,7 @@
     },
     {
       "code": "40112019",
-      "name": "Lain-lain (other goods of heading 4011)",
+      "name": "Lain-lain (other goods; line 4011.20.19 of heading 4011)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -6057,7 +6057,7 @@
     },
     {
       "code": "40112090",
-      "name": "Lain-lain (other goods of heading 4011)",
+      "name": "Lain-lain (other goods; line 4011.20.90 of heading 4011)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -6162,7 +6162,7 @@
     },
     {
       "code": "40118019",
-      "name": "Lain-lain (other goods of heading 4011)",
+      "name": "Lain-lain (other goods; line 4011.80.19 of heading 4011)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -6204,7 +6204,7 @@
     },
     {
       "code": "40118039",
-      "name": "Lain-lain (other goods of heading 4011)",
+      "name": "Lain-lain (other goods; line 4011.80.39 of heading 4011)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -6225,7 +6225,7 @@
     },
     {
       "code": "40118040",
-      "name": "Lain-lain (other goods of heading 4011)",
+      "name": "Lain-lain (other goods; line 4011.80.40 of heading 4011)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -6288,7 +6288,7 @@
     },
     {
       "code": "40119090",
-      "name": "Lain-lain (other goods of heading 4011)",
+      "name": "Lain-lain (other goods; line 4011.90.90 of heading 4011)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -6645,7 +6645,7 @@
     },
     {
       "code": "40149090",
-      "name": "Lain-lain (other goods of heading 4014)",
+      "name": "Lain-lain (other goods; line 4014.90.90 of heading 4014)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -6792,7 +6792,7 @@
     },
     {
       "code": "40159090",
-      "name": "Lain-lain (other goods of heading 4015)",
+      "name": "Lain-lain (other goods; line 4015.90.90 of heading 4015)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -6855,7 +6855,7 @@
     },
     {
       "code": "40161090",
-      "name": "Lain-lain (other goods of heading 4016)",
+      "name": "Lain-lain (other goods; line 4016.10.90 of heading 4016)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -6918,7 +6918,7 @@
     },
     {
       "code": "40169190",
-      "name": "Lain-lain (other goods of heading 4016)",
+      "name": "Lain-lain (other goods; line 4016.91.90 of heading 4016)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -6960,7 +6960,7 @@
     },
     {
       "code": "40169290",
-      "name": "Lain-lain (other goods of heading 4016)",
+      "name": "Lain-lain (other goods; line 4016.92.90 of heading 4016)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -7044,7 +7044,7 @@
     },
     {
       "code": "42021190",
-      "name": "Lain-lain (other goods of heading 4202)",
+      "name": "Lain-lain (other goods; line 4202.11.90 of heading 4202)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -7086,7 +7086,7 @@
     },
     {
       "code": "42021219",
-      "name": "Lain-lain (other goods of heading 4202)",
+      "name": "Lain-lain (other goods; line 4202.12.19 of heading 4202)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -7128,7 +7128,7 @@
     },
     {
       "code": "42021299",
-      "name": "Lain-lain (other goods of heading 4202)",
+      "name": "Lain-lain (other goods; line 4202.12.99 of heading 4202)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -7170,7 +7170,7 @@
     },
     {
       "code": "42021990",
-      "name": "Lain-lain (other goods of heading 4202)",
+      "name": "Lain-lain (other goods; line 4202.19.90 of heading 4202)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -7254,7 +7254,7 @@
     },
     {
       "code": "42022900",
-      "name": "Lain-lain (other goods of heading 4202)",
+      "name": "Lain-lain (other goods; line 4202.29.00 of heading 4202)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -7317,7 +7317,7 @@
     },
     {
       "code": "42023900",
-      "name": "Lain-lain (other goods of heading 4202)",
+      "name": "Lain-lain (other goods; line 4202.39.00 of heading 4202)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -7359,7 +7359,7 @@
     },
     {
       "code": "42029119",
-      "name": "Lain-lain (other goods of heading 4202)",
+      "name": "Lain-lain (other goods; line 4202.91.19 of heading 4202)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -7380,7 +7380,7 @@
     },
     {
       "code": "42029190",
-      "name": "Lain-lain (other goods of heading 4202)",
+      "name": "Lain-lain (other goods; line 4202.91.90 of heading 4202)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -7443,7 +7443,7 @@
     },
     {
       "code": "42029290",
-      "name": "Lain-lain (other goods of heading 4202)",
+      "name": "Lain-lain (other goods; line 4202.92.90 of heading 4202)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -7485,7 +7485,7 @@
     },
     {
       "code": "42029990",
-      "name": "Lain-lain (other goods of heading 4202)",
+      "name": "Lain-lain (other goods; line 4202.99.90 of heading 4202)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -7548,7 +7548,7 @@
     },
     {
       "code": "42032190",
-      "name": "Lain-lain (other goods of heading 4203)",
+      "name": "Lain-lain (other goods; line 4203.21.90 of heading 4203)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -7590,7 +7590,7 @@
     },
     {
       "code": "42032990",
-      "name": "Lain-lain (other goods of heading 4203)",
+      "name": "Lain-lain (other goods; line 4203.29.90 of heading 4203)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -7695,7 +7695,7 @@
     },
     {
       "code": "42050090",
-      "name": "Lain-lain (other goods of heading 4205)",
+      "name": "Lain-lain (other goods; line 4205.00.90 of heading 4205)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -7737,7 +7737,7 @@
     },
     {
       "code": "43039090",
-      "name": "Lain-lain (other goods of heading 4303)",
+      "name": "Lain-lain (other goods; line 4303.90.90 of heading 4303)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -7800,7 +7800,7 @@
     },
     {
       "code": "44149000",
-      "name": "Lain-lain (other goods of heading 4414)",
+      "name": "Lain-lain (other goods; line 4414.90.00 of heading 4414)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -7863,7 +7863,7 @@
     },
     {
       "code": "44191900",
-      "name": "Lain-lain (other goods of heading 4419)",
+      "name": "Lain-lain (other goods; line 4419.19.00 of heading 4419)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -7905,7 +7905,7 @@
     },
     {
       "code": "44199000",
-      "name": "Lain-lain (other goods of heading 4419)",
+      "name": "Lain-lain (other goods; line 4419.90.00 of heading 4419)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -7947,7 +7947,7 @@
     },
     {
       "code": "44201900",
-      "name": "Lain-lain (other goods of heading 4420)",
+      "name": "Lain-lain (other goods; line 4420.19.00 of heading 4420)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -8010,7 +8010,7 @@
     },
     {
       "code": "44209090",
-      "name": "Lain-lain (other goods of heading 4420)",
+      "name": "Lain-lain (other goods; line 4420.90.90 of heading 4420)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -8073,7 +8073,7 @@
     },
     {
       "code": "46012900",
-      "name": "Lain-lain (other goods of heading 4601)",
+      "name": "Lain-lain (other goods; line 4601.29.00 of heading 4601)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -8136,7 +8136,7 @@
     },
     {
       "code": "46019290",
-      "name": "Lain-lain (other goods of heading 4601)",
+      "name": "Lain-lain (other goods; line 4601.92.90 of heading 4601)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -8220,7 +8220,7 @@
     },
     {
       "code": "46019990",
-      "name": "Lain-lain (other goods of heading 4601)",
+      "name": "Lain-lain (other goods; line 4601.99.90 of heading 4601)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -8283,7 +8283,7 @@
     },
     {
       "code": "46021190",
-      "name": "Lain-lain (other goods of heading 4602)",
+      "name": "Lain-lain (other goods; line 4602.11.90 of heading 4602)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -8346,7 +8346,7 @@
     },
     {
       "code": "46021290",
-      "name": "Lain-lain (other goods of heading 4602)",
+      "name": "Lain-lain (other goods; line 4602.12.90 of heading 4602)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -8409,7 +8409,7 @@
     },
     {
       "code": "46021990",
-      "name": "Lain-lain (other goods of heading 4602)",
+      "name": "Lain-lain (other goods; line 4602.19.90 of heading 4602)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -8472,7 +8472,7 @@
     },
     {
       "code": "46029090",
-      "name": "Lain-lain (other goods of heading 4602)",
+      "name": "Lain-lain (other goods; line 4602.90.90 of heading 4602)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -8514,7 +8514,7 @@
     },
     {
       "code": "57011090",
-      "name": "Lain-lain (other goods of heading 5701)",
+      "name": "Lain-lain (other goods; line 5701.10.90 of heading 5701)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -8556,7 +8556,7 @@
     },
     {
       "code": "57019019",
-      "name": "Lain-lain (other goods of heading 5701)",
+      "name": "Lain-lain (other goods; line 5701.90.19 of heading 5701)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -8619,7 +8619,7 @@
     },
     {
       "code": "57019099",
-      "name": "Lain-lain (other goods of heading 5701)",
+      "name": "Lain-lain (other goods; line 5701.90.99 of heading 5701)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -8766,7 +8766,7 @@
     },
     {
       "code": "57023990",
-      "name": "Lain-lain (other goods of heading 5702)",
+      "name": "Lain-lain (other goods; line 5702.39.90 of heading 5702)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -8808,7 +8808,7 @@
     },
     {
       "code": "57024190",
-      "name": "Lain-lain (other goods of heading 5702)",
+      "name": "Lain-lain (other goods; line 5702.41.90 of heading 5702)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -8850,7 +8850,7 @@
     },
     {
       "code": "57024290",
-      "name": "Lain-lain (other goods of heading 5702)",
+      "name": "Lain-lain (other goods; line 5702.42.90 of heading 5702)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -8892,7 +8892,7 @@
     },
     {
       "code": "57024919",
-      "name": "Lain-lain (other goods of heading 5702)",
+      "name": "Lain-lain (other goods; line 5702.49.19 of heading 5702)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -8955,7 +8955,7 @@
     },
     {
       "code": "57024999",
-      "name": "Lain-lain (other goods of heading 5702)",
+      "name": "Lain-lain (other goods; line 5702.49.99 of heading 5702)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -9018,7 +9018,7 @@
     },
     {
       "code": "57025090",
-      "name": "Lain-lain (other goods of heading 5702)",
+      "name": "Lain-lain (other goods; line 5702.50.90 of heading 5702)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -9060,7 +9060,7 @@
     },
     {
       "code": "57029190",
-      "name": "Lain-lain (other goods of heading 5702)",
+      "name": "Lain-lain (other goods; line 5702.91.90 of heading 5702)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -9102,7 +9102,7 @@
     },
     {
       "code": "57029290",
-      "name": "Lain-lain (other goods of heading 5702)",
+      "name": "Lain-lain (other goods; line 5702.92.90 of heading 5702)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -9144,7 +9144,7 @@
     },
     {
       "code": "57029919",
-      "name": "Lain-lain (other goods of heading 5702)",
+      "name": "Lain-lain (other goods; line 5702.99.19 of heading 5702)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -9207,7 +9207,7 @@
     },
     {
       "code": "57029999",
-      "name": "Lain-lain (other goods of heading 5702)",
+      "name": "Lain-lain (other goods; line 5702.99.99 of heading 5702)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -9270,7 +9270,7 @@
     },
     {
       "code": "57031090",
-      "name": "Lain-lain (other goods of heading 5703)",
+      "name": "Lain-lain (other goods; line 5703.10.90 of heading 5703)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -9333,7 +9333,7 @@
     },
     {
       "code": "57032990",
-      "name": "Lain-lain (other goods of heading 5703)",
+      "name": "Lain-lain (other goods; line 5703.29.90 of heading 5703)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -9396,7 +9396,7 @@
     },
     {
       "code": "57033990",
-      "name": "Lain-lain (other goods of heading 5703)",
+      "name": "Lain-lain (other goods; line 5703.39.90 of heading 5703)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -9438,7 +9438,7 @@
     },
     {
       "code": "57039019",
-      "name": "Lain-lain (other goods of heading 5703)",
+      "name": "Lain-lain (other goods; line 5703.90.19 of heading 5703)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -9501,7 +9501,7 @@
     },
     {
       "code": "57039029",
-      "name": "Lain-lain (other goods of heading 5703)",
+      "name": "Lain-lain (other goods; line 5703.90.29 of heading 5703)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -9585,7 +9585,7 @@
     },
     {
       "code": "57039099",
-      "name": "Lain-lain (other goods of heading 5703)",
+      "name": "Lain-lain (other goods; line 5703.90.99 of heading 5703)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -9648,7 +9648,7 @@
     },
     {
       "code": "57049000",
-      "name": "Lain-lain (other goods of heading 5704)",
+      "name": "Lain-lain (other goods; line 5704.90.00 of heading 5704)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -9690,7 +9690,7 @@
     },
     {
       "code": "57050019",
-      "name": "Lain-lain (other goods of heading 5705)",
+      "name": "Lain-lain (other goods; line 5705.00.19 of heading 5705)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -9711,7 +9711,7 @@
     },
     {
       "code": "57050029",
-      "name": "Lain-lain (other goods of heading 5705)",
+      "name": "Lain-lain (other goods; line 5705.00.29 of heading 5705)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -9753,7 +9753,7 @@
     },
     {
       "code": "57050099",
-      "name": "Lain-lain (other goods of heading 5705)",
+      "name": "Lain-lain (other goods; line 5705.00.99 of heading 5705)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -9795,7 +9795,7 @@
     },
     {
       "code": "58050090",
-      "name": "Lain-lain (other goods of heading 5805)",
+      "name": "Lain-lain (other goods; line 5805.00.90 of heading 5805)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -9837,7 +9837,7 @@
     },
     {
       "code": "59049000",
-      "name": "Lain-lain (other goods of heading 5904)",
+      "name": "Lain-lain (other goods; line 5904.90.00 of heading 5904)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -10173,7 +10173,7 @@
     },
     {
       "code": "61033990",
-      "name": "Lain-lain (other goods of heading 6103)",
+      "name": "Lain-lain (other goods; line 6103.39.90 of heading 6103)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -10320,7 +10320,7 @@
     },
     {
       "code": "61041990",
-      "name": "Lain-lain (other goods of heading 6104)",
+      "name": "Lain-lain (other goods; line 6104.19.90 of heading 6104)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -11160,7 +11160,7 @@
     },
     {
       "code": "61081990",
-      "name": "Lain-lain (other goods of heading 6108)",
+      "name": "Lain-lain (other goods; line 6108.19.90 of heading 6108)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -11517,7 +11517,7 @@
     },
     {
       "code": "61101900",
-      "name": "Lain-lain (other goods of heading 6110)",
+      "name": "Lain-lain (other goods; line 6110.19.00 of heading 6110)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -11664,7 +11664,7 @@
     },
     {
       "code": "61119090",
-      "name": "Lain-lain (other goods of heading 6111)",
+      "name": "Lain-lain (other goods; line 6111.90.90 of heading 6111)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -11811,7 +11811,7 @@
     },
     {
       "code": "61124190",
-      "name": "Lain-lain (other goods of heading 6112)",
+      "name": "Lain-lain (other goods; line 6112.41.90 of heading 6112)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -11832,7 +11832,7 @@
     },
     {
       "code": "61124990",
-      "name": "Lain-lain (other goods of heading 6112)",
+      "name": "Lain-lain (other goods; line 6112.49.90 of heading 6112)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -11916,7 +11916,7 @@
     },
     {
       "code": "61130090",
-      "name": "Lain-lain (other goods of heading 6113)",
+      "name": "Lain-lain (other goods; line 6113.00.90 of heading 6113)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -11979,7 +11979,7 @@
     },
     {
       "code": "61143090",
-      "name": "Lain-lain (other goods of heading 6114)",
+      "name": "Lain-lain (other goods; line 6114.30.90 of heading 6114)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -12021,7 +12021,7 @@
     },
     {
       "code": "61149090",
-      "name": "Lain-lain (other goods of heading 6114)",
+      "name": "Lain-lain (other goods; line 6114.90.90 of heading 6114)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -12105,7 +12105,7 @@
     },
     {
       "code": "61152990",
-      "name": "Lain-lain (other goods of heading 6115)",
+      "name": "Lain-lain (other goods; line 6115.29.90 of heading 6115)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -12147,7 +12147,7 @@
     },
     {
       "code": "61153090",
-      "name": "Lain-lain (other goods of heading 6115)",
+      "name": "Lain-lain (other goods; line 6115.30.90 of heading 6115)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -12273,7 +12273,7 @@
     },
     {
       "code": "61161090",
-      "name": "Lain-lain (other goods of heading 6116)",
+      "name": "Lain-lain (other goods; line 6116.10.90 of heading 6116)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -12399,7 +12399,7 @@
     },
     {
       "code": "61171090",
-      "name": "Lain-lain (other goods of heading 6117)",
+      "name": "Lain-lain (other goods; line 6117.10.90 of heading 6117)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -12441,7 +12441,7 @@
     },
     {
       "code": "62012090",
-      "name": "Lain-lain (other goods of heading 6201)",
+      "name": "Lain-lain (other goods; line 6201.20.90 of heading 6201)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -12483,7 +12483,7 @@
     },
     {
       "code": "62013090",
-      "name": "Lain-lain (other goods of heading 6201)",
+      "name": "Lain-lain (other goods; line 6201.30.90 of heading 6201)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -12525,7 +12525,7 @@
     },
     {
       "code": "62014090",
-      "name": "Lain-lain (other goods of heading 6201)",
+      "name": "Lain-lain (other goods; line 6201.40.90 of heading 6201)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -12567,7 +12567,7 @@
     },
     {
       "code": "62019019",
-      "name": "Lain-lain (other goods of heading 6201)",
+      "name": "Lain-lain (other goods; line 6201.90.19 of heading 6201)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -12609,7 +12609,7 @@
     },
     {
       "code": "62019029",
-      "name": "Lain-lain (other goods of heading 6201)",
+      "name": "Lain-lain (other goods; line 6201.90.29 of heading 6201)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -12630,7 +12630,7 @@
     },
     {
       "code": "62019090",
-      "name": "Lain-lain (other goods of heading 6201)",
+      "name": "Lain-lain (other goods; line 6201.90.90 of heading 6201)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -12672,7 +12672,7 @@
     },
     {
       "code": "62022090",
-      "name": "Lain-lain (other goods of heading 6202)",
+      "name": "Lain-lain (other goods; line 6202.20.90 of heading 6202)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -12714,7 +12714,7 @@
     },
     {
       "code": "62023090",
-      "name": "Lain-lain (other goods of heading 6202)",
+      "name": "Lain-lain (other goods; line 6202.30.90 of heading 6202)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -12756,7 +12756,7 @@
     },
     {
       "code": "62024090",
-      "name": "Lain-lain (other goods of heading 6202)",
+      "name": "Lain-lain (other goods; line 6202.40.90 of heading 6202)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -12819,7 +12819,7 @@
     },
     {
       "code": "62029090",
-      "name": "Lain-lain (other goods of heading 6202)",
+      "name": "Lain-lain (other goods; line 6202.90.90 of heading 6202)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -12903,7 +12903,7 @@
     },
     {
       "code": "62031919",
-      "name": "Lain-lain (other goods of heading 6203)",
+      "name": "Lain-lain (other goods; line 6203.19.19 of heading 6203)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -12945,7 +12945,7 @@
     },
     {
       "code": "62031929",
-      "name": "Lain-lain (other goods of heading 6203)",
+      "name": "Lain-lain (other goods; line 6203.19.29 of heading 6203)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -12966,7 +12966,7 @@
     },
     {
       "code": "62031990",
-      "name": "Lain-lain (other goods of heading 6203)",
+      "name": "Lain-lain (other goods; line 6203.19.90 of heading 6203)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -13008,7 +13008,7 @@
     },
     {
       "code": "62032290",
-      "name": "Lain-lain (other goods of heading 6203)",
+      "name": "Lain-lain (other goods; line 6203.22.90 of heading 6203)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -13071,7 +13071,7 @@
     },
     {
       "code": "62032990",
-      "name": "Lain-lain (other goods of heading 6203)",
+      "name": "Lain-lain (other goods; line 6203.29.90 of heading 6203)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -13134,7 +13134,7 @@
     },
     {
       "code": "62033290",
-      "name": "Lain-lain (other goods of heading 6203)",
+      "name": "Lain-lain (other goods; line 6203.32.90 of heading 6203)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -13239,7 +13239,7 @@
     },
     {
       "code": "62034290",
-      "name": "Lain-lain (other goods of heading 6203)",
+      "name": "Lain-lain (other goods; line 6203.42.90 of heading 6203)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -13302,7 +13302,7 @@
     },
     {
       "code": "62034990",
-      "name": "Lain-lain (other goods of heading 6203)",
+      "name": "Lain-lain (other goods; line 6203.49.90 of heading 6203)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -13365,7 +13365,7 @@
     },
     {
       "code": "62041290",
-      "name": "Lain-lain (other goods of heading 6204)",
+      "name": "Lain-lain (other goods; line 6204.12.90 of heading 6204)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -13428,7 +13428,7 @@
     },
     {
       "code": "62041919",
-      "name": "Lain-lain (other goods of heading 6204)",
+      "name": "Lain-lain (other goods; line 6204.19.19 of heading 6204)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -13449,7 +13449,7 @@
     },
     {
       "code": "62041990",
-      "name": "Lain-lain (other goods of heading 6204)",
+      "name": "Lain-lain (other goods; line 6204.19.90 of heading 6204)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -13512,7 +13512,7 @@
     },
     {
       "code": "62042290",
-      "name": "Lain-lain (other goods of heading 6204)",
+      "name": "Lain-lain (other goods; line 6204.22.90 of heading 6204)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -13575,7 +13575,7 @@
     },
     {
       "code": "62042990",
-      "name": "Lain-lain (other goods of heading 6204)",
+      "name": "Lain-lain (other goods; line 6204.29.90 of heading 6204)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -13638,7 +13638,7 @@
     },
     {
       "code": "62043290",
-      "name": "Lain-lain (other goods of heading 6204)",
+      "name": "Lain-lain (other goods; line 6204.32.90 of heading 6204)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -13701,7 +13701,7 @@
     },
     {
       "code": "62043919",
-      "name": "Lain-lain (other goods of heading 6204)",
+      "name": "Lain-lain (other goods; line 6204.39.19 of heading 6204)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -13722,7 +13722,7 @@
     },
     {
       "code": "62043990",
-      "name": "Lain-lain (other goods of heading 6204)",
+      "name": "Lain-lain (other goods; line 6204.39.90 of heading 6204)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -13785,7 +13785,7 @@
     },
     {
       "code": "62044290",
-      "name": "Lain-lain (other goods of heading 6204)",
+      "name": "Lain-lain (other goods; line 6204.42.90 of heading 6204)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -13869,7 +13869,7 @@
     },
     {
       "code": "62044990",
-      "name": "Lain-lain (other goods of heading 6204)",
+      "name": "Lain-lain (other goods; line 6204.49.90 of heading 6204)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -13932,7 +13932,7 @@
     },
     {
       "code": "62045290",
-      "name": "Lain-lain (other goods of heading 6204)",
+      "name": "Lain-lain (other goods; line 6204.52.90 of heading 6204)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -13995,7 +13995,7 @@
     },
     {
       "code": "62045990",
-      "name": "Lain-lain (other goods of heading 6204)",
+      "name": "Lain-lain (other goods; line 6204.59.90 of heading 6204)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -14142,7 +14142,7 @@
     },
     {
       "code": "62052090",
-      "name": "Lain-lain (other goods of heading 6205)",
+      "name": "Lain-lain (other goods; line 6205.20.90 of heading 6205)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -14184,7 +14184,7 @@
     },
     {
       "code": "62053090",
-      "name": "Lain-lain (other goods of heading 6205)",
+      "name": "Lain-lain (other goods; line 6205.30.90 of heading 6205)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -14268,7 +14268,7 @@
     },
     {
       "code": "62059099",
-      "name": "Lain-lain (other goods of heading 6205)",
+      "name": "Lain-lain (other goods; line 6205.90.99 of heading 6205)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -14310,7 +14310,7 @@
     },
     {
       "code": "62061090",
-      "name": "Lain-lain (other goods of heading 6206)",
+      "name": "Lain-lain (other goods; line 6206.10.90 of heading 6206)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -14373,7 +14373,7 @@
     },
     {
       "code": "62063090",
-      "name": "Lain-lain (other goods of heading 6206)",
+      "name": "Lain-lain (other goods; line 6206.30.90 of heading 6206)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -14499,7 +14499,7 @@
     },
     {
       "code": "62072190",
-      "name": "Lain-lain (other goods of heading 6207)",
+      "name": "Lain-lain (other goods; line 6207.21.90 of heading 6207)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -14562,7 +14562,7 @@
     },
     {
       "code": "62072990",
-      "name": "Lain-lain (other goods of heading 6207)",
+      "name": "Lain-lain (other goods; line 6207.29.90 of heading 6207)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -14625,7 +14625,7 @@
     },
     {
       "code": "62079990",
-      "name": "Lain-lain (other goods of heading 6207)",
+      "name": "Lain-lain (other goods; line 6207.99.90 of heading 6207)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -14709,7 +14709,7 @@
     },
     {
       "code": "62082190",
-      "name": "Lain-lain (other goods of heading 6208)",
+      "name": "Lain-lain (other goods; line 6208.21.90 of heading 6208)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -14772,7 +14772,7 @@
     },
     {
       "code": "62082990",
-      "name": "Lain-lain (other goods of heading 6208)",
+      "name": "Lain-lain (other goods; line 6208.29.90 of heading 6208)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -14814,7 +14814,7 @@
     },
     {
       "code": "62089190",
-      "name": "Lain-lain (other goods of heading 6208)",
+      "name": "Lain-lain (other goods; line 6208.91.90 of heading 6208)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -14856,7 +14856,7 @@
     },
     {
       "code": "62089290",
-      "name": "Lain-lain (other goods of heading 6208)",
+      "name": "Lain-lain (other goods; line 6208.92.90 of heading 6208)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -14898,7 +14898,7 @@
     },
     {
       "code": "62089990",
-      "name": "Lain-lain (other goods of heading 6208)",
+      "name": "Lain-lain (other goods; line 6208.99.90 of heading 6208)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -14961,7 +14961,7 @@
     },
     {
       "code": "62092090",
-      "name": "Lain-lain (other goods of heading 6209)",
+      "name": "Lain-lain (other goods; line 6209.20.90 of heading 6209)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -15045,7 +15045,7 @@
     },
     {
       "code": "62093090",
-      "name": "Lain-lain (other goods of heading 6209)",
+      "name": "Lain-lain (other goods; line 6209.30.90 of heading 6209)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -15108,7 +15108,7 @@
     },
     {
       "code": "62101019",
-      "name": "Lain-lain (other goods of heading 6210)",
+      "name": "Lain-lain (other goods; line 6210.10.19 of heading 6210)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -15129,7 +15129,7 @@
     },
     {
       "code": "62101090",
-      "name": "Lain-lain (other goods of heading 6210)",
+      "name": "Lain-lain (other goods; line 6210.10.90 of heading 6210)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -15213,7 +15213,7 @@
     },
     {
       "code": "62102090",
-      "name": "Lain-lain (other goods of heading 6210)",
+      "name": "Lain-lain (other goods; line 6210.20.90 of heading 6210)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -15297,7 +15297,7 @@
     },
     {
       "code": "62103090",
-      "name": "Lain-lain (other goods of heading 6210)",
+      "name": "Lain-lain (other goods; line 6210.30.90 of heading 6210)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -15360,7 +15360,7 @@
     },
     {
       "code": "62104090",
-      "name": "Lain-lain (other goods of heading 6210)",
+      "name": "Lain-lain (other goods; line 6210.40.90 of heading 6210)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -15423,7 +15423,7 @@
     },
     {
       "code": "62105090",
-      "name": "Lain-lain (other goods of heading 6210)",
+      "name": "Lain-lain (other goods; line 6210.50.90 of heading 6210)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -15549,7 +15549,7 @@
     },
     {
       "code": "62113290",
-      "name": "Lain-lain (other goods of heading 6211)",
+      "name": "Lain-lain (other goods; line 6211.32.90 of heading 6211)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -15654,7 +15654,7 @@
     },
     {
       "code": "62113390",
-      "name": "Lain-lain (other goods of heading 6211)",
+      "name": "Lain-lain (other goods; line 6211.33.90 of heading 6211)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -15759,7 +15759,7 @@
     },
     {
       "code": "62113990",
-      "name": "Lain-lain (other goods of heading 6211)",
+      "name": "Lain-lain (other goods; line 6211.39.90 of heading 6211)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -15843,7 +15843,7 @@
     },
     {
       "code": "62114290",
-      "name": "Lain-lain (other goods of heading 6211)",
+      "name": "Lain-lain (other goods; line 6211.42.90 of heading 6211)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -15969,7 +15969,7 @@
     },
     {
       "code": "62114390",
-      "name": "Lain-lain (other goods of heading 6211)",
+      "name": "Lain-lain (other goods; line 6211.43.90 of heading 6211)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -16053,7 +16053,7 @@
     },
     {
       "code": "62114939",
-      "name": "Lain-lain (other goods of heading 6211)",
+      "name": "Lain-lain (other goods; line 6211.49.39 of heading 6211)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -16095,7 +16095,7 @@
     },
     {
       "code": "62114960",
-      "name": "Lain-lain (other goods of heading 6211)",
+      "name": "Lain-lain (other goods; line 6211.49.60 of heading 6211)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -16116,7 +16116,7 @@
     },
     {
       "code": "62114990",
-      "name": "Lain-lain (other goods of heading 6211)",
+      "name": "Lain-lain (other goods; line 6211.49.90 of heading 6211)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -16137,7 +16137,7 @@
     },
     {
       "code": "62121019",
-      "name": "Lain-lain (other goods of heading 6212)",
+      "name": "Lain-lain (other goods; line 6212.10.19 of heading 6212)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -16158,7 +16158,7 @@
     },
     {
       "code": "62121099",
-      "name": "Lain-lain (other goods of heading 6212)",
+      "name": "Lain-lain (other goods; line 6212.10.99 of heading 6212)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -16284,7 +16284,7 @@
     },
     {
       "code": "62129019",
-      "name": "Lain-lain (other goods of heading 6212)",
+      "name": "Lain-lain (other goods; line 6212.90.19 of heading 6212)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -16326,7 +16326,7 @@
     },
     {
       "code": "62129099",
-      "name": "Lain-lain (other goods of heading 6212)",
+      "name": "Lain-lain (other goods; line 6212.90.99 of heading 6212)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -16368,7 +16368,7 @@
     },
     {
       "code": "62132090",
-      "name": "Lain-lain (other goods of heading 6213)",
+      "name": "Lain-lain (other goods; line 6213.20.90 of heading 6213)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -16410,7 +16410,7 @@
     },
     {
       "code": "62139019",
-      "name": "Lain-lain (other goods of heading 6213)",
+      "name": "Lain-lain (other goods; line 6213.90.19 of heading 6213)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -16452,7 +16452,7 @@
     },
     {
       "code": "62139099",
-      "name": "Lain-lain (other goods of heading 6213)",
+      "name": "Lain-lain (other goods; line 6213.90.99 of heading 6213)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -16494,7 +16494,7 @@
     },
     {
       "code": "62141090",
-      "name": "Lain-lain (other goods of heading 6214)",
+      "name": "Lain-lain (other goods; line 6214.10.90 of heading 6214)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -16557,7 +16557,7 @@
     },
     {
       "code": "62143090",
-      "name": "Lain-lain (other goods of heading 6214)",
+      "name": "Lain-lain (other goods; line 6214.30.90 of heading 6214)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -16599,7 +16599,7 @@
     },
     {
       "code": "62144090",
-      "name": "Lain-lain (other goods of heading 6214)",
+      "name": "Lain-lain (other goods; line 6214.40.90 of heading 6214)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -16641,7 +16641,7 @@
     },
     {
       "code": "62149090",
-      "name": "Lain-lain (other goods of heading 6214)",
+      "name": "Lain-lain (other goods; line 6214.90.90 of heading 6214)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -16725,7 +16725,7 @@
     },
     {
       "code": "62160099",
-      "name": "Lain-lain (other goods of heading 6216)",
+      "name": "Lain-lain (other goods; line 6216.00.99 of heading 6216)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -16809,7 +16809,7 @@
     },
     {
       "code": "63013090",
-      "name": "Lain-lain (other goods of heading 6301)",
+      "name": "Lain-lain (other goods; line 6301.30.90 of heading 6301)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -16851,7 +16851,7 @@
     },
     {
       "code": "63014090",
-      "name": "Lain-lain (other goods of heading 6301)",
+      "name": "Lain-lain (other goods; line 6301.40.90 of heading 6301)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -16893,7 +16893,7 @@
     },
     {
       "code": "63019090",
-      "name": "Lain-lain (other goods of heading 6301)",
+      "name": "Lain-lain (other goods; line 6301.90.90 of heading 6301)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -16977,7 +16977,7 @@
     },
     {
       "code": "63022290",
-      "name": "Lain-lain (other goods of heading 6302)",
+      "name": "Lain-lain (other goods; line 6302.22.90 of heading 6302)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -17061,7 +17061,7 @@
     },
     {
       "code": "63023290",
-      "name": "Lain-lain (other goods of heading 6302)",
+      "name": "Lain-lain (other goods; line 6302.32.90 of heading 6302)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -17145,7 +17145,7 @@
     },
     {
       "code": "63025190",
-      "name": "Lain-lain (other goods of heading 6302)",
+      "name": "Lain-lain (other goods; line 6302.51.90 of heading 6302)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -17208,7 +17208,7 @@
     },
     {
       "code": "63025990",
-      "name": "Lain-lain (other goods of heading 6302)",
+      "name": "Lain-lain (other goods; line 6302.59.90 of heading 6302)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -17313,7 +17313,7 @@
     },
     {
       "code": "63029990",
-      "name": "Lain-lain (other goods of heading 6302)",
+      "name": "Lain-lain (other goods; line 6302.99.90 of heading 6302)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -17376,7 +17376,7 @@
     },
     {
       "code": "63031990",
-      "name": "Lain-lain (other goods of heading 6303)",
+      "name": "Lain-lain (other goods; line 6303.19.90 of heading 6303)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -17502,7 +17502,7 @@
     },
     {
       "code": "63041920",
-      "name": "Lain-lain (other goods of heading 6304)",
+      "name": "Lain-lain (other goods; line 6304.19.20 of heading 6304)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -17523,7 +17523,7 @@
     },
     {
       "code": "63041990",
-      "name": "Lain-lain (other goods of heading 6304)",
+      "name": "Lain-lain (other goods; line 6304.19.90 of heading 6304)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -17586,7 +17586,7 @@
     },
     {
       "code": "63049190",
-      "name": "Lain-lain (other goods of heading 6304)",
+      "name": "Lain-lain (other goods; line 6304.91.90 of heading 6304)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -17712,7 +17712,7 @@
     },
     {
       "code": "63062990",
-      "name": "Lain-lain (other goods of heading 6306)",
+      "name": "Lain-lain (other goods; line 6306.29.90 of heading 6306)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -17775,7 +17775,7 @@
     },
     {
       "code": "63064090",
-      "name": "Lain-lain (other goods of heading 6306)",
+      "name": "Lain-lain (other goods; line 6306.40.90 of heading 6306)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -17838,7 +17838,7 @@
     },
     {
       "code": "63069099",
-      "name": "Lain-lain (other goods of heading 6306)",
+      "name": "Lain-lain (other goods; line 6306.90.99 of heading 6306)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -17901,7 +17901,7 @@
     },
     {
       "code": "63071090",
-      "name": "Lain-lain (other goods of heading 6307)",
+      "name": "Lain-lain (other goods; line 6307.10.90 of heading 6307)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -17922,7 +17922,7 @@
     },
     {
       "code": "63079069",
-      "name": "Lain-lain (other goods of heading 6307)",
+      "name": "Lain-lain (other goods; line 6307.90.69 of heading 6307)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -17964,7 +17964,7 @@
     },
     {
       "code": "63079090",
-      "name": "Lain-lain (other goods of heading 6307)",
+      "name": "Lain-lain (other goods; line 6307.90.90 of heading 6307)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -18069,7 +18069,7 @@
     },
     {
       "code": "64019290",
-      "name": "Lain-lain (other goods of heading 6401)",
+      "name": "Lain-lain (other goods; line 6401.92.90 of heading 6401)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -18111,7 +18111,7 @@
     },
     {
       "code": "64019990",
-      "name": "Lain-lain (other goods of heading 6401)",
+      "name": "Lain-lain (other goods; line 6401.99.90 of heading 6401)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -18174,7 +18174,7 @@
     },
     {
       "code": "64021990",
-      "name": "Lain-lain (other goods of heading 6402)",
+      "name": "Lain-lain (other goods; line 6402.19.90 of heading 6402)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -18279,7 +18279,7 @@
     },
     {
       "code": "64029199",
-      "name": "Lain-lain (other goods of heading 6402)",
+      "name": "Lain-lain (other goods; line 6402.91.99 of heading 6402)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -18342,7 +18342,7 @@
     },
     {
       "code": "64029990",
-      "name": "Lain-lain (other goods of heading 6402)",
+      "name": "Lain-lain (other goods; line 6402.99.90 of heading 6402)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -18447,7 +18447,7 @@
     },
     {
       "code": "64031990",
-      "name": "Lain-lain (other goods of heading 6403)",
+      "name": "Lain-lain (other goods; line 6403.19.90 of heading 6403)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -18552,7 +18552,7 @@
     },
     {
       "code": "64035990",
-      "name": "Lain-lain (other goods of heading 6403)",
+      "name": "Lain-lain (other goods; line 6403.59.90 of heading 6403)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -18615,7 +18615,7 @@
     },
     {
       "code": "64039130",
-      "name": "Lain-lain (other goods of heading 6403)",
+      "name": "Lain-lain (other goods; line 6403.91.30 of heading 6403)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -18636,7 +18636,7 @@
     },
     {
       "code": "64039190",
-      "name": "Lain-lain (other goods of heading 6403)",
+      "name": "Lain-lain (other goods; line 6403.91.90 of heading 6403)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -18699,7 +18699,7 @@
     },
     {
       "code": "64039930",
-      "name": "Lain-lain (other goods of heading 6403)",
+      "name": "Lain-lain (other goods; line 6403.99.30 of heading 6403)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -18720,7 +18720,7 @@
     },
     {
       "code": "64039990",
-      "name": "Lain-lain (other goods of heading 6403)",
+      "name": "Lain-lain (other goods; line 6403.99.90 of heading 6403)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -18783,7 +18783,7 @@
     },
     {
       "code": "64041190",
-      "name": "Lain-lain (other goods of heading 6404)",
+      "name": "Lain-lain (other goods; line 6404.11.90 of heading 6404)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -18825,7 +18825,7 @@
     },
     {
       "code": "64041990",
-      "name": "Lain-lain (other goods of heading 6404)",
+      "name": "Lain-lain (other goods; line 6404.19.90 of heading 6404)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -18909,7 +18909,7 @@
     },
     {
       "code": "64059000",
-      "name": "Lain-lain (other goods of heading 6405)",
+      "name": "Lain-lain (other goods; line 6405.90.00 of heading 6405)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -18993,7 +18993,7 @@
     },
     {
       "code": "65061090",
-      "name": "Lain-lain (other goods of heading 6506)",
+      "name": "Lain-lain (other goods; line 6506.10.90 of heading 6506)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -19077,7 +19077,7 @@
     },
     {
       "code": "66019900",
-      "name": "Lain-lain (other goods of heading 6601)",
+      "name": "Lain-lain (other goods; line 6601.99.00 of heading 6601)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -19119,7 +19119,7 @@
     },
     {
       "code": "67041900",
-      "name": "Lain-lain (other goods of heading 6704)",
+      "name": "Lain-lain (other goods; line 6704.19.00 of heading 6704)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -19266,7 +19266,7 @@
     },
     {
       "code": "68022990",
-      "name": "Lain-lain (other goods of heading 6802)",
+      "name": "Lain-lain (other goods; line 6802.29.90 of heading 6802)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -19308,7 +19308,7 @@
     },
     {
       "code": "68029190",
-      "name": "Lain-lain (other goods of heading 6802)",
+      "name": "Lain-lain (other goods; line 6802.91.90 of heading 6802)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -19371,7 +19371,7 @@
     },
     {
       "code": "68029390",
-      "name": "Lain-lain (other goods of heading 6802)",
+      "name": "Lain-lain (other goods; line 6802.93.90 of heading 6802)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -19434,7 +19434,7 @@
     },
     {
       "code": "69072192",
-      "name": "Lain-lain (other goods of heading 6907)",
+      "name": "Lain-lain (other goods; line 6907.21.92 of heading 6907)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -19476,7 +19476,7 @@
     },
     {
       "code": "69072194",
-      "name": "Lain-lain (other goods of heading 6907)",
+      "name": "Lain-lain (other goods; line 6907.21.94 of heading 6907)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -19518,7 +19518,7 @@
     },
     {
       "code": "69072292",
-      "name": "Lain-lain (other goods of heading 6907)",
+      "name": "Lain-lain (other goods; line 6907.22.92 of heading 6907)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -19560,7 +19560,7 @@
     },
     {
       "code": "69072294",
-      "name": "Lain-lain (other goods of heading 6907)",
+      "name": "Lain-lain (other goods; line 6907.22.94 of heading 6907)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -19602,7 +19602,7 @@
     },
     {
       "code": "69072392",
-      "name": "Lain-lain (other goods of heading 6907)",
+      "name": "Lain-lain (other goods; line 6907.23.92 of heading 6907)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -19644,7 +19644,7 @@
     },
     {
       "code": "69072394",
-      "name": "Lain-lain (other goods of heading 6907)",
+      "name": "Lain-lain (other goods; line 6907.23.94 of heading 6907)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -19686,7 +19686,7 @@
     },
     {
       "code": "69109000",
-      "name": "Lain-lain (other goods of heading 6910)",
+      "name": "Lain-lain (other goods; line 6910.90.00 of heading 6910)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -19728,7 +19728,7 @@
     },
     {
       "code": "69119000",
-      "name": "Lain-lain (other goods of heading 6911)",
+      "name": "Lain-lain (other goods; line 6911.90.00 of heading 6911)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -19770,7 +19770,7 @@
     },
     {
       "code": "69131090",
-      "name": "Lain-lain (other goods of heading 6913)",
+      "name": "Lain-lain (other goods; line 6913.10.90 of heading 6913)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -19812,7 +19812,7 @@
     },
     {
       "code": "69139090",
-      "name": "Lain-lain (other goods of heading 6913)",
+      "name": "Lain-lain (other goods; line 6913.90.90 of heading 6913)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -19854,7 +19854,7 @@
     },
     {
       "code": "69149000",
-      "name": "Lain-lain (other goods of heading 6914)",
+      "name": "Lain-lain (other goods; line 6914.90.00 of heading 6914)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -19875,7 +19875,7 @@
     },
     {
       "code": "70031220",
-      "name": "Lain-lain (other goods of heading 7003)",
+      "name": "Lain-lain (other goods; line 7003.12.20 of heading 7003)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -19896,7 +19896,7 @@
     },
     {
       "code": "70031290",
-      "name": "Lain-lain (other goods of heading 7003)",
+      "name": "Lain-lain (other goods; line 7003.12.90 of heading 7003)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -19917,7 +19917,7 @@
     },
     {
       "code": "70031920",
-      "name": "Lain-lain (other goods of heading 7003)",
+      "name": "Lain-lain (other goods; line 7003.19.20 of heading 7003)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -19938,7 +19938,7 @@
     },
     {
       "code": "70031990",
-      "name": "Lain-lain (other goods of heading 7003)",
+      "name": "Lain-lain (other goods; line 7003.19.90 of heading 7003)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -19959,7 +19959,7 @@
     },
     {
       "code": "70042020",
-      "name": "Lain-lain (other goods of heading 7004)",
+      "name": "Lain-lain (other goods; line 7004.20.20 of heading 7004)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -19980,7 +19980,7 @@
     },
     {
       "code": "70042090",
-      "name": "Lain-lain (other goods of heading 7004)",
+      "name": "Lain-lain (other goods; line 7004.20.90 of heading 7004)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -20001,7 +20001,7 @@
     },
     {
       "code": "70049020",
-      "name": "Lain-lain (other goods of heading 7004)",
+      "name": "Lain-lain (other goods; line 7004.90.20 of heading 7004)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -20022,7 +20022,7 @@
     },
     {
       "code": "70049090",
-      "name": "Lain-lain (other goods of heading 7004)",
+      "name": "Lain-lain (other goods; line 7004.90.90 of heading 7004)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -20043,7 +20043,7 @@
     },
     {
       "code": "70051090",
-      "name": "Lain-lain (other goods of heading 7005)",
+      "name": "Lain-lain (other goods; line 7005.10.90 of heading 7005)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -20064,7 +20064,7 @@
     },
     {
       "code": "70052120",
-      "name": "Lain-lain (other goods of heading 7005)",
+      "name": "Lain-lain (other goods; line 7005.21.20 of heading 7005)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -20085,7 +20085,7 @@
     },
     {
       "code": "70052190",
-      "name": "Lain-lain (other goods of heading 7005)",
+      "name": "Lain-lain (other goods; line 7005.21.90 of heading 7005)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -20106,7 +20106,7 @@
     },
     {
       "code": "70052920",
-      "name": "Lain-lain (other goods of heading 7005)",
+      "name": "Lain-lain (other goods; line 7005.29.20 of heading 7005)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -20127,7 +20127,7 @@
     },
     {
       "code": "70052990",
-      "name": "Lain-lain (other goods of heading 7005)",
+      "name": "Lain-lain (other goods; line 7005.29.90 of heading 7005)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -20148,7 +20148,7 @@
     },
     {
       "code": "70060090",
-      "name": "Lain-lain (other goods of heading 7006)",
+      "name": "Lain-lain (other goods; line 7006.00.90 of heading 7006)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -20253,7 +20253,7 @@
     },
     {
       "code": "70132800",
-      "name": "Lain-lain (other goods of heading 7013)",
+      "name": "Lain-lain (other goods; line 7013.28.00 of heading 7013)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -20295,7 +20295,7 @@
     },
     {
       "code": "70133700",
-      "name": "Lain-lain (other goods of heading 7013)",
+      "name": "Lain-lain (other goods; line 7013.37.00 of heading 7013)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -20358,7 +20358,7 @@
     },
     {
       "code": "70134900",
-      "name": "Lain-lain (other goods of heading 7013)",
+      "name": "Lain-lain (other goods; line 7013.49.00 of heading 7013)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -20400,7 +20400,7 @@
     },
     {
       "code": "70139900",
-      "name": "Lain-lain (other goods of heading 7013)",
+      "name": "Lain-lain (other goods; line 7013.99.00 of heading 7013)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -20464,7 +20464,7 @@
     },
     {
       "code": "71131190",
-      "name": "Lain-lain (other goods of heading 7113)",
+      "name": "Lain-lain (other goods; line 7113.11.90 of heading 7113)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -20506,7 +20506,7 @@
     },
     {
       "code": "71131990",
-      "name": "Lain-lain (other goods of heading 7113)",
+      "name": "Lain-lain (other goods; line 7113.19.90 of heading 7113)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -20548,7 +20548,7 @@
     },
     {
       "code": "71132090",
-      "name": "Lain-lain (other goods of heading 7113)",
+      "name": "Lain-lain (other goods; line 7113.20.90 of heading 7113)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -20674,7 +20674,7 @@
     },
     {
       "code": "71159090",
-      "name": "Lain-lain (other goods of heading 7115)",
+      "name": "Lain-lain (other goods; line 7115.90.90 of heading 7115)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -20758,7 +20758,7 @@
     },
     {
       "code": "71171190",
-      "name": "Lain-lain (other goods of heading 7117)",
+      "name": "Lain-lain (other goods; line 7117.11.90 of heading 7117)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -20884,7 +20884,7 @@
     },
     {
       "code": "73121099",
-      "name": "Lain-lain (other goods of heading 7312)",
+      "name": "Lain-lain (other goods; line 7312.10.99 of heading 7312)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -20968,7 +20968,7 @@
     },
     {
       "code": "73211990",
-      "name": "Lain-lain (other goods of heading 7321)",
+      "name": "Lain-lain (other goods; line 7321.19.90 of heading 7321)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -21031,7 +21031,7 @@
     },
     {
       "code": "73218900",
-      "name": "Lain-lain (other goods of heading 7321)",
+      "name": "Lain-lain (other goods; line 7321.89.00 of heading 7321)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -21115,7 +21115,7 @@
     },
     {
       "code": "73239190",
-      "name": "Lain-lain (other goods of heading 7323)",
+      "name": "Lain-lain (other goods; line 7323.91.90 of heading 7323)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -21199,7 +21199,7 @@
     },
     {
       "code": "73239390",
-      "name": "Lain-lain (other goods of heading 7323)",
+      "name": "Lain-lain (other goods; line 7323.93.90 of heading 7323)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -21283,7 +21283,7 @@
     },
     {
       "code": "73239990",
-      "name": "Lain-lain (other goods of heading 7323)",
+      "name": "Lain-lain (other goods; line 7323.99.90 of heading 7323)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -21325,7 +21325,7 @@
     },
     {
       "code": "76151090",
-      "name": "Lain-lain (other goods of heading 7615)",
+      "name": "Lain-lain (other goods; line 7615.10.90 of heading 7615)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -21367,7 +21367,7 @@
     },
     {
       "code": "76152090",
-      "name": "Lain-lain (other goods of heading 7615)",
+      "name": "Lain-lain (other goods; line 7615.20.90 of heading 7615)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -21451,7 +21451,7 @@
     },
     {
       "code": "82159900",
-      "name": "Lain-lain (other goods of heading 8215)",
+      "name": "Lain-lain (other goods; line 8215.99.00 of heading 8215)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -21577,7 +21577,7 @@
     },
     {
       "code": "84146019",
-      "name": "Lain-lain (other goods of heading 8414)",
+      "name": "Lain-lain (other goods; line 8414.60.19 of heading 8414)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -21619,7 +21619,7 @@
     },
     {
       "code": "84146099",
-      "name": "Lain-lain (other goods of heading 8414)",
+      "name": "Lain-lain (other goods; line 8414.60.99 of heading 8414)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -21724,7 +21724,7 @@
     },
     {
       "code": "84151090",
-      "name": "Lain-lain (other goods of heading 8415)",
+      "name": "Lain-lain (other goods; line 8415.10.90 of heading 8415)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -21766,7 +21766,7 @@
     },
     {
       "code": "84152090",
-      "name": "Lain-lain (other goods of heading 8415)",
+      "name": "Lain-lain (other goods; line 8415.20.90 of heading 8415)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -21829,7 +21829,7 @@
     },
     {
       "code": "84181039",
-      "name": "Lain-lain (other goods of heading 8418)",
+      "name": "Lain-lain (other goods; line 8418.10.39 of heading 8418)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -21871,7 +21871,7 @@
     },
     {
       "code": "84181099",
-      "name": "Lain-lain (other goods of heading 8418)",
+      "name": "Lain-lain (other goods; line 8418.10.99 of heading 8418)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -21913,7 +21913,7 @@
     },
     {
       "code": "84182190",
-      "name": "Lain-lain (other goods of heading 8418)",
+      "name": "Lain-lain (other goods; line 8418.21.90 of heading 8418)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -21934,7 +21934,7 @@
     },
     {
       "code": "84182900",
-      "name": "Lain-lain (other goods of heading 8418)",
+      "name": "Lain-lain (other goods; line 8418.29.00 of heading 8418)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -21976,7 +21976,7 @@
     },
     {
       "code": "84183090",
-      "name": "Lain-lain (other goods of heading 8418)",
+      "name": "Lain-lain (other goods; line 8418.30.90 of heading 8418)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -22018,7 +22018,7 @@
     },
     {
       "code": "84184090",
-      "name": "Lain-lain (other goods of heading 8418)",
+      "name": "Lain-lain (other goods; line 8418.40.90 of heading 8418)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -22039,7 +22039,7 @@
     },
     {
       "code": "84185019",
-      "name": "Lain-lain (other goods of heading 8418)",
+      "name": "Lain-lain (other goods; line 8418.50.19 of heading 8418)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -22060,7 +22060,7 @@
     },
     {
       "code": "84185099",
-      "name": "Lain-lain (other goods of heading 8418)",
+      "name": "Lain-lain (other goods; line 8418.50.99 of heading 8418)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -22249,7 +22249,7 @@
     },
     {
       "code": "84331990",
-      "name": "Lain-lain (other goods of heading 8433)",
+      "name": "Lain-lain (other goods; line 8433.19.90 of heading 8433)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -22291,7 +22291,7 @@
     },
     {
       "code": "84501190",
-      "name": "Lain-lain (other goods of heading 8450)",
+      "name": "Lain-lain (other goods; line 8450.11.90 of heading 8450)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -22333,7 +22333,7 @@
     },
     {
       "code": "84501290",
-      "name": "Lain-lain (other goods of heading 8450)",
+      "name": "Lain-lain (other goods; line 8450.12.90 of heading 8450)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -22375,7 +22375,7 @@
     },
     {
       "code": "84501919",
-      "name": "Lain-lain (other goods of heading 8450)",
+      "name": "Lain-lain (other goods; line 8450.19.19 of heading 8450)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -22417,7 +22417,7 @@
     },
     {
       "code": "84501999",
-      "name": "Lain-lain (other goods of heading 8450)",
+      "name": "Lain-lain (other goods; line 8450.19.99 of heading 8450)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -22522,7 +22522,7 @@
     },
     {
       "code": "84713090",
-      "name": "Lain-lain (other goods of heading 8471)",
+      "name": "Lain-lain (other goods; line 8471.30.90 of heading 8471)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -22543,7 +22543,7 @@
     },
     {
       "code": "84818072",
-      "name": "Lain-lain (other goods of heading 8481)",
+      "name": "Lain-lain (other goods; line 8481.80.72 of heading 8481)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -22627,7 +22627,7 @@
     },
     {
       "code": "84818079",
-      "name": "Lain-lain (other goods of heading 8481)",
+      "name": "Lain-lain (other goods; line 8481.80.79 of heading 8481)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -22690,7 +22690,7 @@
     },
     {
       "code": "85061099",
-      "name": "Lain-lain (other goods of heading 8506)",
+      "name": "Lain-lain (other goods; line 8506.10.99 of heading 8506)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -22753,7 +22753,7 @@
     },
     {
       "code": "85068090",
-      "name": "Lain-lain (other goods of heading 8506)",
+      "name": "Lain-lain (other goods; line 8506.80.90 of heading 8506)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -22816,7 +22816,7 @@
     },
     {
       "code": "85081990",
-      "name": "Lain-lain (other goods of heading 8508)",
+      "name": "Lain-lain (other goods; line 8508.19.90 of heading 8508)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -22921,7 +22921,7 @@
     },
     {
       "code": "85098090",
-      "name": "Lain-lain (other goods of heading 8509)",
+      "name": "Lain-lain (other goods; line 8509.80.90 of heading 8509)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -23005,7 +23005,7 @@
     },
     {
       "code": "85161019",
-      "name": "Lain-lain (other goods of heading 8516)",
+      "name": "Lain-lain (other goods; line 8516.10.19 of heading 8516)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -23047,7 +23047,7 @@
     },
     {
       "code": "85162900",
-      "name": "Lain-lain (other goods of heading 8516)",
+      "name": "Lain-lain (other goods; line 8516.29.00 of heading 8516)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -23152,7 +23152,7 @@
     },
     {
       "code": "85164090",
-      "name": "Lain-lain (other goods of heading 8516)",
+      "name": "Lain-lain (other goods; line 8516.40.90 of heading 8516)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -23215,7 +23215,7 @@
     },
     {
       "code": "85166090",
-      "name": "Lain-lain (other goods of heading 8516)",
+      "name": "Lain-lain (other goods; line 8516.60.90 of heading 8516)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -23299,7 +23299,7 @@
     },
     {
       "code": "85167990",
-      "name": "Lain-lain (other goods of heading 8516)",
+      "name": "Lain-lain (other goods; line 8516.79.90 of heading 8516)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -23383,7 +23383,7 @@
     },
     {
       "code": "85171800",
-      "name": "Lain-lain (other goods of heading 8517)",
+      "name": "Lain-lain (other goods; line 8517.18.00 of heading 8517)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -23425,7 +23425,7 @@
     },
     {
       "code": "85182190",
-      "name": "Lain-lain (other goods of heading 8518)",
+      "name": "Lain-lain (other goods; line 8518.21.90 of heading 8518)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -23467,7 +23467,7 @@
     },
     {
       "code": "85182290",
-      "name": "Lain-lain (other goods of heading 8518)",
+      "name": "Lain-lain (other goods; line 8518.22.90 of heading 8518)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -23488,7 +23488,7 @@
     },
     {
       "code": "85182990",
-      "name": "Lain-lain (other goods of heading 8518)",
+      "name": "Lain-lain (other goods; line 8518.29.90 of heading 8518)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -23551,7 +23551,7 @@
     },
     {
       "code": "85185090",
-      "name": "Lain-lain (other goods of heading 8518)",
+      "name": "Lain-lain (other goods; line 8518.50.90 of heading 8518)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -23593,7 +23593,7 @@
     },
     {
       "code": "85198199",
-      "name": "Lain-lain (other goods of heading 8519)",
+      "name": "Lain-lain (other goods; line 8519.81.99 of heading 8519)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -23614,7 +23614,7 @@
     },
     {
       "code": "85211090",
-      "name": "Lain-lain (other goods of heading 8521)",
+      "name": "Lain-lain (other goods; line 8521.10.90 of heading 8521)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -23635,7 +23635,7 @@
     },
     {
       "code": "85219019",
-      "name": "Lain-lain (other goods of heading 8521)",
+      "name": "Lain-lain (other goods; line 8521.90.19 of heading 8521)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -23656,7 +23656,7 @@
     },
     {
       "code": "85219099",
-      "name": "Lain-lain (other goods of heading 8521)",
+      "name": "Lain-lain (other goods; line 8521.90.99 of heading 8521)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -23698,7 +23698,7 @@
     },
     {
       "code": "85234190",
-      "name": "Lain-lain (other goods of heading 8523)",
+      "name": "Lain-lain (other goods; line 8523.41.90 of heading 8523)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -23761,7 +23761,7 @@
     },
     {
       "code": "85258190",
-      "name": "Lain-lain (other goods of heading 8525)",
+      "name": "Lain-lain (other goods; line 8525.81.90 of heading 8525)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -23824,7 +23824,7 @@
     },
     {
       "code": "85258290",
-      "name": "Lain-lain (other goods of heading 8525)",
+      "name": "Lain-lain (other goods; line 8525.82.90 of heading 8525)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -23887,7 +23887,7 @@
     },
     {
       "code": "85258390",
-      "name": "Lain-lain (other goods of heading 8525)",
+      "name": "Lain-lain (other goods; line 8525.83.90 of heading 8525)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -23971,7 +23971,7 @@
     },
     {
       "code": "85258990",
-      "name": "Lain-lain (other goods of heading 8525)",
+      "name": "Lain-lain (other goods; line 8525.89.90 of heading 8525)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -24013,7 +24013,7 @@
     },
     {
       "code": "85271390",
-      "name": "Lain-lain (other goods of heading 8527)",
+      "name": "Lain-lain (other goods; line 8527.13.90 of heading 8527)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -24055,7 +24055,7 @@
     },
     {
       "code": "85271990",
-      "name": "Lain-lain (other goods of heading 8527)",
+      "name": "Lain-lain (other goods; line 8527.19.90 of heading 8527)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -24097,7 +24097,7 @@
     },
     {
       "code": "85272190",
-      "name": "Lain-lain (other goods of heading 8527)",
+      "name": "Lain-lain (other goods; line 8527.21.90 of heading 8527)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -24118,7 +24118,7 @@
     },
     {
       "code": "85272900",
-      "name": "Lain-lain (other goods of heading 8527)",
+      "name": "Lain-lain (other goods; line 8527.29.00 of heading 8527)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -24160,7 +24160,7 @@
     },
     {
       "code": "85279190",
-      "name": "Lain-lain (other goods of heading 8527)",
+      "name": "Lain-lain (other goods; line 8527.91.90 of heading 8527)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -24202,7 +24202,7 @@
     },
     {
       "code": "85279290",
-      "name": "Lain-lain (other goods of heading 8527)",
+      "name": "Lain-lain (other goods; line 8527.92.90 of heading 8527)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -24244,7 +24244,7 @@
     },
     {
       "code": "85279990",
-      "name": "Lain-lain (other goods of heading 8527)",
+      "name": "Lain-lain (other goods; line 8527.99.90 of heading 8527)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -24391,7 +24391,7 @@
     },
     {
       "code": "85286990",
-      "name": "Lain-lain (other goods of heading 8528)",
+      "name": "Lain-lain (other goods; line 8528.69.90 of heading 8528)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -24433,7 +24433,7 @@
     },
     {
       "code": "85287119",
-      "name": "Lain-lain (other goods of heading 8528)",
+      "name": "Lain-lain (other goods; line 8528.71.19 of heading 8528)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -24475,7 +24475,7 @@
     },
     {
       "code": "85287199",
-      "name": "Lain-lain (other goods of heading 8528)",
+      "name": "Lain-lain (other goods; line 8528.71.99 of heading 8528)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -24559,7 +24559,7 @@
     },
     {
       "code": "85287299",
-      "name": "Lain-lain (other goods of heading 8528)",
+      "name": "Lain-lain (other goods; line 8528.72.99 of heading 8528)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -24601,7 +24601,7 @@
     },
     {
       "code": "85392190",
-      "name": "Lain-lain (other goods of heading 8539)",
+      "name": "Lain-lain (other goods; line 8539.21.90 of heading 8539)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -24664,7 +24664,7 @@
     },
     {
       "code": "85392233",
-      "name": "Lain-lain (other goods of heading 8539)",
+      "name": "Lain-lain (other goods; line 8539.22.33 of heading 8539)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -24685,7 +24685,7 @@
     },
     {
       "code": "85392239",
-      "name": "Lain-lain (other goods of heading 8539)",
+      "name": "Lain-lain (other goods; line 8539.22.39 of heading 8539)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -24727,7 +24727,7 @@
     },
     {
       "code": "85392293",
-      "name": "Lain-lain (other goods of heading 8539)",
+      "name": "Lain-lain (other goods; line 8539.22.93 of heading 8539)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -24748,7 +24748,7 @@
     },
     {
       "code": "85392299",
-      "name": "Lain-lain (other goods of heading 8539)",
+      "name": "Lain-lain (other goods; line 8539.22.99 of heading 8539)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -24769,7 +24769,7 @@
     },
     {
       "code": "85393120",
-      "name": "Lain-lain (other goods of heading 8539)",
+      "name": "Lain-lain (other goods; line 8539.31.20 of heading 8539)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -24811,7 +24811,7 @@
     },
     {
       "code": "85393190",
-      "name": "Lain-lain (other goods of heading 8539)",
+      "name": "Lain-lain (other goods; line 8539.31.90 of heading 8539)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -24853,7 +24853,7 @@
     },
     {
       "code": "85395290",
-      "name": "Lain-lain (other goods of heading 8539)",
+      "name": "Lain-lain (other goods; line 8539.52.90 of heading 8539)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -24937,7 +24937,7 @@
     },
     {
       "code": "85441190",
-      "name": "Lain-lain (other goods of heading 8544)",
+      "name": "Lain-lain (other goods; line 8544.11.90 of heading 8544)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -24958,7 +24958,7 @@
     },
     {
       "code": "85441900",
-      "name": "Lain-lain (other goods of heading 8544)",
+      "name": "Lain-lain (other goods; line 8544.19.00 of heading 8544)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -25147,7 +25147,7 @@
     },
     {
       "code": "85446012",
-      "name": "Lain-lain (other goods of heading 8544)",
+      "name": "Lain-lain (other goods; line 8544.60.12 of heading 8544)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -25168,7 +25168,7 @@
     },
     {
       "code": "85446019",
-      "name": "Lain-lain (other goods of heading 8544)",
+      "name": "Lain-lain (other goods; line 8544.60.19 of heading 8544)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -25294,7 +25294,7 @@
     },
     {
       "code": "87021079",
-      "name": "Lain-lain (other goods of heading 8702)",
+      "name": "Lain-lain (other goods; line 8702.10.79 of heading 8702)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -25357,7 +25357,7 @@
     },
     {
       "code": "87021089",
-      "name": "Lain-lain (other goods of heading 8702)",
+      "name": "Lain-lain (other goods; line 8702.10.89 of heading 8702)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -25399,7 +25399,7 @@
     },
     {
       "code": "87021099",
-      "name": "Lain-lain (other goods of heading 8702)",
+      "name": "Lain-lain (other goods; line 8702.10.99 of heading 8702)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -25483,7 +25483,7 @@
     },
     {
       "code": "87022069",
-      "name": "Lain-lain (other goods of heading 8702)",
+      "name": "Lain-lain (other goods; line 8702.20.69 of heading 8702)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -25546,7 +25546,7 @@
     },
     {
       "code": "87022079",
-      "name": "Lain-lain (other goods of heading 8702)",
+      "name": "Lain-lain (other goods; line 8702.20.79 of heading 8702)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -25588,7 +25588,7 @@
     },
     {
       "code": "87022099",
-      "name": "Lain-lain (other goods of heading 8702)",
+      "name": "Lain-lain (other goods; line 8702.20.99 of heading 8702)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -25651,7 +25651,7 @@
     },
     {
       "code": "87023069",
-      "name": "Lain-lain (other goods of heading 8702)",
+      "name": "Lain-lain (other goods; line 8702.30.69 of heading 8702)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -25693,7 +25693,7 @@
     },
     {
       "code": "87023079",
-      "name": "Lain-lain (other goods of heading 8702)",
+      "name": "Lain-lain (other goods; line 8702.30.79 of heading 8702)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -25735,7 +25735,7 @@
     },
     {
       "code": "87023099",
-      "name": "Lain-lain (other goods of heading 8702)",
+      "name": "Lain-lain (other goods; line 8702.30.99 of heading 8702)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -25798,7 +25798,7 @@
     },
     {
       "code": "87024069",
-      "name": "Lain-lain (other goods of heading 8702)",
+      "name": "Lain-lain (other goods; line 8702.40.69 of heading 8702)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -25840,7 +25840,7 @@
     },
     {
       "code": "87024079",
-      "name": "Lain-lain (other goods of heading 8702)",
+      "name": "Lain-lain (other goods; line 8702.40.79 of heading 8702)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -25882,7 +25882,7 @@
     },
     {
       "code": "87024099",
-      "name": "Lain-lain (other goods of heading 8702)",
+      "name": "Lain-lain (other goods; line 8702.40.99 of heading 8702)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -25945,7 +25945,7 @@
     },
     {
       "code": "87029059",
-      "name": "Lain-lain (other goods of heading 8702)",
+      "name": "Lain-lain (other goods; line 8702.90.59 of heading 8702)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -25987,7 +25987,7 @@
     },
     {
       "code": "87029069",
-      "name": "Lain-lain (other goods of heading 8702)",
+      "name": "Lain-lain (other goods; line 8702.90.69 of heading 8702)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -26029,7 +26029,7 @@
     },
     {
       "code": "87029079",
-      "name": "Lain-lain (other goods of heading 8702)",
+      "name": "Lain-lain (other goods; line 8702.90.79 of heading 8702)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -26050,7 +26050,7 @@
     },
     {
       "code": "87029080",
-      "name": "Lain-lain (other goods of heading 8702)",
+      "name": "Lain-lain (other goods; line 8702.90.80 of heading 8702)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -26071,7 +26071,7 @@
     },
     {
       "code": "87029090",
-      "name": "Lain-lain (other goods of heading 8702)",
+      "name": "Lain-lain (other goods; line 8702.90.90 of heading 8702)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -26113,7 +26113,7 @@
     },
     {
       "code": "87031090",
-      "name": "Lain-lain (other goods of heading 8703)",
+      "name": "Lain-lain (other goods; line 8703.10.90 of heading 8703)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -26260,7 +26260,7 @@
     },
     {
       "code": "87032159",
-      "name": "Lain-lain (other goods of heading 8703)",
+      "name": "Lain-lain (other goods; line 8703.21.59 of heading 8703)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -26302,7 +26302,7 @@
     },
     {
       "code": "87032199",
-      "name": "Lain-lain (other goods of heading 8703)",
+      "name": "Lain-lain (other goods; line 8703.21.99 of heading 8703)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -26491,7 +26491,7 @@
     },
     {
       "code": "87032259",
-      "name": "Lain-lain (other goods of heading 8703)",
+      "name": "Lain-lain (other goods; line 8703.22.59 of heading 8703)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -26512,7 +26512,7 @@
     },
     {
       "code": "87032290",
-      "name": "Lain-lain (other goods of heading 8703)",
+      "name": "Lain-lain (other goods; line 8703.22.90 of heading 8703)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -27058,7 +27058,7 @@
     },
     {
       "code": "87032449",
-      "name": "Lain-lain (other goods of heading 8703)",
+      "name": "Lain-lain (other goods; line 8703.24.49 of heading 8703)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -27100,7 +27100,7 @@
     },
     {
       "code": "87032459",
-      "name": "Lain-lain (other goods of heading 8703)",
+      "name": "Lain-lain (other goods; line 8703.24.59 of heading 8703)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -27142,7 +27142,7 @@
     },
     {
       "code": "87032469",
-      "name": "Lain-lain (other goods of heading 8703)",
+      "name": "Lain-lain (other goods; line 8703.24.69 of heading 8703)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -27331,7 +27331,7 @@
     },
     {
       "code": "87033159",
-      "name": "Lain-lain (other goods of heading 8703)",
+      "name": "Lain-lain (other goods; line 8703.31.59 of heading 8703)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -27373,7 +27373,7 @@
     },
     {
       "code": "87033199",
-      "name": "Lain-lain (other goods of heading 8703)",
+      "name": "Lain-lain (other goods; line 8703.31.99 of heading 8703)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -27919,7 +27919,7 @@
     },
     {
       "code": "87033390",
-      "name": "Lain-lain (other goods of heading 8703)",
+      "name": "Lain-lain (other goods; line 8703.33.90 of heading 8703)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -28045,7 +28045,7 @@
     },
     {
       "code": "87034036",
-      "name": "Lain-lain (other goods of heading 8703)",
+      "name": "Lain-lain (other goods; line 8703.40.36 of heading 8703)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -30145,7 +30145,7 @@
     },
     {
       "code": "87036036",
-      "name": "Lain-lain (other goods of heading 8703)",
+      "name": "Lain-lain (other goods; line 8703.60.36 of heading 8703)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -32308,7 +32308,7 @@
     },
     {
       "code": "87038099",
-      "name": "Lain-lain (other goods of heading 8703)",
+      "name": "Lain-lain (other goods; line 8703.80.99 of heading 8703)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -32497,7 +32497,7 @@
     },
     {
       "code": "87039099",
-      "name": "Lain-lain (other goods of heading 8703)",
+      "name": "Lain-lain (other goods; line 8703.90.99 of heading 8703)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -32749,7 +32749,7 @@
     },
     {
       "code": "87042129",
-      "name": "Lain-lain (other goods of heading 8704)",
+      "name": "Lain-lain (other goods; line 8704.21.29 of heading 8704)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -32875,7 +32875,7 @@
     },
     {
       "code": "87042229",
-      "name": "Lain-lain (other goods of heading 8704)",
+      "name": "Lain-lain (other goods; line 8704.22.29 of heading 8704)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -33043,7 +33043,7 @@
     },
     {
       "code": "87042259",
-      "name": "Lain-lain (other goods of heading 8704)",
+      "name": "Lain-lain (other goods; line 8704.22.59 of heading 8704)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -33169,7 +33169,7 @@
     },
     {
       "code": "87042329",
-      "name": "Lain-lain (other goods of heading 8704)",
+      "name": "Lain-lain (other goods; line 8704.23.29 of heading 8704)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -33337,7 +33337,7 @@
     },
     {
       "code": "87043129",
-      "name": "Lain-lain (other goods of heading 8704)",
+      "name": "Lain-lain (other goods; line 8704.31.29 of heading 8704)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -33463,7 +33463,7 @@
     },
     {
       "code": "87043229",
-      "name": "Lain-lain (other goods of heading 8704)",
+      "name": "Lain-lain (other goods; line 8704.32.29 of heading 8704)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -33589,7 +33589,7 @@
     },
     {
       "code": "87043248",
-      "name": "Lain-lain (other goods of heading 8704)",
+      "name": "Lain-lain (other goods; line 8704.32.48 of heading 8704)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -33610,7 +33610,7 @@
     },
     {
       "code": "87043249",
-      "name": "Lain-lain (other goods of heading 8704)",
+      "name": "Lain-lain (other goods; line 8704.32.49 of heading 8704)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -33736,7 +33736,7 @@
     },
     {
       "code": "87043269",
-      "name": "Lain-lain (other goods of heading 8704)",
+      "name": "Lain-lain (other goods; line 8704.32.69 of heading 8704)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -33904,7 +33904,7 @@
     },
     {
       "code": "87044129",
-      "name": "Lain-lain (other goods of heading 8704)",
+      "name": "Lain-lain (other goods; line 8704.41.29 of heading 8704)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -34030,7 +34030,7 @@
     },
     {
       "code": "87044229",
-      "name": "Lain-lain (other goods of heading 8704)",
+      "name": "Lain-lain (other goods; line 8704.42.29 of heading 8704)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -34198,7 +34198,7 @@
     },
     {
       "code": "87044259",
-      "name": "Lain-lain (other goods of heading 8704)",
+      "name": "Lain-lain (other goods; line 8704.42.59 of heading 8704)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -34324,7 +34324,7 @@
     },
     {
       "code": "87044329",
-      "name": "Lain-lain (other goods of heading 8704)",
+      "name": "Lain-lain (other goods; line 8704.43.29 of heading 8704)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -34492,7 +34492,7 @@
     },
     {
       "code": "87045129",
-      "name": "Lain-lain (other goods of heading 8704)",
+      "name": "Lain-lain (other goods; line 8704.51.29 of heading 8704)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -34618,7 +34618,7 @@
     },
     {
       "code": "87045229",
-      "name": "Lain-lain (other goods of heading 8704)",
+      "name": "Lain-lain (other goods; line 8704.52.29 of heading 8704)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -34744,7 +34744,7 @@
     },
     {
       "code": "87045248",
-      "name": "Lain-lain (other goods of heading 8704)",
+      "name": "Lain-lain (other goods; line 8704.52.48 of heading 8704)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -34765,7 +34765,7 @@
     },
     {
       "code": "87045249",
-      "name": "Lain-lain (other goods of heading 8704)",
+      "name": "Lain-lain (other goods; line 8704.52.49 of heading 8704)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -34891,7 +34891,7 @@
     },
     {
       "code": "87045269",
-      "name": "Lain-lain (other goods of heading 8704)",
+      "name": "Lain-lain (other goods; line 8704.52.69 of heading 8704)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -34954,7 +34954,7 @@
     },
     {
       "code": "87046029",
-      "name": "Lain-lain (other goods of heading 8704)",
+      "name": "Lain-lain (other goods; line 8704.60.29 of heading 8704)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -35227,7 +35227,7 @@
     },
     {
       "code": "87087029",
-      "name": "Lain-lain (other goods of heading 8708)",
+      "name": "Lain-lain (other goods; line 8708.70.29 of heading 8708)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -35311,7 +35311,7 @@
     },
     {
       "code": "87111099",
-      "name": "Lain-lain (other goods of heading 8711)",
+      "name": "Lain-lain (other goods; line 8711.10.99 of heading 8711)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -35458,7 +35458,7 @@
     },
     {
       "code": "87112096",
-      "name": "Lain-lain (other goods of heading 8711)",
+      "name": "Lain-lain (other goods; line 8711.20.96 of heading 8711)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -35479,7 +35479,7 @@
     },
     {
       "code": "87112099",
-      "name": "Lain-lain (other goods of heading 8711)",
+      "name": "Lain-lain (other goods; line 8711.20.99 of heading 8711)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -35500,7 +35500,7 @@
     },
     {
       "code": "87113019",
-      "name": "Lain-lain (other goods of heading 8711)",
+      "name": "Lain-lain (other goods; line 8711.30.19 of heading 8711)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -35521,7 +35521,7 @@
     },
     {
       "code": "87113090",
-      "name": "Lain-lain (other goods of heading 8711)",
+      "name": "Lain-lain (other goods; line 8711.30.90 of heading 8711)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -35542,7 +35542,7 @@
     },
     {
       "code": "87114019",
-      "name": "Lain-lain (other goods of heading 8711)",
+      "name": "Lain-lain (other goods; line 8711.40.19 of heading 8711)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -35563,7 +35563,7 @@
     },
     {
       "code": "87114090",
-      "name": "Lain-lain (other goods of heading 8711)",
+      "name": "Lain-lain (other goods; line 8711.40.90 of heading 8711)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -35584,7 +35584,7 @@
     },
     {
       "code": "87115090",
-      "name": "Lain-lain (other goods of heading 8711)",
+      "name": "Lain-lain (other goods; line 8711.50.90 of heading 8711)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -35689,7 +35689,7 @@
     },
     {
       "code": "87116099",
-      "name": "Lain-lain (other goods of heading 8711)",
+      "name": "Lain-lain (other goods; line 8711.60.99 of heading 8711)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -35731,7 +35731,7 @@
     },
     {
       "code": "87119090",
-      "name": "Lain-lain (other goods of heading 8711)",
+      "name": "Lain-lain (other goods; line 8711.90.90 of heading 8711)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -35815,7 +35815,7 @@
     },
     {
       "code": "87120090",
-      "name": "Lain-lain (other goods of heading 8712)",
+      "name": "Lain-lain (other goods; line 8712.00.90 of heading 8712)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -35899,7 +35899,7 @@
     },
     {
       "code": "89031900",
-      "name": "Lain-lain (other goods of heading 8903)",
+      "name": "Lain-lain (other goods; line 8903.19.00 of heading 8903)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -36067,7 +36067,7 @@
     },
     {
       "code": "89039900",
-      "name": "Lain-lain (other goods of heading 8903)",
+      "name": "Lain-lain (other goods; line 8903.99.00 of heading 8903)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -36151,7 +36151,7 @@
     },
     {
       "code": "90049090",
-      "name": "Lain-lain (other goods of heading 9004)",
+      "name": "Lain-lain (other goods; line 9004.90.90 of heading 9004)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -36214,7 +36214,7 @@
     },
     {
       "code": "90065390",
-      "name": "Lain-lain (other goods of heading 9006)",
+      "name": "Lain-lain (other goods; line 9006.53.90 of heading 9006)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -36256,7 +36256,7 @@
     },
     {
       "code": "90065919",
-      "name": "Lain-lain (other goods of heading 9006)",
+      "name": "Lain-lain (other goods; line 9006.59.19 of heading 9006)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -36277,7 +36277,7 @@
     },
     {
       "code": "90065930",
-      "name": "Lain-lain (other goods of heading 9006)",
+      "name": "Lain-lain (other goods; line 9006.59.30 of heading 9006)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -36298,7 +36298,7 @@
     },
     {
       "code": "90065990",
-      "name": "Lain-lain (other goods of heading 9006)",
+      "name": "Lain-lain (other goods; line 9006.59.90 of heading 9006)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -36340,7 +36340,7 @@
     },
     {
       "code": "91011900",
-      "name": "Lain-lain (other goods of heading 9101)",
+      "name": "Lain-lain (other goods; line 9101.19.00 of heading 9101)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -36382,7 +36382,7 @@
     },
     {
       "code": "91012900",
-      "name": "Lain-lain (other goods of heading 9101)",
+      "name": "Lain-lain (other goods; line 9101.29.00 of heading 9101)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -36424,7 +36424,7 @@
     },
     {
       "code": "91019900",
-      "name": "Lain-lain (other goods of heading 9101)",
+      "name": "Lain-lain (other goods; line 9101.99.00 of heading 9101)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -36487,7 +36487,7 @@
     },
     {
       "code": "91021900",
-      "name": "Lain-lain (other goods of heading 9102)",
+      "name": "Lain-lain (other goods; line 9102.19.00 of heading 9102)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -36529,7 +36529,7 @@
     },
     {
       "code": "91022900",
-      "name": "Lain-lain (other goods of heading 9102)",
+      "name": "Lain-lain (other goods; line 9102.29.00 of heading 9102)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -36571,7 +36571,7 @@
     },
     {
       "code": "91029900",
-      "name": "Lain-lain (other goods of heading 9102)",
+      "name": "Lain-lain (other goods; line 9102.99.00 of heading 9102)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -36613,7 +36613,7 @@
     },
     {
       "code": "91039000",
-      "name": "Lain-lain (other goods of heading 9103)",
+      "name": "Lain-lain (other goods; line 9103.90.00 of heading 9103)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -36655,7 +36655,7 @@
     },
     {
       "code": "91040090",
-      "name": "Lain-lain (other goods of heading 9104)",
+      "name": "Lain-lain (other goods; line 9104.00.90 of heading 9104)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -36697,7 +36697,7 @@
     },
     {
       "code": "91051900",
-      "name": "Lain-lain (other goods of heading 9105)",
+      "name": "Lain-lain (other goods; line 9105.19.00 of heading 9105)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -36739,7 +36739,7 @@
     },
     {
       "code": "91052900",
-      "name": "Lain-lain (other goods of heading 9105)",
+      "name": "Lain-lain (other goods; line 9105.29.00 of heading 9105)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -36781,7 +36781,7 @@
     },
     {
       "code": "91059190",
-      "name": "Lain-lain (other goods of heading 9105)",
+      "name": "Lain-lain (other goods; line 9105.91.90 of heading 9105)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -36823,7 +36823,7 @@
     },
     {
       "code": "91059990",
-      "name": "Lain-lain (other goods of heading 9105)",
+      "name": "Lain-lain (other goods; line 9105.99.90 of heading 9105)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -36886,7 +36886,7 @@
     },
     {
       "code": "92019000",
-      "name": "Lain-lain (other goods of heading 9201)",
+      "name": "Lain-lain (other goods; line 9201.90.00 of heading 9201)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -36907,7 +36907,7 @@
     },
     {
       "code": "92029000",
-      "name": "Lain-lain (other goods of heading 9202)",
+      "name": "Lain-lain (other goods; line 9202.90.00 of heading 9202)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -36970,7 +36970,7 @@
     },
     {
       "code": "92059090",
-      "name": "Lain-lain (other goods of heading 9205)",
+      "name": "Lain-lain (other goods; line 9205.90.90 of heading 9205)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -37033,7 +37033,7 @@
     },
     {
       "code": "92079000",
-      "name": "Lain-lain (other goods of heading 9207)",
+      "name": "Lain-lain (other goods; line 9207.90.00 of heading 9207)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -37096,7 +37096,7 @@
     },
     {
       "code": "92089090",
-      "name": "Lain-lain (other goods of heading 9208)",
+      "name": "Lain-lain (other goods; line 9208.90.90 of heading 9208)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -37138,7 +37138,7 @@
     },
     {
       "code": "94012090",
-      "name": "Lain-lain (other goods of heading 9401)",
+      "name": "Lain-lain (other goods; line 9401.20.90 of heading 9401)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -37180,7 +37180,7 @@
     },
     {
       "code": "94013900",
-      "name": "Lain-lain (other goods of heading 9401)",
+      "name": "Lain-lain (other goods; line 9401.39.00 of heading 9401)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -37222,7 +37222,7 @@
     },
     {
       "code": "94014900",
-      "name": "Lain-lain (other goods of heading 9401)",
+      "name": "Lain-lain (other goods; line 9401.49.00 of heading 9401)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -37285,7 +37285,7 @@
     },
     {
       "code": "94015900",
-      "name": "Lain-lain (other goods of heading 9401)",
+      "name": "Lain-lain (other goods; line 9401.59.00 of heading 9401)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -37348,7 +37348,7 @@
     },
     {
       "code": "94016990",
-      "name": "Lain-lain (other goods of heading 9401)",
+      "name": "Lain-lain (other goods; line 9401.69.90 of heading 9401)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -37411,7 +37411,7 @@
     },
     {
       "code": "94017990",
-      "name": "Lain-lain (other goods of heading 9401)",
+      "name": "Lain-lain (other goods; line 9401.79.90 of heading 9401)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -37495,7 +37495,7 @@
     },
     {
       "code": "94032090",
-      "name": "Lain-lain (other goods of heading 9403)",
+      "name": "Lain-lain (other goods; line 9403.20.90 of heading 9403)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -37600,7 +37600,7 @@
     },
     {
       "code": "94036090",
-      "name": "Lain-lain (other goods of heading 9403)",
+      "name": "Lain-lain (other goods; line 9403.60.90 of heading 9403)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -37663,7 +37663,7 @@
     },
     {
       "code": "94037090",
-      "name": "Lain-lain (other goods of heading 9403)",
+      "name": "Lain-lain (other goods; line 9403.70.90 of heading 9403)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -37747,7 +37747,7 @@
     },
     {
       "code": "94038990",
-      "name": "Lain-lain (other goods of heading 9403)",
+      "name": "Lain-lain (other goods; line 9403.89.90 of heading 9403)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -37789,7 +37789,7 @@
     },
     {
       "code": "94039990",
-      "name": "Lain-lain (other goods of heading 9403)",
+      "name": "Lain-lain (other goods; line 9403.99.90 of heading 9403)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -37894,7 +37894,7 @@
     },
     {
       "code": "94042920",
-      "name": "Lain-lain (other goods of heading 9404)",
+      "name": "Lain-lain (other goods; line 9404.29.20 of heading 9404)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -37915,7 +37915,7 @@
     },
     {
       "code": "94042990",
-      "name": "Lain-lain (other goods of heading 9404)",
+      "name": "Lain-lain (other goods; line 9404.29.90 of heading 9404)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -37978,7 +37978,7 @@
     },
     {
       "code": "94049000",
-      "name": "Lain-lain (other goods of heading 9404)",
+      "name": "Lain-lain (other goods; line 9404.90.00 of heading 9404)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -38020,7 +38020,7 @@
     },
     {
       "code": "94051199",
-      "name": "Lain-lain (other goods of heading 9405)",
+      "name": "Lain-lain (other goods; line 9405.11.99 of heading 9405)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -38083,7 +38083,7 @@
     },
     {
       "code": "94051999",
-      "name": "Lain-lain (other goods of heading 9405)",
+      "name": "Lain-lain (other goods; line 9405.19.99 of heading 9405)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -38125,7 +38125,7 @@
     },
     {
       "code": "94052190",
-      "name": "Lain-lain (other goods of heading 9405)",
+      "name": "Lain-lain (other goods; line 9405.21.90 of heading 9405)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -38167,7 +38167,7 @@
     },
     {
       "code": "94052990",
-      "name": "Lain-lain (other goods of heading 9405)",
+      "name": "Lain-lain (other goods; line 9405.29.90 of heading 9405)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -38209,7 +38209,7 @@
     },
     {
       "code": "94053900",
-      "name": "Lain-lain (other goods of heading 9405)",
+      "name": "Lain-lain (other goods; line 9405.39.00 of heading 9405)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -38272,7 +38272,7 @@
     },
     {
       "code": "94054140",
-      "name": "Lain-lain (other goods of heading 9405)",
+      "name": "Lain-lain (other goods; line 9405.41.40 of heading 9405)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -38293,7 +38293,7 @@
     },
     {
       "code": "94054190",
-      "name": "Lain-lain (other goods of heading 9405)",
+      "name": "Lain-lain (other goods; line 9405.41.90 of heading 9405)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -38356,7 +38356,7 @@
     },
     {
       "code": "94054250",
-      "name": "Lain-lain (other goods of heading 9405)",
+      "name": "Lain-lain (other goods; line 9405.42.50 of heading 9405)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -38398,7 +38398,7 @@
     },
     {
       "code": "94054290",
-      "name": "Lain-lain (other goods of heading 9405)",
+      "name": "Lain-lain (other goods; line 9405.42.90 of heading 9405)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -38461,7 +38461,7 @@
     },
     {
       "code": "94054950",
-      "name": "Lain-lain (other goods of heading 9405)",
+      "name": "Lain-lain (other goods; line 9405.49.50 of heading 9405)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -38503,7 +38503,7 @@
     },
     {
       "code": "94054990",
-      "name": "Lain-lain (other goods of heading 9405)",
+      "name": "Lain-lain (other goods; line 9405.49.90 of heading 9405)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -38524,7 +38524,7 @@
     },
     {
       "code": "94055019",
-      "name": "Lain-lain (other goods of heading 9405)",
+      "name": "Lain-lain (other goods; line 9405.50.19 of heading 9405)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -38587,7 +38587,7 @@
     },
     {
       "code": "94055090",
-      "name": "Lain-lain (other goods of heading 9405)",
+      "name": "Lain-lain (other goods; line 9405.50.90 of heading 9405)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -38671,7 +38671,7 @@
     },
     {
       "code": "95030029",
-      "name": "Lain-lain (other goods of heading 9503)",
+      "name": "Lain-lain (other goods; line 9503.00.29 of heading 9503)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -38902,7 +38902,7 @@
     },
     {
       "code": "95030099",
-      "name": "Lain-lain (other goods of heading 9503)",
+      "name": "Lain-lain (other goods; line 9503.00.99 of heading 9503)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -38944,7 +38944,7 @@
     },
     {
       "code": "95045090",
-      "name": "Lain-lain (other goods of heading 9504)",
+      "name": "Lain-lain (other goods; line 9504.50.90 of heading 9504)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -39007,7 +39007,7 @@
     },
     {
       "code": "95061900",
-      "name": "Lain-lain (other goods of heading 9506)",
+      "name": "Lain-lain (other goods; line 9506.19.00 of heading 9506)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -39049,7 +39049,7 @@
     },
     {
       "code": "95062900",
-      "name": "Lain-lain (other goods of heading 9506)",
+      "name": "Lain-lain (other goods; line 9506.29.00 of heading 9506)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -39112,7 +39112,7 @@
     },
     {
       "code": "95063900",
-      "name": "Lain-lain (other goods of heading 9506)",
+      "name": "Lain-lain (other goods; line 9506.39.00 of heading 9506)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -39154,7 +39154,7 @@
     },
     {
       "code": "95064090",
-      "name": "Lain-lain (other goods of heading 9506)",
+      "name": "Lain-lain (other goods; line 9506.40.90 of heading 9506)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -39196,7 +39196,7 @@
     },
     {
       "code": "95065900",
-      "name": "Lain-lain (other goods of heading 9506)",
+      "name": "Lain-lain (other goods; line 9506.59.00 of heading 9506)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -39259,7 +39259,7 @@
     },
     {
       "code": "95066900",
-      "name": "Lain-lain (other goods of heading 9506)",
+      "name": "Lain-lain (other goods; line 9506.69.00 of heading 9506)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -39385,7 +39385,7 @@
     },
     {
       "code": "95079000",
-      "name": "Lain-lain (other goods of heading 9507)",
+      "name": "Lain-lain (other goods; line 9507.90.00 of heading 9507)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -39448,7 +39448,7 @@
     },
     {
       "code": "96091090",
-      "name": "Lain-lain (other goods of heading 9609)",
+      "name": "Lain-lain (other goods; line 9609.10.90 of heading 9609)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -39511,7 +39511,7 @@
     },
     {
       "code": "96151900",
-      "name": "Lain-lain (other goods of heading 9615)",
+      "name": "Lain-lain (other goods; line 9615.19.00 of heading 9615)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -39595,7 +39595,7 @@
     },
     {
       "code": "96159019",
-      "name": "Lain-lain (other goods of heading 9615)",
+      "name": "Lain-lain (other goods; line 9615.90.19 of heading 9615)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -39679,7 +39679,7 @@
     },
     {
       "code": "96159029",
-      "name": "Lain-lain (other goods of heading 9615)",
+      "name": "Lain-lain (other goods; line 9615.90.29 of heading 9615)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -39763,7 +39763,7 @@
     },
     {
       "code": "96159099",
-      "name": "Lain-lain (other goods of heading 9615)",
+      "name": "Lain-lain (other goods; line 9615.90.99 of heading 9615)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -39931,7 +39931,7 @@
     },
     {
       "code": "96190014",
-      "name": "Lain-lain (other goods of heading 9619)",
+      "name": "Lain-lain (other goods; line 9619.00.14 of heading 9619)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -39952,7 +39952,7 @@
     },
     {
       "code": "96190019",
-      "name": "Lain-lain (other goods of heading 9619)",
+      "name": "Lain-lain (other goods; line 9619.00.19 of heading 9619)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -39994,7 +39994,7 @@
     },
     {
       "code": "96190093",
-      "name": "Lain-lain (other goods of heading 9619)",
+      "name": "Lain-lain (other goods; line 9619.00.93 of heading 9619)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -40015,7 +40015,7 @@
     },
     {
       "code": "96190099",
-      "name": "Lain-lain (other goods of heading 9619)",
+      "name": "Lain-lain (other goods; line 9619.00.99 of heading 9619)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",
@@ -40141,7 +40141,7 @@
     },
     {
       "code": "96200090",
-      "name": "Lain-lain (other goods of heading 9620)",
+      "name": "Lain-lain (other goods; line 9620.00.90 of heading 9620)",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22",

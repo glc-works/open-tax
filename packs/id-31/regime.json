@@ -142,7 +142,7 @@
       "semantic_code": "standard",
       "treatment_id": "daerah-pbjt-parking",
       "local_name": "PBJT Jasa Parkir",
-      "rule": "Provision of parking places and valet services outside the exclusions of Pasal 54. For: Parking services."
+      "rule": "Provision of parking places and valet services outside the exclusions of Pasal 54 of UU 1/2022. For: Parking services."
     },
     {
       "semantic_code": "standard",
@@ -160,7 +160,7 @@
       "semantic_code": "standard",
       "treatment_id": "daerah-pbjt-electricity-industry",
       "local_name": "PBJT Tenaga Listrik, industri",
-      "rule": "Electricity used by industry and oil and gas mining (PBJT). For: Electricity from another source used by industry and by oil and gas mining."
+      "rule": "Electricity bought from another source, such as PLN, and used by industry or by oil and gas mining. For: Electricity from another source used by industry and by oil and gas mining."
     },
     {
       "semantic_code": "standard",
@@ -688,7 +688,7 @@
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.005",
-                "base_formula": "share of NJOP less NJOPTKP that the head of the region sets (20% to 100%)"
+                "base_formula": "(20%-100%, set by the head of the region) of (NJOP less NJOPTKP)"
               },
               "legal_citations": [
                 {
@@ -735,7 +735,7 @@
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.0025",
-                "base_formula": "share of NJOP less NJOPTKP that the head of the region sets (20% to 100%)"
+                "base_formula": "(20%-100%, set by the head of the region) of (NJOP less NJOPTKP)"
               },
               "legal_citations": [
                 {

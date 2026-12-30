@@ -96,7 +96,7 @@
       "semantic_code": "standard",
       "treatment_id": "daerah-pbjt-parking",
       "local_name": "PBJT Jasa Parkir",
-      "rule": "Provision of parking places and valet services outside the exclusions of Pasal 54."
+      "rule": "Provision of parking places and valet services outside the exclusions of Pasal 54 of UU 1/2022."
     },
     {
       "semantic_code": "standard",
@@ -156,13 +156,13 @@
       "semantic_code": "standard",
       "treatment_id": "daerah-pbjt-electricity-industry-up-to-200-kva",
       "local_name": "PBJT Tenaga Listrik, industri",
-      "rule": "Electricity used by industry and oil and gas mining (PBJT). For: industry, oil and gas mining, traction, bulk, special service, up to 200 kVA."
+      "rule": "Electricity bought from another source, such as PLN, and used by industry or by oil and gas mining. For: industry, oil and gas mining, traction, bulk, special service, up to 200 kVA."
     },
     {
       "semantic_code": "standard",
       "treatment_id": "daerah-pbjt-electricity-industry-above-200-kva",
       "local_name": "PBJT Tenaga Listrik, industri",
-      "rule": "Electricity used by industry and oil and gas mining (PBJT). For: industry, oil and gas mining, traction, bulk, special service, above 200 kVA."
+      "rule": "Electricity bought from another source, such as PLN, and used by industry or by oil and gas mining. For: industry, oil and gas mining, traction, bulk, special service, above 200 kVA."
     },
     {
       "semantic_code": "standard",
@@ -224,7 +224,7 @@
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.003",
-                "base_formula": "share of NJOP less NJOPTKP that the head of the region sets (20% to 100%)"
+                "base_formula": "(20%-100%, set by the head of the region) of (NJOP less NJOPTKP)"
               },
               "legal_citations": [
                 {
@@ -271,7 +271,7 @@
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.002",
-                "base_formula": "share of NJOP less NJOPTKP that the head of the region sets (20% to 100%)"
+                "base_formula": "(20%-100%, set by the head of the region) of (NJOP less NJOPTKP)"
               },
               "legal_citations": [
                 {

@@ -82,7 +82,7 @@
       "semantic_code": "standard",
       "treatment_id": "daerah-pbjt-parking",
       "local_name": "PBJT Jasa Parkir",
-      "rule": "Provision of parking places and valet services outside the exclusions of Pasal 54."
+      "rule": "Provision of parking places and valet services outside the exclusions of Pasal 54 of UU 1/2022."
     },
     {
       "semantic_code": "standard",
@@ -106,7 +106,7 @@
       "semantic_code": "standard",
       "treatment_id": "daerah-pbjt-electricity-industry",
       "local_name": "PBJT Tenaga Listrik, industri",
-      "rule": "Electricity used by industry and oil and gas mining (PBJT). For: industry, oil and gas mining, electricity from another source."
+      "rule": "Electricity bought from another source, such as PLN, and used by industry or by oil and gas mining."
     },
     {
       "semantic_code": "standard",
@@ -144,7 +144,7 @@
                 "kind": "schedule",
                 "currency": "IDR",
                 "bracket_method": "whole_amount",
-                "base_formula": "share of NJOP less NJOPTKP that the head of the region sets (20% to 100%)",
+                "base_formula": "(20%-100%, set by the head of the region) of (NJOP less NJOPTKP)",
                 "brackets": [
                   {
                     "up_to": "500000000",
@@ -230,7 +230,7 @@
             "reviewed_on": "2026-12-30",
             "notes": "Read in a copy of the Perda on a legal database, not in the official file."
           },
-          "notes": "Take the band of the NJOP, then apply its rate to the base."
+          "notes": "NJOPTKP: IDR 20 million for an NJOP up to 500 million, 40 million up to 1 billion, 60 million up to 5 billion, 80 million up to 10 billion, 100 million above that (Pasal 6 ayat (3)-(7)). Take the band of the NJOP, then apply its rate to the base."
         },
         {
           "id": "daerah-pbb-p2-conditions-not-met",
@@ -247,7 +247,7 @@
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.003",
-                "base_formula": "share of NJOP less NJOPTKP that the head of the region sets (20% to 100%)"
+                "base_formula": "(20%-100%, set by the head of the region) of (NJOP less NJOPTKP)"
               },
               "legal_citations": [
                 {
@@ -270,7 +270,8 @@
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
             "notes": "Read in a copy of the Perda on a legal database, not in the official file."
-          }
+          },
+          "notes": "NJOPTKP: IDR 20 million for an NJOP up to 500 million, 40 million up to 1 billion, 60 million up to 5 billion, 80 million up to 10 billion, 100 million above that (Pasal 6 ayat (3)-(7))."
         },
         {
           "id": "daerah-pbb-p2-food-land",
@@ -287,7 +288,7 @@
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.00045",
-                "base_formula": "share of NJOP less NJOPTKP that the head of the region sets (20% to 100%)"
+                "base_formula": "(20%-100%, set by the head of the region) of (NJOP less NJOPTKP)"
               },
               "legal_citations": [
                 {
@@ -310,7 +311,8 @@
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
             "notes": "Read in a copy of the Perda on a legal database, not in the official file."
-          }
+          },
+          "notes": "NJOPTKP: IDR 20 million for an NJOP up to 500 million, 40 million up to 1 billion, 60 million up to 5 billion, 80 million up to 10 billion, 100 million above that (Pasal 6 ayat (3)-(7))."
         },
         {
           "id": "daerah-bphtb",
@@ -658,7 +660,7 @@
         },
         {
           "id": "daerah-pbjt-electricity-industry",
-          "name": "Electricity used by industry and oil and gas mining (PBJT): industry, oil and gas mining, electricity from another source",
+          "name": "Electricity used by industry and oil and gas mining (PBJT)",
           "local_name": "PBJT Tenaga Listrik, industri",
           "semantic_code": "standard",
           "chargeability": "charged",

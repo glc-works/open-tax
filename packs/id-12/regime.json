@@ -50,7 +50,7 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pkb-ambulance-and-social",
+      "treatment_id": "daerah-pkb-ambulance-and-fire-service",
       "local_name": "PKB",
       "rule": "Motor vehicle tax (PKB). For: Ambulance, fire service, social and religious use, government."
     },
@@ -178,7 +178,7 @@
           "notes": "Grouped label; the Perda lists the exact uses."
         },
         {
-          "id": "daerah-pkb-ambulance-and-social",
+          "id": "daerah-pkb-ambulance-and-fire-service",
           "name": "Motor vehicle tax (PKB): Ambulance, fire service, social and religious use, government",
           "local_name": "PKB",
           "semantic_code": "standard",
@@ -186,7 +186,7 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pkb-ambulance-and-social-20250105",
+              "id": "daerah-pkb-ambulance-and-fire-service-20250105",
               "effective_from": "2025-01-05",
               "rate": {
                 "kind": "ad_valorem",

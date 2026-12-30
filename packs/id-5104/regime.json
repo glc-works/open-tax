@@ -25,6 +25,7 @@
       "title": "Pajak Daerah dan Retribusi Daerah",
       "status": "in_force",
       "status_as_of": "2026-12-30",
+      "in_force_from": "2024-01-01",
       "source_url": "https://pasal.id/peraturan/perda/perda-kab-gianyar-7-2023",
       "verification": {
         "status": "verified_starter",
@@ -86,7 +87,7 @@
       "semantic_code": "standard",
       "treatment_id": "daerah-pbjt-parking",
       "local_name": "PBJT Jasa Parkir",
-      "rule": "Provision of parking places and valet services outside the exclusions of Pasal 54."
+      "rule": "Provision of parking places and valet services outside the exclusions of Pasal 54 of UU 1/2022."
     },
     {
       "semantic_code": "standard",
@@ -116,7 +117,7 @@
       "semantic_code": "standard",
       "treatment_id": "daerah-pbjt-electricity-industry",
       "local_name": "PBJT Tenaga Listrik, industri",
-      "rule": "Electricity used by industry and oil and gas mining (PBJT). For: industry, oil and gas mining, electricity from another source."
+      "rule": "Electricity bought from another source, such as PLN, and used by industry or by oil and gas mining."
     },
     {
       "semantic_code": "standard",
@@ -161,14 +162,13 @@
           ],
           "rates": [
             {
-              "id": "daerah-pbb-p2-kept-farm-land-20261230",
-              "effective_from": "2026-12-30",
-              "effective_from_bound": "in_force_by",
+              "id": "daerah-pbb-p2-kept-farm-land-20240101",
+              "effective_from": "2024-01-01",
               "rate": {
                 "kind": "schedule",
                 "currency": "IDR",
                 "bracket_method": "whole_amount",
-                "base_formula": "share of NJOP less NJOPTKP that the head of the region sets (20% to 100%)",
+                "base_formula": "(20%-100%, set by the head of the region) of (NJOP less NJOPTKP)",
                 "brackets": [
                   {
                     "up_to": "3000000000",
@@ -221,14 +221,13 @@
           ],
           "rates": [
             {
-              "id": "daerah-pbb-p2-housing-20261230",
-              "effective_from": "2026-12-30",
-              "effective_from_bound": "in_force_by",
+              "id": "daerah-pbb-p2-housing-20240101",
+              "effective_from": "2024-01-01",
               "rate": {
                 "kind": "schedule",
                 "currency": "IDR",
                 "bracket_method": "whole_amount",
-                "base_formula": "share of NJOP less NJOPTKP that the head of the region sets (20% to 100%)",
+                "base_formula": "(20%-100%, set by the head of the region) of (NJOP less NJOPTKP)",
                 "brackets": [
                   {
                     "up_to": "3000000000",
@@ -281,14 +280,13 @@
           ],
           "rates": [
             {
-              "id": "daerah-pbb-p2-business-use-20261230",
-              "effective_from": "2026-12-30",
-              "effective_from_bound": "in_force_by",
+              "id": "daerah-pbb-p2-business-use-20240101",
+              "effective_from": "2024-01-01",
               "rate": {
                 "kind": "schedule",
                 "currency": "IDR",
                 "bracket_method": "whole_amount",
-                "base_formula": "share of NJOP less NJOPTKP that the head of the region sets (20% to 100%)",
+                "base_formula": "(20%-100%, set by the head of the region) of (NJOP less NJOPTKP)",
                 "brackets": [
                   {
                     "up_to": "3000000000",
@@ -341,13 +339,12 @@
           ],
           "rates": [
             {
-              "id": "daerah-pbb-p2-rice-fields-and-yards-20261230",
-              "effective_from": "2026-12-30",
-              "effective_from_bound": "in_force_by",
+              "id": "daerah-pbb-p2-rice-fields-and-yards-20240101",
+              "effective_from": "2024-01-01",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0",
-                "base_formula": "share of NJOP less NJOPTKP that the head of the region sets (20% to 100%)"
+                "base_formula": "(20%-100%, set by the head of the region) of (NJOP less NJOPTKP)"
               },
               "legal_citations": [
                 {
@@ -389,9 +386,8 @@
           ],
           "rates": [
             {
-              "id": "daerah-bphtb-20261230",
-              "effective_from": "2026-12-30",
-              "effective_from_bound": "in_force_by",
+              "id": "daerah-bphtb-20240101",
+              "effective_from": "2024-01-01",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.05",
@@ -437,9 +433,8 @@
           ],
           "rates": [
             {
-              "id": "daerah-bphtb-inheritance-20261230",
-              "effective_from": "2026-12-30",
-              "effective_from_bound": "in_force_by",
+              "id": "daerah-bphtb-inheritance-20240101",
+              "effective_from": "2024-01-01",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0",
@@ -485,9 +480,8 @@
           ],
           "rates": [
             {
-              "id": "daerah-pbjt-food-20261230",
-              "effective_from": "2026-12-30",
-              "effective_from_bound": "in_force_by",
+              "id": "daerah-pbjt-food-20240101",
+              "effective_from": "2024-01-01",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.10",
@@ -525,9 +519,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-hotel-20261230",
-              "effective_from": "2026-12-30",
-              "effective_from_bound": "in_force_by",
+              "id": "daerah-pbjt-hotel-20240101",
+              "effective_from": "2024-01-01",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.10",
@@ -565,9 +558,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-parking-20261230",
-              "effective_from": "2026-12-30",
-              "effective_from_bound": "in_force_by",
+              "id": "daerah-pbjt-parking-20240101",
+              "effective_from": "2024-01-01",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.10",
@@ -605,9 +597,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-entertainment-20261230",
-              "effective_from": "2026-12-30",
-              "effective_from_bound": "in_force_by",
+              "id": "daerah-pbjt-entertainment-20240101",
+              "effective_from": "2024-01-01",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.10",
@@ -645,9 +636,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-electricity-20261230",
-              "effective_from": "2026-12-30",
-              "effective_from_bound": "in_force_by",
+              "id": "daerah-pbjt-electricity-20240101",
+              "effective_from": "2024-01-01",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.10",
@@ -685,9 +675,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-entertainment-traditional-20261230",
-              "effective_from": "2026-12-30",
-              "effective_from_bound": "in_force_by",
+              "id": "daerah-pbjt-entertainment-traditional-20240101",
+              "effective_from": "2024-01-01",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.05",
@@ -725,9 +714,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-nightlife-20261230",
-              "effective_from": "2026-12-30",
-              "effective_from_bound": "in_force_by",
+              "id": "daerah-pbjt-nightlife-20240101",
+              "effective_from": "2024-01-01",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.40",
@@ -758,16 +746,15 @@
         },
         {
           "id": "daerah-pbjt-electricity-industry",
-          "name": "Electricity used by industry and oil and gas mining (PBJT): industry, oil and gas mining, electricity from another source",
+          "name": "Electricity used by industry and oil and gas mining (PBJT)",
           "local_name": "PBJT Tenaga Listrik, industri",
           "semantic_code": "standard",
           "chargeability": "charged",
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-electricity-industry-20261230",
-              "effective_from": "2026-12-30",
-              "effective_from_bound": "in_force_by",
+              "id": "daerah-pbjt-electricity-industry-20240101",
+              "effective_from": "2024-01-01",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.03",
@@ -805,9 +792,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-electricity-own-20261230",
-              "effective_from": "2026-12-30",
-              "effective_from_bound": "in_force_by",
+              "id": "daerah-pbjt-electricity-own-20240101",
+              "effective_from": "2024-01-01",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.015",
@@ -845,9 +831,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-reklame-20261230",
-              "effective_from": "2026-12-30",
-              "effective_from_bound": "in_force_by",
+              "id": "daerah-reklame-20240101",
+              "effective_from": "2024-01-01",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.25",
@@ -885,9 +870,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-groundwater-20261230",
-              "effective_from": "2026-12-30",
-              "effective_from_bound": "in_force_by",
+              "id": "daerah-groundwater-20240101",
+              "effective_from": "2024-01-01",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.20",

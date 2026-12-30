@@ -96,7 +96,7 @@
       "semantic_code": "standard",
       "treatment_id": "daerah-pbjt-parking",
       "local_name": "PBJT Jasa Parkir",
-      "rule": "Provision of parking places and valet services outside the exclusions of Pasal 54."
+      "rule": "Provision of parking places and valet services outside the exclusions of Pasal 54 of UU 1/2022."
     },
     {
       "semantic_code": "standard",
@@ -130,9 +130,9 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pbjt-electricity-household-above-13200-va",
+      "treatment_id": "daerah-pbjt-electricity-household-13200-va-and-above",
       "local_name": "PBJT Tenaga Listrik",
-      "rule": "Electricity from PLN or another source, other than use by industry and oil and gas mining, and other than own generation. For: household above 13,200 VA."
+      "rule": "Electricity from PLN or another source, other than use by industry and oil and gas mining, and other than own generation. For: household 13,200 VA and above."
     },
     {
       "semantic_code": "standard",
@@ -168,7 +168,7 @@
       "semantic_code": "standard",
       "treatment_id": "daerah-pbjt-electricity-industry",
       "local_name": "PBJT Tenaga Listrik, industri",
-      "rule": "Electricity used by industry and oil and gas mining (PBJT). For: industry, oil and gas mining, electricity from another source."
+      "rule": "Electricity bought from another source, such as PLN, and used by industry or by oil and gas mining."
     },
     {
       "semantic_code": "standard",
@@ -683,15 +683,15 @@
           }
         },
         {
-          "id": "daerah-pbjt-electricity-household-above-13200-va",
-          "name": "Electricity used by households and businesses (PBJT): household above 13,200 VA",
+          "id": "daerah-pbjt-electricity-household-13200-va-and-above",
+          "name": "Electricity used by households and businesses (PBJT): household 13,200 VA and above",
           "local_name": "PBJT Tenaga Listrik",
           "semantic_code": "standard",
           "chargeability": "charged",
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-electricity-household-above-13200-va-20250704",
+              "id": "daerah-pbjt-electricity-household-13200-va-and-above-20250704",
               "effective_from": "2025-07-04",
               "rate": {
                 "kind": "ad_valorem",
@@ -918,7 +918,7 @@
         },
         {
           "id": "daerah-pbjt-electricity-industry",
-          "name": "Electricity used by industry and oil and gas mining (PBJT): industry, oil and gas mining, electricity from another source",
+          "name": "Electricity used by industry and oil and gas mining (PBJT)",
           "local_name": "PBJT Tenaga Listrik, industri",
           "semantic_code": "standard",
           "chargeability": "charged",
