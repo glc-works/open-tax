@@ -1,6 +1,6 @@
 {
   "$schema": "../../../schemas/policy-diff.schema.json",
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "id": "2018-01-02-pp-34-2017-rent",
   "jurisdiction": "ID",
   "pack_id": "id",
@@ -12,7 +12,8 @@
       "instrument": "PP 34/2017",
       "url": "https://www.pajak.go.id/id/peraturan/pajak-penghasilan-atas-penghasilan-dari-persewaan-tanah-danatau-bangunan",
       "pinpoint": "Pasal 2-5 dan Pasal 7: berlaku 2 Januari 2018",
-      "publisher": "Kementerian Keuangan / Direktorat Jenderal Pajak"
+      "publisher": "Kementerian Keuangan / Direktorat Jenderal Pajak",
+      "instrument_id": "pp-34-2017"
     }
   ],
   "verification": {

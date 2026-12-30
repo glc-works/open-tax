@@ -1,6 +1,6 @@
 {
   "$schema": "../../../schemas/policy-diff.schema.json",
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "id": "2022-12-20-pp-55-2022-umkm",
   "jurisdiction": "ID",
   "pack_id": "id",
@@ -12,7 +12,8 @@
       "instrument": "PP 55/2022, Pasal 56-62 dan Pasal 74",
       "url": "https://pajak.go.id/id/peraturan/penyesuaian-pengaturan-di-bidang-pajak-penghasilan",
       "pinpoint": "Final 0,5%; peredaran bruto Rp4,8 miliar; pengecualian OP Rp500 juta; berlaku 20 Desember 2022",
-      "publisher": "Direktorat Jenderal Pajak"
+      "publisher": "Direktorat Jenderal Pajak",
+      "instrument_id": "pp-55-2022"
     }
   ],
   "changes": [

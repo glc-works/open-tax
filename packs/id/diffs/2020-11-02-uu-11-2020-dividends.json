@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../schemas/policy-diff.schema.json",
+  "schema_version": "1.1.0",
+  "id": "2020-11-02-uu-11-2020-dividends",
+  "jurisdiction": "ID",
+  "pack_id": "id",
+  "title": "UU 11/2020: dividend exemption and self-payment",
+  "summary": "Domestic dividends of resident companies become exempt without a 25% holding. Resident individuals are exempt when they reinvest in Indonesia, and otherwise pay the 10% themselves.",
+  "legal_basis": [
+    {
+      "title": "UU 11/2020 (Cipta Kerja)",
+      "instrument": "UU 11/2020 Pasal 111, perubahan Pasal 4 ayat (3) huruf f UU PPh",
+      "url": "https://www.pajak.go.id/sites/default/files/2020-11/%5BUpdate%5D%20Per%20Jenis_UU%20Nomor%2011%20Cipta%20Kerja%20Kluster%20Perpajakan.pdf",
+      "pinpoint": "Pasal 4 ayat (3) huruf f UU PPh: berlaku 2 November 2020",
+      "publisher": "Direktorat Jenderal Pajak",
+      "instrument_id": "uu-11-2020"
+    },
+    {
+      "title": "PP 9/2021",
+      "instrument": "PP 9/2021",
+      "url": "https://www.pajak.go.id/sites/default/files/2021-04/Peraturan%20Pelaksanaan%20UU%20Ciptaker%20%28PP%209%20Tahun%202021%20%26%20PMK%2018%202021%29.pdf",
+      "pinpoint": "Pasal 4 angka 2: Pasal 2A PP 94/2010, tidak dipotong dan disetor sendiri",
+      "publisher": "Direktorat Jenderal Pajak",
+      "instrument_id": "pp-9-2021"
+    },
+    {
+      "title": "PMK 18/PMK.03/2021",
+      "instrument": "PMK 18/PMK.03/2021",
+      "url": "https://www.pajak.go.id/sites/default/files/2021-04/Peraturan%20Pelaksanaan%20UU%20Ciptaker%20%28PP%209%20Tahun%202021%20%26%20PMK%2018%202021%29.pdf",
+      "pinpoint": "Pasal 15-16, 37-40 dan 117: pengembalian pajak yang telah dipotong sejak UU 11/2020 berlaku",
+      "publisher": "Direktorat Jenderal Pajak",
+      "instrument_id": "pmk-18-03-2021"
+    },
+    {
+      "title": "PP 55/2022",
+      "instrument": "PP 55/2022",
+      "url": "https://jdih.kemenkeu.go.id/download/cab6ec99-3dbc-47c6-adbf-ea5f0f7117d6/55TAHUN2022PP.pdf",
+      "pinpoint": "Pasal 9-11",
+      "publisher": "Kementerian Keuangan",
+      "instrument_id": "pp-55-2022"
+    }
+  ],
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-30",
+    "notes": "Read in the official instrument text through a text extraction of the document."
+  },
+  "changes": [
+    {
+      "id": "2020-11-02-uu-11-2020-dividends-coverage",
+      "effective_from": "2020-11-02",
+      "change_type": "collection_change",
+      "summary": "Domestic dividends of resident companies become exempt without a 25% holding. Resident individuals are exempt when they reinvest in Indonesia, and otherwise pay the 10% themselves.",
+      "affected": {
+        "tax_ids": [
+          "pph23",
+          "pph4-2"
+        ],
+        "treatment_ids": [
+          "pph23-dividend-domestic-company",
+          "pph4-2-dividend-individual",
+          "pph4-2-dividend-individual-withheld"
+        ],
+        "semantic_codes": [
+          "exempt",
+          "final"
+        ]
+      },
+      "migration_impact": {
+        "severity": "high",
+        "summary": "Stop withholding on dividends to resident companies and individuals. Tax withheld from 2 November 2020 until the implementing rules can be claimed back.",
+        "systems": [
+          "filing",
+          "reporting"
+        ]
+      }
+    }
+  ]
+}

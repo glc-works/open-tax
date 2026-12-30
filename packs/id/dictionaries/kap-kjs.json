@@ -416,7 +416,9 @@
       "description": "Pembayaran PPh Pasal 22 atas ekspor komoditas tambang batubara, mineral logam, dan mineral bukan logam",
       "status": "active",
       "maps_to": {
-        "tax_id": "pph22"
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
       },
       "legal_citations": [
         {
@@ -1463,6 +1465,11 @@
       "name": "PPh Non-Migas Lainnya Pasal 15",
       "description": "PPh Pasal 15 atas jasa penerbangan dalam negeri yang bersifat nonfinal menurut SPT Masa Unifikasi (termasuk SPT pembetulan sebelum pemeriksaan)",
       "status": "active",
+      "maps_to": {
+        "tax_id": "pph15",
+        "treatment_id": "pph15-domestic-charter-flight",
+        "semantic_code": "withholding"
+      },
       "legal_citations": [
         {
           "title": "Kode Akun Pajak dan Kode Jenis Setoran",
@@ -3393,7 +3400,7 @@
       "effective_to": "2024-12-31",
       "maps_to": {
         "tax_id": "pph4-2",
-        "treatment_id": "pph4-2",
+        "treatment_id": "pph4-2-deposit-interest",
         "semantic_code": "final"
       },
       "legal_citations": [

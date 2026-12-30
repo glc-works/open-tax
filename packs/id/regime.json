@@ -22,6 +22,165 @@
   "notes": "Cited Indonesian tax rates and rules for software. Regional taxes carry only the national limits. This is not a filing position and not a complete rate engine. PPh 4(2) percentages are encoded only for the separately named families; the general pph4-2 treatment carries none. Silence means not encoded, not zero. Windows marked in_force_by are verified on that date; the legal start may be earlier.",
   "instruments": [
     {
+      "id": "uu-11-2020",
+      "instrument": "UU 11/2020",
+      "title": "Cipta Kerja",
+      "status": "revoked",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2020-11-02",
+      "in_force_to": "2022-12-29",
+      "revoked_by": [
+        {
+          "instrument": "Perpu 2/2022",
+          "effective_from": "2022-12-30",
+          "scope": "whole"
+        }
+      ],
+      "source_url": "https://jdih.kemenkeu.go.id/dok/uu-11-tahun-2020",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the status record of an official legal database."
+      },
+      "notes": "Perpu 2/2022, made law by UU 6/2023, replaced it. The income-tax changes stay in UU 7/1983 as amended."
+    },
+    {
+      "id": "pp-27-2008",
+      "instrument": "PP 27/2008",
+      "title": "Pajak Penghasilan atas Diskonto Surat Perbendaharaan Negara",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2008-04-04",
+      "source_url": "https://jdih.kemenkeu.go.id/dok/pp-27-tahun-2008/summary",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the status record of an official legal database."
+      }
+    },
+    {
+      "id": "pmk-253-03-2008",
+      "instrument": "PMK 253/PMK.03/2008",
+      "title": "Wajib Pajak Badan Tertentu sebagai Pemungut Pajak Penghasilan dari Pembeli atas Penjualan Barang yang Tergolong Sangat Mewah",
+      "status": "amended",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2009-01-01",
+      "amended_by": [
+        {
+          "instrument": "PMK 90/PMK.03/2015"
+        },
+        {
+          "instrument": "PMK 92/PMK.03/2019",
+          "instrument_id": "pmk-92-03-2019",
+          "effective_from": "2019-06-19"
+        }
+      ],
+      "source_url": "https://jdih.kemenkeu.go.id/dok/253-pmk-03-2008/summary",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the status record of an official legal database."
+      }
+    },
+    {
+      "id": "pmk-92-03-2019",
+      "instrument": "PMK 92/PMK.03/2019",
+      "title": "Perubahan Kedua atas PMK 253/PMK.03/2008",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2019-06-19",
+      "source_url": "https://jdih.kemenkeu.go.id/dok/92-pmk-03-2019",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the status record of an official legal database."
+      }
+    },
+    {
+      "id": "pmk-6-03-2021",
+      "instrument": "PMK 6/PMK.03/2021",
+      "title": "Penghitungan dan Pemungutan PPN serta PPh atas Penyerahan/Penghasilan sehubungan dengan Penjualan Pulsa, Kartu Perdana, Token, dan Voucer",
+      "status": "partly_revoked",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2021-02-01",
+      "amended_by": [
+        {
+          "instrument": "PMK 11/2025",
+          "instrument_id": "pmk-11-2025",
+          "effective_from": "2025-02-04",
+          "pinpoint": "Pasal 6",
+          "notes": "Pasal 13 (VAT)."
+        }
+      ],
+      "revoked_by": [
+        {
+          "instrument": "PMK 71/PMK.03/2022",
+          "instrument_id": "pmk-71-03-2022",
+          "effective_from": "2022-04-01",
+          "scope": "part",
+          "pinpoint": "Pasal 6 angka 3",
+          "notes": "Pasal 13 ayat (5) huruf b and Pasal 16 ayat (4) huruf b (VAT)."
+        }
+      ],
+      "source_url": "https://peraturan.go.id/files/bn371-2022.pdf",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the text of the instrument, or of the one that changes it."
+      },
+      "notes": "Pasal 18 (PPh 22) and Pasal 19 (PPh 23) are not touched by either change."
+    },
+    {
+      "id": "pmk-18-03-2021",
+      "instrument": "PMK 18/PMK.03/2021",
+      "title": "Pelaksanaan UU 11/2020 tentang Cipta Kerja di Bidang PPh, PPN dan PPnBM, serta KUP",
+      "status": "partly_revoked",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2021-02-17",
+      "revoked_by": [
+        {
+          "instrument": "PMK 177/PMK.03/2022",
+          "scope": "part"
+        },
+        {
+          "instrument": "PMK 81/2024",
+          "instrument_id": "pmk-81-2024",
+          "scope": "part"
+        },
+        {
+          "instrument": "PMK 15/2025",
+          "scope": "part"
+        },
+        {
+          "instrument": "PMK 17/2025",
+          "scope": "part"
+        }
+      ],
+      "source_url": "https://jdih.kemenkeu.go.id/dok/18-pmk-03-2021",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the status record of an official legal database."
+      },
+      "notes": "Which articles each regulation revoked was not read."
+    },
+    {
+      "id": "pmk-6-2026",
+      "instrument": "PMK 6/2026",
+      "title": "PPh Pasal 21 atas Penghasilan yang Diterima dan/atau Diperoleh Peserta Pemagangan Lulusan Perguruan Tinggi yang Ditanggung Pemerintah Tahun Anggaran 2026",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2026-02-19",
+      "in_force_to": "2026-12-31",
+      "source_url": "https://jdih.kemenkeu.go.id/dok/pmk-6-tahun-2026",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the status record of an official legal database."
+      },
+      "notes": "The incentive covers tax periods October 2025 to December 2026. in_force_to is the end of that period; no closing date is printed."
+    },
+    {
       "id": "uu-7-1983",
       "instrument": "UU 7/1983",
       "title": "Pajak Penghasilan",
@@ -1491,40 +1650,47 @@
       "treatment_id": "pph22",
       "local_code": "pph_22",
       "local_name": "PPh Pasal 22",
-      "rule": "Article 22 withholding by appointed collectors. Rates depend on goods and collector. Specific PMK 51/2025 classes are encoded separately from 1 August 2025; do not assume a single percentage."
+      "rule": "Article 22 withholding by appointed collectors. Rates depend on goods and collector, so use the specific pph22-* treatments; do not assume a single percentage."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "pph23-15",
       "local_code": "pph_23_15",
       "local_name": "PPh 23 sebesar 15%",
-      "rule": "Pasal 23 ayat (1) headline 15% of the gross amount on dividends, interest, royalties, and prizes paid to a resident taxpayer or permanent establishment. Exemptions, including the domestic-dividend rule, are not enumerated."
+      "rule": "Interest, royalties and prizes paid to a resident taxpayer or permanent establishment, 15% of the gross amount. Use it for a dividend only when no dividend exemption or final tax applies."
+    },
+    {
+      "semantic_code": "exempt",
+      "treatment_id": "pph23-dividend-domestic-company",
+      "local_code": "pph23-dividend-domestic-company",
+      "local_name": "Dividen Dalam Negeri untuk Wajib Pajak Badan",
+      "rule": "Dividends that an Indonesian company distributes to a resident corporate taxpayer. Check the version: until 1 November 2020 the 25% holding and retained-earnings conditions applied."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "pph23-2",
       "local_code": "pph_23_2",
       "local_name": "PPh 23 sebesar 2%",
-      "rule": "Pasal 23 ayat (1) headline 2% of the gross amount on rent other than land and/or buildings, and on compensation for technical, management, consulting, and other services. The Minister of Finance service list is not encoded."
+      "rule": "Pasal 23 ayat (1) headline 2% of the gross amount on rent other than land and/or buildings, and on compensation for technical, management, consulting, and other services. The other services are the 62 entries of dictionaries/pph23-services.json."
     },
     {
       "semantic_code": "final",
       "treatment_id": "pph4-2",
       "local_code": "pph_final_4_2",
       "local_name": "PPh Pasal 4 ayat (2)",
-      "rule": "Final tax on the income types named in Pasal 4 ayat (2). Each type has its own percentage in a government regulation or minister of finance regulation. This general category records filing codes only; the separately scoped pph4-2-umkm treatment has its own rate and eligibility history."
+      "rule": "Final tax on the income types named in Pasal 4 ayat (2). Each type has its own percentage. This general category records filing codes only; use the specific pph4-2-* treatments for a rate."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "pph26",
       "local_code": "pph_26",
       "local_name": "PPh Pasal 26",
-      "rule": "Statutory 20% withholding on the specified Indonesia-source income of a non-resident, unless a tax treaty sets a different rate. Treaty rates are not encoded."
+      "rule": "Statutory 20% withholding on the Indonesia-source income of a non-resident named in Pasal 26 ayat (1), unless a tax treaty sets a different rate. Treaty rates are not encoded."
     },
     {
       "semantic_code": "standard",
       "treatment_id": "corporate-standard",
-      "rule": "General Article 17 corporate income tax on taxable income of domestic corporate taxpayers and permanent establishments from tax year 2022. Exclude final-taxed income and apply separately any legally available relief; this treatment is not a complete company tax computation."
+      "rule": "General Article 17 corporate income tax on taxable income of domestic corporate taxpayers and permanent establishments from tax year 2020. Exclude final-taxed income and apply separately any legally available relief; this treatment is not a complete company tax computation."
     },
     {
       "semantic_code": "reduced",
@@ -1542,169 +1708,169 @@
       "semantic_code": "withholding",
       "treatment_id": "pph22-import-listed-10",
       "local_code": "pph22-import-listed-10",
-      "rule": "Only the specific goods in the Article 13 annex class subject to 10%, with or without API. Annex tariff-line membership must be verified externally. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
+      "rule": "Only the specific goods in the Article 13 annex class subject to 10%, with or without API. Annex tariff-line membership must be verified externally. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "pph22-import-listed-75",
       "local_code": "pph22-import-listed-75",
-      "rule": "Only the other specific annex goods subject to 7.5%, with or without API. Do not treat this as the general import rate. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
+      "rule": "Only the other specific annex goods subject to 7.5%, with or without API. Do not treat this as the general import rate. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "pph22-import-food-api",
       "local_code": "pph22-import-food-api",
-      "rule": "Only soybeans, wheat and wheat flour in the cited annex with API; without API use the specifically scoped 7.5% treatment. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
+      "rule": "Only soybeans, wheat and wheat flour in the cited annex with API; without API use the specifically scoped 7.5% treatment. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "pph22-import-gold",
       "local_code": "pph22-import-gold",
-      "rule": "Gold bars in the annex, with or without API. Apply exemption/transition documents including Article 14 where relevant. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
+      "rule": "Gold bars in the annex, with or without API. Apply exemption/transition documents including Article 14 where relevant. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "pph22-import-other-api",
       "local_code": "pph22-import-other-api",
-      "rule": "Goods with API other than the listed 10%, listed 7.5%, named food and gold-bar classes. Do not apply before excluding all four prior classes. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
+      "rule": "Goods with API other than the listed 10%, listed 7.5%, named food and gold-bar classes. Do not apply before excluding all four prior classes. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "pph22-import-no-api",
       "local_code": "pph22-import-no-api",
-      "rule": "Only Article 3(1)(a)(1)(c) and (e) goods without API. Gold retains its own 0.25% class; listed 10%/7.5% classes retain theirs. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
+      "rule": "Only Article 3(1)(a)(1)(c) and (e) goods without API. Gold retains its own 0.25% class; listed 10%/7.5% classes retain theirs. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "pph22-auction",
       "local_code": "pph22-auction",
-      "rule": "Barang tidak dikuasai; use auction selling price, not the customs import value. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
+      "rule": "Barang tidak dikuasai; use auction selling price, not the customs import value. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "pph22-mineral-export",
       "local_code": "pph22-mineral-export",
-      "rule": "Only annex coal, metal-mineral and non-metal-mineral exports by exporters other than taxpayers under the excluded mining cooperation agreements/contracts of work. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
+      "rule": "Only annex coal, metal-mineral and non-metal-mineral exports by exporters other than taxpayers under the excluded mining cooperation agreements/contracts of work. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "pph22-government-goods",
       "local_code": "pph22-government-goods",
-      "rule": "Government goods purchases under Article 2(1)(b). Article 4(1)(e)(1) excludes payments at most IDR 2 million excluding VAT only when not split from a larger transaction, government credit-card purchases and its other listed cases including qualifying UMKM certificates. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
+      "rule": "Government goods purchases under Article 2(1)(b). Article 4(1)(e)(1) excludes payments at most IDR 2 million excluding VAT only when not split from a larger transaction, government credit-card purchases and its other listed cases including qualifying UMKM certificates. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "pph22-specified-body-goods",
       "local_code": "pph22-specified-body-goods",
-      "rule": "Purchases by the bodies actually named/described in Article 2(1)(c), not all businesses. Apply the unsplit at-most-IDR-10-million exclusion and special raw-material/bullion rules under Article 3(4)-(5). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
+      "rule": "Purchases by the bodies actually named/described in Article 2(1)(c), not all businesses. Apply the unsplit at-most-IDR-10-million exclusion and special raw-material/bullion rules under Article 3(4)-(5). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "pph22-cement",
       "local_code": "pph22-cement",
-      "rule": "All cement types sold by cement-industry businesses to domestic distributors, under Article 2(1)(d). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
+      "rule": "All cement types sold by cement-industry businesses to domestic distributors, under Article 2(1)(d). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "pph22-paper",
       "local_code": "pph22-paper",
-      "rule": "Paper sold by paper-industry businesses to domestic distributors, under Article 2(1)(d). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
+      "rule": "Paper sold by paper-industry businesses to domestic distributors, under Article 2(1)(d). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "pph22-steel",
       "local_code": "pph22-steel",
-      "rule": "Steel sold by steel-industry businesses to domestic distributors, under Article 2(1)(d). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
+      "rule": "Steel sold by steel-industry businesses to domestic distributors, under Article 2(1)(d). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "pph22-automotive",
       "local_code": "pph22-automotive",
-      "rule": "Motor vehicles with two or more wheels, excluding heavy equipment, sold by automotive-industry businesses to domestic distributors. Check Article 4(1)(f) to avoid duplicate luxury-goods collection. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
+      "rule": "Motor vehicles with two or more wheels, excluding heavy equipment, sold by automotive-industry businesses to domestic distributors. Check Article 4(1)(f) to avoid duplicate luxury-goods collection. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "pph22-medicines",
       "local_code": "pph22-medicines",
-      "rule": "All medicines sold by pharmaceutical-industry businesses to domestic distributors. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
+      "rule": "All medicines sold by pharmaceutical-industry businesses to domestic distributors. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "pph22-vehicle-agents",
       "local_code": "pph22-vehicle-agents",
-      "rule": "Domestic motor vehicle sales by ATPM, APM or general motor-vehicle importers, excluding heavy equipment. Check the Article 4(1)(f) anti-duplication exclusion. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
+      "rule": "Domestic motor vehicle sales by ATPM, APM or general motor-vehicle importers, excluding heavy equipment. Check the Article 4(1)(f) anti-duplication exclusion. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "pph22-raw-agri",
       "local_code": "pph22-raw-agri",
-      "rule": "Industrial businesses/exporters buying forestry, plantation, agricultural, livestock or fishery materials not yet through industrial manufacture for their industry/export. Article 4(1)(e)(6) excludes total purchases at most IDR 20 million excluding VAT in one tax period, not a per-invoice limit. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
+      "rule": "Industrial businesses/exporters buying forestry, plantation, agricultural, livestock or fishery materials not yet through industrial manufacture for their industry/export. Article 4(1)(e)(6) excludes total purchases at most IDR 20 million excluding VAT in one tax period, not a per-invoice limit. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "pph22-mineral-purchase",
       "local_code": "pph22-mineral-purchase",
-      "rule": "Industry/business purchases of coal, metal minerals or non-metal minerals from mining-permit holders. Apply Article 4(1)(e)(7) where collection already occurred under the specified-body purchase rule. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
+      "rule": "Industry/business purchases of coal, metal minerals or non-metal minerals from mining-permit holders. Apply Article 4(1)(e)(7) where collection already occurred under the specified-body purchase rule. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "pph22-bullion-purchase",
       "local_code": "pph22-bullion-purchase",
-      "rule": "Gold-bar purchases by OJK-licensed bullion financial institutions. Article 4(1)(e)(8) excludes payments at most IDR 10 million excluding VAT only when not split from a larger transaction. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
+      "rule": "Gold-bar purchases by OJK-licensed bullion financial institutions. Article 4(1)(e)(8) excludes payments at most IDR 10 million excluding VAT only when not split from a larger transaction. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
     },
     {
       "semantic_code": "final",
       "treatment_id": "pph22-fuel-pertamina-spbu-agent",
       "local_code": "pph22-fuel-pertamina-spbu-agent",
-      "rule": "Fuel sales by producers/importers to SPBU selling fuel bought from PT Pertamina (Persero) or its subsidiary. Only when the buyer is a distributor/agent (penyalur/agen); collection is final under Article 10(2)(a). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
+      "rule": "Fuel sales by producers/importers to SPBU selling fuel bought from PT Pertamina (Persero) or its subsidiary. Only when the buyer is a distributor/agent (penyalur/agen); collection is final under Article 10(2)(a). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "pph22-fuel-pertamina-spbu-nonagent",
       "local_code": "pph22-fuel-pertamina-spbu-nonagent",
-      "rule": "Fuel sales by producers/importers to SPBU selling fuel bought from PT Pertamina (Persero) or its subsidiary. Only when the buyer is not a distributor/agent; collection is creditable/non-final under Article 10(2)(b). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
+      "rule": "Fuel sales by producers/importers to SPBU selling fuel bought from PT Pertamina (Persero) or its subsidiary. Only when the buyer is not a distributor/agent; collection is creditable/non-final under Article 10(2)(b). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
     },
     {
       "semantic_code": "final",
       "treatment_id": "pph22-fuel-other-spbu-agent",
       "local_code": "pph22-fuel-other-spbu-agent",
-      "rule": "Fuel sales by producers/importers to SPBU selling fuel bought outside PT Pertamina (Persero) and its subsidiaries. Only when the buyer is a distributor/agent (penyalur/agen); collection is final under Article 10(2)(a). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
+      "rule": "Fuel sales by producers/importers to SPBU selling fuel bought outside PT Pertamina (Persero) and its subsidiaries. Only when the buyer is a distributor/agent (penyalur/agen); collection is final under Article 10(2)(a). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "pph22-fuel-other-spbu-nonagent",
       "local_code": "pph22-fuel-other-spbu-nonagent",
-      "rule": "Fuel sales by producers/importers to SPBU selling fuel bought outside PT Pertamina (Persero) and its subsidiaries. Only when the buyer is not a distributor/agent; collection is creditable/non-final under Article 10(2)(b). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
+      "rule": "Fuel sales by producers/importers to SPBU selling fuel bought outside PT Pertamina (Persero) and its subsidiaries. Only when the buyer is not a distributor/agent; collection is creditable/non-final under Article 10(2)(b). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
     },
     {
       "semantic_code": "final",
       "treatment_id": "pph22-fuel-other-agent",
       "local_code": "pph22-fuel-other-agent",
-      "rule": "Fuel sales by producers/importers to parties other than the two specified SPBU classes. Only when the buyer is a distributor/agent (penyalur/agen); collection is final under Article 10(2)(a). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
+      "rule": "Fuel sales by producers/importers to parties other than the two specified SPBU classes. Only when the buyer is a distributor/agent (penyalur/agen); collection is final under Article 10(2)(a). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "pph22-fuel-other-nonagent",
       "local_code": "pph22-fuel-other-nonagent",
-      "rule": "Fuel sales by producers/importers to parties other than the two specified SPBU classes. Only when the buyer is not a distributor/agent; collection is creditable/non-final under Article 10(2)(b). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
+      "rule": "Fuel sales by producers/importers to parties other than the two specified SPBU classes. Only when the buyer is not a distributor/agent; collection is creditable/non-final under Article 10(2)(b). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
     },
     {
       "semantic_code": "final",
       "treatment_id": "pph22-gas-agent",
       "local_code": "pph22-gas-agent",
-      "rule": "Fuel gas sales by producers/importers. Only when the buyer is a distributor/agent (penyalur/agen); collection is final under Article 10(2)(a). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
+      "rule": "Fuel gas sales by producers/importers. Only when the buyer is a distributor/agent (penyalur/agen); collection is final under Article 10(2)(a). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "pph22-gas-nonagent",
       "local_code": "pph22-gas-nonagent",
-      "rule": "Fuel gas sales by producers/importers. Only when the buyer is not a distributor/agent; collection is creditable/non-final under Article 10(2)(b). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
+      "rule": "Fuel gas sales by producers/importers. Only when the buyer is not a distributor/agent; collection is creditable/non-final under Article 10(2)(b). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "pph22-lubricants",
       "local_code": "pph22-lubricants",
-      "rule": "Lubricant sales by producers/importers. Unlike fuel/gas to agents, lubricant collection is non-final for all these buyers under Article 10(3). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
+      "rule": "Lubricant sales by producers/importers. Unlike fuel/gas to agents, lubricant collection is non-final for all these buyers under Article 10(3). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed."
     },
     {
       "semantic_code": "final",
@@ -1782,13 +1948,13 @@
       "semantic_code": "withholding",
       "treatment_id": "pph23-no-npwp-15",
       "local_code": "pph23-no-npwp-15",
-      "rule": "Only otherwise taxable 15% Article 23 income paid by an obligated payer to a resident taxpayer or permanent establishment without NPWP. Exclude bank payments, finance leases with purchase option, non-object/final individual dividends, non-object profit shares, cooperative member distributions and the specified financial-intermediary services. Government payers must also apply the listed final-tax, Article 15/21 and other specific exclusions. Land/building rent and qualifying final construction are not the ordinary 2% class. Service-list and documentary eligibility still require the implementing regulation. This is an in-force verification snapshot, not the legal commencement date."
+      "rule": "Only otherwise taxable 15% Article 23 income paid by an obligated payer to a resident taxpayer or permanent establishment without NPWP. Exclude bank payments, finance leases with purchase option, non-object/final individual dividends, non-object profit shares, cooperative member distributions and the specified financial-intermediary services. Government payers must also apply the listed final-tax, Article 15/21 and other specific exclusions. Land/building rent and qualifying final construction are not the ordinary 2% class."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "pph23-no-npwp-2",
       "local_code": "pph23-no-npwp-2",
-      "rule": "Only otherwise taxable 2% Article 23 rent/service income paid by an obligated payer to a resident taxpayer or permanent establishment without NPWP. Exclude bank payments, finance leases with purchase option, non-object/final individual dividends, non-object profit shares, cooperative member distributions and the specified financial-intermediary services. Government payers must also apply the listed final-tax, Article 15/21 and other specific exclusions. Land/building rent and qualifying final construction are not the ordinary 2% class. Service-list and documentary eligibility still require the implementing regulation. This is an in-force verification snapshot, not the legal commencement date."
+      "rule": "Only otherwise taxable 2% Article 23 rent/service income paid by an obligated payer to a resident taxpayer or permanent establishment without NPWP. Exclude bank payments, finance leases with purchase option, non-object/final individual dividends, non-object profit shares, cooperative member distributions and the specified financial-intermediary services. Government payers must also apply the listed final-tax, Article 15/21 and other specific exclusions. Land/building rent and qualifying final construction are not the ordinary 2% class. The 62 services of PMK 141/2015 are in dictionaries/pph23-services.json."
     },
     {
       "semantic_code": "withholding",
@@ -2004,6 +2170,13 @@
       "treatment_id": "pph21-last-period",
       "local_code": "pph21-last-period",
       "rule": "Permanent employees and periodic pensioners, Article 8-11 and 15. Last period is December or the period employment/periodic pension stops. Annual tax minus earlier-period withholding, not Article 17 tax on December gross. Employee deductions include salary-related eligible employee-paid pension contributions and qualifying religious payments; pensioner deductions differ. PTKP eligibility/status and part-year subjective liability require the cited tests. Monthly-paid non-permanent employees remain on monthly TER."
+    },
+    {
+      "semantic_code": "withholding",
+      "treatment_id": "pph21-no-npwp",
+      "local_code": "pph21-no-npwp",
+      "local_name": "PPh 21 Tanpa NPWP",
+      "rule": "PPh 21 withheld from a recipient who has neither an NPWP nor a valid NIK. First compute the tax with the ordinary PPh 21 treatment, then apply the surcharge."
     },
     {
       "semantic_code": "standard",
@@ -2224,6 +2397,13 @@
     },
     {
       "semantic_code": "final",
+      "treatment_id": "pph4-2-treasury-bill-discount",
+      "local_code": "pph4-2-treasury-bill-discount",
+      "local_name": "PPh Final atas Diskonto SPN",
+      "rule": "Discount earned at maturity or on resale of Surat Perbendaharaan Negara. The issuer or paying agent withholds at maturity; the broker or bank withholds in the secondary market. Do not withhold for banks in Indonesia, approved pension funds, or registered mutual funds in their first five years."
+    },
+    {
+      "semantic_code": "final",
       "treatment_id": "pph4-2-dhe-sda-fx",
       "local_code": "pph4-2-dhe-sda-fx",
       "local_name": "PPh Final atas Penempatan DHE SDA (valas)",
@@ -2241,7 +2421,14 @@
       "treatment_id": "pph4-2-dividend-individual",
       "local_code": "pph4-2-dividend-individual",
       "local_name": "PPh Final atas Dividen Orang Pribadi",
-      "rule": "Dividends received by resident individuals that are not exempt through reinvestment in Indonesia. Dividends to resident companies and to non-residents follow other rules."
+      "rule": "Dividends that resident individuals receive from 2 November 2020 and do not reinvest in Indonesia as required. Dividends to resident companies and to non-residents follow other rules."
+    },
+    {
+      "semantic_code": "final",
+      "treatment_id": "pph4-2-dividend-individual-withheld",
+      "local_code": "pph4-2-dividend-individual-withheld",
+      "local_name": "PPh Final atas Dividen Orang Pribadi (dipotong)",
+      "rule": "Dividends that resident individuals received from 1 January 2009 to 1 November 2020."
     },
     {
       "semantic_code": "final",
@@ -2440,6 +2627,27 @@
       "rule": "Resident sellers on a marketplace that DJP has appointed to collect. Do not collect from individuals with yearly turnover up to IDR 500 million who filed the statement, from holders of an exemption letter, on phone credit and SIM cards, on gold and jewellery, on ride-hailing partner services, or on land and buildings."
     },
     {
+      "semantic_code": "withholding",
+      "treatment_id": "pph22-phone-credit",
+      "local_code": "pph22-phone-credit",
+      "local_name": "PPh Pasal 22 atas Penjualan Pulsa dan Kartu Perdana",
+      "rule": "Sales of phone credit and starter packs by a second-level distributor that is an appointed collector. Do not collect on payments of at most IDR 2,000,000 excluding PPN, from banks, or from buyers with a valid certificate (Surat Keterangan PPh)."
+    },
+    {
+      "semantic_code": "withholding",
+      "treatment_id": "pph22-luxury-housing",
+      "local_code": "pph22-luxury-housing",
+      "local_name": "PPh Pasal 22 atas Hunian Sangat Mewah",
+      "rule": "A house with its land, or an apartment or condominium, sold by a corporate taxpayer. Either test is enough: price above IDR 30 billion, or floor area above 400 m2 for a house or 150 m2 for an apartment."
+    },
+    {
+      "semantic_code": "withholding",
+      "treatment_id": "pph22-luxury-vehicles",
+      "local_code": "pph22-luxury-vehicles",
+      "local_name": "PPh Pasal 22 atas Kendaraan, Pesawat, dan Kapal Pesiar Sangat Mewah",
+      "rule": "Private aircraft and helicopters, and cruise ships and yachts, at any price; four-wheel passenger vehicles for fewer than 10 people above IDR 2 billion or 3,000 cc; two and three-wheel vehicles above IDR 300 million or 250 cc. The seller is a corporate taxpayer."
+    },
+    {
       "semantic_code": "standard",
       "treatment_id": "ppn-crypto-registered",
       "local_code": "ppn-crypto-registered",
@@ -2536,6 +2744,13 @@
       "local_code": "pph21-dtp",
       "local_name": "PPh 21 Ditanggung Pemerintah",
       "rule": "Employees of employers whose main KBLI is on the annex list (footwear, textiles and clothing, furniture, leather, and tourism), with fixed monthly gross pay of at most IDR 10 million, or for non-permanent workers an average of at most IDR 500,000 a day. Tourism joined on 1 October 2025."
+    },
+    {
+      "semantic_code": "withholding",
+      "treatment_id": "pph21-dtp-internship",
+      "local_code": "pph21-dtp-internship",
+      "local_name": "PPh 21 Ditanggung Pemerintah, Pemagangan Lulusan Perguruan Tinggi",
+      "rule": "Income that a government agency pays to graduates in the national internship programme (allowance, employment insurance contributions and other programme income). The intern needs an NPWP or a NIK linked to the DJP system, must meet the programme criteria, and must not receive another PPh 21 incentive."
     },
     {
       "semantic_code": "reduced",
@@ -6261,11 +6476,11 @@
       "name": "Employment withholding tax",
       "local_name": "Pajak Penghasilan Pasal 21",
       "kind": "withholding",
-      "notes": "Monthly TER percentages from PP 58/2023 annex A-C are encoded in pph21-ter-monthly-a, -b, and -c. Last-period Pasal 17 withholding is for permanent employees and pensioners. Monthly-paid non-permanent employees stay on the monthly TER through December.",
+      "notes": "Pick by recipient and pay pattern: permanent employees and pensioners use the monthly TER and then pph21-last-period; non-permanent employees paid monthly stay on the monthly TER through December. The tables are in pph21-ter-monthly-a, -b and -c.",
       "treatments": [
         {
           "id": "pph21-ter-monthly",
-          "name": "Monthly average effective rate",
+          "name": "Monthly TER, permanent employees and pensioners: choose category A, B or C",
           "local_name": "TER bulanan",
           "local_code": "ter_bulanan",
           "semantic_code": "withholding",
@@ -6335,7 +6550,7 @@
         },
         {
           "id": "pph21-ter-monthly-tidak-tetap",
-          "name": "Monthly TER for monthly-paid non-permanent employees",
+          "name": "Monthly TER, non-permanent employees paid monthly: choose category A, B or C",
           "local_name": "TER bulanan pegawai tidak tetap",
           "local_code": "ter_bulanan_tidak_tetap",
           "semantic_code": "withholding",
@@ -6386,7 +6601,7 @@
         },
         {
           "id": "pph21-ter-daily",
-          "name": "Daily average effective rate",
+          "name": "Daily TER, non-permanent employees up to IDR 2.5 million a day",
           "local_name": "TER harian",
           "local_code": "ter_harian",
           "semantic_code": "withholding",
@@ -6450,7 +6665,7 @@
         },
         {
           "id": "pph21-ter-monthly-a",
-          "name": "Monthly TER category A",
+          "name": "Monthly TER table, category A (TK/0, TK/1, K/0)",
           "local_name": "TER bulanan kategori A",
           "local_code": "ter_bulanan_a",
           "semantic_code": "withholding",
@@ -6725,7 +6940,7 @@
         },
         {
           "id": "pph21-ter-monthly-b",
-          "name": "Monthly TER category B",
+          "name": "Monthly TER table, category B (TK/2, TK/3, K/1, K/2)",
           "local_name": "TER bulanan kategori B",
           "local_code": "ter_bulanan_b",
           "semantic_code": "withholding",
@@ -6980,7 +7195,7 @@
         },
         {
           "id": "pph21-ter-monthly-c",
-          "name": "Monthly TER category C",
+          "name": "Monthly TER table, category C (K/3)",
           "local_name": "TER bulanan kategori C",
           "local_code": "ter_bulanan_c",
           "semantic_code": "withholding",
@@ -7240,7 +7455,7 @@
         },
         {
           "id": "pph21-annual",
-          "name": "Article 17 annual layers",
+          "name": "Article 17 layers on annual taxable income",
           "local_name": "Tarif Pasal 17 ayat (1) huruf a",
           "local_code": "pasal_17",
           "semantic_code": "withholding",
@@ -7361,7 +7576,7 @@
         },
         {
           "id": "pph21-daily-high",
-          "name": "PMK 168 Article 17: daily-high",
+          "name": "Non-permanent employees above IDR 2.5 million a day: Article 17 on half of gross",
           "local_code": "pph21-daily-high",
           "semantic_code": "withholding",
           "notes": "Non-monthly non-permanent employees whose daily gross exceeds IDR 2,500,000 under Article 12(2)(b) and 16(2)(b). This is not an extension of the 0.5% daily TER band and not the monthly-paid employee path. Apply Article 7 income exclusions first. The resolver provides the schedule and does not calculate withholding.",
@@ -7438,13 +7653,18 @@
             "notes": "Official instrument text checked; treatment selection remains conditional on the cited scope and exclusions."
           },
           "chargeability": "withheld",
+          "collection": {
+            "method": "withholding",
+            "interim": true,
+            "reconciled_annually": true
+          },
           "authority_codes": [
             "411121"
           ]
         },
         {
           "id": "pph21-non-employee",
-          "name": "PMK 168 Article 17: non-employee",
+          "name": "Individuals who are not employees (Bukan Pegawai): Article 17 on half of gross",
           "local_code": "pph21-non-employee",
           "semantic_code": "withholding",
           "notes": "Resident individuals classified as Bukan Pegawai under Article 3(1)(e), not companies paid for services. For catering, gross is the full payment; for other services, worker compensation, materials and third-party payments are excluded only if separable and supported by the specified contracts/payroll/invoices. Otherwise use the full receipt. Apply Article 7 income exclusions first. The resolver provides the schedule and does not calculate withholding.",
@@ -7521,13 +7741,18 @@
             "notes": "Official instrument text checked; treatment selection remains conditional on the cited scope and exclusions."
           },
           "chargeability": "withheld",
+          "collection": {
+            "method": "withholding",
+            "interim": true,
+            "reconciled_annually": true
+          },
           "authority_codes": [
             "411121"
           ]
         },
         {
           "id": "pph21-event-participant",
-          "name": "PMK 168 Article 17: event-participant",
+          "name": "Event participants: Article 17 on gross",
           "local_code": "pph21-event-participant",
           "semantic_code": "withholding",
           "notes": "Participants under Article 3(1)(f) and 12(6); the payment must be treated whole and not artificially split. Distinguish an employee participating in an employer activity, whose payment is employee income. Apply Article 7 income exclusions first. The resolver provides the schedule and does not calculate withholding.",
@@ -7604,13 +7829,18 @@
             "notes": "Official instrument text checked; treatment selection remains conditional on the cited scope and exclusions."
           },
           "chargeability": "withheld",
+          "collection": {
+            "method": "withholding",
+            "interim": true,
+            "reconciled_annually": true
+          },
           "authority_codes": [
             "411121"
           ]
         },
         {
           "id": "pph21-employee-pension-withdrawal",
-          "name": "PMK 168 Article 17: employee-pension-withdrawal",
+          "name": "Pension withdrawal by a current employee: Article 17 on gross",
           "local_code": "pph21-employee-pension-withdrawal",
           "semantic_code": "withholding",
           "notes": "Pension-program participants still employed, Article 3(1)(g), 5(1)(g), 12(7) and 16(5). Limited to the specified withdrawal by a participant still an employee; not ordinary periodic pension or severance tax. Apply Article 7 income exclusions first. The resolver provides the schedule and does not calculate withholding.",
@@ -7687,13 +7917,18 @@
             "notes": "Official instrument text checked; treatment selection remains conditional on the cited scope and exclusions."
           },
           "chargeability": "withheld",
+          "collection": {
+            "method": "withholding",
+            "interim": true,
+            "reconciled_annually": true
+          },
           "authority_codes": [
             "411121"
           ]
         },
         {
           "id": "pph21-former-employee",
-          "name": "PMK 168 Article 17: former-employee",
+          "name": "Bonuses and similar payments to former employees: Article 17 on gross",
           "local_code": "pph21-former-employee",
           "semantic_code": "withholding",
           "notes": "Former employees under Article 3(1)(h), 5(1)(h), 12(8) and 16(6): irregular production payments, tantiem, gratuities, bonuses and similar payments. Not all retirement/severance receipts. Apply Article 7 income exclusions first. The resolver provides the schedule and does not calculate withholding.",
@@ -7770,13 +8005,18 @@
             "notes": "Official instrument text checked; treatment selection remains conditional on the cited scope and exclusions."
           },
           "chargeability": "withheld",
+          "collection": {
+            "method": "withholding",
+            "interim": true,
+            "reconciled_annually": true
+          },
           "authority_codes": [
             "411121"
           ]
         },
         {
           "id": "pph21-irregular-commissioner",
-          "name": "Monthly TER for irregular commissioners/supervisors",
+          "name": "Commissioners and supervisors with irregular pay: monthly TER",
           "local_code": "pph21-irregular-commissioner",
           "semantic_code": "withholding",
           "notes": "Commissioners or supervisory board members receiving irregular income under Article 3(1)(c), 12(1) and 16(1). This distinct class uses monthly TER; do not infer the permanent-employee last-period reconciliation for this payment.",
@@ -7813,13 +8053,18 @@
             "notes": "Official instrument text checked; treatment selection remains conditional on the cited scope and exclusions."
           },
           "chargeability": "withheld",
+          "collection": {
+            "method": "withholding",
+            "interim": true,
+            "reconciled_annually": true
+          },
           "authority_codes": [
             "411121"
           ]
         },
         {
           "id": "pph21-last-period",
-          "name": "Permanent employee/pensioner last-period reconciliation",
+          "name": "Permanent employees and pensioners, last tax period: annual tax less tax already withheld",
           "local_code": "pph21-last-period",
           "semantic_code": "withholding",
           "notes": "Permanent employees and periodic pensioners, Article 8-11 and 15. Last period is December or the period employment/periodic pension stops. Annual tax minus earlier-period withholding, not Article 17 tax on December gross. Employee deductions include salary-related eligible employee-paid pension contributions and qualifying religious payments; pensioner deductions differ. PTKP eligibility/status and part-year subjective liability require the cited tests. Monthly-paid non-permanent employees remain on monthly TER.",
@@ -7913,6 +8158,17 @@
               "name": "PTKP, taxpayer",
               "value": "54000000",
               "unit": "IDR",
+              "effective_from": "2016-01-01",
+              "legal_citations": [
+                {
+                  "title": "PMK 101/PMK.010/2016",
+                  "instrument": "PMK 101/PMK.010/2016",
+                  "url": "https://fiskal.kemenkeu.go.id/files/peraturan/file/PMK1010102016.pdf",
+                  "pinpoint": "Pasal 1 dan 3: berlaku mulai Tahun Pajak 2016",
+                  "publisher": "Kementerian Keuangan",
+                  "instrument_id": "pmk-101-010-2016"
+                }
+              ],
               "notes": "Per year. PMK 101/PMK.010/2016 Pasal 1, from tax year 2016. The amounts were IDR 36,000,000 in 2015 and IDR 24,300,000 in 2013 and 2014."
             },
             {
@@ -7920,6 +8176,17 @@
               "name": "PTKP, addition for a married taxpayer",
               "value": "4500000",
               "unit": "IDR",
+              "effective_from": "2016-01-01",
+              "legal_citations": [
+                {
+                  "title": "PMK 101/PMK.010/2016",
+                  "instrument": "PMK 101/PMK.010/2016",
+                  "url": "https://fiskal.kemenkeu.go.id/files/peraturan/file/PMK1010102016.pdf",
+                  "pinpoint": "Pasal 1 dan 3: berlaku mulai Tahun Pajak 2016",
+                  "publisher": "Kementerian Keuangan",
+                  "instrument_id": "pmk-101-010-2016"
+                }
+              ],
               "notes": "Per year. IDR 3,000,000 in 2015 and IDR 2,025,000 in 2013 and 2014."
             },
             {
@@ -7927,6 +8194,17 @@
               "name": "PTKP, addition when the wife's income is combined",
               "value": "54000000",
               "unit": "IDR",
+              "effective_from": "2016-01-01",
+              "legal_citations": [
+                {
+                  "title": "PMK 101/PMK.010/2016",
+                  "instrument": "PMK 101/PMK.010/2016",
+                  "url": "https://fiskal.kemenkeu.go.id/files/peraturan/file/PMK1010102016.pdf",
+                  "pinpoint": "Pasal 1 dan 3: berlaku mulai Tahun Pajak 2016",
+                  "publisher": "Kementerian Keuangan",
+                  "instrument_id": "pmk-101-010-2016"
+                }
+              ],
               "notes": "Per year."
             },
             {
@@ -7934,6 +8212,17 @@
               "name": "PTKP, addition for each dependant, at most three",
               "value": "4500000",
               "unit": "IDR",
+              "effective_from": "2016-01-01",
+              "legal_citations": [
+                {
+                  "title": "PMK 101/PMK.010/2016",
+                  "instrument": "PMK 101/PMK.010/2016",
+                  "url": "https://fiskal.kemenkeu.go.id/files/peraturan/file/PMK1010102016.pdf",
+                  "pinpoint": "Pasal 1 dan 3: berlaku mulai Tahun Pajak 2016",
+                  "publisher": "Kementerian Keuangan",
+                  "instrument_id": "pmk-101-010-2016"
+                }
+              ],
               "notes": "Per year. Status codes with totals are in dictionaries/ptkp-status.json."
             }
           ],
@@ -7947,8 +8236,69 @@
           }
         },
         {
+          "id": "pph21-no-npwp",
+          "name": "PPh 21 for a recipient without a tax number: ordinary tax plus 20%",
+          "local_name": "PPh 21 Tanpa NPWP",
+          "local_code": "pph21-no-npwp",
+          "semantic_code": "withholding",
+          "chargeability": "withheld",
+          "collection": {
+            "method": "withholding",
+            "interim": true,
+            "reconciled_annually": true
+          },
+          "notes": "The surcharge is still in the law. A valid NIK counts as a tax number: DJP states that the ordinary rate applies when the NIK is valid, and that a withholding slip can only be issued with a valid NPWP or NIK.",
+          "parameters": [
+            {
+              "id": "no-npwp-surcharge",
+              "name": "Surcharge on the ordinary PPh 21",
+              "value": "0.20",
+              "notes": "Multiply the ordinary tax by 1.2."
+            }
+          ],
+          "rates": [
+            {
+              "id": "pph21-no-npwp-20090101",
+              "effective_from": "2009-01-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "formula",
+                "base_formula": "1.2 * the PPh 21 computed at the ordinary rate",
+                "notes": "The surcharge is 20% of the tax, not 20 percentage points."
+              },
+              "legal_citations": [
+                {
+                  "title": "UU 36/2008",
+                  "instrument": "UU 36/2008, Pasal 21 ayat (5a) UU PPh",
+                  "url": "https://jdih.kemenkeu.go.id/fulltext/2008/36tahun2008uu.htm",
+                  "pinpoint": "tarif lebih tinggi 20% daripada tarif bagi yang memiliki NPWP; berlaku 1 Januari 2009",
+                  "publisher": "Kementerian Keuangan",
+                  "instrument_id": "uu-36-2008"
+                },
+                {
+                  "title": "FAQ terkait NIK-NPWP",
+                  "instrument": "FAQ terkait NIK-NPWP",
+                  "url": "https://www.pajak.go.id/system/files/2023-12/FAQ%20Terkait%20NIK-NPWP_0.pdf",
+                  "pinpoint": "Nomor 4, 42 dan 75: tarif normal sepanjang NIK valid",
+                  "publisher": "Direktorat Jenderal Pajak"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in the official instrument text through a text extraction of the document."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in the official instrument text through a text extraction of the document."
+          }
+        },
+        {
           "id": "pph21-dtp",
-          "name": "PPh 21 borne by the government for labour-intensive sectors",
+          "name": "PPh 21 borne by the government: employees in listed industries and tourism",
           "local_name": "PPh 21 Ditanggung Pemerintah",
           "local_code": "pph21-dtp",
           "semantic_code": "withholding",
@@ -8043,6 +8393,52 @@
             "reviewed_on": "2026-12-29",
             "notes": "Read in the official instrument text through a text extraction of the PDF."
           }
+        },
+        {
+          "id": "pph21-dtp-internship",
+          "name": "PPh 21 borne by the government: graduate internship programme",
+          "local_name": "PPh 21 Ditanggung Pemerintah, Pemagangan Lulusan Perguruan Tinggi",
+          "local_code": "pph21-dtp-internship",
+          "semantic_code": "withholding",
+          "chargeability": "withheld",
+          "collection": {
+            "method": "withholding"
+          },
+          "notes": "This is not a 0% rate: the tax exists and the state pays it. The government agency that pays the allowance computes the tax, pays it to the intern in cash, and reports each month. That cash is not taxable income. PMK 6/2026 was promulgated on 19 February 2026 and covers earlier periods from October 2025. It names no deposit code.",
+          "rates": [
+            {
+              "id": "pph21-dtp-internship-20251001",
+              "effective_from": "2025-10-01",
+              "effective_to": "2026-12-31",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "formula",
+                "base_formula": "Article 17(1)(a) rates on the gross income: allowance plus work-accident and death insurance contributions paid by the government",
+                "notes": "The annex example uses the 5% layer."
+              },
+              "legal_citations": [
+                {
+                  "title": "PMK 6/2026",
+                  "instrument": "PMK 6/2026",
+                  "url": "https://peraturan.go.id/files/permenkeu-no-6+-tahun-2026.pdf",
+                  "pinpoint": "Pasal 2-6 dan Lampiran huruf A: Masa Pajak Oktober 2025 sampai dengan Desember 2026",
+                  "publisher": "Kementerian Keuangan",
+                  "instrument_id": "pmk-6-2026"
+                }
+              ],
+              "notes": "No regulation for 2027 had been found on 30 December 2026.",
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in the official instrument text through a text extraction of the document."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in the official instrument text through a text extraction of the document."
+          }
         }
       ]
     },
@@ -8051,11 +8447,11 @@
       "name": "Article 22 withholding",
       "local_name": "Pajak Penghasilan Pasal 22",
       "kind": "withholding",
-      "notes": "PMK 51/2025 base-rate classes from 1 August 2025. Specific collector, annex membership, Article 4 exceptions and finality must be determined before selecting a treatment. Other Article 22 regimes and earlier numeric histories remain absent.",
+      "notes": "Pick by goods, collector and buyer; each treatment says whether the collection is final or creditable. The general pph22 row has no rate.",
       "treatments": [
         {
           "id": "pph22",
-          "name": "Article 22",
+          "name": "Article 22, general category without a rate",
           "local_name": "PPh Pasal 22",
           "local_code": "pph_22",
           "semantic_code": "withholding",
@@ -8096,10 +8492,11 @@
         },
         {
           "id": "pph22-import-listed-10",
-          "name": "Listed import goods, annex class 10%",
+          "name": "Import of listed goods, 10% annex",
           "local_code": "pph22-import-listed-10",
           "semantic_code": "withholding",
-          "notes": "Only the specific goods in the Article 13 annex class subject to 10%, with or without API. Annex tariff-line membership must be verified externally. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
+          "chargeability": "withheld",
+          "notes": "Only the specific goods in the Article 13 annex class subject to 10%, with or without API. Annex tariff-line membership must be verified externally. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
           "rates": [
             {
               "id": "pph22-import-listed-10-20250801",
@@ -8140,10 +8537,11 @@
         },
         {
           "id": "pph22-import-listed-75",
-          "name": "Other listed import goods, annex class 7.5%",
+          "name": "Import of listed goods, 7.5% annex",
           "local_code": "pph22-import-listed-75",
           "semantic_code": "withholding",
-          "notes": "Only the other specific annex goods subject to 7.5%, with or without API. Do not treat this as the general import rate. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
+          "chargeability": "withheld",
+          "notes": "Only the other specific annex goods subject to 7.5%, with or without API. Do not treat this as the general import rate. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
           "rates": [
             {
               "id": "pph22-import-listed-75-20250801",
@@ -8184,10 +8582,11 @@
         },
         {
           "id": "pph22-import-food-api",
-          "name": "Soybeans, wheat and wheat flour with API",
+          "name": "Import of soybeans, wheat and wheat flour, importer with API",
           "local_code": "pph22-import-food-api",
           "semantic_code": "withholding",
-          "notes": "Only soybeans, wheat and wheat flour in the cited annex with API; without API use the specifically scoped 7.5% treatment. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
+          "chargeability": "withheld",
+          "notes": "Only soybeans, wheat and wheat flour in the cited annex with API; without API use the specifically scoped 7.5% treatment. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
           "rates": [
             {
               "id": "pph22-import-food-api-20250801",
@@ -8228,10 +8627,11 @@
         },
         {
           "id": "pph22-import-gold",
-          "name": "Gold-bar imports",
+          "name": "Import of gold bars",
           "local_code": "pph22-import-gold",
           "semantic_code": "withholding",
-          "notes": "Gold bars in the annex, with or without API. Apply exemption/transition documents including Article 14 where relevant. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
+          "chargeability": "withheld",
+          "notes": "Gold bars in the annex, with or without API. Apply exemption/transition documents including Article 14 where relevant. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
           "rates": [
             {
               "id": "pph22-import-gold-20250801",
@@ -8272,10 +8672,11 @@
         },
         {
           "id": "pph22-import-other-api",
-          "name": "Residual goods imported with API",
+          "name": "Import of other goods, importer with API",
           "local_code": "pph22-import-other-api",
           "semantic_code": "withholding",
-          "notes": "Goods with API other than the listed 10%, listed 7.5%, named food and gold-bar classes. Do not apply before excluding all four prior classes. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
+          "chargeability": "withheld",
+          "notes": "Goods with API other than the listed 10%, listed 7.5%, named food and gold-bar classes. Do not apply before excluding all four prior classes. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
           "rates": [
             {
               "id": "pph22-import-other-api-20250801",
@@ -8316,10 +8717,11 @@
         },
         {
           "id": "pph22-import-no-api",
-          "name": "Named food and residual goods without API",
+          "name": "Import of other goods and listed foods, importer without API",
           "local_code": "pph22-import-no-api",
           "semantic_code": "withholding",
-          "notes": "Only Article 3(1)(a)(1)(c) and (e) goods without API. Gold retains its own 0.25% class; listed 10%/7.5% classes retain theirs. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
+          "chargeability": "withheld",
+          "notes": "Only Article 3(1)(a)(1)(c) and (e) goods without API. Gold retains its own 0.25% class; listed 10%/7.5% classes retain theirs. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
           "rates": [
             {
               "id": "pph22-import-no-api-20250801",
@@ -8360,10 +8762,11 @@
         },
         {
           "id": "pph22-auction",
-          "name": "Uncontrolled goods auction",
+          "name": "Auction of goods not claimed at customs",
           "local_code": "pph22-auction",
           "semantic_code": "withholding",
-          "notes": "Barang tidak dikuasai; use auction selling price, not the customs import value. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
+          "chargeability": "withheld",
+          "notes": "Barang tidak dikuasai; use auction selling price, not the customs import value. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
           "rates": [
             {
               "id": "pph22-auction-20250801",
@@ -8404,10 +8807,11 @@
         },
         {
           "id": "pph22-mineral-export",
-          "name": "Specified mining commodity exports",
+          "name": "Export of coal and minerals",
           "local_code": "pph22-mineral-export",
           "semantic_code": "withholding",
-          "notes": "Only annex coal, metal-mineral and non-metal-mineral exports by exporters other than taxpayers under the excluded mining cooperation agreements/contracts of work. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
+          "chargeability": "withheld",
+          "notes": "Only annex coal, metal-mineral and non-metal-mineral exports by exporters other than taxpayers under the excluded mining cooperation agreements/contracts of work. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
           "rates": [
             {
               "id": "pph22-mineral-export-20250801",
@@ -8448,10 +8852,11 @@
         },
         {
           "id": "pph22-government-goods",
-          "name": "Government goods purchases",
+          "name": "Goods bought by government bodies",
           "local_code": "pph22-government-goods",
           "semantic_code": "withholding",
-          "notes": "Government goods purchases under Article 2(1)(b). Article 4(1)(e)(1) excludes payments at most IDR 2 million excluding VAT only when not split from a larger transaction, government credit-card purchases and its other listed cases including qualifying UMKM certificates. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
+          "chargeability": "withheld",
+          "notes": "Government goods purchases under Article 2(1)(b). Article 4(1)(e)(1) excludes payments at most IDR 2 million excluding VAT only when not split from a larger transaction, government credit-card purchases and its other listed cases including qualifying UMKM certificates. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
           "rates": [
             {
               "id": "pph22-government-goods-20250801",
@@ -8492,10 +8897,11 @@
         },
         {
           "id": "pph22-specified-body-goods",
-          "name": "Specified bodies goods/material purchases",
+          "name": "Goods and materials bought by appointed companies",
           "local_code": "pph22-specified-body-goods",
           "semantic_code": "withholding",
-          "notes": "Purchases by the bodies actually named/described in Article 2(1)(c), not all businesses. Apply the unsplit at-most-IDR-10-million exclusion and special raw-material/bullion rules under Article 3(4)-(5). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
+          "chargeability": "withheld",
+          "notes": "Purchases by the bodies actually named/described in Article 2(1)(c), not all businesses. Apply the unsplit at-most-IDR-10-million exclusion and special raw-material/bullion rules under Article 3(4)-(5). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
           "rates": [
             {
               "id": "pph22-specified-body-goods-20250801",
@@ -8536,10 +8942,11 @@
         },
         {
           "id": "pph22-cement",
-          "name": "Cement producer sales to domestic distributors",
+          "name": "Cement sold by producers to distributors",
           "local_code": "pph22-cement",
           "semantic_code": "withholding",
-          "notes": "All cement types sold by cement-industry businesses to domestic distributors, under Article 2(1)(d). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
+          "chargeability": "withheld",
+          "notes": "All cement types sold by cement-industry businesses to domestic distributors, under Article 2(1)(d). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
           "rates": [
             {
               "id": "pph22-cement-20250801",
@@ -8580,10 +8987,11 @@
         },
         {
           "id": "pph22-paper",
-          "name": "Paper producer sales to domestic distributors",
+          "name": "Paper sold by producers to distributors",
           "local_code": "pph22-paper",
           "semantic_code": "withholding",
-          "notes": "Paper sold by paper-industry businesses to domestic distributors, under Article 2(1)(d). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
+          "chargeability": "withheld",
+          "notes": "Paper sold by paper-industry businesses to domestic distributors, under Article 2(1)(d). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
           "rates": [
             {
               "id": "pph22-paper-20250801",
@@ -8624,10 +9032,11 @@
         },
         {
           "id": "pph22-steel",
-          "name": "Steel producer sales to domestic distributors",
+          "name": "Steel sold by producers to distributors",
           "local_code": "pph22-steel",
           "semantic_code": "withholding",
-          "notes": "Steel sold by steel-industry businesses to domestic distributors, under Article 2(1)(d). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
+          "chargeability": "withheld",
+          "notes": "Steel sold by steel-industry businesses to domestic distributors, under Article 2(1)(d). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
           "rates": [
             {
               "id": "pph22-steel-20250801",
@@ -8668,10 +9077,11 @@
         },
         {
           "id": "pph22-automotive",
-          "name": "Automotive producer sales to domestic distributors",
+          "name": "Vehicles sold by producers to distributors",
           "local_code": "pph22-automotive",
           "semantic_code": "withholding",
-          "notes": "Motor vehicles with two or more wheels, excluding heavy equipment, sold by automotive-industry businesses to domestic distributors. Check Article 4(1)(f) to avoid duplicate luxury-goods collection. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
+          "chargeability": "withheld",
+          "notes": "Motor vehicles with two or more wheels, excluding heavy equipment, sold by automotive-industry businesses to domestic distributors. Check Article 4(1)(f) to avoid duplicate luxury-goods collection. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
           "rates": [
             {
               "id": "pph22-automotive-20250801",
@@ -8712,10 +9122,11 @@
         },
         {
           "id": "pph22-medicines",
-          "name": "Pharmaceutical producer sales to domestic distributors",
+          "name": "Medicines sold by producers to distributors",
           "local_code": "pph22-medicines",
           "semantic_code": "withholding",
-          "notes": "All medicines sold by pharmaceutical-industry businesses to domestic distributors. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
+          "chargeability": "withheld",
+          "notes": "All medicines sold by pharmaceutical-industry businesses to domestic distributors. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
           "rates": [
             {
               "id": "pph22-medicines-20250801",
@@ -8756,10 +9167,11 @@
         },
         {
           "id": "pph22-vehicle-agents",
-          "name": "Brand-holder/agent/importer motor vehicle sales",
+          "name": "Motor vehicles sold by brand agents and importers",
           "local_code": "pph22-vehicle-agents",
           "semantic_code": "withholding",
-          "notes": "Domestic motor vehicle sales by ATPM, APM or general motor-vehicle importers, excluding heavy equipment. Check the Article 4(1)(f) anti-duplication exclusion. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
+          "chargeability": "withheld",
+          "notes": "Domestic motor vehicle sales by ATPM, APM or general motor-vehicle importers, excluding heavy equipment. Check the Article 4(1)(f) anti-duplication exclusion. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
           "rates": [
             {
               "id": "pph22-vehicle-agents-20250801",
@@ -8800,10 +9212,11 @@
         },
         {
           "id": "pph22-raw-agri",
-          "name": "Unmanufactured forestry/agricultural materials",
+          "name": "Raw farm, forest and fishery materials bought by industry or exporters",
           "local_code": "pph22-raw-agri",
           "semantic_code": "withholding",
-          "notes": "Industrial businesses/exporters buying forestry, plantation, agricultural, livestock or fishery materials not yet through industrial manufacture for their industry/export. Article 4(1)(e)(6) excludes total purchases at most IDR 20 million excluding VAT in one tax period, not a per-invoice limit. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
+          "chargeability": "withheld",
+          "notes": "Industrial businesses/exporters buying forestry, plantation, agricultural, livestock or fishery materials not yet through industrial manufacture for their industry/export. Article 4(1)(e)(6) excludes total purchases at most IDR 20 million excluding VAT in one tax period, not a per-invoice limit. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
           "rates": [
             {
               "id": "pph22-raw-agri-20250801",
@@ -8844,10 +9257,11 @@
         },
         {
           "id": "pph22-mineral-purchase",
-          "name": "Mining commodity purchases from permit holders",
+          "name": "Coal and minerals bought from permit holders",
           "local_code": "pph22-mineral-purchase",
           "semantic_code": "withholding",
-          "notes": "Industry/business purchases of coal, metal minerals or non-metal minerals from mining-permit holders. Apply Article 4(1)(e)(7) where collection already occurred under the specified-body purchase rule. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
+          "chargeability": "withheld",
+          "notes": "Industry/business purchases of coal, metal minerals or non-metal minerals from mining-permit holders. Apply Article 4(1)(e)(7) where collection already occurred under the specified-body purchase rule. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
           "rates": [
             {
               "id": "pph22-mineral-purchase-20250801",
@@ -8888,10 +9302,11 @@
         },
         {
           "id": "pph22-bullion-purchase",
-          "name": "Licensed bullion institution gold-bar purchases",
+          "name": "Gold bars bought by a licensed bullion institution",
           "local_code": "pph22-bullion-purchase",
           "semantic_code": "withholding",
-          "notes": "Gold-bar purchases by OJK-licensed bullion financial institutions. Article 4(1)(e)(8) excludes payments at most IDR 10 million excluding VAT only when not split from a larger transaction. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
+          "chargeability": "withheld",
+          "notes": "Gold-bar purchases by OJK-licensed bullion financial institutions. Article 4(1)(e)(8) excludes payments at most IDR 10 million excluding VAT only when not split from a larger transaction. Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
           "rates": [
             {
               "id": "pph22-bullion-purchase-20250801",
@@ -8932,10 +9347,11 @@
         },
         {
           "id": "pph22-fuel-pertamina-spbu-agent",
-          "name": "Fuel to SPBU sourcing from Pertamina/group to agents",
+          "name": "Fuel to a Pertamina-supplied station, buyer is an agent (final)",
           "local_code": "pph22-fuel-pertamina-spbu-agent",
           "semantic_code": "final",
-          "notes": "Fuel sales by producers/importers to SPBU selling fuel bought from PT Pertamina (Persero) or its subsidiary. Only when the buyer is a distributor/agent (penyalur/agen); collection is final under Article 10(2)(a). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
+          "chargeability": "final_withheld",
+          "notes": "Fuel sales by producers/importers to SPBU selling fuel bought from PT Pertamina (Persero) or its subsidiary. Only when the buyer is a distributor/agent (penyalur/agen); collection is final under Article 10(2)(a). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
           "rates": [
             {
               "id": "pph22-fuel-pertamina-spbu-agent-20250801",
@@ -8976,10 +9392,11 @@
         },
         {
           "id": "pph22-fuel-pertamina-spbu-nonagent",
-          "name": "Fuel to SPBU sourcing from Pertamina/group to non-agents",
+          "name": "Fuel to a Pertamina-supplied station, buyer is not an agent",
           "local_code": "pph22-fuel-pertamina-spbu-nonagent",
           "semantic_code": "withholding",
-          "notes": "Fuel sales by producers/importers to SPBU selling fuel bought from PT Pertamina (Persero) or its subsidiary. Only when the buyer is not a distributor/agent; collection is creditable/non-final under Article 10(2)(b). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
+          "chargeability": "withheld",
+          "notes": "Fuel sales by producers/importers to SPBU selling fuel bought from PT Pertamina (Persero) or its subsidiary. Only when the buyer is not a distributor/agent; collection is creditable/non-final under Article 10(2)(b). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
           "rates": [
             {
               "id": "pph22-fuel-pertamina-spbu-nonagent-20250801",
@@ -9020,10 +9437,11 @@
         },
         {
           "id": "pph22-fuel-other-spbu-agent",
-          "name": "Fuel to SPBU sourcing outside Pertamina/group to agents",
+          "name": "Fuel to a station supplied by others, buyer is an agent (final)",
           "local_code": "pph22-fuel-other-spbu-agent",
           "semantic_code": "final",
-          "notes": "Fuel sales by producers/importers to SPBU selling fuel bought outside PT Pertamina (Persero) and its subsidiaries. Only when the buyer is a distributor/agent (penyalur/agen); collection is final under Article 10(2)(a). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
+          "chargeability": "final_withheld",
+          "notes": "Fuel sales by producers/importers to SPBU selling fuel bought outside PT Pertamina (Persero) and its subsidiaries. Only when the buyer is a distributor/agent (penyalur/agen); collection is final under Article 10(2)(a). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
           "rates": [
             {
               "id": "pph22-fuel-other-spbu-agent-20250801",
@@ -9064,10 +9482,11 @@
         },
         {
           "id": "pph22-fuel-other-spbu-nonagent",
-          "name": "Fuel to SPBU sourcing outside Pertamina/group to non-agents",
+          "name": "Fuel to a station supplied by others, buyer is not an agent",
           "local_code": "pph22-fuel-other-spbu-nonagent",
           "semantic_code": "withholding",
-          "notes": "Fuel sales by producers/importers to SPBU selling fuel bought outside PT Pertamina (Persero) and its subsidiaries. Only when the buyer is not a distributor/agent; collection is creditable/non-final under Article 10(2)(b). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
+          "chargeability": "withheld",
+          "notes": "Fuel sales by producers/importers to SPBU selling fuel bought outside PT Pertamina (Persero) and its subsidiaries. Only when the buyer is not a distributor/agent; collection is creditable/non-final under Article 10(2)(b). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
           "rates": [
             {
               "id": "pph22-fuel-other-spbu-nonagent-20250801",
@@ -9108,10 +9527,11 @@
         },
         {
           "id": "pph22-fuel-other-agent",
-          "name": "Fuel to parties other than the specified SPBU classes to agents",
+          "name": "Fuel to buyers other than stations, buyer is an agent (final)",
           "local_code": "pph22-fuel-other-agent",
           "semantic_code": "final",
-          "notes": "Fuel sales by producers/importers to parties other than the two specified SPBU classes. Only when the buyer is a distributor/agent (penyalur/agen); collection is final under Article 10(2)(a). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
+          "chargeability": "final_withheld",
+          "notes": "Fuel sales by producers/importers to parties other than the two specified SPBU classes. Only when the buyer is a distributor/agent (penyalur/agen); collection is final under Article 10(2)(a). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
           "rates": [
             {
               "id": "pph22-fuel-other-agent-20250801",
@@ -9152,10 +9572,11 @@
         },
         {
           "id": "pph22-fuel-other-nonagent",
-          "name": "Fuel to parties other than the specified SPBU classes to non-agents",
+          "name": "Fuel to buyers other than stations, buyer is not an agent",
           "local_code": "pph22-fuel-other-nonagent",
           "semantic_code": "withholding",
-          "notes": "Fuel sales by producers/importers to parties other than the two specified SPBU classes. Only when the buyer is not a distributor/agent; collection is creditable/non-final under Article 10(2)(b). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
+          "chargeability": "withheld",
+          "notes": "Fuel sales by producers/importers to parties other than the two specified SPBU classes. Only when the buyer is not a distributor/agent; collection is creditable/non-final under Article 10(2)(b). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
           "rates": [
             {
               "id": "pph22-fuel-other-nonagent-20250801",
@@ -9196,10 +9617,11 @@
         },
         {
           "id": "pph22-gas-agent",
-          "name": "Fuel gas sales to agents",
+          "name": "Fuel gas, buyer is an agent (final)",
           "local_code": "pph22-gas-agent",
           "semantic_code": "final",
-          "notes": "Fuel gas sales by producers/importers. Only when the buyer is a distributor/agent (penyalur/agen); collection is final under Article 10(2)(a). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
+          "chargeability": "final_withheld",
+          "notes": "Fuel gas sales by producers/importers. Only when the buyer is a distributor/agent (penyalur/agen); collection is final under Article 10(2)(a). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
           "rates": [
             {
               "id": "pph22-gas-agent-20250801",
@@ -9240,10 +9662,11 @@
         },
         {
           "id": "pph22-gas-nonagent",
-          "name": "Fuel gas sales to non-agents",
+          "name": "Fuel gas, buyer is not an agent",
           "local_code": "pph22-gas-nonagent",
           "semantic_code": "withholding",
-          "notes": "Fuel gas sales by producers/importers. Only when the buyer is not a distributor/agent; collection is creditable/non-final under Article 10(2)(b). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
+          "chargeability": "withheld",
+          "notes": "Fuel gas sales by producers/importers. Only when the buyer is not a distributor/agent; collection is creditable/non-final under Article 10(2)(b). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
           "rates": [
             {
               "id": "pph22-gas-nonagent-20250801",
@@ -9284,10 +9707,11 @@
         },
         {
           "id": "pph22-lubricants",
-          "name": "Lubricant sales",
+          "name": "Lubricants sold by producers and importers",
           "local_code": "pph22-lubricants",
           "semantic_code": "withholding",
-          "notes": "Lubricant sales by producers/importers. Unlike fuel/gas to agents, lubricant collection is non-final for all these buyers under Article 10(3). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts and special regimes outside PMK 51 are not encoded. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
+          "chargeability": "withheld",
+          "notes": "Lubricant sales by producers/importers. Unlike fuel/gas to agents, lubricant collection is non-final for all these buyers under Article 10(3). Apply Article 4 exclusions and required exemption documents first. Amounts are base rates for the ordinary taxpayer-identification case; no-NPWP uplifts are not encoded, and rules outside PMK 51 have their own treatments. The date-only resolver does not select a goods class, collector or exemption. Earlier numeric Article 22 histories are not reconstructed.",
           "rates": [
             {
               "id": "pph22-lubricants-20250801",
@@ -9571,7 +9995,7 @@
             "interim": true,
             "reconciled_annually": true
           },
-          "notes": "Creditable, not final. The selling business collects. Gold bars sold to Bank Indonesia or through the physical digital gold market are also outside, and from 1 August 2025 so are bars sold to licensed bullion institutions. Bullion purchases and gold imports are pph22-bullion-purchase and pph22-import-gold.",
+          "notes": "Creditable, not final. The selling business collects, but not on sales to final consumers. Nor on gold bars sold to Bank Indonesia or through the physical digital gold market, or, from 1 August 2025, to licensed bullion institutions. Bullion purchases and gold imports are pph22-bullion-purchase and pph22-import-gold.",
           "rates": [
             {
               "id": "pph22-gold-sale-20230501",
@@ -9674,6 +10098,215 @@
             "reviewed_on": "2026-12-29",
             "notes": "Rate, base and exclusions were read in the official text. The start of collection rests on news reports of the DJP announcement."
           }
+        },
+        {
+          "id": "pph22-phone-credit",
+          "name": "Phone credit and starter packs sold by a second-level distributor",
+          "local_name": "PPh Pasal 22 atas Penjualan Pulsa dan Kartu Perdana",
+          "local_code": "pph22-phone-credit",
+          "semantic_code": "withholding",
+          "chargeability": "withheld",
+          "collection": {
+            "method": "withholding",
+            "interim": true,
+            "reconciled_annually": true
+          },
+          "notes": "Creditable, not final. Due when payment is received, deposits included. The rate doubles for a buyer without NPWP (Pasal 18 ayat (3)). Fees for selling tokens and vouchers fall under PPh 23 at 2% instead (Pasal 19).",
+          "parameters": [
+            {
+              "id": "payment-exception",
+              "name": "Payment not above which nothing is collected",
+              "value": "2000000",
+              "unit": "IDR",
+              "notes": "Excluding PPN. Pasal 18 ayat (6)."
+            }
+          ],
+          "rates": [
+            {
+              "id": "pph22-phone-credit-20210201",
+              "effective_from": "2021-02-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.005",
+                "base_formula": "Amount billed to the next distributor, or the selling price for direct sales to customers"
+              },
+              "legal_citations": [
+                {
+                  "title": "PMK 6/PMK.03/2021",
+                  "instrument": "PMK 6/PMK.03/2021",
+                  "url": "https://jdih.kemenkeu.go.id/api/download/9ac38d51-3b80-4dfd-a5e3-75a444bc49cc/6~PMK.03~2021Per.pdf",
+                  "pinpoint": "Pasal 18 dan 21: 0,5%, berlaku 1 Februari 2021",
+                  "publisher": "Kementerian Keuangan",
+                  "instrument_id": "pmk-6-03-2021"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in the official instrument text through a text extraction of the document."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in the official instrument text through a text extraction of the document."
+          }
+        },
+        {
+          "id": "pph22-luxury-housing",
+          "name": "Very luxurious houses and apartments",
+          "local_name": "PPh Pasal 22 atas Hunian Sangat Mewah",
+          "local_code": "pph22-luxury-housing",
+          "semantic_code": "withholding",
+          "chargeability": "withheld",
+          "collection": {
+            "method": "withholding",
+            "interim": true,
+            "reconciled_annually": true
+          },
+          "notes": "The corporate seller collects from the buyer, who credits it against the year's income tax. Separate from PPnBM. PMK 253/2008 set 5% on all classes from 2009, with other thresholds; versions before 19 June 2019 are not encoded.",
+          "parameters": [
+            {
+              "id": "price-threshold",
+              "name": "Price above which the home is very luxurious",
+              "value": "30000000000",
+              "unit": "IDR"
+            },
+            {
+              "id": "house-area-threshold",
+              "name": "House floor area above which it is very luxurious",
+              "value": "400",
+              "unit": "m2"
+            },
+            {
+              "id": "apartment-area-threshold",
+              "name": "Apartment floor area above which it is very luxurious",
+              "value": "150",
+              "unit": "m2"
+            }
+          ],
+          "rates": [
+            {
+              "id": "pph22-luxury-housing-20190619",
+              "effective_from": "2019-06-19",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.01",
+                "base_formula": "Selling price excluding PPN and PPnBM"
+              },
+              "legal_citations": [
+                {
+                  "title": "PMK 92/PMK.03/2019",
+                  "instrument": "PMK 92/PMK.03/2019",
+                  "url": "https://peraturan.go.id/files/bn665-2019.pdf",
+                  "pinpoint": "Pasal I: Pasal 1 ayat (2) dan Pasal 2; Pasal II, berlaku 19 Juni 2019",
+                  "publisher": "Kementerian Keuangan",
+                  "instrument_id": "pmk-92-03-2019"
+                },
+                {
+                  "title": "PMK 253/PMK.03/2008",
+                  "instrument": "PMK 253/PMK.03/2008",
+                  "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2008/253~PMK.03~2008Per.htm",
+                  "pinpoint": "Pasal 1-3: pemungut dan tata cara",
+                  "publisher": "Kementerian Keuangan",
+                  "instrument_id": "pmk-253-03-2008"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in the official instrument text through a text extraction of the document."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in the official instrument text through a text extraction of the document."
+          }
+        },
+        {
+          "id": "pph22-luxury-vehicles",
+          "name": "Very luxurious vehicles, aircraft and yachts",
+          "local_name": "PPh Pasal 22 atas Kendaraan, Pesawat, dan Kapal Pesiar Sangat Mewah",
+          "local_code": "pph22-luxury-vehicles",
+          "semantic_code": "withholding",
+          "chargeability": "withheld",
+          "collection": {
+            "method": "withholding",
+            "interim": true,
+            "reconciled_annually": true
+          },
+          "notes": "The corporate seller collects from the buyer, who credits it against the year's income tax. Separate from PPnBM. PMK 253/2008 set 5% on all classes from 2009, with other thresholds; versions before 19 June 2019 are not encoded.",
+          "parameters": [
+            {
+              "id": "car-price-threshold",
+              "name": "Car price above which it is very luxurious",
+              "value": "2000000000",
+              "unit": "IDR"
+            },
+            {
+              "id": "car-engine-threshold",
+              "name": "Car engine size above which it is very luxurious",
+              "value": "3000",
+              "unit": "cc"
+            },
+            {
+              "id": "motorcycle-price-threshold",
+              "name": "Two or three-wheeler price above which it is very luxurious",
+              "value": "300000000",
+              "unit": "IDR"
+            },
+            {
+              "id": "motorcycle-engine-threshold",
+              "name": "Two or three-wheeler engine size above which it is very luxurious",
+              "value": "250",
+              "unit": "cc"
+            }
+          ],
+          "rates": [
+            {
+              "id": "pph22-luxury-vehicles-20190619",
+              "effective_from": "2019-06-19",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.05",
+                "base_formula": "Selling price excluding PPN and PPnBM"
+              },
+              "legal_citations": [
+                {
+                  "title": "PMK 92/PMK.03/2019",
+                  "instrument": "PMK 92/PMK.03/2019",
+                  "url": "https://peraturan.go.id/files/bn665-2019.pdf",
+                  "pinpoint": "Pasal I: Pasal 1 ayat (2) dan Pasal 2; Pasal II, berlaku 19 Juni 2019",
+                  "publisher": "Kementerian Keuangan",
+                  "instrument_id": "pmk-92-03-2019"
+                },
+                {
+                  "title": "PMK 253/PMK.03/2008",
+                  "instrument": "PMK 253/PMK.03/2008",
+                  "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2008/253~PMK.03~2008Per.htm",
+                  "pinpoint": "Pasal 1-3: pemungut dan tata cara",
+                  "publisher": "Kementerian Keuangan",
+                  "instrument_id": "pmk-253-03-2008"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in the official instrument text through a text extraction of the document."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in the official instrument text through a text extraction of the document."
+          }
         }
       ]
     },
@@ -9682,12 +10315,12 @@
       "name": "Article 23 withholding",
       "local_name": "Pajak Penghasilan Pasal 23",
       "kind": "withholding",
-      "notes": "Ordinary NPWP headline rates plus no-NPWP uplift snapshots. Exclusions are described in scope notes; a date-only query does not classify income or determine statutory eligibility.",
+      "notes": "Two rates, each doubled for a recipient without NPWP. A date-only query does not classify income: check the exclusions in the notes and rules first.",
       "treatments": [
         {
           "id": "pph23-15",
-          "name": "15% Article 23 items",
-          "local_name": "Dividen, bunga, royalti, dan hadiah",
+          "name": "Article 23 at 15%: interest, royalties, prizes, and dividends that remain taxable",
+          "local_name": "Bunga, royalti, hadiah, dan dividen yang masih dikenai PPh 23",
           "local_code": "pph_23_15",
           "semantic_code": "withholding",
           "authority_codes": [
@@ -9699,43 +10332,138 @@
           },
           "verification": {
             "status": "verified_starter",
-            "reviewed_on": "2026-11-13",
-            "notes": "Headline 15% from Pasal 23 ayat (1). Boundary exemptions are not encoded."
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in the official instrument text through a text extraction of the document."
           },
           "rates": [
             {
               "id": "pph23-15-headline",
-              "effective_from": "2022-01-01",
-              "effective_from_bound": "in_force_by",
+              "effective_from": "2009-01-01",
+              "effective_from_bound": "exact",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.15",
-                "notes": "15% of the gross amount. DJP's PPh 23/26 page states this headline for interest, royalties, and prizes, and its English rate table still lists dividends at 15% of the gross amount. Domestic dividend exemptions under UU HPP are not encoded. DJP also states that a missing tax ID makes the withholding 100% higher; the no-NPWP treatments encode a separately scoped in-force snapshot."
+                "notes": "15% of the gross amount. A recipient without NPWP takes pph23-no-npwp-15."
               },
               "legal_citations": [
+                {
+                  "title": "UU 36/2008",
+                  "instrument": "UU 36/2008, Pasal 23 ayat (1) huruf a UU PPh",
+                  "url": "https://jdih.kemenkeu.go.id/fulltext/2008/36tahun2008uu.htm",
+                  "pinpoint": "15% dari jumlah bruto: dividen, bunga, royalti, hadiah; berlaku 1 Januari 2009",
+                  "publisher": "Kementerian Keuangan",
+                  "instrument_id": "uu-36-2008"
+                },
                 {
                   "title": "PPh Pasal 23/26",
                   "instrument": "UU PPh Pasal 23 ayat (1), sebagaimana dijelaskan DJP pada halaman PPh Pasal 23/26",
                   "url": "https://www.pajak.go.id/id/pph-pasal-2326",
-                  "pinpoint": "15% dari jumlah bruto. Lihat juga tabel bahasa Inggris DJP untuk dividen.",
+                  "pinpoint": "15% dari jumlah bruto",
                   "publisher": "Direktorat Jenderal Pajak",
                   "instrument_id": "uu-7-1983"
-                },
-                {
-                  "title": "Article 23 Income Tax",
-                  "instrument": "DJP English rate table: dividends 15% of the gross amount",
-                  "url": "https://www.pajak.go.id/id/node/80370",
-                  "pinpoint": "Dividends: 15% x gross amount. No TIN: withholding 100% higher; see the separately scoped no-NPWP treatment.",
-                  "publisher": "Direktorat Jenderal Pajak"
                 }
               ]
             }
           ],
-          "notes": "Ordinary NPWP case only. Exclude bank payments, finance leases with purchase option, non-object/final individual dividends, non-object profit shares, cooperative member distributions and the specified financial-intermediary services. Government payers must also apply the listed final-tax, Article 15/21 and other specific exclusions. Land/building rent and qualifying final construction are not the ordinary 2% class. Service-list and documentary eligibility still require the implementing regulation."
+          "notes": "Ordinary NPWP case only. Exclude bank payments, finance leases with purchase option, non-object/final individual dividends, non-object profit shares, cooperative member distributions and the specified financial-intermediary services. Government payers must also apply the listed final-tax, Article 15/21 and other specific exclusions. Land/building rent and qualifying final construction are not the ordinary 2% class. Dividends to resident companies are pph23-dividend-domestic-company and dividends to resident individuals are pph4-2-dividend-individual. Since 2 November 2020 the 15% is left for the few dividends outside both, such as those of a permanent establishment."
+        },
+        {
+          "id": "pph23-dividend-domestic-company",
+          "name": "Domestic dividends received by resident companies: not taxed, not withheld",
+          "local_name": "Dividen Dalam Negeri untuk Wajib Pajak Badan",
+          "local_code": "pph23-dividend-domestic-company",
+          "semantic_code": "exempt",
+          "chargeability": "exempt",
+          "collection": {
+            "method": "none"
+          },
+          "notes": "Exempt, not a 0% rate. A permanent establishment is not a resident company. Before 2 November 2020 a holding below 25% took 15% (pph23-15).",
+          "rates": [
+            {
+              "id": "pph23-dividend-domestic-company-2009",
+              "effective_from": "2009-01-01",
+              "effective_to": "2020-11-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "none",
+                "notes": "Exempt only when the dividend comes from retained earnings and, for a limited company or a state or region-owned company, the holding is at least 25% of paid-in capital."
+              },
+              "legal_citations": [
+                {
+                  "title": "UU 36/2008",
+                  "instrument": "UU 36/2008, Pasal 4 ayat (3) huruf f dan Pasal 23 ayat (4) huruf c UU PPh",
+                  "url": "https://jdih.kemenkeu.go.id/fulltext/2008/36tahun2008uu.htm",
+                  "pinpoint": "dividen dari cadangan laba yang ditahan; kepemilikan paling rendah 25%; tidak dipotong",
+                  "publisher": "Kementerian Keuangan",
+                  "instrument_id": "uu-36-2008"
+                }
+              ],
+              "superseded_by": "pph23-dividend-domestic-company-2020",
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in the official instrument text through a text extraction of the document."
+              }
+            },
+            {
+              "id": "pph23-dividend-domestic-company-2020",
+              "effective_from": "2020-11-02",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "none",
+                "notes": "Exempt whatever the size of the holding, with no reinvestment condition."
+              },
+              "legal_citations": [
+                {
+                  "title": "UU 11/2020 (Cipta Kerja)",
+                  "instrument": "UU 11/2020 Pasal 111, perubahan Pasal 4 ayat (3) huruf f UU PPh",
+                  "url": "https://www.pajak.go.id/sites/default/files/2020-11/%5BUpdate%5D%20Per%20Jenis_UU%20Nomor%2011%20Cipta%20Kerja%20Kluster%20Perpajakan.pdf",
+                  "pinpoint": "Pasal 4 ayat (3) huruf f UU PPh: berlaku 2 November 2020",
+                  "publisher": "Direktorat Jenderal Pajak",
+                  "instrument_id": "uu-11-2020"
+                },
+                {
+                  "title": "PP 9/2021",
+                  "instrument": "PP 9/2021",
+                  "url": "https://www.pajak.go.id/sites/default/files/2021-04/Peraturan%20Pelaksanaan%20UU%20Ciptaker%20%28PP%209%20Tahun%202021%20%26%20PMK%2018%202021%29.pdf",
+                  "pinpoint": "Pasal 4 angka 2: Pasal 2A PP 94/2010, tidak dipotong dan disetor sendiri",
+                  "publisher": "Direktorat Jenderal Pajak",
+                  "instrument_id": "pp-9-2021"
+                },
+                {
+                  "title": "PMK 18/PMK.03/2021",
+                  "instrument": "PMK 18/PMK.03/2021",
+                  "url": "https://www.pajak.go.id/sites/default/files/2021-04/Peraturan%20Pelaksanaan%20UU%20Ciptaker%20%28PP%209%20Tahun%202021%20%26%20PMK%2018%202021%29.pdf",
+                  "pinpoint": "Pasal 15-16, 37-40 dan 117: pengembalian pajak yang telah dipotong sejak UU 11/2020 berlaku",
+                  "publisher": "Direktorat Jenderal Pajak",
+                  "instrument_id": "pmk-18-03-2021"
+                },
+                {
+                  "title": "PP 55/2022",
+                  "instrument": "PP 55/2022",
+                  "url": "https://jdih.kemenkeu.go.id/download/cab6ec99-3dbc-47c6-adbf-ea5f0f7117d6/55TAHUN2022PP.pdf",
+                  "pinpoint": "Pasal 9: tidak dipotong Pajak Penghasilan",
+                  "publisher": "Kementerian Keuangan",
+                  "instrument_id": "pp-55-2022"
+                }
+              ],
+              "successor_of": "pph23-dividend-domestic-company-2009",
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in the official instrument text through a text extraction of the document."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in the official instrument text through a text extraction of the document."
+          }
         },
         {
           "id": "pph23-2",
-          "name": "2% Article 23 items",
+          "name": "Article 23 at 2%: rent other than land and buildings, and services",
           "local_name": "Sewa dan imbalan jasa",
           "local_code": "pph_23_2",
           "semantic_code": "withholding",
@@ -9748,20 +10476,28 @@
           },
           "verification": {
             "status": "verified_starter",
-            "reviewed_on": "2026-11-13",
-            "notes": "Headline 2% from Pasal 23 ayat (1). Land and building rent is Article 4(2), not this treatment."
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in the official instrument text through a text extraction of the document."
           },
           "rates": [
             {
               "id": "pph23-2-headline",
-              "effective_from": "2022-01-01",
-              "effective_from_bound": "in_force_by",
+              "effective_from": "2009-01-01",
+              "effective_from_bound": "exact",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.02",
                 "notes": "2% of the gross amount for rent other than rent already taxed under Pasal 4 ayat (2), and for the service fees DJP lists. Construction can also be a Pasal 4 ayat (2) final tax; do not choose 2% for construction from this starter alone."
               },
               "legal_citations": [
+                {
+                  "title": "UU 36/2008",
+                  "instrument": "UU 36/2008, Pasal 23 ayat (1) huruf c UU PPh",
+                  "url": "https://jdih.kemenkeu.go.id/fulltext/2008/36tahun2008uu.htm",
+                  "pinpoint": "2% dari jumlah bruto: sewa dan imbalan jasa; berlaku 1 Januari 2009",
+                  "publisher": "Kementerian Keuangan",
+                  "instrument_id": "uu-36-2008"
+                },
                 {
                   "title": "PPh Pasal 23/26",
                   "instrument": "UU PPh Pasal 23 ayat (1), sebagaimana dijelaskan DJP pada halaman PPh Pasal 23/26",
@@ -9773,19 +10509,23 @@
               ]
             }
           ],
-          "notes": "Ordinary NPWP case only. Exclude bank payments, finance leases with purchase option, non-object/final individual dividends, non-object profit shares, cooperative member distributions and the specified financial-intermediary services. Government payers must also apply the listed final-tax, Article 15/21 and other specific exclusions. Land/building rent and qualifying final construction are not the ordinary 2% class. Service-list and documentary eligibility still require the implementing regulation."
+          "notes": "Ordinary NPWP case only. Exclude bank payments, finance leases with purchase option, non-object/final individual dividends, non-object profit shares, cooperative member distributions and the specified financial-intermediary services. Government payers must also apply the listed final-tax, Article 15/21 and other specific exclusions. Land/building rent and qualifying final construction are not the ordinary 2% class. The 62 services of PMK 141/2015 are in dictionaries/pph23-services.json. Service lists that applied before PMK 141/2015 are not encoded."
         },
         {
           "id": "pph23-no-npwp-15",
-          "name": "Article 23 without NPWP: 15% base",
+          "name": "Article 23 without NPWP: 30% instead of 15%",
           "local_code": "pph23-no-npwp-15",
           "semantic_code": "withholding",
-          "notes": "Only otherwise taxable 15% Article 23 income paid by an obligated payer to a resident taxpayer or permanent establishment without NPWP. Exclude bank payments, finance leases with purchase option, non-object/final individual dividends, non-object profit shares, cooperative member distributions and the specified financial-intermediary services. Government payers must also apply the listed final-tax, Article 15/21 and other specific exclusions. Land/building rent and qualifying final construction are not the ordinary 2% class. Service-list and documentary eligibility still require the implementing regulation. This is an in-force verification snapshot, not the legal commencement date.",
+          "chargeability": "withheld",
+          "collection": {
+            "method": "withholding"
+          },
+          "notes": "Only otherwise taxable 15% Article 23 income paid by an obligated payer to a resident taxpayer or permanent establishment without NPWP. Exclude bank payments, finance leases with purchase option, non-object/final individual dividends, non-object profit shares, cooperative member distributions and the specified financial-intermediary services. Government payers must also apply the listed final-tax, Article 15/21 and other specific exclusions. Land/building rent and qualifying final construction are not the ordinary 2% class.",
           "rates": [
             {
-              "id": "pph23-no-npwp-15-20261114",
-              "effective_from": "2026-11-14",
-              "effective_from_bound": "in_force_by",
+              "id": "pph23-no-npwp-15-20090101",
+              "effective_from": "2009-01-01",
+              "effective_from_bound": "exact",
               "rate": {
                 "kind": "formula",
                 "statutory_value": "0.15",
@@ -9795,46 +10535,13 @@
               },
               "legal_citations": [
                 {
-                  "title": "UU PPh Pasal 23 ayat (1a), penjelasan DJP",
-                  "instrument": "UU PPh Pasal 23 ayat (1a), penjelasan DJP",
-                  "url": "https://www.pajak.go.id/id/pph-pasal-2326",
-                  "pinpoint": "Tarif lebih tinggi 100% tanpa NPWP; pengecualian pemotongan",
-                  "publisher": "Kementerian Keuangan / Direktorat Jenderal Pajak",
-                  "instrument_id": "uu-7-1983"
-                }
-              ],
-              "verification": {
-                "status": "verified_starter",
-                "reviewed_on": "2026-11-14",
-                "notes": "Official instrument text checked; treatment selection remains conditional on the cited scope and exclusions."
-              }
-            }
-          ],
-          "verification": {
-            "status": "verified_starter",
-            "reviewed_on": "2026-11-14",
-            "notes": "Official instrument text checked; treatment selection remains conditional on the cited scope and exclusions."
-          }
-        },
-        {
-          "id": "pph23-no-npwp-2",
-          "name": "Article 23 without NPWP: 2% base",
-          "local_code": "pph23-no-npwp-2",
-          "semantic_code": "withholding",
-          "notes": "Only otherwise taxable 2% Article 23 rent/service income paid by an obligated payer to a resident taxpayer or permanent establishment without NPWP. Exclude bank payments, finance leases with purchase option, non-object/final individual dividends, non-object profit shares, cooperative member distributions and the specified financial-intermediary services. Government payers must also apply the listed final-tax, Article 15/21 and other specific exclusions. Land/building rent and qualifying final construction are not the ordinary 2% class. Service-list and documentary eligibility still require the implementing regulation. This is an in-force verification snapshot, not the legal commencement date.",
-          "rates": [
-            {
-              "id": "pph23-no-npwp-2-20261114",
-              "effective_from": "2026-11-14",
-              "effective_from_bound": "in_force_by",
-              "rate": {
-                "kind": "formula",
-                "statutory_value": "0.02",
-                "value": "0.04",
-                "base_formula": "2 * the ordinary Article 23 percentage * eligible gross amount",
-                "notes": "The equivalent doubles the cited ordinary rate; no withholding amount is computed."
-              },
-              "legal_citations": [
+                  "title": "UU 36/2008",
+                  "instrument": "UU 36/2008, Pasal 23 ayat (1a) UU PPh",
+                  "url": "https://jdih.kemenkeu.go.id/fulltext/2008/36tahun2008uu.htm",
+                  "pinpoint": "tarif pemotongan lebih tinggi 100%; berlaku 1 Januari 2009",
+                  "publisher": "Kementerian Keuangan",
+                  "instrument_id": "uu-36-2008"
+                },
                 {
                   "title": "UU PPh Pasal 23 ayat (1a), penjelasan DJP",
                   "instrument": "UU PPh Pasal 23 ayat (1a), penjelasan DJP",
@@ -9846,15 +10553,68 @@
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-11-14",
-                "notes": "Official instrument text checked; treatment selection remains conditional on the cited scope and exclusions."
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in the official instrument text through a text extraction of the document."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
-            "reviewed_on": "2026-11-14",
-            "notes": "Official instrument text checked; treatment selection remains conditional on the cited scope and exclusions."
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in the official instrument text through a text extraction of the document."
+          }
+        },
+        {
+          "id": "pph23-no-npwp-2",
+          "name": "Article 23 without NPWP: 4% instead of 2%",
+          "local_code": "pph23-no-npwp-2",
+          "semantic_code": "withholding",
+          "chargeability": "withheld",
+          "collection": {
+            "method": "withholding"
+          },
+          "notes": "Only otherwise taxable 2% Article 23 rent/service income paid by an obligated payer to a resident taxpayer or permanent establishment without NPWP. Exclude bank payments, finance leases with purchase option, non-object/final individual dividends, non-object profit shares, cooperative member distributions and the specified financial-intermediary services. Government payers must also apply the listed final-tax, Article 15/21 and other specific exclusions. Land/building rent and qualifying final construction are not the ordinary 2% class. The 62 services of PMK 141/2015 are in dictionaries/pph23-services.json.",
+          "rates": [
+            {
+              "id": "pph23-no-npwp-2-20090101",
+              "effective_from": "2009-01-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "formula",
+                "statutory_value": "0.02",
+                "value": "0.04",
+                "base_formula": "2 * the ordinary Article 23 percentage * eligible gross amount",
+                "notes": "The equivalent doubles the cited ordinary rate; no withholding amount is computed."
+              },
+              "legal_citations": [
+                {
+                  "title": "UU 36/2008",
+                  "instrument": "UU 36/2008, Pasal 23 ayat (1a) UU PPh",
+                  "url": "https://jdih.kemenkeu.go.id/fulltext/2008/36tahun2008uu.htm",
+                  "pinpoint": "tarif pemotongan lebih tinggi 100%; berlaku 1 Januari 2009",
+                  "publisher": "Kementerian Keuangan",
+                  "instrument_id": "uu-36-2008"
+                },
+                {
+                  "title": "UU PPh Pasal 23 ayat (1a), penjelasan DJP",
+                  "instrument": "UU PPh Pasal 23 ayat (1a), penjelasan DJP",
+                  "url": "https://www.pajak.go.id/id/pph-pasal-2326",
+                  "pinpoint": "Tarif lebih tinggi 100% tanpa NPWP; pengecualian pemotongan",
+                  "publisher": "Kementerian Keuangan / Direktorat Jenderal Pajak",
+                  "instrument_id": "uu-7-1983"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in the official instrument text through a text extraction of the document."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in the official instrument text through a text extraction of the document."
           }
         }
       ]
@@ -9864,14 +10624,15 @@
       "name": "Final income tax",
       "local_name": "Pajak Penghasilan Pasal 4 ayat (2)",
       "kind": "withholding",
-      "notes": "General final-tax category plus UMKM, land/building rent, three land-transfer classes, seven construction classes and resident bond interest. Other final-tax schedules and earlier histories remain unencoded. Taxpayer, income and collection method must be selected from the cited conditions.",
+      "notes": "One treatment per income type, each with its own rate, base and collection method. The general pph4-2 row has no rate.",
       "treatments": [
         {
           "id": "pph4-2",
-          "name": "Article 4(2) final tax",
+          "name": "Article 4(2) final tax, general category without a rate",
           "local_name": "PPh Final Pasal 4 ayat (2)",
           "local_code": "pph_final_4_2",
           "semantic_code": "final",
+          "chargeability": "final_withheld",
           "authority_codes": [
             "411128"
           ],
@@ -9909,6 +10670,10 @@
           "local_name": "PPh Final UMKM",
           "local_code": "pph_final_umkm",
           "semantic_code": "final",
+          "chargeability": "final_withheld",
+          "collection": {
+            "method": "self_assessment"
+          },
           "authority_codes": [
             "411128"
           ],
@@ -10006,9 +10771,13 @@
         },
         {
           "id": "pph4-2-rent",
-          "name": "Land/building rental income",
+          "name": "Rent of land and buildings",
           "local_code": "pph4-2-rent",
           "semantic_code": "final",
+          "chargeability": "final_withheld",
+          "collection": {
+            "method": "withholding"
+          },
           "notes": "Land/building rental under PP 34/2017, including its specified build-operate-transfer income. Exclude accommodation/lodging services under Article 2(3). The payer withholds if appointed; otherwise the recipient self-remits under Article 3. Prior regimes and Article 5 pre-existing-contract transition amounts are not reconstructed.",
           "rates": [
             {
@@ -10045,10 +10814,14 @@
         },
         {
           "id": "pph4-2-transfer-ordinary",
-          "name": "Land/building transfer: ordinary",
+          "name": "Transfer of land and buildings, general rate",
           "local_code": "pph4-2-transfer-ordinary",
           "semantic_code": "final",
-          "notes": "Transfers other than the qualified developer simple-housing class and the public-interest acquisition class. Apply Article 6 exceptions first, including qualifying inheritance, gifts, approved book-value reorganisations and the conditional low-income/unsplit low-value transfer exception. PPJB and its changes require their separate Article 5 analysis; this treatment does not assert one PPJB rate. Earlier regimes are not reconstructed.",
+          "chargeability": "final_withheld",
+          "collection": {
+            "method": "self_assessment"
+          },
+          "notes": "Transfers other than the qualified developer simple-housing class and the public-interest acquisition class. Apply Article 6 exceptions first, including qualifying inheritance, gifts, approved book-value reorganisations and the conditional low-income/unsplit low-value transfer exception. PPJB and its changes require their separate Article 5 analysis; this treatment does not assert one PPJB rate. Earlier regimes are not reconstructed. The seller pays before the deed is signed; when the buyer is the government, its treasurer collects instead (Pasal 3-4).",
           "rates": [
             {
               "id": "pph4-2-transfer-ordinary-20160907",
@@ -10092,10 +10865,14 @@
         },
         {
           "id": "pph4-2-transfer-simple-housing",
-          "name": "Land/building transfer: simple-housing",
+          "name": "Transfer of simple houses and flats by developers",
           "local_code": "pph4-2-transfer-simple-housing",
           "semantic_code": "final",
-          "notes": "Only qualifying Rumah Sederhana/Rumah Susun Sederhana transferred by taxpayers whose main business is land/building transfers. Detailed housing criteria require the applicable implementing instrument; not all low-price housing qualifies. Apply Article 6 exceptions first, including qualifying inheritance, gifts, approved book-value reorganisations and the conditional low-income/unsplit low-value transfer exception. PPJB and its changes require their separate Article 5 analysis; this treatment does not assert one PPJB rate. Earlier regimes are not reconstructed.",
+          "chargeability": "final_withheld",
+          "collection": {
+            "method": "self_assessment"
+          },
+          "notes": "Only qualifying Rumah Sederhana/Rumah Susun Sederhana transferred by taxpayers whose main business is land/building transfers. Detailed housing criteria require the applicable implementing instrument; not all low-price housing qualifies. Apply Article 6 exceptions first, including qualifying inheritance, gifts, approved book-value reorganisations and the conditional low-income/unsplit low-value transfer exception. PPJB and its changes require their separate Article 5 analysis; this treatment does not assert one PPJB rate. Earlier regimes are not reconstructed. The seller pays before the deed is signed; when the buyer is the government, its treasurer collects instead (Pasal 3-4).",
           "rates": [
             {
               "id": "pph4-2-transfer-simple-housing-20160907",
@@ -10139,10 +10916,14 @@
         },
         {
           "id": "pph4-2-transfer-public-interest",
-          "name": "Land/building transfer: public-interest",
+          "name": "Transfer of land and buildings to the government for public use",
           "local_code": "pph4-2-transfer-public-interest",
           "semantic_code": "final",
-          "notes": "Only transfers to government or specially tasked BUMN/BUMD under the public-interest land-acquisition law. This is an explicit statutory 0% final-income-tax rate, not a VAT export zero-rate or a universal government-sale exemption. Apply Article 6 exceptions first, including qualifying inheritance, gifts, approved book-value reorganisations and the conditional low-income/unsplit low-value transfer exception. PPJB and its changes require their separate Article 5 analysis; this treatment does not assert one PPJB rate. Earlier regimes are not reconstructed.",
+          "chargeability": "final_withheld",
+          "collection": {
+            "method": "withholding"
+          },
+          "notes": "Only transfers to government or specially tasked BUMN/BUMD under the public-interest land-acquisition law. This is an explicit statutory 0% final-income-tax rate, not a VAT export zero-rate or a universal government-sale exemption. Apply Article 6 exceptions first, including qualifying inheritance, gifts, approved book-value reorganisations and the conditional low-income/unsplit low-value transfer exception. PPJB and its changes require their separate Article 5 analysis; this treatment does not assert one PPJB rate. Earlier regimes are not reconstructed. The seller pays before the deed is signed; when the buyer is the government, its treasurer collects instead (Pasal 3-4).",
           "rates": [
             {
               "id": "pph4-2-transfer-public-interest-20160907",
@@ -10186,10 +10967,14 @@
         },
         {
           "id": "pph4-2-construction-small",
-          "name": "Construction: small",
+          "name": "Construction work, small-business or individual certificate",
           "local_code": "pph4-2-construction-small",
           "semantic_code": "final",
-          "notes": "Construction work by providers with a small-business qualification certificate or the relevant individual work-competency certificate. Classify the actual construction service and certificate status first. PP 9/2022 Article II applies the new rules to payments from commencement even under earlier contracts; earlier payments are outside this snapshot. Its three-tax-year evaluation is not an automatic expiry. Paying final tax does not remove certification obligations. For a permanent establishment, branch-profits tax is separate. Withholding versus self-payment depends on the payer.",
+          "chargeability": "final_withheld",
+          "collection": {
+            "method": "withholding"
+          },
+          "notes": "Construction work by providers with a small-business qualification certificate or the relevant individual work-competency certificate. Classify the actual construction service and certificate status first. PP 9/2022 Article II applies the new rules to payments from commencement even under earlier contracts; earlier payments are outside this snapshot. Its three-tax-year evaluation is not an automatic expiry. Paying final tax does not remove certification obligations. For a permanent establishment, branch-profits tax is separate. Withholding versus self-payment depends on the payer. The customer withholds when it is a withholding agent; otherwise the provider pays (PP 51/2008 Pasal 5).",
           "rates": [
             {
               "id": "pph4-2-construction-small-20220221",
@@ -10233,10 +11018,14 @@
         },
         {
           "id": "pph4-2-construction-uncertified",
-          "name": "Construction: uncertified",
+          "name": "Construction work, no certificate",
           "local_code": "pph4-2-construction-uncertified",
           "semantic_code": "final",
-          "notes": "Construction work by providers without the required business/individual competency certificate. Classify the actual construction service and certificate status first. PP 9/2022 Article II applies the new rules to payments from commencement even under earlier contracts; earlier payments are outside this snapshot. Its three-tax-year evaluation is not an automatic expiry. Paying final tax does not remove certification obligations. For a permanent establishment, branch-profits tax is separate. Withholding versus self-payment depends on the payer.",
+          "chargeability": "final_withheld",
+          "collection": {
+            "method": "withholding"
+          },
+          "notes": "Construction work by providers without the required business/individual competency certificate. Classify the actual construction service and certificate status first. PP 9/2022 Article II applies the new rules to payments from commencement even under earlier contracts; earlier payments are outside this snapshot. Its three-tax-year evaluation is not an automatic expiry. Paying final tax does not remove certification obligations. For a permanent establishment, branch-profits tax is separate. Withholding versus self-payment depends on the payer. The customer withholds when it is a withholding agent; otherwise the provider pays (PP 51/2008 Pasal 5).",
           "rates": [
             {
               "id": "pph4-2-construction-uncertified-20220221",
@@ -10280,10 +11069,14 @@
         },
         {
           "id": "pph4-2-construction-other-certified",
-          "name": "Construction: other-certified",
+          "name": "Construction work, medium or large provider or other certificate",
           "local_code": "pph4-2-construction-other-certified",
           "semantic_code": "final",
-          "notes": "Construction work by providers outside the small-qualified and uncertified classes; do not apply to uncertified providers. Classify the actual construction service and certificate status first. PP 9/2022 Article II applies the new rules to payments from commencement even under earlier contracts; earlier payments are outside this snapshot. Its three-tax-year evaluation is not an automatic expiry. Paying final tax does not remove certification obligations. For a permanent establishment, branch-profits tax is separate. Withholding versus self-payment depends on the payer.",
+          "chargeability": "final_withheld",
+          "collection": {
+            "method": "withholding"
+          },
+          "notes": "Construction work by providers outside the small-qualified and uncertified classes; do not apply to uncertified providers. Classify the actual construction service and certificate status first. PP 9/2022 Article II applies the new rules to payments from commencement even under earlier contracts; earlier payments are outside this snapshot. Its three-tax-year evaluation is not an automatic expiry. Paying final tax does not remove certification obligations. For a permanent establishment, branch-profits tax is separate. Withholding versus self-payment depends on the payer. The customer withholds when it is a withholding agent; otherwise the provider pays (PP 51/2008 Pasal 5).",
           "rates": [
             {
               "id": "pph4-2-construction-other-certified-20220221",
@@ -10327,10 +11120,14 @@
         },
         {
           "id": "pph4-2-construction-integrated-certified",
-          "name": "Construction: integrated-certified",
+          "name": "Integrated construction, certified",
           "local_code": "pph4-2-construction-integrated-certified",
           "semantic_code": "final",
-          "notes": "Integrated construction work by providers with a business certificate. Classify the actual construction service and certificate status first. PP 9/2022 Article II applies the new rules to payments from commencement even under earlier contracts; earlier payments are outside this snapshot. Its three-tax-year evaluation is not an automatic expiry. Paying final tax does not remove certification obligations. For a permanent establishment, branch-profits tax is separate. Withholding versus self-payment depends on the payer.",
+          "chargeability": "final_withheld",
+          "collection": {
+            "method": "withholding"
+          },
+          "notes": "Integrated construction work by providers with a business certificate. Classify the actual construction service and certificate status first. PP 9/2022 Article II applies the new rules to payments from commencement even under earlier contracts; earlier payments are outside this snapshot. Its three-tax-year evaluation is not an automatic expiry. Paying final tax does not remove certification obligations. For a permanent establishment, branch-profits tax is separate. Withholding versus self-payment depends on the payer. The customer withholds when it is a withholding agent; otherwise the provider pays (PP 51/2008 Pasal 5).",
           "rates": [
             {
               "id": "pph4-2-construction-integrated-certified-20220221",
@@ -10374,10 +11171,14 @@
         },
         {
           "id": "pph4-2-construction-integrated-uncertified",
-          "name": "Construction: integrated-uncertified",
+          "name": "Integrated construction, no certificate",
           "local_code": "pph4-2-construction-integrated-uncertified",
           "semantic_code": "final",
-          "notes": "Integrated construction work by providers without a business certificate. Classify the actual construction service and certificate status first. PP 9/2022 Article II applies the new rules to payments from commencement even under earlier contracts; earlier payments are outside this snapshot. Its three-tax-year evaluation is not an automatic expiry. Paying final tax does not remove certification obligations. For a permanent establishment, branch-profits tax is separate. Withholding versus self-payment depends on the payer.",
+          "chargeability": "final_withheld",
+          "collection": {
+            "method": "withholding"
+          },
+          "notes": "Integrated construction work by providers without a business certificate. Classify the actual construction service and certificate status first. PP 9/2022 Article II applies the new rules to payments from commencement even under earlier contracts; earlier payments are outside this snapshot. Its three-tax-year evaluation is not an automatic expiry. Paying final tax does not remove certification obligations. For a permanent establishment, branch-profits tax is separate. Withholding versus self-payment depends on the payer. The customer withholds when it is a withholding agent; otherwise the provider pays (PP 51/2008 Pasal 5).",
           "rates": [
             {
               "id": "pph4-2-construction-integrated-uncertified-20220221",
@@ -10421,10 +11222,14 @@
         },
         {
           "id": "pph4-2-construction-consultancy-certified",
-          "name": "Construction: consultancy-certified",
+          "name": "Construction consultancy, certified",
           "local_code": "pph4-2-construction-consultancy-certified",
           "semantic_code": "final",
-          "notes": "Construction consultancy by providers with a business certificate or the relevant individual competency certificate. Classify the actual construction service and certificate status first. PP 9/2022 Article II applies the new rules to payments from commencement even under earlier contracts; earlier payments are outside this snapshot. Its three-tax-year evaluation is not an automatic expiry. Paying final tax does not remove certification obligations. For a permanent establishment, branch-profits tax is separate. Withholding versus self-payment depends on the payer.",
+          "chargeability": "final_withheld",
+          "collection": {
+            "method": "withholding"
+          },
+          "notes": "Construction consultancy by providers with a business certificate or the relevant individual competency certificate. Classify the actual construction service and certificate status first. PP 9/2022 Article II applies the new rules to payments from commencement even under earlier contracts; earlier payments are outside this snapshot. Its three-tax-year evaluation is not an automatic expiry. Paying final tax does not remove certification obligations. For a permanent establishment, branch-profits tax is separate. Withholding versus self-payment depends on the payer. The customer withholds when it is a withholding agent; otherwise the provider pays (PP 51/2008 Pasal 5).",
           "rates": [
             {
               "id": "pph4-2-construction-consultancy-certified-20220221",
@@ -10468,10 +11273,14 @@
         },
         {
           "id": "pph4-2-construction-consultancy-uncertified",
-          "name": "Construction: consultancy-uncertified",
+          "name": "Construction consultancy, no certificate",
           "local_code": "pph4-2-construction-consultancy-uncertified",
           "semantic_code": "final",
-          "notes": "Construction consultancy by providers without the required business/individual competency certificate. Classify the actual construction service and certificate status first. PP 9/2022 Article II applies the new rules to payments from commencement even under earlier contracts; earlier payments are outside this snapshot. Its three-tax-year evaluation is not an automatic expiry. Paying final tax does not remove certification obligations. For a permanent establishment, branch-profits tax is separate. Withholding versus self-payment depends on the payer.",
+          "chargeability": "final_withheld",
+          "collection": {
+            "method": "withholding"
+          },
+          "notes": "Construction consultancy by providers without the required business/individual competency certificate. Classify the actual construction service and certificate status first. PP 9/2022 Article II applies the new rules to payments from commencement even under earlier contracts; earlier payments are outside this snapshot. Its three-tax-year evaluation is not an automatic expiry. Paying final tax does not remove certification obligations. For a permanent establishment, branch-profits tax is separate. Withholding versus self-payment depends on the payer. The customer withholds when it is a withholding agent; otherwise the provider pays (PP 51/2008 Pasal 5).",
           "rates": [
             {
               "id": "pph4-2-construction-consultancy-uncertified-20220221",
@@ -10515,9 +11324,13 @@
         },
         {
           "id": "pph4-2-bond-resident",
-          "name": "Bond interest: resident taxpayers and permanent establishments",
+          "name": "Bond interest of residents and permanent establishments",
           "local_code": "pph4-2-bond-resident",
           "semantic_code": "final",
+          "chargeability": "final_withheld",
+          "collection": {
+            "method": "withholding"
+          },
           "notes": "PP 91/2021 bond interest for resident taxpayers and permanent establishments; bonds have maturity longer than 12 months and include sukuk. Exclude qualifying pension funds and domestic banks/Indonesian branches of foreign banks under Article 3. This is not the non-resident Article 26 regime. Collection can be withholding or the Article 4(2) self-payment case.",
           "rates": [
             {
@@ -10611,6 +11424,50 @@
             "status": "verified_starter",
             "reviewed_on": "2026-12-29",
             "notes": "Read in the official instrument text through a text extraction of the PDF."
+          }
+        },
+        {
+          "id": "pph4-2-treasury-bill-discount",
+          "name": "Discount on treasury bills (SPN)",
+          "local_name": "PPh Final atas Diskonto SPN",
+          "local_code": "pph4-2-treasury-bill-discount",
+          "semantic_code": "final",
+          "chargeability": "final_withheld",
+          "collection": {
+            "method": "withholding"
+          },
+          "notes": "Treasury bills run for at most 12 months; longer bonds are pph4-2-bond-resident. Non-residents bear 20% or the treaty rate under the same rules. PP 27/2008 replaced PP 11/2006, which is not encoded.",
+          "rates": [
+            {
+              "id": "pph4-2-treasury-bill-discount-20080404",
+              "effective_from": "2008-04-04",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.20",
+                "base_formula": "SPN discount: redemption value or resale price less the purchase price, before tax withheld"
+              },
+              "legal_citations": [
+                {
+                  "title": "PP 27/2008",
+                  "instrument": "PP 27/2008",
+                  "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2008/27TAHUN2008PP.htm",
+                  "pinpoint": "Pasal 1-4 dan 8: 20% final, berlaku 4 April 2008",
+                  "publisher": "Kementerian Keuangan",
+                  "instrument_id": "pp-27-2008"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in the official instrument text through a text extraction of the document."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in the official instrument text through a text extraction of the document."
           }
         },
         {
@@ -10737,7 +11594,7 @@
         },
         {
           "id": "pph4-2-dividend-individual",
-          "name": "Dividends received by resident individuals",
+          "name": "Dividends of resident individuals, paid by the individual (from 2 November 2020)",
           "local_name": "PPh Final atas Dividen Orang Pribadi",
           "local_code": "pph4-2-dividend-individual",
           "semantic_code": "final",
@@ -10745,16 +11602,93 @@
           "collection": {
             "method": "self_assessment"
           },
-          "notes": "The payer withheld until the 2021 rule change; the individual now pays the tax when the reinvestment condition is not met (PP 55/2022 Pasal 9). A dividend invested in Indonesia by the end of the third month after the tax year, for at least three tax years, is exempt (Pasal 10-11). The exact switch from withholding to self-payment is not encoded.",
+          "notes": "The payer does not withhold. The individual pays 10% on what is not reinvested. A dividend invested in Indonesia by the end of the third month after the tax year, for at least three tax years, is exempt (PP 55/2022 Pasal 10-11). The exemption starts with UU 11/2020; the implementing rules came on 2 and 17 February 2021, and tax withheld in between can be refunded.",
           "rates": [
             {
-              "id": "pph4-2-dividend-individual-20090101",
-              "effective_from": "2009-01-01",
+              "id": "pph4-2-dividend-individual-20201102",
+              "effective_from": "2020-11-02",
               "effective_from_bound": "exact",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.10",
-                "base_formula": "Gross dividend, or the part that is not reinvested"
+                "base_formula": "Gross dividend that is not reinvested in Indonesia"
+              },
+              "legal_citations": [
+                {
+                  "title": "UU 11/2020 (Cipta Kerja)",
+                  "instrument": "UU 11/2020 Pasal 111, perubahan Pasal 4 ayat (3) huruf f UU PPh",
+                  "url": "https://www.pajak.go.id/sites/default/files/2020-11/%5BUpdate%5D%20Per%20Jenis_UU%20Nomor%2011%20Cipta%20Kerja%20Kluster%20Perpajakan.pdf",
+                  "pinpoint": "Pasal 4 ayat (3) huruf f UU PPh: berlaku 2 November 2020",
+                  "publisher": "Direktorat Jenderal Pajak",
+                  "instrument_id": "uu-11-2020"
+                },
+                {
+                  "title": "PP 9/2021",
+                  "instrument": "PP 9/2021",
+                  "url": "https://www.pajak.go.id/sites/default/files/2021-04/Peraturan%20Pelaksanaan%20UU%20Ciptaker%20%28PP%209%20Tahun%202021%20%26%20PMK%2018%202021%29.pdf",
+                  "pinpoint": "Pasal 4 angka 2: Pasal 2A PP 94/2010, tidak dipotong dan disetor sendiri",
+                  "publisher": "Direktorat Jenderal Pajak",
+                  "instrument_id": "pp-9-2021"
+                },
+                {
+                  "title": "PMK 18/PMK.03/2021",
+                  "instrument": "PMK 18/PMK.03/2021",
+                  "url": "https://www.pajak.go.id/sites/default/files/2021-04/Peraturan%20Pelaksanaan%20UU%20Ciptaker%20%28PP%209%20Tahun%202021%20%26%20PMK%2018%202021%29.pdf",
+                  "pinpoint": "Pasal 15-16, 37-40 dan 117: pengembalian pajak yang telah dipotong sejak UU 11/2020 berlaku",
+                  "publisher": "Direktorat Jenderal Pajak",
+                  "instrument_id": "pmk-18-03-2021"
+                },
+                {
+                  "title": "PP 55/2022",
+                  "instrument": "PP 55/2022",
+                  "url": "https://jdih.kemenkeu.go.id/download/cab6ec99-3dbc-47c6-adbf-ea5f0f7117d6/55TAHUN2022PP.pdf",
+                  "pinpoint": "Pasal 9 ayat (2) huruf l-n, Pasal 10-11: tidak dipotong, disetor sendiri",
+                  "publisher": "Kementerian Keuangan",
+                  "instrument_id": "pp-55-2022"
+                },
+                {
+                  "title": "UU 36/2008, Pasal 17 ayat (2c) UU PPh",
+                  "instrument": "UU 36/2008, Pasal 17 ayat (2c) UU PPh",
+                  "url": "https://jdih.kemenkeu.go.id/api/download/FullText/2008/36TAHUN2008UU.htm",
+                  "pinpoint": "paling tinggi sebesar 10% dan bersifat final",
+                  "publisher": "Kementerian Keuangan",
+                  "instrument_id": "uu-36-2008"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in the official instrument text through a text extraction of the document."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in the official instrument text through a text extraction of the document."
+          }
+        },
+        {
+          "id": "pph4-2-dividend-individual-withheld",
+          "name": "Dividends of resident individuals, withheld by the payer (until 1 November 2020)",
+          "local_name": "PPh Final atas Dividen Orang Pribadi (dipotong)",
+          "local_code": "pph4-2-dividend-individual-withheld",
+          "semantic_code": "final",
+          "chargeability": "final_withheld",
+          "collection": {
+            "method": "withholding"
+          },
+          "notes": "The payer withheld the final tax and there was no reinvestment exemption. From 2 November 2020 use pph4-2-dividend-individual.",
+          "rates": [
+            {
+              "id": "pph4-2-dividend-individual-withheld-20090101",
+              "effective_from": "2009-01-01",
+              "effective_to": "2020-11-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "Gross dividend"
               },
               "legal_citations": [
                 {
@@ -10769,30 +11703,22 @@
                   "title": "PP 19/2009",
                   "instrument": "PP 19/2009",
                   "url": "https://jdih.kemenkeu.go.id/fulltext/2009/19TAHUN2009PP.htm",
-                  "pinpoint": "Pasal 1 dan 4: 10% final, berlaku 1 Januari 2009",
+                  "pinpoint": "Pasal 1, 2 dan 4: 10% final, dipotong pihak yang membayar, berlaku 1 Januari 2009",
                   "publisher": "Kementerian Keuangan",
                   "instrument_id": "pp-19-2009"
-                },
-                {
-                  "title": "PP 55/2022",
-                  "instrument": "PP 55/2022",
-                  "url": "https://jdih.kemenkeu.go.id/download/cab6ec99-3dbc-47c6-adbf-ea5f0f7117d6/55TAHUN2022PP.pdf",
-                  "pinpoint": "Pasal 9-11: dividen yang diinvestasikan dikecualikan",
-                  "publisher": "Kementerian Keuangan",
-                  "instrument_id": "pp-55-2022"
                 }
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-12-29",
-                "notes": "Read in the official instrument text through a text extraction of the PDF."
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in the official instrument text through a text extraction of the document."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
-            "reviewed_on": "2026-12-29",
-            "notes": "Read in the official instrument text through a text extraction of the PDF."
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in the official instrument text through a text extraction of the document."
           }
         },
         {
@@ -10893,12 +11819,15 @@
         },
         {
           "id": "pph4-2-founder-shares",
-          "name": "Additional tax on founder shares",
+          "name": "Additional tax on founder shares at listing",
           "local_name": "Tambahan PPh Final Saham Pendiri",
           "local_code": "pph4-2-founder-shares",
           "semantic_code": "final",
           "chargeability": "final_withheld",
-          "notes": "Due once, within one month after the shares start trading. A founder that does not use this route is taxed at ordinary rates on sale (Pasal 3A). The 5% rate of the original PP 41/1994 is not encoded.",
+          "collection": {
+            "method": "self_assessment"
+          },
+          "notes": "The founder pays it (Pasal 2A). Due once, within one month after the shares start trading. A founder that does not use this route is taxed at ordinary rates on sale (Pasal 3A). The 5% rate of the original PP 41/1994 is not encoded.",
           "rates": [
             {
               "id": "pph4-2-founder-shares-19970529",
@@ -11442,18 +12371,18 @@
       "name": "Non-resident withholding",
       "local_name": "Pajak Penghasilan Pasal 26",
       "kind": "withholding",
-      "notes": "General Article 26(1) gross-income class plus the non-resident bond-interest exception. Treaty rates, deemed-net-income coefficients for asset/insurance classes and branch-profit computations are not encoded.",
+      "notes": "pph26 is the general rate on gross income. Bond interest, branch profit, share sales and insurance premiums have their own bases and treatments. A tax treaty can lower any of them.",
       "treatments": [
         {
           "id": "pph26",
-          "name": "Article 26",
+          "name": "Article 26 general rate on gross income of non-residents",
           "local_name": "PPh Pasal 26",
           "local_code": "pph_26",
           "semantic_code": "withholding",
           "authority_codes": [
             "411127"
           ],
-          "chargeability": "withheld",
+          "chargeability": "final_withheld",
           "collection": {
             "method": "withholding"
           },
@@ -11470,7 +12399,7 @@
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.20",
-                "notes": "20% of the gross amount where no treaty rate applies. DJP's Pasal 26 table states 20% x penghasilan bruto, or the treaty rate. Non-resident bond interest is separately scoped in pph26-bond; do not apply this general rate to that class. Asset sales/insurance under Article 26(2) use estimated net income, not this gross base, and are not encoded. Apply a treaty rate only from the treaty."
+                "notes": "20% of the gross amount where no treaty rate applies. DJP's Pasal 26 table states 20% x penghasilan bruto, or the treaty rate. Non-resident bond interest is separately scoped in pph26-bond; do not apply this general rate to that class. Asset sales and insurance premiums under Article 26(2) use estimated net income, not this gross base: see pph26-unlisted-shares, pph26-conduit-shares and pph26-insurance-premium-*. Other asset sales are not encoded. Apply a treaty rate only from the treaty."
               },
               "legal_citations": [
                 {
@@ -11480,17 +12409,30 @@
                   "pinpoint": "Jika tidak memakai tax treaty, tarif PPh 26 adalah 20%. Tabel: 20% x penghasilan bruto atau Tax Treaty.",
                   "publisher": "Direktorat Jenderal Pajak",
                   "instrument_id": "uu-7-1983"
+                },
+                {
+                  "title": "UU 36/2008",
+                  "instrument": "UU 36/2008, Pasal 26 ayat (5) UU PPh",
+                  "url": "https://jdih.kemenkeu.go.id/fulltext/2008/36tahun2008uu.htm",
+                  "pinpoint": "bersifat final, kecuali huruf a dan b",
+                  "publisher": "Kementerian Keuangan",
+                  "instrument_id": "uu-36-2008"
                 }
               ]
             }
-          ]
+          ],
+          "notes": "Final (Pasal 26 ayat (5)), except on income attributed to a permanent establishment under Pasal 5 ayat (1) huruf b and c, and for a person or company that becomes a resident taxpayer or permanent establishment."
         },
         {
           "id": "pph26-bond",
-          "name": "Non-resident bond interest",
+          "name": "Bond interest of non-residents",
           "local_code": "pph26-bond",
           "semantic_code": "withholding",
-          "notes": "Only bond interest received by non-residents other than Indonesian permanent establishments, on bonds with maturity over 12 months including sukuk. Apply the specific coupon/discount basis and treaty eligibility; never treat the general 20% gross-income treatment as this special domestic bond rate. The six-month commencement delay is material. Earlier bond-rate history is not reconstructed.",
+          "chargeability": "final_withheld",
+          "collection": {
+            "method": "withholding"
+          },
+          "notes": "Only bond interest received by non-residents other than Indonesian permanent establishments, on bonds with maturity over 12 months including sukuk. Apply the specific coupon/discount basis and treaty eligibility; never treat the general 20% gross-income treatment as this special domestic bond rate. The six-month commencement delay is material. Earlier bond-rate history is not reconstructed. Final (Pasal 26 ayat (5)), except on income attributed to a permanent establishment under Pasal 5 ayat (1) huruf b and c, and for a person or company that becomes a resident taxpayer or permanent establishment.",
           "rates": [
             {
               "id": "pph26-bond-20210802",
@@ -11931,22 +12873,58 @@
       "name": "Corporate income tax",
       "local_name": "PPh Badan",
       "kind": "income",
-      "notes": "General HPP rate and Article 31E relief only. Listed-company relief, global minimum tax, incentives, final-taxed income and other special regimes are not encoded.",
+      "notes": "Pick by taxpayer: general rate, listed-company rate, or Article 31E relief on part of the income. Income under a final tax is left out of the base.",
       "treatments": [
         {
           "id": "corporate-standard",
-          "name": "Corporate income tax, general HPP rate",
+          "name": "Corporate income tax, general rate",
           "semantic_code": "standard",
+          "chargeability": "charged",
           "collection": {
             "method": "self_assessment"
           },
-          "notes": "General Article 17 corporate income tax on taxable income of domestic corporate taxpayers and permanent establishments from tax year 2022. Exclude final-taxed income and apply separately any legally available relief; this treatment is not a complete company tax computation.",
+          "notes": "General Article 17 corporate income tax on taxable income of domestic corporate taxpayers and permanent establishments from tax year 2020. Exclude final-taxed income and apply separately any legally available relief; this treatment is not a complete company tax computation. Rates before tax year 2020 are not encoded.",
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-11-14",
             "notes": "HPP rate and Article 31E scope checked against the cited DJP statute text. No relief eligibility engine."
           },
           "rates": [
+            {
+              "id": "corporate-standard-2020",
+              "effective_from": "2020-01-01",
+              "effective_to": "2021-12-31",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.22",
+                "base_formula": "Penghasilan Kena Pajak (PKP)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Perpu 1/2020",
+                  "instrument": "Perpu 1/2020, ditetapkan menjadi undang-undang dengan UU 2/2020",
+                  "url": "https://jdih.setkab.go.id/PUUdoc/176087/Perpu_Nomor_1_Tahun_2020",
+                  "pinpoint": "Pasal 5 ayat (1) huruf a: 22% untuk Tahun Pajak 2020 dan 2021",
+                  "publisher": "Sekretariat Kabinet"
+                },
+                {
+                  "title": "PP 30/2020",
+                  "instrument": "PP 30/2020",
+                  "url": "https://peraturan.go.id/files/pp30-2020bt.pdf",
+                  "pinpoint": "Pasal 2 huruf a: 22% untuk Tahun Pajak 2020 dan 2021",
+                  "publisher": "Kementerian Keuangan",
+                  "instrument_id": "pp-30-2020"
+                }
+              ],
+              "superseded_by": "corporate-standard-2022",
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in the official instrument text through a text extraction of the document."
+              },
+              "notes": "Perpu 1/2020 also printed 20% from tax year 2022. UU 7/2021 replaced that with 22% before it started."
+            },
             {
               "id": "corporate-standard-2022",
               "effective_from": "2022-01-01",
@@ -11971,14 +12949,16 @@
                 "reviewed_on": "2026-11-14",
                 "notes": "HPP rate and Article 31E scope checked against the cited DJP statute text. No relief eligibility engine."
               },
-              "notes": "Tax-year 2022 HPP restatement. This does not assert that 22% or Article 31E first existed in 2022; earlier corporate regimes are not reconstructed."
+              "notes": "UU 7/2021 keeps the rate at 22% from tax year 2022.",
+              "successor_of": "corporate-standard-2020"
             }
           ]
         },
         {
           "id": "corporate-31e",
-          "name": "Article 31E corporate rate relief",
+          "name": "Corporate income tax, small-company relief (Article 31E)",
           "semantic_code": "reduced",
+          "chargeability": "charged",
           "collection": {
             "method": "self_assessment"
           },
@@ -11989,6 +12969,51 @@
             "notes": "HPP rate and Article 31E scope checked against the cited DJP statute text. No relief eligibility engine."
           },
           "rates": [
+            {
+              "id": "corporate-31e-2020",
+              "effective_from": "2020-01-01",
+              "effective_to": "2021-12-31",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "formula",
+                "statutory_value": "0.22",
+                "value": "0.11",
+                "base_formula": "50% * tarif Pasal 17 * PKP dari bagian peredaran bruto sampai dengan Rp4.800.000.000",
+                "notes": "0.11 is the stated rate on the eligible taxable-income portion only. The rest remains at the general rate. Eligibility and allocation are external to the resolver."
+              },
+              "legal_citations": [
+                {
+                  "title": "UU 36/2008",
+                  "instrument": "UU 36/2008, Pasal 31E ayat (1) UU PPh",
+                  "url": "https://jdih.kemenkeu.go.id/fulltext/2008/36tahun2008uu.htm",
+                  "pinpoint": "pengurangan tarif 50% atas PKP dari bagian peredaran bruto sampai Rp4,8 miliar; peredaran bruto sampai Rp50 miliar",
+                  "publisher": "Kementerian Keuangan",
+                  "instrument_id": "uu-36-2008"
+                },
+                {
+                  "title": "Perpu 1/2020",
+                  "instrument": "Perpu 1/2020, ditetapkan menjadi undang-undang dengan UU 2/2020",
+                  "url": "https://jdih.setkab.go.id/PUUdoc/176087/Perpu_Nomor_1_Tahun_2020",
+                  "pinpoint": "Pasal 5 ayat (1) huruf a: 22% untuk Tahun Pajak 2020 dan 2021",
+                  "publisher": "Sekretariat Kabinet"
+                },
+                {
+                  "title": "PP 30/2020",
+                  "instrument": "PP 30/2020",
+                  "url": "https://peraturan.go.id/files/pp30-2020bt.pdf",
+                  "pinpoint": "Pasal 2 huruf a: 22% untuk Tahun Pajak 2020 dan 2021",
+                  "publisher": "Kementerian Keuangan",
+                  "instrument_id": "pp-30-2020"
+                }
+              ],
+              "superseded_by": "corporate-31e-2022",
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in the official instrument text through a text extraction of the document."
+              },
+              "notes": "The relief dates from tax year 2009. Rates before 2020 are not encoded."
+            },
             {
               "id": "corporate-31e-2022",
               "effective_from": "2022-01-01",
@@ -12023,20 +13048,22 @@
                 "reviewed_on": "2026-11-14",
                 "notes": "HPP rate and Article 31E scope checked against the cited DJP statute text. No relief eligibility engine."
               },
-              "notes": "Tax-year 2022 HPP restatement. This does not assert that 22% or Article 31E first existed in 2022; earlier corporate regimes are not reconstructed."
+              "notes": "UU 7/2021 keeps the general rate at 22% from tax year 2022.",
+              "successor_of": "corporate-31e-2020"
             }
           ]
         },
         {
           "id": "corporate-listed",
-          "name": "Listed companies, three points below the general rate",
+          "name": "Corporate income tax, listed companies (three points lower)",
           "local_name": "Tarif PPh Badan Perseroan Terbuka",
           "local_code": "corporate-listed",
           "semantic_code": "reduced",
+          "chargeability": "charged",
           "collection": {
             "method": "self_assessment"
           },
-          "notes": "If the conditions are not met for a tax year, the general rate applies. PP 30/2020 had printed 20% as the general rate from 2022; UU 7/2021 and PP 55/2022 keep 22%.",
+          "notes": "If the conditions are not met for a tax year, the general rate applies. PP 30/2020 had printed 20% as the general rate from 2022; UU 7/2021 and PP 55/2022 keep 22%. The relief that applied before tax year 2020 is not encoded.",
           "rates": [
             {
               "id": "corporate-listed-2020",
@@ -14250,6 +15277,9 @@
             "411128-600"
           ],
           "chargeability": "final_withheld",
+          "collection": {
+            "method": "self_assessment"
+          },
           "notes": "Deemed profit of 4%. The charterer withholds on charter income; otherwise the company pays. The printed percentage embeds the 30% corporate rate of its time. No source read says it was recomputed for later corporate rates, so it is encoded as printed.",
           "rates": [
             {
@@ -14294,6 +15324,9 @@
             "411128-601"
           ],
           "chargeability": "final_withheld",
+          "collection": {
+            "method": "self_assessment"
+          },
           "notes": "Deemed profit of 6%. Whether inbound carriage is covered depends on the wording of Pasal 1, on which the sources read differ. The printed percentage embeds the 30% corporate rate of its time. No source read says it was recomputed for later corporate rates, so it is encoded as printed.",
           "rates": [
             {
@@ -14334,6 +15367,9 @@
           "local_name": "PPh Pasal 15 Charter Penerbangan Dalam Negeri",
           "local_code": "pph15-domestic-charter-flight",
           "semantic_code": "withholding",
+          "authority_codes": [
+            "411129-600"
+          ],
           "chargeability": "withheld",
           "collection": {
             "method": "withholding",

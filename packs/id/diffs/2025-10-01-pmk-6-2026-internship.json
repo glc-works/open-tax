@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schemas/policy-diff.schema.json",
+  "schema_version": "1.1.0",
+  "id": "2025-10-01-pmk-6-2026-internship",
+  "jurisdiction": "ID",
+  "pack_id": "id",
+  "title": "PMK 6/2026: PPh 21 borne by the government for graduate interns",
+  "summary": "The state bears PPh 21 on national graduate-internship income for tax periods October 2025 to December 2026. The regulation dates from February 2026 and applies backwards.",
+  "legal_basis": [
+    {
+      "title": "PMK 6/2026",
+      "instrument": "PMK 6/2026",
+      "url": "https://peraturan.go.id/files/permenkeu-no-6+-tahun-2026.pdf",
+      "pinpoint": "Pasal 2-6 dan Lampiran huruf A: Masa Pajak Oktober 2025 sampai dengan Desember 2026",
+      "publisher": "Kementerian Keuangan",
+      "instrument_id": "pmk-6-2026"
+    }
+  ],
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-30",
+    "notes": "Read in the official instrument text through a text extraction of the document."
+  },
+  "changes": [
+    {
+      "id": "2025-10-01-pmk-6-2026-internship-coverage",
+      "effective_from": "2025-10-01",
+      "effective_to": "2026-12-31",
+      "change_type": "treatment_added",
+      "summary": "The state bears PPh 21 on national graduate-internship income for tax periods October 2025 to December 2026. The regulation dates from February 2026 and applies backwards.",
+      "affected": {
+        "tax_ids": [
+          "pph21"
+        ],
+        "treatment_ids": [
+          "pph21-dtp-internship"
+        ],
+        "semantic_codes": [
+          "withholding"
+        ]
+      },
+      "migration_impact": {
+        "severity": "medium",
+        "summary": "Ends on 31 December 2026. Check for a 2027 regulation in January.",
+        "systems": [
+          "payroll",
+          "filing"
+        ]
+      }
+    }
+  ]
+}

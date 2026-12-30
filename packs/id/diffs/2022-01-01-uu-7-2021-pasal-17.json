@@ -1,6 +1,6 @@
 {
   "$schema": "../../../schemas/policy-diff.schema.json",
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "id": "2022-01-01-uu-7-2021-pasal-17",
   "jurisdiction": "ID",
   "pack_id": "id",
@@ -19,7 +19,8 @@
       "instrument": "UU 7/2021, Pasal 3, perubahan Pasal 17 ayat (1) huruf b UU PPh",
       "url": "https://pajak.go.id/id/peraturan/harmonisasi-peraturan-perpajakan",
       "pinpoint": "22% mulai Tahun Pajak 2022",
-      "publisher": "Direktorat Jenderal Pajak"
+      "publisher": "Direktorat Jenderal Pajak",
+      "instrument_id": "uu-7-2021"
     },
     {
       "title": "Fasilitas pengurangan tarif Pasal 31E",
