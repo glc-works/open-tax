@@ -2,7 +2,9 @@
 
 Versions of the [`open-tax`](https://www.npmjs.com/package/open-tax) package. The package holds the packs, so a corrected rate reaches users with a new version. The compatibility policy is in [CONTRIBUTING.md](https://github.com/glc-works/open-tax/blob/main/CONTRIBUTING.md#versions-and-compatibility).
 
-## 0.4.0 (unreleased)
+## 0.4.0 (2026-12-30)
+
+Versions 0.2.0 and 0.3.0 were not published on npm. If you come from 0.1.0, read their sections below too: 0.2.0 changes the licence to MPL-2.0 and has breaking changes.
 
 ### Data
 
