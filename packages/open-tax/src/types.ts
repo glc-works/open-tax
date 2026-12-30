@@ -438,9 +438,9 @@ export interface PackSummary {
 }
 
 export interface PolicyDiffFilter {
-  /** Inclusive overlap start, YYYY-MM-DD. */
+  /** Changes that start on or after this day, YYYY-MM-DD. */
   from?: string;
-  /** Inclusive overlap end, YYYY-MM-DD. */
+  /** Changes that start on or before this day, YYYY-MM-DD. */
   to?: string;
   semanticCodes?: readonly SemanticCode[];
   authorityCodes?: readonly string[];

@@ -268,7 +268,7 @@
         },
         "base_formula": {
           "type": "string",
-          "description": "Human-readable text, never evaluated. With value: how the law gets from statutory_value to value, or the base of an ad_valorem rate. With statutory_value alone: the base only, without the rate. With neither: the whole calculation."
+          "description": "Human-readable text, never evaluated. With value: how the law gets from statutory_value to value, or the base of an ad_valorem rate. With statutory_value alone: the base only, without the rate. With neither: the whole calculation. For a schedule: the base that the brackets apply to."
         },
         "unit": { "type": "string", "description": "What one amount is charged on. Needed for kind specific." },
         "currency": { "type": "string", "pattern": "^[A-Z]{3}$" },

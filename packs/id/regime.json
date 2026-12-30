@@ -4012,7 +4012,7 @@
           "collection": {
             "method": "invoice"
           },
-          "notes": "Before 2025-01-01 these goods took the ordinary PPN rate (see ppn-standard) plus PPnBM. There is no separate luxury PPN rate in this pack before that date. For a sale to a final consumer from 1 to 31 January 2025, use ppn-luxury-final-consumer instead of this treatment. For homes the line is IDR 30 billion: see luxury-housing-threshold on ppnbm-housing.",
+          "notes": "Before 2025-01-01 these goods took the ordinary PPN rate (see ppn-standard) plus PPnBM. There is no separate luxury PPN rate in this pack before that date. For a sale to a final consumer from 1 to 31 January 2025, use ppn-luxury-final-consumer instead of this treatment. For homes the line is IDR 30 billion: see luxury-housing-threshold on ppnbm-housing. A battery electric car with a 0% PPnBM base is still a PPnBM good, so its PPN is 12% of the full price. This is a reading of the examples in PMK 12/2025 Lampiran A; no separate official statement for 2026 was found.",
           "rates": [
             {
               "id": "ppn-luxury-12",
@@ -6506,7 +6506,8 @@
               "effective_from": "2025-08-01",
               "effective_from_bound": "exact",
               "rate": {
-                "kind": "none"
+                "kind": "none",
+                "notes": "PPN is not imposed on the transfer of the asset. Platform and mining services stay taxable."
               },
               "legal_citations": [
                 {
@@ -9125,9 +9126,9 @@
                     "rate": "0.35"
                   }
                 ],
-                "notes": "Taxable income = net income minus eligible PTKP, rounded down to full IDR thousands. Article 15(3) annualisation/proportion applies only where subjective liability starts after January or ends before December. A negative reconciliation is not clamped to zero by this reference.",
+                "notes": "The withholding is the tax on this base less PPh 21 already withheld in earlier tax periods. Taxable income = net income minus eligible PTKP, rounded down to full IDR thousands. Article 15(3) annualisation/proportion applies only where subjective liability starts after January or ends before December. A negative reconciliation is not clamped to zero by this reference.",
                 "currency": "IDR",
-                "base_formula": "Article 17 marginal tax on annual/part-year taxable income, less PPh 21 already withheld in earlier tax periods"
+                "base_formula": "Taxable income: net income less PTKP, rounded down to full thousands of rupiah"
               },
               "legal_citations": [
                 {
@@ -9188,7 +9189,7 @@
                   "instrument_id": "pmk-101-010-2016"
                 }
               ],
-              "notes": "Per year. PMK 101/PMK.010/2016 Pasal 1, from tax year 2016. The amounts were IDR 36,000,000 in 2015 and IDR 24,300,000 in 2013 and 2014."
+              "notes": "Per year. PMK 101/PMK.010/2016 Pasal 1, from tax year 2016. The amounts were IDR 36,000,000 in 2015 and IDR 24,300,000 in 2013 and 2014. A change for 2027 has been announced, without an amount or a regulation as of 30 December 2026."
             },
             {
               "id": "ptkp-married",
@@ -9206,7 +9207,7 @@
                   "instrument_id": "pmk-101-010-2016"
                 }
               ],
-              "notes": "Per year. IDR 3,000,000 in 2015 and IDR 2,025,000 in 2013 and 2014."
+              "notes": "Per year. IDR 3,000,000 in 2015 and IDR 2,025,000 in 2013 and 2014. A change for 2027 has been announced, without an amount or a regulation as of 30 December 2026."
             },
             {
               "id": "ptkp-wife-combined",
@@ -9224,7 +9225,7 @@
                   "instrument_id": "pmk-101-010-2016"
                 }
               ],
-              "notes": "Per year."
+              "notes": "Per year. A change for 2027 has been announced, without an amount or a regulation as of 30 December 2026."
             },
             {
               "id": "ptkp-dependant",
@@ -9242,7 +9243,7 @@
                   "instrument_id": "pmk-101-010-2016"
                 }
               ],
-              "notes": "Per year. Status codes with totals are in dictionaries/ptkp-status.json."
+              "notes": "Per year. Status codes with totals are in dictionaries/ptkp-status.json. A change for 2027 has been announced, without an amount or a regulation as of 30 December 2026."
             }
           ],
           "chargeability": "withheld",
@@ -11500,9 +11501,17 @@
                   "title": "UU 11/2020 (Cipta Kerja)",
                   "instrument": "UU 11/2020 Pasal 111, perubahan Pasal 4 ayat (3) huruf f UU PPh",
                   "url": "https://www.pajak.go.id/sites/default/files/2020-11/%5BUpdate%5D%20Per%20Jenis_UU%20Nomor%2011%20Cipta%20Kerja%20Kluster%20Perpajakan.pdf",
-                  "pinpoint": "Pasal 4 ayat (3) huruf f UU PPh: berlaku 2 November 2020",
+                  "pinpoint": "Pasal 4 ayat (3) huruf f UU PPh: berlaku 2 November 2020. Asal ketentuan ini; ditegaskan lagi oleh UU 7/2021",
                   "publisher": "Direktorat Jenderal Pajak",
                   "instrument_id": "uu-11-2020"
+                },
+                {
+                  "title": "UU 7/2021, Harmonisasi Peraturan Perpajakan",
+                  "instrument": "UU 7/2021 Pasal 3 angka 1, perubahan Pasal 4 UU PPh",
+                  "instrument_id": "uu-7-2021",
+                  "url": "https://peraturan.go.id/files/uu7-2021bt.pdf",
+                  "pinpoint": "Pasal 4 ayat (3) huruf f UU PPh: ketentuan yang berlaku sekarang",
+                  "publisher": "Pemerintah Pusat"
                 },
                 {
                   "title": "PP 9/2021",
@@ -11788,9 +11797,8 @@
               "effective_to": "2026-04-21",
               "effective_from_bound": "exact",
               "rate": {
-                "kind": "formula",
+                "kind": "ad_valorem",
                 "value": "0.005",
-                "currency": "IDR",
                 "base_formula": "monthly business turnover under Pasal 60, after the cumulative annual Rp500.000.000 excluded portion for individuals only",
                 "notes": "0.5% applies to eligible business turnover, not taxable profit. No money or cumulative allowance is calculated by the library."
               },
@@ -11817,9 +11825,8 @@
               "effective_from": "2026-04-22",
               "effective_from_bound": "exact",
               "rate": {
-                "kind": "formula",
+                "kind": "ad_valorem",
                 "value": "0.005",
-                "currency": "IDR",
                 "base_formula": "monthly business turnover under Pasal 60, after the cumulative annual Rp500.000.000 excluded portion for individuals only",
                 "notes": "0.5% applies to eligible business turnover, not taxable profit. No money or cumulative allowance is calculated by the library."
               },
@@ -11927,7 +11934,7 @@
                   "title": "PMK 261/PMK.03/2016",
                   "instrument": "PMK 261/PMK.03/2016",
                   "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2016/261~PMK.03~2016Per.pdf",
-                  "pinpoint": "Ketentuan peralihan: tarif PP 34 berlaku 7 September 2016",
+                  "pinpoint": "Ketentuan peralihan: tarif PP 34 berlaku 7 September 2016. Dikutip untuk tanggal mulai saja; dicabut dan diganti PMK 81/2024 mulai 1 Januari 2025",
                   "publisher": "Kementerian Keuangan / Direktorat Jenderal Pajak",
                   "instrument_id": "pmk-261-03-2016"
                 }
@@ -11978,7 +11985,7 @@
                   "title": "PMK 261/PMK.03/2016",
                   "instrument": "PMK 261/PMK.03/2016",
                   "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2016/261~PMK.03~2016Per.pdf",
-                  "pinpoint": "Ketentuan peralihan: tarif PP 34 berlaku 7 September 2016",
+                  "pinpoint": "Ketentuan peralihan: tarif PP 34 berlaku 7 September 2016. Dikutip untuk tanggal mulai saja; dicabut dan diganti PMK 81/2024 mulai 1 Januari 2025",
                   "publisher": "Kementerian Keuangan / Direktorat Jenderal Pajak",
                   "instrument_id": "pmk-261-03-2016"
                 }
@@ -12029,7 +12036,7 @@
                   "title": "PMK 261/PMK.03/2016",
                   "instrument": "PMK 261/PMK.03/2016",
                   "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2016/261~PMK.03~2016Per.pdf",
-                  "pinpoint": "Ketentuan peralihan: tarif PP 34 berlaku 7 September 2016",
+                  "pinpoint": "Ketentuan peralihan: tarif PP 34 berlaku 7 September 2016. Dikutip untuk tanggal mulai saja; dicabut dan diganti PMK 81/2024 mulai 1 Januari 2025",
                   "publisher": "Kementerian Keuangan / Direktorat Jenderal Pajak",
                   "instrument_id": "pmk-261-03-2016"
                 }
@@ -12420,7 +12427,7 @@
               "effective_from": "2021-08-30",
               "effective_from_bound": "exact",
               "rate": {
-                "kind": "formula",
+                "kind": "ad_valorem",
                 "value": "0.10",
                 "base_formula": "Coupon interest pro rata to holding period, or the relevant discount under Article 2(3), with negative coupon-bond discount offset only as Article 2(4) permits"
               },
@@ -12700,9 +12707,17 @@
                   "title": "UU 11/2020 (Cipta Kerja)",
                   "instrument": "UU 11/2020 Pasal 111, perubahan Pasal 4 ayat (3) huruf f UU PPh",
                   "url": "https://www.pajak.go.id/sites/default/files/2020-11/%5BUpdate%5D%20Per%20Jenis_UU%20Nomor%2011%20Cipta%20Kerja%20Kluster%20Perpajakan.pdf",
-                  "pinpoint": "Pasal 4 ayat (3) huruf f UU PPh: berlaku 2 November 2020",
+                  "pinpoint": "Pasal 4 ayat (3) huruf f UU PPh: berlaku 2 November 2020. Asal ketentuan ini; ditegaskan lagi oleh UU 7/2021",
                   "publisher": "Direktorat Jenderal Pajak",
                   "instrument_id": "uu-11-2020"
+                },
+                {
+                  "title": "UU 7/2021, Harmonisasi Peraturan Perpajakan",
+                  "instrument": "UU 7/2021 Pasal 3 angka 1, perubahan Pasal 4 UU PPh",
+                  "instrument_id": "uu-7-2021",
+                  "url": "https://peraturan.go.id/files/uu7-2021bt.pdf",
+                  "pinpoint": "Pasal 4 ayat (3) huruf f UU PPh: ketentuan yang berlaku sekarang",
+                  "publisher": "Pemerintah Pusat"
                 },
                 {
                   "title": "PP 9/2021",
@@ -13529,7 +13544,7 @@
               "effective_from": "2021-08-02",
               "effective_from_bound": "exact",
               "rate": {
-                "kind": "formula",
+                "kind": "ad_valorem",
                 "value": "0.10",
                 "base_formula": "Bond coupon interest or the relevant discount under PP 9/2021 Article 3(5)-(6)"
               },
@@ -14066,11 +14081,11 @@
               "effective_to": "2021-12-31",
               "effective_from_bound": "exact",
               "rate": {
-                "kind": "formula",
+                "kind": "ad_valorem",
                 "statutory_value": "0.22",
                 "value": "0.11",
-                "base_formula": "50% * tarif Pasal 17 * PKP dari bagian peredaran bruto sampai dengan Rp4.800.000.000",
-                "notes": "0.11 is the stated rate on the eligible taxable-income portion only. The rest remains at the general rate. Eligibility and allocation are external to the resolver."
+                "base_formula": "Taxable income from the part of gross turnover up to IDR 4,800,000,000 (PKP dari bagian peredaran bruto sampai dengan Rp4.800.000.000)",
+                "notes": "Half of the general rate (Pasal 31E): 50% x 22%. 0.11 is the stated rate on the eligible taxable-income portion only. The rest remains at the general rate. Eligibility and allocation are external to the resolver."
               },
               "legal_citations": [
                 {
@@ -14111,11 +14126,11 @@
               "effective_from": "2022-01-01",
               "effective_from_bound": "exact",
               "rate": {
-                "kind": "formula",
+                "kind": "ad_valorem",
                 "statutory_value": "0.22",
                 "value": "0.11",
-                "base_formula": "50% * tarif Pasal 17 * PKP dari bagian peredaran bruto sampai dengan Rp4.800.000.000",
-                "notes": "0.11 is the stated rate on the eligible taxable-income portion only. The rest remains at the general rate. Eligibility and allocation are external to the resolver."
+                "base_formula": "Taxable income from the part of gross turnover up to IDR 4,800,000,000 (PKP dari bagian peredaran bruto sampai dengan Rp4.800.000.000)",
+                "notes": "Half of the general rate (Pasal 31E): 50% x 22%. 0.11 is the stated rate on the eligible taxable-income portion only. The rest remains at the general rate. Eligibility and allocation are external to the resolver."
               },
               "legal_citations": [
                 {
@@ -16532,7 +16547,7 @@
           "collection": {
             "method": "invoice"
           },
-          "notes": "The rate is 15%; the programme lowers the base. Battery electric vehicles in the programme have a 0% base, which is not an exemption. The programme bases apply for 10 years from 16 October 2021 (PP 73/2019 Pasal 44, as amended).",
+          "notes": "The rate is 15%; the programme lowers the base. Battery electric vehicles in the programme have a 0% base, which is not an exemption. The programme bases apply for 10 years from 16 October 2021 (PP 73/2019 Pasal 44, as amended). For PPN use ppn-luxury: 12% of the full price.",
           "rates": [
             {
               "id": "ppnbm-programme-battery-electric-20211016",
@@ -18063,9 +18078,9 @@
               "effective_from": "2025-01-05",
               "effective_from_bound": "exact",
               "rate": {
-                "kind": "formula",
+                "kind": "ad_valorem",
                 "value": "0.66",
-                "base_formula": "66% x motor vehicle tax payable",
+                "base_formula": "motor vehicle tax payable",
                 "notes": "A national percentage fixed by the law, not a ceiling."
               },
               "legal_citations": [
@@ -18113,9 +18128,9 @@
               "effective_from": "2025-01-05",
               "effective_from_bound": "exact",
               "rate": {
-                "kind": "formula",
+                "kind": "ad_valorem",
                 "value": "0.66",
-                "base_formula": "66% x ownership transfer duty payable",
+                "base_formula": "ownership transfer duty payable",
                 "notes": "A national percentage fixed by the law, not a ceiling."
               },
               "legal_citations": [
@@ -18163,9 +18178,9 @@
               "effective_from": "2025-01-05",
               "effective_from_bound": "exact",
               "rate": {
-                "kind": "formula",
+                "kind": "ad_valorem",
                 "value": "0.25",
-                "base_formula": "25% x minerals tax payable",
+                "base_formula": "minerals tax payable",
                 "notes": "A national percentage fixed by the law, not a ceiling."
               },
               "legal_citations": [
@@ -18368,9 +18383,9 @@
               "effective_from": "2024-01-05",
               "effective_from_bound": "in_force_by",
               "rate": {
-                "kind": "formula",
+                "kind": "ad_valorem",
                 "value": "0.10",
-                "base_formula": "10% x cigarette excise",
+                "base_formula": "cigarette excise",
                 "notes": "A national percentage fixed by the law, not a ceiling."
               },
               "legal_citations": [

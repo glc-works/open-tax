@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this
 // file, You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import { assertIsoDate, rangesOverlap } from "./dates.js";
+import { assertIsoDate } from "./dates.js";
 import { didYouMean } from "./suggest.js";
 import {
   SEMANTIC_CODES,
@@ -60,16 +60,9 @@ function filterDiffs(diffs: readonly PolicyDiff[], filter: PolicyDiffFilter): Po
   const selected: PolicyDiff[] = [];
   for (const diff of diffs) {
     const changes = diff.changes.filter((change) => {
-      const dated =
-        filter.from === undefined && filter.to === undefined
-          ? true
-          : rangesOverlap(
-              change.effective_from,
-              change.effective_to,
-              filter.from ?? "0001-01-01",
-              filter.to,
-            );
-      if (!dated) return false;
+      // ISO dates compare in calendar order.
+      if (filter.from !== undefined && change.effective_from < filter.from) return false;
+      if (filter.to !== undefined && change.effective_from > filter.to) return false;
       if (!intersects(change.affected.semantic_codes, filter.semanticCodes)) return false;
       if (!intersects(change.affected.authority_codes, filter.authorityCodes)) return false;
       if (!intersects(change.affected.tax_ids, filter.taxIds)) return false;

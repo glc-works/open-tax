@@ -320,7 +320,8 @@ The appointment decisions were not read.
 ## Government-borne incentives
 
 DTP rows end when the instrument ends. After that `resolveTaxAtDate` returns
-nothing for them, and the ordinary rule applies.
+nothing for them. For homes and air tickets `ppn-standard` then applies in full, for
+employees the ordinary PPh 21 rows, and for battery electric cars `ppn-luxury`.
 
 | Incentive | Ends |
 | --- | --- |

@@ -201,7 +201,7 @@
     {
       "semantic_code": "reduced",
       "treatment_id": "in-gst-reduced-5",
-      "rule": "Use for supplies that take the 5% merit / lower slab. From 22 September 2025 this slab is widened; it is still reduced, not standard.",
+      "rule": "Use for supplies that take the 5% merit / lower slab. From 22 September 2025 this slab is widened; it is still reduced, not standard. Electric vehicles of any size are in this slab.",
       "local_name": "Merit 5%"
     },
     {
@@ -219,7 +219,7 @@
     {
       "semantic_code": "luxury",
       "treatment_id": "in-gst-luxury-28-40",
-      "rule": "Use for supplies at the 40% special rate from 22 September 2025: aerated, caffeinated and carbonated drinks, mid-size and large cars, motorcycles above 350 cc, private aircraft and yachts, betting, casinos, gambling, horse racing, lottery and online money gaming, admission to sporting events such as the IPL, and leasing of 40% goods. Before that date, use for the whole 28% slab. Not for pan masala, gutkha, cigarettes and other tobacco goods from 22 September 2025: use in-gst-tobacco-pan-masala.",
+      "rule": "Use for supplies at the 40% special rate from 22 September 2025: aerated, caffeinated and carbonated drinks, mid-size and large cars, motorcycles above 350 cc, private aircraft and yachts, betting, casinos, gambling, horse racing, lottery and online money gaming, admission to sporting events such as the IPL, and leasing of 40% goods. Before that date, use for the whole 28% slab. Not for pan masala, gutkha, cigarettes and other tobacco goods from 22 September 2025: use in-gst-tobacco-pan-masala. Not for electric vehicles of any size, which are at 5%: use in-gst-reduced-5.",
       "local_name": "De-merit 28%/40%"
     },
     {
@@ -359,6 +359,13 @@
                   "url": "https://www.gstcouncil.gov.in/sites/default/files/2025-09/press_release_press_information_bureau.pdf",
                   "pinpoint": "2-rate structure: Standard 18%, Merit 5%, special de-merit 40%; implementation paras a-d: services & most goods wef 22 Sep 2025; tobacco/pan masala deferred",
                   "publisher": "GST Council"
+                },
+                {
+                  "title": "GST rate on all Electric Vehicles reduced from 12% to 5%",
+                  "instrument": "GST Council release on electric vehicles",
+                  "url": "https://gstcouncil.gov.in/hi/node/5246",
+                  "pinpoint": "Title of the release. That the 56th Council kept 5% rests on press reports",
+                  "publisher": "GST Council"
                 }
               ],
               "verification": {
@@ -407,6 +414,13 @@
                   "url": "https://hnallp.com/a/cbic-gst-updates-october-2026",
                   "pinpoint": "All in force 1 November 2026",
                   "publisher": "HNA (secondary)"
+                },
+                {
+                  "title": "GST rate on all Electric Vehicles reduced from 12% to 5%",
+                  "instrument": "GST Council release on electric vehicles",
+                  "url": "https://gstcouncil.gov.in/hi/node/5246",
+                  "pinpoint": "Title of the release. That the 56th Council kept 5% rests on press reports",
+                  "publisher": "GST Council"
                 }
               ],
               "successor_of": "in-gst-reduced-5-2025",
@@ -476,6 +490,7 @@
                 {
                   "title": "State counterpart of Notification No. 14/2025-Central Tax (Rate)",
                   "instrument": "Karnataka Notification 14/2025 (State Tax, Rate), 6% State tax, read together with 14/2025-Central Tax (Rate) at 6% central tax",
+                  "instrument_id": "in-ctr-14-2025",
                   "url": "https://gst.kar.nic.in/Documents/NOTIFICATIONS/STR1419925.pdf",
                   "pinpoint": "6815 fly ash bricks, aggregates and blocks; 6901 00 10; 6904 10 00; 6905 10 00; in force 22 September 2025",
                   "publisher": "Government of Karnataka"
@@ -667,6 +682,7 @@
                 {
                   "title": "GST Council Monthly Newsletter, December 2025",
                   "instrument": "Notification No. 19/2025-Central Tax (Rate) dated 31 December 2025, as summarised in the newsletter",
+                  "instrument_id": "in-ctr-19-2025",
                   "url": "https://gstcouncil.gov.in/sites/default/files/2026-01/monthly_newsletter_december_2025_1.pdf",
                   "pinpoint": "Schedule VII (14%) omitted with effect from 1 February 2026",
                   "publisher": "GST Council"

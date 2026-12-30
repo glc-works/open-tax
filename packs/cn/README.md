@@ -37,6 +37,7 @@ A sample of 19-digit 税收分类编码 from STA Announcement [2017] No. 45 is i
 - Collection rates before 2009 and the special rates of 财税〔2009〕9号. The 2% rate for used fixed assets and second-hand goods and the 1.5% rate for individuals letting housing are only in notes.
 - The reliefs for small and low-profit enterprises before 2023, except in a note.
 - The small-scale exemption before 2023, its quarterly limit in 2023 to 2025, and the rules for housing sold by individuals.
+- VAT that a buyer withholds on supplies from abroad (VAT Law Art. 15) as its own treatment. The rate is the band rate of the supply.
 - VAT refund rates, retention rates, or incentive pilots.
 - Individual income tax, consumption tax, customs duty, and local extra charges.
 - The full (and subsequently updated) 税收分类编码 table. The dictionary is a 15-row sample from the 2017 attachment; STA has updated the table since.

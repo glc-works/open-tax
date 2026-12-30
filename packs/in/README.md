@@ -30,6 +30,7 @@ Rates are combined GST (CGST+SGST/UTGST, or IGST). CGST notifications state half
 - Special residual rates of 3%, 0.25% (rough diamonds), and 1.5%. They are mentioned in the 2017 structure and in a search summary of 9/2025-CT(Rate) schedules, but those notification texts were not opened.
 - The goods and services lists in exemption Notifications 2/2017-CT(Rate) and 10/2025-CT(Rate) (named, not opened).
 - Reverse charge under 13/2017-CT(Rate) and later notifications, including the November 2026 charge on used cooking oil and on plastic, tyre and electronic scrap.
+- GST on imported services and on online services supplied from abroad.
 - Compensation cess. The newsletter says it is nil on pan masala and tobacco goods from 1 February 2026.
 - The full text of Notifications 02/2026 to 10/2026-CT(Rate), in force from 1 November 2026. The Council press release and FAQ were read, 02/2026 in a copy on a trade site and the rest in secondary summaries. See `diffs/2026-11-01-gst-council-57.json`.
 - Income tax, TDS/TCS, customs duty, and state levies other than the SGST/UTGST component already included in the combined GST figures.

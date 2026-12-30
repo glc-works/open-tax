@@ -91,7 +91,7 @@ test("Corporate treatments begin at tax year 2020 and retain relief scope", () =
   }
   const relief = resolveTaxAtDate(regime, { date: "2022-01-01", treatmentId: "corporate-31e" })[0]!;
   assert.equal(relief.semanticCode, "reduced");
-  assert.equal(relief.rate.kind, "formula");
+  assert.equal(relief.rate.kind, "ad_valorem");
   assert.equal(relief.rate.statutory_value, "0.22");
   assert.match(relief.notes!, /at most IDR 50 billion/);
   assert.match(relief.notes!, /not apply to a permanent establishment/);

@@ -2124,7 +2124,7 @@
           ]
         }
       ],
-      "notes": "Rates copied from the IRAS WHT types-of-payment page, first reviewed on 2026-11-13 and checked again on 2026-12-30. DTA rates are not encoded. An in_force_by start is the earliest dated official reading, not the start of the rate: an empty result before it does not mean that no tax was withheld."
+      "notes": "Rates copied from the IRAS WHT types-of-payment page, first reviewed on 2026-11-13 and checked again on 2026-12-30. DTA rates are not encoded. An in_force_by start is the earliest dated official reading, not the start of the rate: an empty result before it does not mean that no tax was withheld. Dividends have no row because Singapore does not impose withholding tax on them (https://www.iras.gov.sg/taxes/withholding-tax/payments-to-non-resident-company/payments-that-are-not-subject-to-withholding-tax)."
     }
   ],
   "maintainer": {

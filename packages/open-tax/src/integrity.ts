@@ -308,6 +308,15 @@ function checkRate(
       ),
     );
   }
+  if (rate.kind === "formula" && rate.value !== undefined && rate.statutory_value === undefined) {
+    issues.push(
+      issue(
+        "warning",
+        `${path}/kind`,
+        "A formula with value alone reads as a rate on the full price. Use ad_valorem and name the base in base_formula, or add statutory_value.",
+      ),
+    );
+  }
   if ((rate.kind === "ad_valorem" || rate.kind === "none") && rate.currency !== undefined) {
     fail("currency", `A rate of kind ${rate.kind} has no currency.`);
   }

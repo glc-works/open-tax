@@ -535,7 +535,9 @@ function describeRate(rate: Rate): string {
   }
   if (rate.kind === "schedule") {
     const count = rate.brackets?.length ?? 0;
-    return count === 0 ? "schedule, see notes" : `${count} bands, ${rate.bracket_method ?? "see notes"}`;
+    if (count === 0) return "schedule, see notes";
+    const bands = `${count} bands, ${rate.bracket_method ?? "see notes"}`;
+    return rate.base_formula ? `${bands}, x base_formula` : bands;
   }
   if (value !== undefined) {
     const differs = statutory !== undefined && statutory !== value;

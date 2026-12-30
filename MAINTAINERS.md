@@ -62,6 +62,8 @@ The package holds the packs, so a corrected rate reaches npm users with a releas
 
 [`.github/workflows/release.yml`](.github/workflows/release.yml) stops before publishing when the tag does not match the version or is not on `main`, when the `NPM_TOKEN` secret is missing, when the changelog section is missing or still says unreleased, or when a check fails. Then it publishes to npm, and after that it makes the GitHub release with the tarball and `SHA256SUMS`. It can run again after a failure: a version already on npm is not published twice.
 
+`NPM_TOKEN` must be an npm token that may publish `open-tax` from CI without a one-time password: a granular access token with read and write access to the package and two-factor bypass on. npm limits how long such a token lasts, so renew it before it expires.
+
 To try the path first, use a version such as `0.2.0-rc.1`. It goes to npm under the tag `next` and is marked as a pre-release on GitHub.
 
 `main` requires a check named exactly `validate`. In [`.github/workflows/validate.yml`](.github/workflows/validate.yml) that is the job that waits for all Node.js versions, so do not rename it.

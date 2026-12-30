@@ -51,8 +51,8 @@ The packs are `cn`, `id`, `in`, `my` and `sg`. Rates change with new versions of
 | `ad_valorem` | `value`, a share of the full price, or of the base that `base_formula` names |
 | `formula` | `value` or `statutory_value`, as above. With neither, `base_formula` describes the whole calculation |
 | `specific` | `value`, an amount in `currency` per `unit` |
-| `schedule` | `brackets`, applied as `bracket_method` says. When they are absent, `notes` says what to use instead |
-| `none` | no rate, for example an exempt supply. `notes` says why |
+| `schedule` | `brackets`, applied as `bracket_method` says to the base that `base_formula` names, if any. When brackets are absent, `notes` says what to use instead |
+| `none` | no rate, for example an exempt supply. `rule` and the notes say why |
 
 `over` is exclusive and `up_to` is inclusive. `bracket_method` is one of:
 
@@ -103,7 +103,7 @@ To install the command, run `npm install -g open-tax` or `pnpm add -g open-tax`.
 | `checkPackIntegrity(regime)`, `checkUnusedInstruments(regime, diffs, dictionaries)` | Parts of `validatePack` and of the command, on data that already fits the schema |
 | `getSchemas()` | The three JSON Schemas |
 
-`SEMANTIC_CODES` and `SCHEMA_VERSIONS` list the codes and the format versions of this release. The filter of `diffPolicyChanges` takes `from`, `to` and the lists `semanticCodes`, `authorityCodes`, `taxIds` and `treatmentIds`. An id that no change names gives an empty list, not an error.
+`SEMANTIC_CODES` and `SCHEMA_VERSIONS` list the codes and the format versions of this release. The filter of `diffPolicyChanges` takes `from` and `to`, which select changes that start in that period, and the lists `semanticCodes`, `authorityCodes`, `taxIds` and `treatmentIds`. An id that no change names gives an empty list, not an error.
 
 `open-tax/resolve` has the lookup functions and the types alone, without file access, for browsers and single-file bundles. Import the data as JSON (Node.js needs the `with` part, and 20.10 or newer for it):
 

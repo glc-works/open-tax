@@ -678,7 +678,7 @@
           "collection": {
             "method": "invoice"
           },
-          "notes": "6% band, first used in the 2012 pilot (财税〔2011〕111号), applied nationwide by 财税〔2016〕36号 and restated in VAT Law Art. 10(3)."
+          "notes": "6% band, first used in the 2012 pilot (财税〔2011〕111号), applied nationwide by 财税〔2016〕36号 and restated in VAT Law Art. 10(3). When the supplier is outside China and has no agent there, the buyer withholds VAT at the band rate (VAT Law Art. 15). That is separate from the 10% income tax."
         },
         {
           "id": "cn-vat-simplified-3",
@@ -1651,7 +1651,7 @@
           "collection": {
             "method": "withholding"
           },
-          "notes": "Dividends, interest, royalties, rent and gains on property. The payer withholds the tax from each payment."
+          "notes": "Dividends, interest, royalties, rent and gains on property. The payer withholds the tax from each payment. When the supplier is outside China and has no agent there, the buyer withholds VAT at the band rate (VAT Law Art. 15). That is separate from the 10% income tax."
         }
       ],
       "local_name": "企业所得税"

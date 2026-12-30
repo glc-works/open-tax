@@ -41,11 +41,13 @@ function product(formula: string, rate: number): number | undefined {
 }
 
 test("a stated value equals what its formula gives", () => {
-  // These formulas subtract points or round, so they are listed with their own arithmetic.
+  // These subtract points, round or give the halving in notes, so they are listed with their own arithmetic.
   const special: Record<string, number> = {
     "ppn-tobacco-retail-20250101": 0.099,
     "ppn-dtp-ev-tkdn-40-2025": 0.12 - 0.1,
     "ppn-dtp-ev-bus-tkdn-20-2025": 0.12 - 0.05,
+    "corporate-31e-2020": 0.22 / 2,
+    "corporate-31e-2022": 0.22 / 2,
     "corporate-listed-2020": 0.22 - 0.03,
     "corporate-listed-2022": 0.22 - 0.03,
   };

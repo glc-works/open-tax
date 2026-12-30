@@ -131,12 +131,25 @@ function schemaIssues(name: SchemaName, data: unknown): ValidationIssue[] {
   );
 }
 
-const NEW_FIELDS = /"(instruments|instrument_id|bracket_method)":/;
+const NEW_FIELDS = /"(instruments|instrument_id|bracket_method|dated_parameter)":/;
+
+function isDated(parameter: unknown): boolean {
+  return (
+    typeof parameter === "object" &&
+    parameter !== null &&
+    ["effective_from", "effective_to", "legal_citations"].some((key) => key in parameter)
+  );
+}
 
 function result(data: unknown, found: ValidationIssue[]): ValidationResult {
   const issues = [...found];
   if ((data as { schema_version?: unknown } | null)?.schema_version === "1.0.0") {
-    const field = NEW_FIELDS.exec(JSON.stringify(data))?.[1];
+    const text = JSON.stringify(data, (key, value: unknown) =>
+      key === "parameters" && Array.isArray(value)
+        ? value.map((item: unknown) => ({ dated_parameter: isDated(item) || undefined }))
+        : value,
+    );
+    const field = NEW_FIELDS.exec(text)?.[1];
     if (field) {
       issues.push(issue("warning", "/schema_version", `${field} came with format 1.1.0. Set schema_version to 1.1.0.`));
     }

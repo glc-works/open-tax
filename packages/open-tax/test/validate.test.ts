@@ -100,3 +100,14 @@ test("verified rates need a citation URL", () => {
   assert.equal(result.valid, false);
   assert.ok(result.issues.some((item) => item.message.includes("instrument and a URL")));
 });
+
+test("a dated parameter in a 1.0.0 file and a formula with value alone are flagged", () => {
+  const regime = exampleRegime();
+  regime.schema_version = "1.0.0";
+  const treatment = regime.taxes[0]!.treatments[0]!;
+  treatment.parameters = [{ id: "cap", name: "Cap", value: "10", effective_from: "2024-01-01" }];
+  treatment.rates[1]!.rate = { kind: "formula", value: "0.1", base_formula: "10% x half of the price" };
+  const messages = validatePack(regime).issues.map((item) => item.message).join("\n");
+  assert.match(messages, /came with format 1\.1\.0/);
+  assert.match(messages, /Use ad_valorem and name the base/);
+});

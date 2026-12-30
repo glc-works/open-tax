@@ -117,3 +117,10 @@ test("regime comparison names the instruments that changed", () => {
     [["modified", "/instruments/b1"], ["removed", "/instruments/c1"], ["added", "/instruments/d1"]],
   );
 });
+
+test("from and to select changes that start in the period, not older ones still in effect", () => {
+  assert.deepEqual(
+    diffPolicyChanges(diffs, { from: "2023-01-01" })[0]?.changes.map((change) => change.id),
+    ["rate"],
+  );
+});

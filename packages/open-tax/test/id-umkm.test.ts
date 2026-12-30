@@ -20,7 +20,7 @@ test("UMKM encodes the PP 55 commencement and inclusive PP 20 scope transition",
   for (const date of ["2022-12-20", "2026-04-21", "2026-04-22"]) {
     assert.equal(on(date)[0]?.rate.value, "0.005");
     assert.equal(on(date)[0]?.semanticCode, "final");
-    assert.equal(on(date)[0]?.rate.kind, "formula");
+    assert.equal(on(date)[0]?.rate.kind, "ad_valorem");
   }
 });
 

@@ -53,8 +53,8 @@ The packs are `cn`, `id`, `in`, `my` and `sg`. Rates change with new versions of
 | `ad_valorem` | `value`, a share of the full price, or of the base that `base_formula` names |
 | `formula` | `value` or `statutory_value`, as above. With neither, `base_formula` describes the whole calculation |
 | `specific` | `value`, an amount in `currency` per `unit` |
-| `schedule` | `brackets`, applied as `bracket_method` says. When they are absent, `notes` says what to use instead |
-| `none` | no rate, for example an exempt supply. `notes` says why |
+| `schedule` | `brackets`, applied as `bracket_method` says to the base that `base_formula` names, if any. When brackets are absent, `notes` says what to use instead |
+| `none` | no rate, for example an exempt supply. `rule` and the notes say why |
 
 `over` is exclusive and `up_to` is inclusive. `bracket_method` is one of:
 

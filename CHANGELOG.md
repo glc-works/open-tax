@@ -2,7 +2,7 @@
 
 Versions of the [`open-tax`](https://www.npmjs.com/package/open-tax) package. The package holds the packs, so a corrected rate reaches users with a new version. The compatibility policy is in [CONTRIBUTING.md](https://github.com/glc-works/open-tax/blob/main/CONTRIBUTING.md#versions-and-compatibility).
 
-## 0.2.0 (unreleased)
+## 0.2.0 (2026-12-30)
 
 ### Licence
 
@@ -14,6 +14,7 @@ Versions of the [`open-tax`](https://www.npmjs.com/package/open-tax) package. Th
 - `open-tax resolve` validates the pack first. `--no-validate` skips that.
 - Paths in validation issues use ids, as in `/taxes/ppn/treatments/ppn-standard`. The JSON Pointer is in `pointer`.
 - `effective_from_bound: in_force_by` is reported at the new level `info`, not as a warning.
+- `from` and `to` in `diffPolicyChanges` select changes that start in the period. Before, they also returned every older change still in effect.
 - `diffPolicyChanges` throws on an invalid filter date or an unknown filter key.
 - The filter of `diffPolicyChanges` also rejects an unknown semantic code, a value that is not a list, and a `from` after `to`.
 - Resolved rows, filtered diffs and `getSchemas()` are copies. Changing one no longer changes the data behind it.

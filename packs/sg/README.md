@@ -29,6 +29,8 @@ The `instruments` list gives the status of the GST Act and the Income Tax Act as
 
 GST F5 boxes 1–14, in the numbering of the revised return, are in `dictionaries/gst-f5-boxes.json`.
 
+Dividends have no row: [Singapore does not impose withholding tax on dividends](https://www.iras.gov.sg/taxes/withholding-tax/payments-to-non-resident-company/payments-that-are-not-subject-to-withholding-tax).
+
 ## What is not encoded
 
 - Accounting-software tax codes (SR, ZR, ES33, TX and similar). These come from the IRAS ASR+ / IAF specification and were not verified.
