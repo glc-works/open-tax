@@ -277,13 +277,28 @@
       "status": "in_force",
       "status_as_of": "2026-12-30",
       "in_force_from": "2027-01-01",
-      "source_url": "https://mysst.customs.gov.my/sst-orders/",
+      "source_url": "https://pub-359af8e1f79c472292a7e44ec60f3027.r2.dev/SST%20Orders/PERINTAH%20CUKAI%20PERKHIDMATAN%20(KADAR%20CUKAI)%20(PINDAAN)%20(NO.2)%202026.pdf",
       "verification": {
         "status": "verified",
         "reviewed_on": "2026-12-30",
         "notes": "Read in the text of the instrument, or of the one that changes it."
       },
-      "notes": "Gazetted in December 2026. It takes effect on 1 January 2027."
+      "notes": "Gazetted on 22 December 2026. It takes effect on 1 January 2027."
+    },
+    {
+      "id": "pua-430-2026",
+      "instrument": "P.U. (A) 430/2026",
+      "title": "Service Tax (Persons Exempted from Payment of Tax) (Amendment) Order 2026",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2027-01-01",
+      "source_url": "https://pub-359af8e1f79c472292a7e44ec60f3027.r2.dev/SST%20Orders/PERINTAH%20CUKAI%20PERKHIDMATAN%20(ORANG%20YANG%20DIKECUALIKAN%20DARIPADA%20PEMBAYARAN%20CUKAI)%20(PINDAAN)%202026.pdf",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the text of the instrument."
+      },
+      "notes": "Gazetted on 22 December 2026. It adds item 11 to the Schedule of P.U.(A) 380/2018, the order on persons exempted from service tax."
     },
     {
       "id": "pua-271-2019",
@@ -331,8 +346,13 @@
     {
       "semantic_code": "reduced",
       "treatment_id": "my-service-tax-first-schedule-6",
-      "rule": "Use for taxable services listed in the First Schedule at 6%: food and drink, telecoms, parking and logistics from 1 March 2024; the wider list from 1 July 2025; rental or leasing from 1 January 2026; aged person care from 1 January 2027. Limits on the 2025 items: private healthcare, traditional medicine and allied health only when provided to non-citizens; private schools only above RM60,000 a year per student, and higher education and language centres for non-citizens, with Malaysian citizens and disabled card holders exempt; construction excludes residential buildings and their public facilities.",
+      "rule": "Use for taxable services listed in the First Schedule at 6%: food and drink, telecoms, parking and logistics from 1 March 2024; the wider list from 1 July 2025; rental or leasing from 1 January 2026; aged person care from 1 January 2027. Limits on the 2025 items: private healthcare, traditional medicine and allied health only when provided to non-citizens; private schools only above RM60,000 a year per student, and higher education and language centres for non-citizens, with Malaysian citizens and disabled card holders exempt; construction excludes residential buildings and their public facilities. For aged person care within the exemption of P.U.(A) 430/2026 use my-service-tax-aged-care-exempt.",
       "local_name": "Jadual Pertama"
+    },
+    {
+      "semantic_code": "exempt",
+      "treatment_id": "my-service-tax-aged-care-exempt",
+      "rule": "Use from 1 January 2027 for aged person care provided by a registered care centre or a licensed private aged healthcare facility, when the value is not above RM8,000 a month or RM267 a day. Otherwise use my-service-tax-first-schedule-6."
     },
     {
       "semantic_code": "standard",
@@ -515,9 +535,9 @@
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
-              "notes": "General 8% from 1 March 2024 under P.U.(A) 64/2024. P.U.(A) 173/2025 (in force 1 July 2025) restates the general rate at 8% for taxable services other than the First and Second Schedules, and expands the scope of taxable services (including financial services at 8%). This pack keeps one open 8% version rather than splitting a same-rate instrument change; the 1 July 2025 scope expansion is recorded in diffs/2025-07-01-sst-expansion.json. Rental or leasing left the 8% band on 1 January 2026 and aged person care leaves it on 1 January 2027; both are in the First Schedule at 6%.",
+              "notes": "General 8% from 1 March 2024 under P.U.(A) 64/2024. P.U.(A) 173/2025 (in force 1 July 2025) restates the general rate at 8% for taxable services other than the First and Second Schedules, and expands the scope of taxable services (including financial services at 8%). This pack keeps one open 8% version rather than splitting a same-rate instrument change; the 1 July 2025 scope expansion is recorded in diffs/2025-07-01-sst-expansion.json. Rental or leasing left the 8% band on 1 January 2026 and aged person care leaves it on 1 January 2027; both are in the First Schedule at 6%. Change-over (P.U.(A) 64/2024 para 3): a service that runs across 1 March 2024 is at 8% for the part after that day, and a payment received before it for a later service stays at 6%.",
               "successor_of": "my-service-tax-standard-6"
             }
           ],
@@ -604,7 +624,7 @@
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
               "effective_to": "2025-06-30",
               "notes": "Services that remained at 6% when the general rate moved to 8%: food and beverage, telecommunication, parking, and logistics.",
@@ -637,7 +657,7 @@
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
               "notes": "First Schedule of P.U.(A) 173/2025 (6%): (1) makanan tersedia/terhidang; (2) minuman tidak beralkohol tersedia/terhidang; (3) penjualan minuman tidak beralkohol; (4) makanan bersekali minuman beralkohol/tidak beralkohol; (5) telekomunikasi; (6) telekomunikasi bersekali penyiaran langganan; (7) ruang letak kenderaan bermotor; (8) logistik; (9) jagaan kesihatan; (10) perubatan tradisional & komplementari; (11) kesihatan bersekutu; (12) kerja pembinaan; (13) pendidikan.",
               "successor_of": "my-service-tax-first-schedule-6-2024",
@@ -691,16 +711,16 @@
                   "title": "Service Tax (Rate of Tax) (Amendment) (No. 2) Order 2026",
                   "instrument": "P.U. (A) 429/2026, amending the First Schedule of P.U. (A) 213/2018",
                   "instrument_id": "pua-429-2026",
-                  "url": "https://mysst.customs.gov.my/sst-orders/",
-                  "pinpoint": "In operation 1 January 2027; inserts item 15, provision of aged person care services, after item 14. The PDF is linked from the MySST orders page",
+                  "url": "https://pub-359af8e1f79c472292a7e44ec60f3027.r2.dev/SST%20Orders/PERINTAH%20CUKAI%20PERKHIDMATAN%20(KADAR%20CUKAI)%20(PINDAAN)%20(NO.2)%202026.pdf",
+                  "pinpoint": "In operation 1 January 2027; inserts item 15, provision of aged person care services, after item 14",
                   "publisher": "Federal Government Gazette / AGC"
                 }
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-12-29"
+                "reviewed_on": "2026-12-30"
               },
-              "notes": "Adds item 15, provision of aged person care services, which moves from the general 8% rate to 6% on 1 January 2027. The other First Schedule items are unchanged.",
+              "notes": "Adds item 15, provision of aged person care services, which moves from the general 8% rate to 6% on 1 January 2027. The other First Schedule items are unchanged. On the same day P.U.(A) 430/2026 exempts the recipient of aged person care in a registered or licensed centre up to RM8,000 a month or RM267 a day: use my-service-tax-aged-care-exempt.",
               "successor_of": "my-service-tax-first-schedule-6-2026"
             }
           ],
@@ -711,6 +731,80 @@
             "method": "invoice"
           },
           "notes": "A lower statutory band for listed taxable services, not a VAT reduced rate. From 1 March 2024: F&B, telecommunication, parking, logistics. From 1 July 2025 the First Schedule is expanded (see treatment notes on the 2025 version). Rental or leasing joins on 1 January 2026 and aged person care on 1 January 2027."
+        },
+        {
+          "id": "my-service-tax-aged-care-exempt",
+          "name": "Aged person care in a registered or licensed centre (exempt up to a limit)",
+          "semantic_code": "exempt",
+          "chargeability": "exempt",
+          "input_credit": "not_creditable",
+          "collection": {
+            "method": "none"
+          },
+          "parameters": [
+            {
+              "id": "my-st-aged-care-month",
+              "name": "Highest exempt value per month",
+              "value": "8000",
+              "unit": "MYR per month",
+              "effective_from": "2027-01-01",
+              "legal_citations": [
+                {
+                  "title": "Service Tax (Persons Exempted from Payment of Tax) (Amendment) Order 2026",
+                  "instrument": "P.U. (A) 430/2026, amending P.U. (A) 380/2018",
+                  "instrument_id": "pua-430-2026",
+                  "url": "https://pub-359af8e1f79c472292a7e44ec60f3027.r2.dev/SST%20Orders/PERINTAH%20CUKAI%20PERKHIDMATAN%20(ORANG%20YANG%20DIKECUALIKAN%20DARIPADA%20PEMBAYARAN%20CUKAI)%20(PINDAAN)%202026.pdf",
+                  "pinpoint": "In operation 1 January 2027; new item 11: aged person care in a registered or licensed centre, value not above RM8,000 per month or RM267 per day",
+                  "publisher": "Federal Government Gazette / AGC"
+                }
+              ],
+              "notes": "The value of the service must not exceed this limit. The order does not say how a value above it is taxed."
+            },
+            {
+              "id": "my-st-aged-care-day",
+              "name": "Highest exempt value per day",
+              "value": "267",
+              "unit": "MYR per day",
+              "effective_from": "2027-01-01",
+              "legal_citations": [
+                {
+                  "title": "Service Tax (Persons Exempted from Payment of Tax) (Amendment) Order 2026",
+                  "instrument": "P.U. (A) 430/2026, amending P.U. (A) 380/2018",
+                  "instrument_id": "pua-430-2026",
+                  "url": "https://pub-359af8e1f79c472292a7e44ec60f3027.r2.dev/SST%20Orders/PERINTAH%20CUKAI%20PERKHIDMATAN%20(ORANG%20YANG%20DIKECUALIKAN%20DARIPADA%20PEMBAYARAN%20CUKAI)%20(PINDAAN)%202026.pdf",
+                  "pinpoint": "In operation 1 January 2027; new item 11: aged person care in a registered or licensed centre, value not above RM8,000 per month or RM267 per day",
+                  "publisher": "Federal Government Gazette / AGC"
+                }
+              ],
+              "notes": "The value of the service must not exceed this limit. The order does not say how a value above it is taxed."
+            }
+          ],
+          "rates": [
+            {
+              "id": "my-service-tax-aged-care-exempt-2027",
+              "effective_from": "2027-01-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "none"
+              },
+              "legal_citations": [
+                {
+                  "title": "Service Tax (Persons Exempted from Payment of Tax) (Amendment) Order 2026",
+                  "instrument": "P.U. (A) 430/2026, amending P.U. (A) 380/2018",
+                  "instrument_id": "pua-430-2026",
+                  "url": "https://pub-359af8e1f79c472292a7e44ec60f3027.r2.dev/SST%20Orders/PERINTAH%20CUKAI%20PERKHIDMATAN%20(ORANG%20YANG%20DIKECUALIKAN%20DARIPADA%20PEMBAYARAN%20CUKAI)%20(PINDAAN)%202026.pdf",
+                  "pinpoint": "In operation 1 January 2027; new item 11: aged person care in a registered or licensed centre, value not above RM8,000 per month or RM267 per day",
+                  "publisher": "Federal Government Gazette / AGC"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              },
+              "notes": "The provider must be a registered person and a care centre registered under the Care Centres Act 1993, or a facility licensed under the Private Aged Healthcare Facilities and Services Act 2018. The value of the service must not exceed this limit. The order does not say how a value above it is taxed."
+            }
+          ],
+          "notes": "The exemption is given to the person who receives the service. Outside its conditions the service is at 6%: my-service-tax-first-schedule-6."
         },
         {
           "id": "my-service-tax-credit-card",
@@ -792,7 +886,7 @@
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
               "effective_to": "2025-12-31",
               "notes": "Rental or leasing services fell under the general 8% rate in P.U.(A) 173/2025 through 31 December 2025. From 1 January 2026 they are in the First Schedule at 6%: use my-service-tax-first-schedule-6."
@@ -1729,7 +1823,7 @@
           "rates": [
             {
               "id": "my-wht-109f-10",
-              "effective_from": "2020-01-01",
+              "effective_from": "2009-01-01",
               "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
@@ -1748,13 +1842,20 @@
                   "url": "https://www.hasil.gov.my/wp-content/uploads/ExplanatoryNotes_P2020_2.pdf",
                   "pinpoint": "s 109F: 10% of gross amount",
                   "publisher": "LHDN"
+                },
+                {
+                  "title": "Ketetapan Umum No. 1/2010: Cukai Pegangan atas Pendapatan di bawah Perenggan 4(f)",
+                  "instrument": "LHDN Public Ruling No. 1/2010 (19 April 2010), paras 7, 9 and 15",
+                  "url": "https://www.hasil.gov.my/wp-content/uploads/KU1_2010.pdf",
+                  "pinpoint": "10% on the gross amount; the tax under s 109F is a final tax; effective from 1 January 2009",
+                  "publisher": "LHDN"
                 }
               ],
               "verification": {
                 "status": "verified",
                 "reviewed_on": "2026-12-30"
               },
-              "notes": "s 109F, Sch 1 Part XIII; form CP37F. In force by YA 2020, the earliest dated LHDN text read."
+              "notes": "s 109F, Sch 1 Part XIII; form CP37F. In force by 1 January 2009, the date from which Public Ruling 1/2010 applies. The ruling says the tax is final."
             }
           ],
           "chargeability": "final_withheld",
@@ -1927,7 +2028,7 @@
           ]
         }
       ],
-      "notes": "Rates copied from the LHDN withholding-tax page, first reviewed on 2026-11-13 and checked again on 2026-12-30. LHDN describes the tax under ss 109, 109B, 109D and 109F as final. DTA rates may be lower and are not encoded. An in_force_by start is the earliest dated official reading, not the start of the rate: an empty result before it does not mean that no tax was withheld."
+      "notes": "Rates copied from the LHDN withholding-tax page, first reviewed on 2026-11-13 and checked again on 2026-12-30. The LHDN page describes the tax under ss 109, 109B and 109D as final; Public Ruling 1/2010 says the same of s 109F. DTA rates may be lower and are not encoded. An in_force_by start is the earliest dated official reading, not the start of the rate: an empty result before it does not mean that no tax was withheld."
     }
   ],
   "maintainer": {

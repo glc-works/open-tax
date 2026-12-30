@@ -1,17 +1,26 @@
 {
   "$schema": "https://raw.githubusercontent.com/glc-works/open-tax/main/schemas/policy-diff.schema.json",
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "id": "2027-01-01-pua-429-2026-aged-care",
   "jurisdiction": "MY",
   "pack_id": "my",
-  "title": "P.U.(A) 429/2026: aged person care services at 6% from 1 January 2027",
-  "summary": "Aged person care services join the First Schedule and move from 8% to 6%.",
+  "title": "P.U.(A) 429/2026 and 430/2026: aged person care at 6%, or exempt up to a limit, from 1 January 2027",
+  "summary": "Aged person care services join the First Schedule and move from 8% to 6%. On the same day care in a registered or licensed centre is exempt up to RM8,000 a month or RM267 a day.",
   "legal_basis": [
     {
       "title": "Service Tax (Rate of Tax) (Amendment) (No. 2) Order 2026",
       "instrument": "P.U. (A) 429/2026, amending the First Schedule of P.U. (A) 213/2018",
-      "url": "https://mysst.customs.gov.my/sst-orders/",
-      "pinpoint": "In operation 1 January 2027; inserts item 15, provision of aged person care services, after item 14. The PDF is linked from the MySST orders page",
+      "url": "https://pub-359af8e1f79c472292a7e44ec60f3027.r2.dev/SST%20Orders/PERINTAH%20CUKAI%20PERKHIDMATAN%20(KADAR%20CUKAI)%20(PINDAAN)%20(NO.2)%202026.pdf",
+      "pinpoint": "In operation 1 January 2027; inserts item 15, provision of aged person care services, after item 14",
+      "publisher": "Federal Government Gazette / AGC",
+      "instrument_id": "pua-429-2026"
+    },
+    {
+      "title": "Service Tax (Persons Exempted from Payment of Tax) (Amendment) Order 2026",
+      "instrument": "P.U. (A) 430/2026, amending P.U. (A) 380/2018",
+      "instrument_id": "pua-430-2026",
+      "url": "https://pub-359af8e1f79c472292a7e44ec60f3027.r2.dev/SST%20Orders/PERINTAH%20CUKAI%20PERKHIDMATAN%20(ORANG%20YANG%20DIKECUALIKAN%20DARIPADA%20PEMBAYARAN%20CUKAI)%20(PINDAAN)%202026.pdf",
+      "pinpoint": "In operation 1 January 2027; new item 11: aged person care in a registered or licensed centre, value not above RM8,000 per month or RM267 per day",
       "publisher": "Federal Government Gazette / AGC"
     }
   ],
@@ -36,7 +45,7 @@
       },
       "migration_impact": {
         "severity": "medium",
-        "summary": "Charge 6% on aged person care services provided from 1 January 2027.",
+        "summary": "From 1 January 2027 aged person care is exempt up to the limit in a registered or licensed centre, otherwise 6%.",
         "systems": [
           "invoicing",
           "filing"
@@ -54,10 +63,42 @@
         "statutory_rate": "0.06",
         "effective_rate": "0.06"
       }
+    },
+    {
+      "id": "my-st-aged-care-exempt",
+      "effective_from": "2027-01-01",
+      "change_type": "scope_change",
+      "summary": "The recipient of aged person care in a registered or licensed centre is exempt, if the value is not above RM8,000 a month or RM267 a day.",
+      "affected": {
+        "semantic_codes": [
+          "exempt"
+        ],
+        "treatment_ids": [
+          "my-service-tax-aged-care-exempt"
+        ],
+        "tax_ids": [
+          "service-tax"
+        ]
+      },
+      "migration_impact": {
+        "severity": "high",
+        "summary": "Check the registration or licence of the centre and the value per month or day before charging 6%. The order does not say how a value above the limit is taxed.",
+        "systems": [
+          "invoicing",
+          "filing"
+        ]
+      },
+      "before": {
+        "statutory_rate": "0.08",
+        "effective_rate": "0.08"
+      },
+      "after": {
+        "description": "Exempt within the limit."
+      }
     }
   ],
   "verification": {
     "status": "verified",
-    "reviewed_on": "2026-12-29"
+    "reviewed_on": "2026-12-30"
   }
 }
