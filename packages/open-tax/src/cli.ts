@@ -541,7 +541,8 @@ function describeRate(rate: Rate): string {
   }
   if (value !== undefined) {
     const differs = statutory !== undefined && statutory !== value;
-    return differs ? `${percent(value)} (statutory ${percent(statutory)})` : percent(value);
+    const base = rate.kind === "ad_valorem" && rate.base_formula ? " x base_formula" : "";
+    return `${percent(value)}${base}${differs ? ` (statutory ${percent(statutory)})` : ""}`;
   }
   if (statutory !== undefined) return `${percent(statutory)} x base_formula`;
   return rate.kind === "formula" ? "see base_formula" : "no rate";

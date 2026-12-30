@@ -317,6 +317,15 @@ function checkRate(
       ),
     );
   }
+  if (rate.kind === "ad_valorem" && /%\s*[x*]\s|[x*]\s*\d+(\.\d+)?%/.test(rate.base_formula ?? "")) {
+    issues.push(
+      issue(
+        "warning",
+        `${path}/base_formula`,
+        "The rate applies to this base, so a percentage in it counts twice. Name the base alone and put the arithmetic in notes.",
+      ),
+    );
+  }
   if ((rate.kind === "ad_valorem" || rate.kind === "none") && rate.currency !== undefined) {
     fail("currency", `A rate of kind ${rate.kind} has no currency.`);
   }

@@ -1306,7 +1306,8 @@
               "effective_from_bound": "exact",
               "rate": {
                 "kind": "ad_valorem",
-                "value": "0.24"
+                "value": "0.24",
+                "base_formula": "chargeable income"
               },
               "legal_citations": [
                 {
@@ -1365,6 +1366,7 @@
                     "rate": "0.24"
                   }
                 ],
+                "base_formula": "chargeable income",
                 "notes": "Paid-up ordinary capital not more than RM2.5 million at the start of the basis period."
               },
               "legal_citations": [
@@ -1404,6 +1406,7 @@
                     "rate": "0.24"
                   }
                 ],
+                "base_formula": "chargeable income",
                 "notes": "Paid-up ordinary capital not more than RM2.5 million at the start of the basis period."
               },
               "legal_citations": [
@@ -1444,6 +1447,7 @@
                     "rate": "0.24"
                   }
                 ],
+                "base_formula": "chargeable income",
                 "notes": "Paid-up ordinary capital not more than RM2.5 million at the start of the basis period."
               },
               "legal_citations": [
@@ -1484,6 +1488,7 @@
                     "rate": "0.24"
                   }
                 ],
+                "base_formula": "chargeable income",
                 "notes": "Paid-up ordinary capital not more than RM2.5 million at the start of the basis period. Gross business income not more than RM50 million."
               },
               "legal_citations": [
@@ -1529,6 +1534,7 @@
                     "rate": "0.24"
                   }
                 ],
+                "base_formula": "chargeable income",
                 "notes": "ITA 1967 Sch 1 para 2A, as stated for YA 2023–2024 on the LHDN company-rate page. Conditions: resident and incorporated in Malaysia; ordinary paid-up capital not more than RM2.5 million at the start of the basis period; gross business income not more than RM50 million. Paragraph 2B excludes the schedule where, at the start of the basis period, a related company (ordinary capital above RM2.5 million) owns more than 50% of this company (2B(a)), this company owns more than 50% of that related company (2B(b)), or another company directly or indirectly owns more than 50% of both this company and that related company (2B(c); neither of those two companies needs to own the other). Paragraph 2B(d) also excludes the schedule if more than 20% of paid-up capital is owned by foreign-incorporated companies or non-citizen individuals. The para 2B(d) exclusion applies from YA 2024 (Finance Act 2023, read in a secondary copy)."
               },
               "legal_citations": [

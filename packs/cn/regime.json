@@ -678,7 +678,7 @@
           "collection": {
             "method": "invoice"
           },
-          "notes": "6% band, first used in the 2012 pilot (财税〔2011〕111号), applied nationwide by 财税〔2016〕36号 and restated in VAT Law Art. 10(3). When the supplier is outside China and has no agent there, the buyer withholds VAT at the band rate (VAT Law Art. 15). That is separate from the 10% income tax."
+          "notes": "6% band, first used in the 2012 pilot (财税〔2011〕111号), applied nationwide by 财税〔2016〕36号 and restated in VAT Law Art. 10(3). When the supplier is outside China, the buyer withholds VAT at the band rate, unless a domestic agent files for it under State Council rules (VAT Law Art. 15). That is separate from the 10% income tax."
         },
         {
           "id": "cn-vat-simplified-3",
@@ -1364,7 +1364,8 @@
               "effective_from_bound": "exact",
               "rate": {
                 "kind": "ad_valorem",
-                "value": "0.25"
+                "value": "0.25",
+                "base_formula": "taxable income"
               },
               "legal_citations": [
                 {
@@ -1402,7 +1403,8 @@
               "effective_from_bound": "exact",
               "rate": {
                 "kind": "ad_valorem",
-                "value": "0.15"
+                "value": "0.15",
+                "base_formula": "taxable income"
               },
               "legal_citations": [
                 {
@@ -1517,7 +1519,8 @@
               "effective_from_bound": "exact",
               "rate": {
                 "kind": "ad_valorem",
-                "value": "0.20"
+                "value": "0.20",
+                "base_formula": "taxable income"
               },
               "legal_citations": [
                 {
@@ -1553,7 +1556,8 @@
                 "kind": "ad_valorem",
                 "value": "0.05",
                 "statutory_value": "0.20",
-                "base_formula": "taxable income x 25%"
+                "base_formula": "taxable income",
+                "notes": "Only 25% of taxable income is counted, at 20%: 25% x 20% = 5%."
               },
               "legal_citations": [
                 {
@@ -1651,7 +1655,7 @@
           "collection": {
             "method": "withholding"
           },
-          "notes": "Dividends, interest, royalties, rent and gains on property. The payer withholds the tax from each payment. When the supplier is outside China and has no agent there, the buyer withholds VAT at the band rate (VAT Law Art. 15). That is separate from the 10% income tax."
+          "notes": "Dividends, interest, royalties, rent and gains on property. The payer withholds the tax from each payment. Where the payment is also subject to VAT, the buyer withholds VAT at the band rate, unless a domestic agent files for it under State Council rules (VAT Law Art. 15). That is separate from the 10% income tax."
         }
       ],
       "local_name": "企业所得税"

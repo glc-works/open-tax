@@ -48,6 +48,9 @@ test("a stated value equals what its formula gives", () => {
     "ppn-dtp-ev-bus-tkdn-20-2025": 0.12 - 0.05,
     "corporate-31e-2020": 0.22 / 2,
     "corporate-31e-2022": 0.22 / 2,
+    "ppn-besaran-self-build-20250101": (0.2 * 11 * 0.12) / 12,
+    "ppn-besaran-self-build-20250801": (0.2 * 11 * 0.12) / 12,
+    "ppn-besaran-religious-itemised-20250101": (0.1 * 11 * 0.12) / 12,
     "corporate-listed-2020": 0.22 - 0.03,
     "corporate-listed-2022": 0.22 - 0.03,
   };

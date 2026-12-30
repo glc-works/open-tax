@@ -201,7 +201,7 @@
     {
       "semantic_code": "reduced",
       "treatment_id": "in-gst-reduced-5",
-      "rule": "Use for supplies that take the 5% merit / lower slab. From 22 September 2025 this slab is widened; it is still reduced, not standard. Electric vehicles of any size are in this slab.",
+      "rule": "Use for supplies that take the 5% merit / lower slab. From 22 September 2025 this slab is widened; it is still reduced, not standard. Electric vehicles of any size are in this slab from 1 August 2019; before that they were at 12%.",
       "local_name": "Merit 5%"
     },
     {
@@ -361,11 +361,11 @@
                   "publisher": "GST Council"
                 },
                 {
-                  "title": "GST rate on all Electric Vehicles reduced from 12% to 5%",
-                  "instrument": "GST Council release on electric vehicles",
-                  "url": "https://gstcouncil.gov.in/hi/node/5246",
-                  "pinpoint": "Title of the release. That the 56th Council kept 5% rests on press reports",
-                  "publisher": "GST Council"
+                  "title": "36th meeting of the GST Council, 27 July 2019",
+                  "instrument": "PIB press release PRID 1580536",
+                  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1580536",
+                  "pinpoint": "Electric vehicles from 12% to 5% from 1 August 2019. That the 56th Council kept 5% rests on press reports",
+                  "publisher": "Press Information Bureau"
                 }
               ],
               "verification": {
@@ -416,11 +416,11 @@
                   "publisher": "HNA (secondary)"
                 },
                 {
-                  "title": "GST rate on all Electric Vehicles reduced from 12% to 5%",
-                  "instrument": "GST Council release on electric vehicles",
-                  "url": "https://gstcouncil.gov.in/hi/node/5246",
-                  "pinpoint": "Title of the release. That the 56th Council kept 5% rests on press reports",
-                  "publisher": "GST Council"
+                  "title": "36th meeting of the GST Council, 27 July 2019",
+                  "instrument": "PIB press release PRID 1580536",
+                  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1580536",
+                  "pinpoint": "Electric vehicles from 12% to 5% from 1 August 2019. That the 56th Council kept 5% rests on press reports",
+                  "publisher": "Press Information Bureau"
                 }
               ],
               "successor_of": "in-gst-reduced-5-2025",

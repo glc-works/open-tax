@@ -321,7 +321,7 @@ The appointment decisions were not read.
 
 DTP rows end when the instrument ends. After that `resolveTaxAtDate` returns
 nothing for them. For homes and air tickets `ppn-standard` then applies in full, for
-employees the ordinary PPh 21 rows, and for battery electric cars `ppn-luxury`.
+employees the ordinary PPh 21 rows, and for battery electric cars and buses `ppn-luxury`.
 
 | Incentive | Ends |
 | --- | --- |

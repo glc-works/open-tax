@@ -111,3 +111,12 @@ test("a dated parameter in a 1.0.0 file and a formula with value alone are flagg
   assert.match(messages, /came with format 1\.1\.0/);
   assert.match(messages, /Use ad_valorem and name the base/);
 });
+
+test("a percentage inside the base of an ad_valorem rate is flagged", () => {
+  const regime = exampleRegime();
+  const version = regime.taxes[0]!.treatments[0]!.rates[1]!;
+  version.rate = { kind: "ad_valorem", value: "0.05", base_formula: "taxable income x 25%" };
+  assert.match(validatePack(regime).issues.map((item) => item.message).join("\n"), /counts twice/);
+  version.rate = { kind: "ad_valorem", value: "0.05", base_formula: "taxable income" };
+  assert.doesNotMatch(validatePack(regime).issues.map((item) => item.message).join("\n"), /counts twice/);
+});

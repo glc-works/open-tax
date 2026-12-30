@@ -4814,11 +4814,11 @@
               "effective_from": "2025-01-01",
               "effective_from_bound": "exact",
               "rate": {
-                "kind": "formula",
+                "kind": "ad_valorem",
                 "statutory_value": "0.12",
                 "value": "0.011",
-                "base_formula": "10% * 11/12 * 12% * harga paket perjalanan ke tempat lain",
-                "notes": "Formula text expresses tax due; value is the stated equivalent on the specific referenced charge/cost base, not a replacement statutory VAT rate."
+                "base_formula": "Package price of travel to other places (harga paket perjalanan ke tempat lain)",
+                "notes": "10% x 11/12 x 12% = 1.1%."
               },
               "legal_citations": [
                 {
@@ -5112,11 +5112,11 @@
               "effective_from": "2025-01-01",
               "effective_from_bound": "exact",
               "rate": {
-                "kind": "formula",
+                "kind": "ad_valorem",
                 "statutory_value": "0.12",
                 "value": "0.022",
-                "base_formula": "20% * 11/12 * 12% * biaya membangun setiap masa pajak, tidak termasuk perolehan tanah",
-                "notes": "Formula text expresses tax due; value is the stated equivalent on the specific referenced charge/cost base, not a replacement statutory VAT rate."
+                "base_formula": "Building cost of each tax period, without the cost of the land (biaya membangun setiap masa pajak, tidak termasuk perolehan tanah)",
+                "notes": "20% x 11/12 x 12% = 2.2%."
               },
               "legal_citations": [
                 {
@@ -5141,11 +5141,11 @@
               "effective_from": "2025-08-01",
               "effective_from_bound": "exact",
               "rate": {
-                "kind": "formula",
+                "kind": "ad_valorem",
                 "statutory_value": "0.12",
                 "value": "0.022",
-                "base_formula": "20% * 11/12 * 12% * biaya membangun setiap masa pajak, tidak termasuk perolehan tanah",
-                "notes": "Formula text expresses tax due; value is the stated equivalent on the specific referenced charge/cost base, not a replacement statutory VAT rate."
+                "base_formula": "Building cost of each tax period, without the cost of the land (biaya membangun setiap masa pajak, tidak termasuk perolehan tanah)",
+                "notes": "20% x 11/12 x 12% = 2.2%."
               },
               "legal_citations": [
                 {
@@ -5190,11 +5190,11 @@
               "effective_from": "2025-01-01",
               "effective_from_bound": "exact",
               "rate": {
-                "kind": "formula",
+                "kind": "ad_valorem",
                 "statutory_value": "0.12",
                 "value": "0.099",
-                "base_formula": "Rounded tax due = 9.9% * Harga Jual Eceran Hasil Tembakau under amended PMK 63 Article 4",
-                "notes": "9.9% is the cited rounded retail-price equivalent, not the general PPN statutory rate."
+                "base_formula": "Retail selling price (Harga Jual Eceran Hasil Tembakau)",
+                "notes": "PMK 63/2022 Article 4 as amended. 9.9% is the cited rounded retail-price equivalent, not the general PPN statutory rate."
               },
               "legal_citations": [
                 {
@@ -8527,6 +8527,7 @@
                     "rate": "0.30"
                   }
                 ],
+                "base_formula": "Taxable income (Penghasilan Kena Pajak, PKP)",
                 "notes": "Progressive layers on taxable income, as DJP published them for the schedule immediately before UU HPP. Not a flat rate."
               },
               "legal_citations": [
@@ -8578,6 +8579,7 @@
                     "rate": "0.35"
                   }
                 ],
+                "base_formula": "Taxable income (Penghasilan Kena Pajak, PKP)",
                 "notes": "Progressive layers on taxable income from tax year 2022. The 35% layer applies only to the slice above Rp5,000,000,000."
               },
               "legal_citations": [
@@ -14178,10 +14180,11 @@
               "effective_to": "2021-12-31",
               "effective_from_bound": "exact",
               "rate": {
-                "kind": "formula",
+                "kind": "ad_valorem",
                 "statutory_value": "0.22",
                 "value": "0.19",
-                "base_formula": "General rate of 22% less 3 percentage points, on taxable income"
+                "base_formula": "Taxable income (Penghasilan Kena Pajak, PKP)",
+                "notes": "General rate of 22% less 3 percentage points."
               },
               "legal_citations": [
                 {
@@ -14205,10 +14208,11 @@
               "effective_from": "2022-01-01",
               "effective_from_bound": "exact",
               "rate": {
-                "kind": "formula",
+                "kind": "ad_valorem",
                 "statutory_value": "0.22",
                 "value": "0.19",
-                "base_formula": "General rate of 22% less 3 percentage points, on taxable income"
+                "base_formula": "Taxable income (Penghasilan Kena Pajak, PKP)",
+                "notes": "General rate of 22% less 3 percentage points."
               },
               "legal_citations": [
                 {

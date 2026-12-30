@@ -535,14 +535,14 @@ test("India diff of 2025-09-22 records the move from 28% to 18% and the new exem
   assert.deepEqual(change("in-gst-nil-exempt-2025")?.affected.treatment_ids, ["in-gst-exempt"]);
 });
 
-test("a rate with both values has a base_formula that leads from the law's rate to value", () => {
+test("a rate with both values says how the law's rate becomes value", () => {
   for (const packId of ["sg", "my", "cn", "in"]) {
     for (const version of loadRegime(packId).taxes.flatMap((tax) =>
       tax.treatments.flatMap((treatment) => treatment.rates),
     )) {
-      const { value, statutory_value: statutory, base_formula: base } = version.rate;
+      const { value, statutory_value: statutory, base_formula: base, notes } = version.rate;
       if (value === undefined || statutory === undefined) continue;
-      const share = /x (\d+)%/.exec(base ?? "");
+      const share = /(\d+)% x \d+% = \d/.exec(notes ?? "");
       const target = /rate (?:is reduced )?to (\d+)%/.exec(base ?? "");
       assert.ok(share || target, version.id);
       const result = share

@@ -38,7 +38,7 @@ The packs are `cn`, `id`, `in`, `my` and `sg`. Rates change with new versions of
 ## Reading a result
 
 - **Rates are decimal strings.** `"0.11"` means 11%. Use a decimal library for money.
-- **With `value`, the tax is `value` times the full price**, or for `ad_valorem` times the base that `base_formula` names, if any. `statutory_value` is then only the rate printed in the law, and `base_formula` shows how the law gets from it to `value`. For PPN on 1,200,000, 11% of the price and 12% of 11/12 of the price are both 132,000. 12% of the full price is wrong.
+- **With `value`, the tax is `value` times the full price**, or for `ad_valorem` times the base that `base_formula` names, if any. `statutory_value` is then only the rate printed in the law, and `base_formula` (for `ad_valorem`, the notes) shows how the law gets from it to `value`. For PPN on 1,200,000, 11% of the price and 12% of 11/12 of the price are both 132,000. 12% of the full price is wrong.
 - **Without `value`, the tax is `statutory_value` times the base in `base_formula`.** `ppn-nilai-lain-film` has only `statutory_value` 0.12 and a base that depends on the facts: work out the base and multiply. The library never evaluates `base_formula`.
 - **An empty list is not a zero rate.** It means that nothing is encoded for that date. `explainNoMatch` gives the reason, and the command prints it on stderr. A wrong id is an error.
 - **`effectiveFromBound: "in_force_by"`** means that the rate was in force on `effectiveFrom` and may have started earlier.
