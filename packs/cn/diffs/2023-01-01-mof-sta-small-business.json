@@ -1,0 +1,110 @@
+{
+  "$schema": "https://raw.githubusercontent.com/glc-works/open-tax/main/schemas/policy-diff.schema.json",
+  "schema_version": "1.1.0",
+  "id": "2023-01-01-mof-sta-small-business",
+  "jurisdiction": "CN",
+  "pack_id": "cn",
+  "title": "Small businesses in China from 1 January 2023: 1% VAT and 5% enterprise income tax",
+  "summary": "Small-scale taxpayers pay 1% VAT instead of 3%, after an exemption in the last nine months of 2022. Small and low-profit enterprises count 25% of their income, an effective 5%.",
+  "legal_basis": [
+    {
+      "title": "关于明确增值税小规模纳税人减免增值税等政策的公告",
+      "instrument": "财政部 税务总局公告2023年第1号",
+      "instrument_id": "mof-sta-2023-1",
+      "url": "https://www.gov.cn/zhengce/zhengceku/202306/content_6884837.htm",
+      "pinpoint": "二、自2023年1月1日至2023年12月31日，减按1%征收率",
+      "publisher": "中国政府网"
+    },
+    {
+      "title": "关于增值税小规模纳税人减免增值税政策的公告",
+      "instrument": "财政部 税务总局公告2023年第19号",
+      "instrument_id": "mof-sta-2023-19",
+      "url": "https://www.gov.cn/zhengce/zhengceku/202308/content_6896287.htm",
+      "pinpoint": "二、减按1%征收率；三、执行至2027年12月31日",
+      "publisher": "中国政府网"
+    },
+    {
+      "title": "关于进一步支持小微企业和个体工商户发展有关税费政策的公告",
+      "instrument": "财政部 税务总局公告2023年第12号，第三条、第五条",
+      "instrument_id": "mof-sta-2023-12",
+      "url": "https://www.gov.cn/zhengce/zhengceku/202308/content_6896379.htm",
+      "pinpoint": "三、减按25%计算应纳税所得额，按20%的税率，延续执行至2027年12月31日；五、300万元、300人、5000万元",
+      "publisher": "中国政府网"
+    },
+    {
+      "title": "小型微利企业减征企业所得税政策",
+      "instrument": "国家税务总局 policy page, citing 财政部 税务总局公告2023年第6号 and 2022年第13号",
+      "url": "https://www.chinatax.gov.cn/chinatax/c102419/c5204647/content.html",
+      "pinpoint": "自2023年1月1日，不超过100万元的部分也减按25%计入应纳税所得额",
+      "publisher": "国家税务总局"
+    }
+  ],
+  "changes": [
+    {
+      "id": "cn-vat-1-2023",
+      "effective_from": "2023-01-01",
+      "change_type": "rate_change",
+      "summary": "Income at the 3% collection rate is taxed at 1%.",
+      "affected": {
+        "semantic_codes": [
+          "reduced"
+        ],
+        "treatment_ids": [
+          "cn-vat-small-scale-1"
+        ],
+        "tax_ids": [
+          "vat"
+        ]
+      },
+      "migration_impact": {
+        "severity": "high",
+        "summary": "Charge 1% on supplies at the 3% collection rate. The exemption of 1 April to 31 December 2022 has ended.",
+        "systems": [
+          "invoicing",
+          "filing"
+        ]
+      },
+      "before": {
+        "description": "Exempt from 1 April to 31 December 2022."
+      },
+      "after": {
+        "statutory_rate": "0.03",
+        "effective_rate": "0.01"
+      }
+    },
+    {
+      "id": "cn-eit-small-5-2023",
+      "effective_from": "2023-01-01",
+      "change_type": "base_change",
+      "summary": "All income of a small and low-profit enterprise is counted at 25%, then taxed at 20%.",
+      "affected": {
+        "semantic_codes": [
+          "reduced"
+        ],
+        "treatment_ids": [
+          "cn-eit-small-low-profit"
+        ],
+        "tax_ids": [
+          "eit"
+        ]
+      },
+      "migration_impact": {
+        "severity": "medium",
+        "summary": "Compute 5% of taxable income while the income, staff and asset limits are met. The relief is fixed to 31 December 2027.",
+        "systems": [
+          "filing",
+          "reporting"
+        ]
+      },
+      "after": {
+        "statutory_rate": "0.20",
+        "effective_rate": "0.05",
+        "base_formula": "taxable income x 25%"
+      }
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "reviewed_on": "2026-12-30"
+  }
+}

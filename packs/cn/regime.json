@@ -14,7 +14,171 @@
     "short_name": "STA",
     "website": "https://www.chinatax.gov.cn"
   },
-  "notes": "Starter pack for PRC VAT bands and enterprise income tax headline rates. 税收分类编码 codes are a sample dictionary, not rates. Reviewed on 2026-11-13 against the cited STA, gov.cn, and NPC pages. Not a filing position.",
+  "notes": "Starter pack for PRC VAT bands and enterprise income tax headline rates. 税收分类编码 codes are a sample dictionary, not rates. First reviewed on 2026-11-13 against the cited STA, gov.cn, and NPC pages; changes checked to 2026-12-30. Not a filing position.",
+  "instruments": [
+    {
+      "id": "vat-law-2024",
+      "instrument": "中华人民共和国增值税法",
+      "title": "Value-Added Tax Law (adopted 25 December 2024)",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2026-01-01",
+      "source_url": "https://www.gov.cn/yaowen/liebiao/202412/content_6994557.htm",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the text of the instrument, or of the one that changes it."
+      }
+    },
+    {
+      "id": "vat-regulations-1993",
+      "instrument": "中华人民共和国增值税暂行条例（国务院令第134号，第538号修订）",
+      "title": "Provisional Regulations on Value-Added Tax",
+      "status": "revoked",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2009-01-01",
+      "in_force_to": "2025-12-31",
+      "amended_by": [
+        {
+          "instrument": "国务院关于修改部分行政法规的决定（2016年2月6日）"
+        },
+        {
+          "instrument": "国务院令第691号（2017年11月19日）"
+        }
+      ],
+      "revoked_by": [
+        {
+          "instrument": "中华人民共和国增值税法",
+          "instrument_id": "vat-law-2024",
+          "effective_from": "2026-01-01",
+          "scope": "whole",
+          "pinpoint": "第三十八条"
+        }
+      ],
+      "source_url": "https://fgk.chinatax.gov.cn/zcfgk/c100010/c5194442/content.html",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the text of the instrument, or of the one that changes it."
+      },
+      "notes": "in_force_from is the start of the 2008 revision, the oldest text read. The regulations were first issued on 13 December 1993."
+    },
+    {
+      "id": "eit-law-2007",
+      "instrument": "中华人民共和国企业所得税法",
+      "title": "Enterprise Income Tax Law",
+      "status": "amended",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2008-01-01",
+      "amended_by": [
+        {
+          "instrument": "第一次修正（2017年2月24日）"
+        },
+        {
+          "instrument": "第二次修正（2018年12月29日）"
+        }
+      ],
+      "source_url": "https://fgk.chinatax.gov.cn/zcfgk/c100009/c5193018/content.html",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the text of the instrument, or of the one that changes it."
+      }
+    },
+    {
+      "id": "eit-regulations-2007",
+      "instrument": "中华人民共和国企业所得税法实施条例（国务院令第512号）",
+      "title": "Implementation Regulations of the Enterprise Income Tax Law",
+      "status": "amended",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2008-01-01",
+      "amended_by": [
+        {
+          "instrument": "国务院关于修改部分行政法规的决定（2019年4月23日）"
+        },
+        {
+          "instrument": "国务院令第797号（2024年12月6日）",
+          "effective_from": "2025-01-20",
+          "pinpoint": "第九十三条第二款"
+        }
+      ],
+      "source_url": "https://fgk.chinatax.gov.cn/zcfgk/c100010/c5194417/content.html",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the text of the instrument, or of the one that changes it."
+      },
+      "notes": "Art. 91 (10% for non-resident enterprises) reads the same in the 2007 text and in the current one."
+    },
+    {
+      "id": "mof-sta-2023-1",
+      "instrument": "财政部 税务总局公告2023年第1号",
+      "title": "VAT relief for small-scale taxpayers, 2023",
+      "status": "lapsed",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2023-01-01",
+      "in_force_to": "2023-12-31",
+      "source_url": "https://www.gov.cn/zhengce/zhengceku/202306/content_6884837.htm",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the text of the instrument, or of the one that changes it."
+      }
+    },
+    {
+      "id": "mof-sta-2023-19",
+      "instrument": "财政部 税务总局公告2023年第19号",
+      "title": "VAT relief for small-scale taxpayers to 2027",
+      "status": "revoked",
+      "status_as_of": "2026-12-30",
+      "in_force_to": "2025-12-31",
+      "revoked_by": [
+        {
+          "instrument": "财政部 税务总局公告2026年第10号",
+          "instrument_id": "mof-sta-2026-10",
+          "effective_from": "2026-01-01",
+          "scope": "whole",
+          "pinpoint": "六"
+        }
+      ],
+      "source_url": "https://www.mof.gov.cn/jrttts/202602/t20260203_3983175.htm",
+      "verification": {
+        "status": "verified_starter",
+        "reviewed_on": "2026-12-30",
+        "notes": "Announcement 2026 No. 10 stops domestic VAT reliefs issued before 31 December 2025 as a class. It does not name this one."
+      }
+    },
+    {
+      "id": "mof-sta-2023-12",
+      "instrument": "财政部 税务总局公告2023年第12号",
+      "title": "Tax relief for small enterprises and individual businesses",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_to": "2027-12-31",
+      "source_url": "https://www.gov.cn/zhengce/zhengceku/202308/content_6896379.htm",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the text of the instrument, or of the one that changes it."
+      },
+      "notes": "The end date is fixed in the announcement."
+    },
+    {
+      "id": "mof-sta-2026-10",
+      "instrument": "财政部 税务总局公告2026年第10号",
+      "title": "VAT reliefs after the VAT Law takes effect",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2026-01-01",
+      "source_url": "https://www.mof.gov.cn/jrttts/202602/t20260203_3983175.htm",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the text of the instrument, or of the one that changes it."
+      },
+      "notes": "Items 3(1), 3(2) and the 1% rate end on 31 December 2027."
+    }
+  ],
   "semantic_mappings": [
     {
       "semantic_code": "standard",
@@ -25,8 +189,14 @@
     {
       "semantic_code": "reduced",
       "treatment_id": "cn-vat-reduced-9",
-      "rule": "Use for supplies in the 9% statutory class (historically 11% then 10%), such as transportation, construction, and the goods listed in VAT Law Art. 10(2).",
+      "rule": "Use for supplies in the 9% statutory class (11% until April 2018, then 10% until March 2019), such as transportation, construction, and the goods listed in VAT Law Art. 10(2). For those goods before 1 July 2017 use cn-vat-reduced-13-goods.",
       "local_name": "9%税率"
+    },
+    {
+      "semantic_code": "reduced",
+      "treatment_id": "cn-vat-reduced-13-goods",
+      "rule": "Use up to 30 June 2017 for grain, edible oils, tap water, heating, gas, books, newspapers, feed, fertiliser, farm machinery and the other goods listed in Art. 2(2) of the Provisional VAT Regulations.",
+      "local_name": "13%低税率"
     },
     {
       "semantic_code": "reduced",
@@ -37,8 +207,20 @@
     {
       "semantic_code": "reduced",
       "treatment_id": "cn-vat-simplified-3",
-      "rule": "Use for the 3% simplified-method collection rate, typically for small-scale taxpayers under VAT Law Art. 11. Do not use this key for a general-method band.",
+      "rule": "Use for the 3% collection rate: small-scale taxpayers on supplies outside the 1% relief, and general taxpayers that elect the simplified method for a supply on the 3% list. Do not use it for a general-method band.",
       "local_name": "简易计税征收率"
+    },
+    {
+      "semantic_code": "reduced",
+      "treatment_id": "cn-vat-small-scale-1",
+      "rule": "Use for supplies of small-scale taxpayers that would be at the 3% collection rate. From 1 January 2026 not for selling or leasing immovable property or transferring land-use rights.",
+      "local_name": "减按1%征收率"
+    },
+    {
+      "semantic_code": "reduced",
+      "treatment_id": "cn-vat-simplified-5",
+      "rule": "Use when a general taxpayer elects the simplified method for selling or leasing immovable property, or transferring land-use rights, acquired by 30 April 2016, for old property development projects, or for tolls on roads, bridges and locks begun by that date.",
+      "local_name": "5%征收率"
     },
     {
       "semantic_code": "zero",
@@ -67,13 +249,14 @@
     {
       "semantic_code": "reduced",
       "treatment_id": "cn-eit-small-low-profit",
-      "rule": "Use for eligible small and low-profit enterprises under Art. 28 para 1, at the statutory 20% reduced rate (further temporary reliefs are not encoded).",
-      "local_name": "小型微利企业20%"
+      "rule": "Use for enterprises outside the restricted and prohibited industries that meet the income, staff and asset limits for small and low-profit enterprises (EIT Law Art. 28 para 1). See the parameters for the limits.",
+      "local_name": "小型微利企业"
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "cn-eit-nr-passive",
-      "rule": "Use for the statutory 20% rate on China-source income of a non-resident enterprise without an establishment (Art. 4 para 2). Do not encode a 10% implementing-regulation figure from this pack."
+      "rule": "Use for China-source income of a non-resident enterprise that has no establishment in China, or whose income is not connected with it (EIT Law Art. 3 para 3): dividends, interest, royalties, rent and property gains.",
+      "local_name": "非居民企业10%"
     }
   ],
   "taxes": [
@@ -102,14 +285,22 @@
                   "url": "https://www.chinatax.gov.cn/chinatax/n810341/n810765/n3359382/n3359454/c3545207/content.html",
                   "pinpoint": "一、原适用17%和11%税率的分别调整为16%、10%；六、自2018年5月1日起执行",
                   "publisher": "国家税务总局"
+                },
+                {
+                  "title": "中华人民共和国增值税暂行条例（2008年修订）",
+                  "instrument": "中华人民共和国国务院令第538号",
+                  "instrument_id": "vat-regulations-1993",
+                  "url": "https://www.gov.cn/zhengce/2008-11/14/content_2602522.htm",
+                  "pinpoint": "第二条（一）税率为17%；自2009年1月1日起施行",
+                  "publisher": "中国政府网"
                 }
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
               "effective_to": "2018-04-30",
-              "notes": "Prior standard rate confirmed by 财税〔2018〕32号 ('原适用17%'). effective_from 1994-01-01 is the widely cited commencement of the 1993 Provisional VAT Regulations, with effective_from_bound in_force_by: that Provisional Regulation text was not opened in the source research, so this version is verified_starter.",
+              "notes": "17% is printed in Art. 2 of the Provisional VAT Regulations as revised for 1 January 2009, and in 财税〔2018〕32号 as the rate before 1 May 2018. The start of 1994-01-01 is the widely cited commencement of the 1993 text, which was not opened, so it is an in-force bound and the version is verified_starter.",
               "superseded_by": "cn-vat-standard-16"
             },
             {
@@ -181,6 +372,7 @@
                 {
                   "title": "中华人民共和国增值税法",
                   "instrument": "中华人民共和国增值税法（2024年12月25日第十四届全国人大常委会第十三次会议通过）第十条、第十一条、第二十四条、第三十八条",
+                  "instrument_id": "vat-law-2024",
                   "url": "https://www.gov.cn/yaowen/liebiao/202412/content_6994557.htm",
                   "pinpoint": "第十条（一）13%（二）9%（三）6%（四）出口货物税率为零（五）跨境服务/无形资产零税率；第十一条 简易计税征收率3%；第三十八条 自2026年1月1日起施行，《增值税暂行条例》同时废止",
                   "publisher": "中国政府网 gov.cn"
@@ -204,18 +396,32 @@
         },
         {
           "id": "cn-vat-reduced-9",
-          "name": "Reduced VAT band (9% path)",
+          "name": "Reduced VAT band (now 9%; 11% and 10% before)",
           "semantic_code": "reduced",
           "rates": [
             {
               "id": "cn-vat-reduced-11",
-              "effective_from": "2018-01-01",
+              "effective_from": "2016-05-01",
               "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.11"
               },
               "legal_citations": [
+                {
+                  "title": "财政部 国家税务总局关于全面推开营业税改征增值税试点的通知",
+                  "instrument": "财税〔2016〕36号，附件1《营业税改征增值税试点实施办法》",
+                  "url": "https://www.gov.cn/gongbao/content/2016/content_5088782.htm",
+                  "pinpoint": "第十五条（二）：交通运输、邮政、基础电信、建筑、不动产租赁服务，销售不动产，转让土地使用权，税率为11%",
+                  "publisher": "中国政府网"
+                },
+                {
+                  "title": "关于简并增值税税率有关政策的通知",
+                  "instrument": "财税〔2017〕37号",
+                  "url": "https://www.mof.gov.cn/zcsjtsgb/gfxwj/201704/t20170428_3583520.htm",
+                  "pinpoint": "一、自2017年7月1日起取消13%的增值税税率，所列货物税率为11%",
+                  "publisher": "财政部"
+                },
                 {
                   "title": "财政部 税务总局关于调整增值税税率的通知",
                   "instrument": "财税〔2018〕32号",
@@ -225,11 +431,11 @@
                 }
               ],
               "verification": {
-                "status": "verified_starter",
-                "reviewed_on": "2026-11-13"
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
               },
               "effective_to": "2018-04-30",
-              "notes": "Prior reduced rate confirmed by 财税〔2018〕32号 ('原适用11%'). The legal start of the 11% band (a later VAT-reform consolidation) was not pinned; this version is in force by 1 January 2018 and ends 30 April 2018. Do not read 1994 as the start of 11%.",
+              "notes": "11% under 财税〔2016〕36号 Annex 1 Art. 15(2). From 1 July 2017 the goods of the old 13% band joined it (财税〔2017〕37号). Earlier pilots in some regions and sectors were not opened, so the start is an in-force bound.",
               "superseded_by": "cn-vat-reduced-10"
             },
             {
@@ -301,6 +507,7 @@
                 {
                   "title": "中华人民共和国增值税法",
                   "instrument": "中华人民共和国增值税法（2024年12月25日第十四届全国人大常委会第十三次会议通过）第十条、第十一条、第二十四条、第三十八条",
+                  "instrument_id": "vat-law-2024",
                   "url": "https://www.gov.cn/yaowen/liebiao/202412/content_6994557.htm",
                   "pinpoint": "第十条（一）13%（二）9%（三）6%（四）出口货物税率为零（五）跨境服务/无形资产零税率；第十一条 简易计税征收率3%；第三十八条 自2026年1月1日起施行，《增值税暂行条例》同时废止",
                   "publisher": "中国政府网 gov.cn"
@@ -328,6 +535,51 @@
             "method": "invoice"
           },
           "notes": "Lower statutory band that moved 11% → 10% → 9%. Separate from the 6% band."
+        },
+        {
+          "id": "cn-vat-reduced-13-goods",
+          "name": "Reduced VAT band for listed goods (13%, until June 2017)",
+          "local_name": "增值税13%低税率（已取消）",
+          "semantic_code": "reduced",
+          "chargeability": "charged",
+          "input_credit": "creditable",
+          "collection": {
+            "method": "invoice"
+          },
+          "rates": [
+            {
+              "id": "cn-vat-reduced-13-goods-2009",
+              "effective_from": "2009-01-01",
+              "effective_from_bound": "in_force_by",
+              "effective_to": "2017-06-30",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.13"
+              },
+              "legal_citations": [
+                {
+                  "title": "中华人民共和国增值税暂行条例（2008年修订）",
+                  "instrument": "中华人民共和国国务院令第538号",
+                  "instrument_id": "vat-regulations-1993",
+                  "url": "https://www.gov.cn/zhengce/2008-11/14/content_2602522.htm",
+                  "pinpoint": "第二条（二）：粮食、食用植物油、图书、报纸、杂志等货物，税率为13%",
+                  "publisher": "中国政府网"
+                },
+                {
+                  "title": "关于简并增值税税率有关政策的通知",
+                  "instrument": "财税〔2017〕37号",
+                  "url": "https://www.mof.gov.cn/zcsjtsgb/gfxwj/201704/t20170428_3583520.htm",
+                  "pinpoint": "一、自2017年7月1日起取消13%的增值税税率，所列货物税率为11%",
+                  "publisher": "财政部"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              },
+              "notes": "13% under Art. 2(2) of the Provisional VAT Regulations as revised for 1 January 2009. The band is older; the 1993 text was not opened. On 1 July 2017 the goods moved to 11%: use cn-vat-reduced-9."
+            }
+          ]
         },
         {
           "id": "cn-vat-reduced-6",
@@ -385,6 +637,7 @@
                 {
                   "title": "中华人民共和国增值税法",
                   "instrument": "中华人民共和国增值税法（2024年12月25日第十四届全国人大常委会第十三次会议通过）第十条、第十一条、第二十四条、第三十八条",
+                  "instrument_id": "vat-law-2024",
                   "url": "https://www.gov.cn/yaowen/liebiao/202412/content_6994557.htm",
                   "pinpoint": "第十条（一）13%（二）9%（三）6%（四）出口货物税率为零（五）跨境服务/无形资产零税率；第十一条 简易计税征收率3%；第三十八条 自2026年1月1日起施行，《增值税暂行条例》同时废止",
                   "publisher": "中国政府网 gov.cn"
@@ -415,9 +668,42 @@
         },
         {
           "id": "cn-vat-simplified-3",
-          "name": "Simplified VAT collection rate (3%)",
+          "name": "Simplified method, 3% collection rate",
           "semantic_code": "reduced",
           "rates": [
+            {
+              "id": "cn-vat-simplified-3-2009",
+              "effective_from": "2009-01-01",
+              "effective_from_bound": "exact",
+              "effective_to": "2025-12-31",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.03"
+              },
+              "legal_citations": [
+                {
+                  "title": "中华人民共和国增值税暂行条例（2008年修订）",
+                  "instrument": "中华人民共和国国务院令第538号",
+                  "instrument_id": "vat-regulations-1993",
+                  "url": "https://www.gov.cn/zhengce/2008-11/14/content_2602522.htm",
+                  "pinpoint": "第十二条：小规模纳税人增值税征收率为3%",
+                  "publisher": "中国政府网"
+                },
+                {
+                  "title": "财政部 国家税务总局关于全面推开营业税改征增值税试点的通知",
+                  "instrument": "财税〔2016〕36号，附件1《营业税改征增值税试点实施办法》",
+                  "url": "https://www.gov.cn/gongbao/content/2016/content_5088782.htm",
+                  "pinpoint": "第十六条：增值税征收率为3%，另有规定的除外；第三十四条：简易计税方法不得抵扣进项税额",
+                  "publisher": "中国政府网"
+                }
+              ],
+              "superseded_by": "cn-vat-simplified-3-law",
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              },
+              "notes": "Rate for small-scale taxpayers since the 2008 revision. Relief at 1% or exemption applied in parts of 2020 to 2025: see cn-vat-small-scale-1."
+            },
             {
               "id": "cn-vat-simplified-3-law",
               "effective_from": "2026-01-01",
@@ -430,6 +716,7 @@
                 {
                   "title": "中华人民共和国增值税法",
                   "instrument": "中华人民共和国增值税法（2024年12月25日第十四届全国人大常委会第十三次会议通过）第十条、第十一条、第二十四条、第三十八条",
+                  "instrument_id": "vat-law-2024",
                   "url": "https://www.gov.cn/yaowen/liebiao/202412/content_6994557.htm",
                   "pinpoint": "第十条（一）13%（二）9%（三）6%（四）出口货物税率为零（五）跨境服务/无形资产零税率；第十一条 简易计税征收率3%；第三十八条 自2026年1月1日起施行，《增值税暂行条例》同时废止",
                   "publisher": "中国政府网 gov.cn"
@@ -437,31 +724,239 @@
                 {
                   "title": "关于增值税法施行后增值税优惠政策衔接事项的公告",
                   "instrument": "财政部 税务总局公告2026年第10号",
+                  "instrument_id": "mof-sta-2026-10",
                   "url": "https://www.mof.gov.cn/jrttts/202602/t20260203_3983175.htm",
-                  "pinpoint": "依照3%征收率减按1%征收率征收增值税，2026年1月1日至2027年12月31日",
+                  "pinpoint": "三（一）一般纳税人可以选择按照3%计税的项目；三（三）减按2%、1.5%、1%的项目",
                   "publisher": "财政部"
                 }
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
-              "notes": "PRC VAT Law Art. 11: 3% collection rate (征收率) under the simplified method, typically used by small-scale taxpayers. This is a collection rate, not one of the Art. 10 bands. Earlier Provisional Regulations / 财税〔2009〕9号 simplified-rate history was not opened in the source research and is not encoded. From 1 January 2026 through 31 December 2027, small-scale taxpayers pay 1% in place of 3% on taxable transactions other than selling or leasing immovable property and transferring land-use rights (Announcement 2026 No. 10). That relief is noted here and not encoded as a separate rate."
+              "notes": "VAT Law Art. 11: 3% collection rate under the simplified method. From 1 January 2026 to 31 December 2027 general taxpayers may also elect it for the supplies in Announcement 2026 No. 10, item 3(1). Announcement 10 lowers 3% for some supplies: 1% for most supplies of small-scale taxpayers (cn-vat-small-scale-1), 2% for used fixed assets on which no input tax was taken and for second-hand goods, and 1.5% for individuals letting housing.",
+              "successor_of": "cn-vat-simplified-3-2009"
             }
           ],
           "local_name": "增值税简易计税征收率3%",
           "chargeability": "charged",
-          "input_credit": "see_citation",
+          "input_credit": "not_creditable",
           "collection": {
             "method": "invoice"
           },
-          "notes": "Collection rate under the simplified method (VAT Law Art. 11), typically for small-scale taxpayers. Input-credit consequences follow the simplified-method rules, not the general credit-invoice path."
+          "notes": "Collection rate under the simplified method. The seller cannot deduct input VAT on these supplies."
+        },
+        {
+          "id": "cn-vat-small-scale-1",
+          "name": "Small-scale taxpayers, 1% collection rate (temporary relief)",
+          "local_name": "小规模纳税人减按1%征收率",
+          "semantic_code": "reduced",
+          "chargeability": "charged",
+          "input_credit": "not_creditable",
+          "collection": {
+            "method": "invoice"
+          },
+          "rates": [
+            {
+              "id": "cn-vat-small-scale-1-2020",
+              "effective_from": "2020-03-01",
+              "effective_from_bound": "exact",
+              "effective_to": "2022-03-31",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.01",
+                "statutory_value": "0.03",
+                "base_formula": "sales amount without VAT; the 3% collection rate is replaced by 1%"
+              },
+              "legal_citations": [
+                {
+                  "title": "关于支持个体工商户复工复业增值税政策的公告",
+                  "instrument": "财政部 税务总局公告2020年第13号",
+                  "url": "https://www.gov.cn/zhengce/zhengceku/2020-02/29/content_5484995.htm",
+                  "pinpoint": "自2020年3月1日至5月31日，湖北省以外减按1%征收率",
+                  "publisher": "中国政府网"
+                },
+                {
+                  "title": "关于对增值税小规模纳税人免征增值税的公告",
+                  "instrument": "财政部 税务总局公告2022年第15号",
+                  "url": "https://www.gov.cn/zhengce/zhengceku/2022-03/24/content_5681202.htm",
+                  "pinpoint": "公告2021年第7号第一条的政策执行期限延长至2022年3月31日；自2022年4月1日至12月31日适用3%征收率的收入免征",
+                  "publisher": "中国政府网"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "The first and last announcements were read. The ones between them, including 2021 No. 7, were not opened."
+              },
+              "notes": "At first not for Hubei, where small-scale taxpayers were exempt. From 1 April to 31 December 2022 income at the 3% rate was exempt instead, so there is no 1% version for that time."
+            },
+            {
+              "id": "cn-vat-small-scale-1-2023",
+              "effective_from": "2023-01-01",
+              "effective_from_bound": "exact",
+              "effective_to": "2025-12-31",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.01",
+                "statutory_value": "0.03",
+                "base_formula": "sales amount without VAT; the 3% collection rate is replaced by 1%"
+              },
+              "legal_citations": [
+                {
+                  "title": "关于明确增值税小规模纳税人减免增值税等政策的公告",
+                  "instrument": "财政部 税务总局公告2023年第1号",
+                  "instrument_id": "mof-sta-2023-1",
+                  "url": "https://www.gov.cn/zhengce/zhengceku/202306/content_6884837.htm",
+                  "pinpoint": "二、自2023年1月1日至2023年12月31日，减按1%征收率",
+                  "publisher": "中国政府网"
+                },
+                {
+                  "title": "关于增值税小规模纳税人减免增值税政策的公告",
+                  "instrument": "财政部 税务总局公告2023年第19号",
+                  "instrument_id": "mof-sta-2023-19",
+                  "url": "https://www.gov.cn/zhengce/zhengceku/202308/content_6896287.htm",
+                  "pinpoint": "二、减按1%征收率；三、执行至2027年12月31日",
+                  "publisher": "中国政府网"
+                }
+              ],
+              "superseded_by": "cn-vat-small-scale-1-2026",
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              },
+              "notes": "Announcement 2023 No. 19 set an end of 31 December 2027. Announcement 2026 No. 10 replaced the VAT reliefs issued before the VAT Law from 1 January 2026."
+            },
+            {
+              "id": "cn-vat-small-scale-1-2026",
+              "effective_from": "2026-01-01",
+              "effective_from_bound": "exact",
+              "effective_to": "2027-12-31",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.01",
+                "statutory_value": "0.03",
+                "base_formula": "sales amount without VAT; the 3% collection rate is replaced by 1%"
+              },
+              "legal_citations": [
+                {
+                  "title": "关于增值税法施行后增值税优惠政策衔接事项的公告",
+                  "instrument": "财政部 税务总局公告2026年第10号",
+                  "instrument_id": "mof-sta-2026-10",
+                  "url": "https://www.mof.gov.cn/jrttts/202602/t20260203_3983175.htm",
+                  "pinpoint": "三（三）6：自2026年1月1日至2027年12月31日，依照3%征收率减按1%征收率征收增值税",
+                  "publisher": "财政部"
+                }
+              ],
+              "successor_of": "cn-vat-small-scale-1-2023",
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              }
+            }
+          ]
+        },
+        {
+          "id": "cn-vat-simplified-5",
+          "name": "Simplified method, 5% collection rate for property acquired by 30 April 2016",
+          "local_name": "简易计税征收率5%",
+          "semantic_code": "reduced",
+          "chargeability": "charged",
+          "input_credit": "not_creditable",
+          "collection": {
+            "method": "invoice"
+          },
+          "rates": [
+            {
+              "id": "cn-vat-simplified-5-2016",
+              "effective_from": "2016-05-01",
+              "effective_from_bound": "exact",
+              "effective_to": "2025-12-31",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.05"
+              },
+              "legal_citations": [
+                {
+                  "title": "财政部 国家税务总局关于全面推开营业税改征增值税试点的通知",
+                  "instrument": "财税〔2016〕36号，附件2《营业税改征增值税试点有关事项的规定》",
+                  "url": "https://zhejiang.chinatax.gov.cn/art/2016/3/23/art_8409_9406.html",
+                  "pinpoint": "一般纳税人销售、出租其2016年4月30日前取得的不动产，可以选择简易计税方法，按照5%的征收率",
+                  "publisher": "国家税务总局浙江省税务局"
+                }
+              ],
+              "superseded_by": "cn-vat-simplified-5-2026",
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              },
+              "notes": "For a sale of property that the taxpayer did not build, the base is the price less the original purchase price. The circular has further 5% cases that are not listed here."
+            },
+            {
+              "id": "cn-vat-simplified-5-2026",
+              "effective_from": "2026-01-01",
+              "effective_from_bound": "exact",
+              "effective_to": "2027-12-31",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.05"
+              },
+              "legal_citations": [
+                {
+                  "title": "关于增值税法施行后增值税优惠政策衔接事项的公告",
+                  "instrument": "财政部 税务总局公告2026年第10号",
+                  "instrument_id": "mof-sta-2026-10",
+                  "url": "https://www.mof.gov.cn/jrttts/202602/t20260203_3983175.htm",
+                  "pinpoint": "三（二）：自2026年1月1日至2027年12月31日，一般纳税人可以选择按照5%计算缴纳增值税的项目",
+                  "publisher": "财政部"
+                }
+              ],
+              "successor_of": "cn-vat-simplified-5-2016",
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              }
+            }
+          ]
         },
         {
           "id": "cn-vat-export-zero",
           "name": "Export and cross-border zero rate",
           "semantic_code": "zero",
           "rates": [
+            {
+              "id": "cn-vat-export-zero-2009",
+              "effective_from": "2009-01-01",
+              "effective_from_bound": "in_force_by",
+              "effective_to": "2025-12-31",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0"
+              },
+              "legal_citations": [
+                {
+                  "title": "中华人民共和国增值税暂行条例（2008年修订）",
+                  "instrument": "中华人民共和国国务院令第538号",
+                  "instrument_id": "vat-regulations-1993",
+                  "url": "https://www.gov.cn/zhengce/2008-11/14/content_2602522.htm",
+                  "pinpoint": "第二条（三）：纳税人出口货物，税率为零；国务院另有规定的除外",
+                  "publisher": "中国政府网"
+                },
+                {
+                  "title": "财政部 国家税务总局关于全面推开营业税改征增值税试点的通知",
+                  "instrument": "财税〔2016〕36号，附件1《营业税改征增值税试点实施办法》",
+                  "url": "https://www.gov.cn/gongbao/content/2016/content_5088782.htm",
+                  "pinpoint": "第十五条（四）：境内单位和个人发生的跨境应税行为，税率为零",
+                  "publisher": "中国政府网"
+                }
+              ],
+              "superseded_by": "cn-vat-export-zero-law",
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              },
+              "notes": "Exports of goods under Art. 2 of the Provisional VAT Regulations as revised for 1 January 2009. From 1 May 2016 also cross-border services within the scope of 财税〔2016〕36号. The 1993 text was not opened."
+            },
             {
               "id": "cn-vat-export-zero-law",
               "effective_from": "2026-01-01",
@@ -474,6 +969,7 @@
                 {
                   "title": "中华人民共和国增值税法",
                   "instrument": "中华人民共和国增值税法（2024年12月25日第十四届全国人大常委会第十三次会议通过）第十条、第十一条、第二十四条、第三十八条",
+                  "instrument_id": "vat-law-2024",
                   "url": "https://www.gov.cn/yaowen/liebiao/202412/content_6994557.htm",
                   "pinpoint": "第十条（一）13%（二）9%（三）6%（四）出口货物税率为零（五）跨境服务/无形资产零税率；第十一条 简易计税征收率3%；第三十八条 自2026年1月1日起施行，《增值税暂行条例》同时废止",
                   "publisher": "中国政府网 gov.cn"
@@ -483,7 +979,8 @@
                 "status": "verified",
                 "reviewed_on": "2026-11-13"
               },
-              "notes": "PRC VAT Law Art. 10(4) and (5): export of goods (unless the State Council provides otherwise) and cross-border sales of services or intangible assets within the State Council's prescribed scope, at a zero rate. Earlier export zero-rating under the Provisional Regulations is not encoded as a prior version because that text was not opened."
+              "notes": "PRC VAT Law Art. 10(4) and (5): export of goods (unless the State Council provides otherwise) and cross-border sales of services or intangible assets within the State Council's prescribed scope, at a zero rate.",
+              "successor_of": "cn-vat-export-zero-2009"
             }
           ],
           "local_name": "出口退税 / 零税率",
@@ -500,6 +997,31 @@
           "semantic_code": "exempt",
           "rates": [
             {
+              "id": "cn-vat-exempt-2009",
+              "effective_from": "2009-01-01",
+              "effective_from_bound": "in_force_by",
+              "effective_to": "2025-12-31",
+              "rate": {
+                "kind": "none"
+              },
+              "legal_citations": [
+                {
+                  "title": "中华人民共和国增值税暂行条例（2008年修订）",
+                  "instrument": "中华人民共和国国务院令第538号",
+                  "instrument_id": "vat-regulations-1993",
+                  "url": "https://www.gov.cn/zhengce/2008-11/14/content_2602522.htm",
+                  "pinpoint": "第十五条：下列项目免征增值税",
+                  "publisher": "中国政府网"
+                }
+              ],
+              "superseded_by": "cn-vat-exempt-law",
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              },
+              "notes": "Exempt items of Art. 15 of the Provisional VAT Regulations as revised for 1 January 2009, for example own farm products sold by farmers. Service exemptions of the business-tax reform are in Annex 3 of 财税〔2016〕36号, which was not opened."
+            },
+            {
               "id": "cn-vat-exempt-law",
               "effective_from": "2026-01-01",
               "effective_from_bound": "exact",
@@ -510,6 +1032,7 @@
                 {
                   "title": "中华人民共和国增值税法",
                   "instrument": "中华人民共和国增值税法（2024年12月25日第十四届全国人大常委会第十三次会议通过）第十条、第十一条、第二十四条、第三十八条",
+                  "instrument_id": "vat-law-2024",
                   "url": "https://www.gov.cn/yaowen/liebiao/202412/content_6994557.htm",
                   "pinpoint": "第十条（一）13%（二）9%（三）6%（四）出口货物税率为零（五）跨境服务/无形资产零税率；第十一条 简易计税征收率3%；第三十八条 自2026年1月1日起施行，《增值税暂行条例》同时废止",
                   "publisher": "中国政府网 gov.cn"
@@ -519,7 +1042,8 @@
                 "status": "verified",
                 "reviewed_on": "2026-11-13"
               },
-              "notes": "PRC VAT Law Art. 24 exemption items (including self-produced agricultural products sold by agricultural producers, medical services provided by medical institutions, antique books, natural persons selling used personal articles, imported instruments for research or teaching, and materials imported as unpaid aid from foreign governments or international organisations, among other listed items). The full article list is in the Law; this pack does not reproduce every line."
+              "notes": "PRC VAT Law Art. 24 exemption items (including self-produced agricultural products sold by agricultural producers, medical services provided by medical institutions, antique books, natural persons selling used personal articles, imported instruments for research or teaching, and materials imported as unpaid aid from foreign governments or international organisations, among other listed items). The full article list is in the Law; this pack does not reproduce every line.",
+              "successor_of": "cn-vat-exempt-2009"
             }
           ],
           "local_name": "增值税免征",
@@ -556,6 +1080,7 @@
                 {
                   "title": "中华人民共和国企业所得税法（2018年修正）",
                   "instrument": "企业所得税法 第四条、第二十八条、第六十条",
+                  "instrument_id": "eit-law-2007",
                   "url": "http://www.npc.gov.cn/npc/c2/c30834/201905/t20190521_296654.html",
                   "pinpoint": "第四条 税率25%，非居民企业第三条第三款所得20%；第二十八条 小型微利企业减按20%，高新技术企业减按15%；第六十条 自2008年1月1日起施行",
                   "publisher": "中国人大网 npc.gov.cn"
@@ -593,6 +1118,7 @@
                 {
                   "title": "中华人民共和国企业所得税法（2018年修正）",
                   "instrument": "企业所得税法 第四条、第二十八条、第六十条",
+                  "instrument_id": "eit-law-2007",
                   "url": "http://www.npc.gov.cn/npc/c2/c30834/201905/t20190521_296654.html",
                   "pinpoint": "第四条 税率25%，非居民企业第三条第三款所得20%；第二十八条 小型微利企业减按20%，高新技术企业减按15%；第六十条 自2008年1月1日起施行",
                   "publisher": "中国人大网 npc.gov.cn"
@@ -615,8 +1141,85 @@
         },
         {
           "id": "cn-eit-small-low-profit",
-          "name": "Small and low-profit enterprise rate (20%)",
+          "name": "Small and low-profit enterprises (20% rate, effective 5% to 2027)",
           "semantic_code": "reduced",
+          "parameters": [
+            {
+              "id": "cn-slp-income",
+              "name": "Highest yearly taxable income",
+              "value": "3000000",
+              "unit": "CNY",
+              "effective_from": "2022-01-01",
+              "effective_to": "2027-12-31",
+              "legal_citations": [
+                {
+                  "title": "关于进一步支持小微企业和个体工商户发展有关税费政策的公告",
+                  "instrument": "财政部 税务总局公告2023年第12号，第三条、第五条",
+                  "instrument_id": "mof-sta-2023-12",
+                  "url": "https://www.gov.cn/zhengce/zhengceku/202308/content_6896379.htm",
+                  "pinpoint": "三、减按25%计算应纳税所得额，按20%的税率，延续执行至2027年12月31日；五、300万元、300人、5000万元",
+                  "publisher": "中国政府网"
+                },
+                {
+                  "title": "关于进一步实施小微企业所得税优惠政策的公告",
+                  "instrument": "财政部 税务总局公告2022年第13号",
+                  "url": "http://szs.mof.gov.cn/zhengcefabu/202203/t20220317_3795819.htm",
+                  "pinpoint": "一、超过100万元但不超过300万元的部分，减按25%计入应纳税所得额；三、2022年1月1日至2024年12月31日",
+                  "publisher": "财政部"
+                }
+              ]
+            },
+            {
+              "id": "cn-slp-staff",
+              "name": "Highest average number of staff",
+              "value": "300",
+              "unit": "persons",
+              "effective_from": "2022-01-01",
+              "effective_to": "2027-12-31",
+              "legal_citations": [
+                {
+                  "title": "关于进一步支持小微企业和个体工商户发展有关税费政策的公告",
+                  "instrument": "财政部 税务总局公告2023年第12号，第三条、第五条",
+                  "instrument_id": "mof-sta-2023-12",
+                  "url": "https://www.gov.cn/zhengce/zhengceku/202308/content_6896379.htm",
+                  "pinpoint": "三、减按25%计算应纳税所得额，按20%的税率，延续执行至2027年12月31日；五、300万元、300人、5000万元",
+                  "publisher": "中国政府网"
+                },
+                {
+                  "title": "关于进一步实施小微企业所得税优惠政策的公告",
+                  "instrument": "财政部 税务总局公告2022年第13号",
+                  "url": "http://szs.mof.gov.cn/zhengcefabu/202203/t20220317_3795819.htm",
+                  "pinpoint": "一、超过100万元但不超过300万元的部分，减按25%计入应纳税所得额；三、2022年1月1日至2024年12月31日",
+                  "publisher": "财政部"
+                }
+              ]
+            },
+            {
+              "id": "cn-slp-assets",
+              "name": "Highest average total assets",
+              "value": "50000000",
+              "unit": "CNY",
+              "effective_from": "2022-01-01",
+              "effective_to": "2027-12-31",
+              "legal_citations": [
+                {
+                  "title": "关于进一步支持小微企业和个体工商户发展有关税费政策的公告",
+                  "instrument": "财政部 税务总局公告2023年第12号，第三条、第五条",
+                  "instrument_id": "mof-sta-2023-12",
+                  "url": "https://www.gov.cn/zhengce/zhengceku/202308/content_6896379.htm",
+                  "pinpoint": "三、减按25%计算应纳税所得额，按20%的税率，延续执行至2027年12月31日；五、300万元、300人、5000万元",
+                  "publisher": "中国政府网"
+                },
+                {
+                  "title": "关于进一步实施小微企业所得税优惠政策的公告",
+                  "instrument": "财政部 税务总局公告2022年第13号",
+                  "url": "http://szs.mof.gov.cn/zhengcefabu/202203/t20220317_3795819.htm",
+                  "pinpoint": "一、超过100万元但不超过300万元的部分，减按25%计入应纳税所得额；三、2022年1月1日至2024年12月31日",
+                  "publisher": "财政部"
+                }
+              ]
+            }
+          ],
           "rates": [
             {
               "id": "cn-eit-small-low-profit-20",
@@ -630,16 +1233,69 @@
                 {
                   "title": "中华人民共和国企业所得税法（2018年修正）",
                   "instrument": "企业所得税法 第四条、第二十八条、第六十条",
+                  "instrument_id": "eit-law-2007",
+                  "url": "http://www.npc.gov.cn/npc/c2/c30834/201905/t20190521_296654.html",
+                  "pinpoint": "第四条 税率25%，非居民企业第三条第三款所得20%；第二十八条 小型微利企业减按20%，高新技术企业减按15%；第六十条 自2008年1月1日起施行",
+                  "publisher": "中国人大网 npc.gov.cn"
+                },
+                {
+                  "title": "关于进一步实施小微企业所得税优惠政策的公告",
+                  "instrument": "财政部 税务总局公告2022年第13号",
+                  "url": "http://szs.mof.gov.cn/zhengcefabu/202203/t20220317_3795819.htm",
+                  "pinpoint": "一、超过100万元但不超过300万元的部分，减按25%计入应纳税所得额；三、2022年1月1日至2024年12月31日",
+                  "publisher": "财政部"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              },
+              "notes": "Art. 28 para 1: 20%. Temporary announcements counted only part of the income in several of these years, so many companies paid less. For 2022, income above RMB 1 million up to RMB 3 million was counted at 25%, an effective 5% (Announcement 2022 No. 13). The other announcements before 2023 were not opened.",
+              "effective_to": "2022-12-31",
+              "superseded_by": "cn-eit-small-low-profit-5"
+            },
+            {
+              "id": "cn-eit-small-low-profit-5",
+              "effective_from": "2023-01-01",
+              "effective_from_bound": "exact",
+              "effective_to": "2027-12-31",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.05",
+                "statutory_value": "0.20",
+                "base_formula": "taxable income x 25%"
+              },
+              "legal_citations": [
+                {
+                  "title": "关于进一步支持小微企业和个体工商户发展有关税费政策的公告",
+                  "instrument": "财政部 税务总局公告2023年第12号，第三条、第五条",
+                  "instrument_id": "mof-sta-2023-12",
+                  "url": "https://www.gov.cn/zhengce/zhengceku/202308/content_6896379.htm",
+                  "pinpoint": "三、减按25%计算应纳税所得额，按20%的税率，延续执行至2027年12月31日；五、300万元、300人、5000万元",
+                  "publisher": "中国政府网"
+                },
+                {
+                  "title": "小型微利企业减征企业所得税政策",
+                  "instrument": "国家税务总局 policy page, citing 财政部 税务总局公告2023年第6号 and 2022年第13号",
+                  "url": "https://www.chinatax.gov.cn/chinatax/c102419/c5204647/content.html",
+                  "pinpoint": "自2023年1月1日，不超过100万元的部分也减按25%计入应纳税所得额",
+                  "publisher": "国家税务总局"
+                },
+                {
+                  "title": "中华人民共和国企业所得税法（2018年修正）",
+                  "instrument": "企业所得税法 第四条、第二十八条、第六十条",
+                  "instrument_id": "eit-law-2007",
                   "url": "http://www.npc.gov.cn/npc/c2/c30834/201905/t20190521_296654.html",
                   "pinpoint": "第四条 税率25%，非居民企业第三条第三款所得20%；第二十八条 小型微利企业减按20%，高新技术企业减按15%；第六十条 自2008年1月1日起施行",
                   "publisher": "中国人大网 npc.gov.cn"
                 }
               ],
+              "successor_of": "cn-eit-small-low-profit-20",
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
-              "notes": "Art. 28 para 1: eligible small and low-profit enterprises, reduced to 20%. Temporary MOF/STA reliefs that further reduce the effective burden were not verified and are not encoded."
+              "notes": "Only 25% of taxable income is counted, then taxed at 20%. A company over any limit pays the ordinary rate on all its income. Without an extension the 20% of the Law applies again from 2028."
             }
           ],
           "local_name": "小型微利企业减按20%",
@@ -652,40 +1308,60 @@
         },
         {
           "id": "cn-eit-nr-passive",
-          "name": "Non-resident enterprise statutory rate (20%)",
+          "name": "Withholding on China-source income of a non-resident enterprise (10%)",
           "semantic_code": "withholding",
           "rates": [
             {
-              "id": "cn-eit-nr-passive-20",
+              "id": "cn-eit-nr-passive-10",
               "effective_from": "2008-01-01",
               "effective_from_bound": "exact",
               "rate": {
                 "kind": "ad_valorem",
-                "value": "0.20"
+                "value": "0.10",
+                "statutory_value": "0.20",
+                "base_formula": "gross income paid; for a transfer of property, the price less its net value",
+                "notes": "20% is the rate in the Law. The Implementation Regulations reduce it to 10%."
               },
               "legal_citations": [
                 {
+                  "title": "中华人民共和国企业所得税法实施条例",
+                  "instrument": "中华人民共和国国务院令第512号，第九十一条、第一百三十三条",
+                  "instrument_id": "eit-regulations-2007",
+                  "url": "https://www.gov.cn/zwgk/2007-12/11/content_830645.htm",
+                  "pinpoint": "第九十一条：非居民企业取得企业所得税法第二十七条第（五）项规定的所得，减按10%的税率征收；第一百三十三条：自2008年1月1日起施行",
+                  "publisher": "中国政府网"
+                },
+                {
                   "title": "中华人民共和国企业所得税法（2018年修正）",
                   "instrument": "企业所得税法 第四条、第二十八条、第六十条",
+                  "instrument_id": "eit-law-2007",
                   "url": "http://www.npc.gov.cn/npc/c2/c30834/201905/t20190521_296654.html",
                   "pinpoint": "第四条 税率25%，非居民企业第三条第三款所得20%；第二十八条 小型微利企业减按20%，高新技术企业减按15%；第六十条 自2008年1月1日起施行",
                   "publisher": "中国人大网 npc.gov.cn"
+                },
+                {
+                  "title": "中华人民共和国企业所得税法",
+                  "instrument": "企业所得税法 第三条第三款、第二十七条第（五）项、第三十七条",
+                  "instrument_id": "eit-law-2007",
+                  "url": "https://fgk.chinatax.gov.cn/zcfgk/c100009/c5193018/content.html",
+                  "pinpoint": "第三十七条：实行源泉扣缴，以支付人为扣缴义务人",
+                  "publisher": "国家税务总局政策法规库"
                 }
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
-              "notes": "Art. 4 para 2: statutory 20% on income of a non-resident enterprise falling under Art. 3 para 3 (typically China-source passive income without an establishment). A widely cited 10% rate under the Implementation Regulations (often associated with Art. 91) was not opened in the source research and is not encoded."
+              "notes": "10% since 1 January 2008. Art. 91 also exempts interest on loans from foreign governments to the Chinese government and on concessional loans from international financial organisations. A tax treaty may lower the rate."
             }
           ],
-          "local_name": "非居民企业法定税率20%",
-          "chargeability": "withheld",
+          "local_name": "非居民企业源泉扣缴减按10%",
+          "chargeability": "final_withheld",
           "input_credit": "not_applicable",
           "collection": {
             "method": "withholding"
           },
-          "notes": "Statutory 20%. The commonly applied 10% implementing-regulation reduction is not encoded."
+          "notes": "Dividends, interest, royalties, rent and gains on property. The payer withholds the tax from each payment."
         }
       ],
       "local_name": "企业所得税"
