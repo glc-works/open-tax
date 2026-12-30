@@ -1,25 +1,42 @@
 {
   "$schema": "https://raw.githubusercontent.com/glc-works/open-tax/main/schemas/policy-diff.schema.json",
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "id": "2026-01-01-vat-law",
   "jurisdiction": "CN",
   "pack_id": "cn",
   "title": "PRC Value-Added Tax Law commences on 1 January 2026",
-  "summary": "The PRC Value-Added Tax Law (adopted 25 December 2024) commences on 1 January 2026 and repeals the Provisional VAT Regulations. Art. 10 restates the 13%, 9%, 6%, and zero-rate bands. Art. 11 restates the 3% simplified collection rate. Art. 24 lists exemptions. The percentages of the general-method bands do not change on this date; the legal instrument does. Announcement 2026 No. 10 restates the reliefs from the same day, among them the 1% rate for small-scale taxpayers and the 5% rate for property acquired by 30 April 2016, both to 31 December 2027.",
+  "summary": "The PRC Value-Added Tax Law (adopted 25 December 2024) commences on 1 January 2026 and repeals the Provisional VAT Regulations. Art. 10 restates the 13%, 9%, 6%, and zero-rate bands. Art. 11 restates the 3% simplified collection rate. Art. 24 lists exemptions. The percentages of the general-method bands do not change on this date; the legal instrument does. Announcement 2026 No. 10 restates the reliefs from the same day, among them the 1% rate for small-scale taxpayers and the 5% rate for property acquired by 30 April 2016, both to 31 December 2027. Property of small-scale taxpayers moves from 5% to 3%. Sales below RMB 100,000 a month stay exempt. The Implementation Regulations (State Council Decree No. 826) start on the same day.",
   "legal_basis": [
     {
       "title": "中华人民共和国增值税法",
       "instrument": "中华人民共和国增值税法（2024年12月25日第十四届全国人大常委会第十三次会议通过）第十条、第十一条、第二十四条、第三十八条",
       "url": "https://www.gov.cn/yaowen/liebiao/202412/content_6994557.htm",
       "pinpoint": "第十条（一）13%（二）9%（三）6%（四）出口货物税率为零（五）跨境服务/无形资产零税率；第十一条 简易计税征收率3%；第三十八条 自2026年1月1日起施行，《增值税暂行条例》同时废止",
-      "publisher": "中国政府网 gov.cn"
+      "publisher": "中国政府网 gov.cn",
+      "instrument_id": "vat-law-2024"
     },
     {
       "title": "关于增值税法施行后增值税优惠政策衔接事项的公告",
       "instrument": "财政部 税务总局公告2026年第10号",
       "url": "https://www.mof.gov.cn/jrttts/202602/t20260203_3983175.htm",
       "pinpoint": "三、六：自2026年1月1日起实施",
-      "publisher": "财政部"
+      "publisher": "财政部",
+      "instrument_id": "mof-sta-2026-10"
+    },
+    {
+      "title": "中华人民共和国增值税法实施条例",
+      "instrument": "国务院令第826号，第九条、第二十六条至第三十一条、第五十四条",
+      "instrument_id": "vat-regulations-2025",
+      "url": "https://www.gov.cn/zhengce/content/202512/content_7053149.htm",
+      "pinpoint": "自2026年1月1日起施行",
+      "publisher": "中国政府网 gov.cn"
+    },
+    {
+      "title": "12366热点问答（2026年2月）",
+      "instrument": "国家税务总局江苏省税务局问答，2026年3月16日，第4问",
+      "url": "https://jiangsu.chinatax.gov.cn/art/2026/3/16/art_8353_1717901.html",
+      "pinpoint": "自2026年1月1日起，小规模纳税人出租不动产征收率为3%",
+      "publisher": "国家税务总局江苏省税务局"
     }
   ],
   "changes": [
@@ -49,7 +66,7 @@
       },
       "migration_impact": {
         "severity": "medium",
-        "summary": "Invoice and filing systems keep the same general-method percentages but should cite the VAT Law from 1 January 2026. The Provisional Regulations are repealed on that date. Confirm any implementing-rule changes that the Law leaves to the State Council.",
+        "summary": "Invoice and filing systems keep the same general-method percentages but should cite the VAT Law from 1 January 2026. The Provisional Regulations are repealed on that date. The scope of the cross-border zero rate and of several exemptions is in Arts. 9 and 26 to 31 of the Implementation Regulations.",
         "systems": [
           "invoicing",
           "filing",
@@ -84,6 +101,40 @@
           "invoicing",
           "filing"
         ]
+      }
+    },
+    {
+      "id": "cn-vat-small-scale-property-2026",
+      "effective_from": "2026-01-01",
+      "change_type": "rate_change",
+      "summary": "Small-scale taxpayers move from 5% to 3% on immovable property. The Jiangsu tax bureau states it for leasing; for sales it is a reading of VAT Law Art. 11 and still to be confirmed.",
+      "affected": {
+        "semantic_codes": [
+          "reduced"
+        ],
+        "treatment_ids": [
+          "cn-vat-simplified-5",
+          "cn-vat-simplified-3"
+        ],
+        "tax_ids": [
+          "vat"
+        ]
+      },
+      "migration_impact": {
+        "severity": "high",
+        "summary": "Use 3% for property leased by small-scale taxpayers from 1 January 2026. Confirm the rate for sales with the tax bureau. The 1% rate does not apply to property.",
+        "systems": [
+          "invoicing",
+          "filing"
+        ]
+      },
+      "before": {
+        "statutory_rate": "0.05",
+        "effective_rate": "0.05"
+      },
+      "after": {
+        "statutory_rate": "0.03",
+        "effective_rate": "0.03"
       }
     }
   ],

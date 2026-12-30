@@ -17,7 +17,7 @@ Every treatment picks one key. The `rule` on `semantic_mappings` says when.
 | `not_collected` | The tax is still due, but collection is waived. Indonesia: PPN tidak dipungut. |
 | `reverse_charge` | The customer accounts for the tax. |
 | `withholding` | The payer withholds. Mark `collection.interim` when the amount is reconciled later, as with Indonesia's monthly TER. |
-| `final` | A withholding that is itself the final tax. Indonesia: PPh Pasal 4 ayat (2). |
+| `final` | A withholding that is itself the final tax. Indonesia: PPh Pasal 4 ayat (2). Withholding on non-residents keeps `withholding`; `chargeability` says whether it is final. |
 | `luxury` | A distinct higher or special luxury treatment of the same tax. Indonesia uses this for the PMK 131/2024 full 12% base on PPnBM goods, not for the PPnBM schedule. |
 
 If two treatments share a key, callers must pass `treatmentId` or read `localCode` on the object returned by `resolveTaxAtDate`. The pack file still stores that value as `local_code`. The function returns every match. That is deliberate: January 2025 luxury PPN in Indonesia is two treatments.

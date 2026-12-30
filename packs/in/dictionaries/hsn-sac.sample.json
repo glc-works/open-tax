@@ -21,7 +21,7 @@
       "status": "sample",
       "maps_to": {
         "tax_id": "gst",
-        "treatment_id": "in-gst-nil-rated",
+        "treatment_id": "in-gst-exempt",
         "semantic_code": "exempt",
         "notes": "From 22 September 2025. The GST Council FAQ (September 2025, Q13) says UHT milk has been exempted. A nil-rated supply is an exempt supply: no input tax credit."
       },

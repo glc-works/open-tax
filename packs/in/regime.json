@@ -59,7 +59,7 @@
       ],
       "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2168426&lang=2&reg=3",
       "verification": {
-        "status": "verified",
+        "status": "verified_starter",
         "reviewed_on": "2026-12-30",
         "notes": "Read in a GST Council or PIB release. The notification itself was not opened."
       }
@@ -82,7 +82,7 @@
       ],
       "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2168426&lang=2&reg=3",
       "verification": {
-        "status": "verified",
+        "status": "verified_starter",
         "reviewed_on": "2026-12-30",
         "notes": "Read in a GST Council or PIB release. The notification itself was not opened."
       }
@@ -122,7 +122,7 @@
       ],
       "source_url": "https://gstcouncil.gov.in/sites/default/files/2026-01/monthly_newsletter_december_2025_1.pdf",
       "verification": {
-        "status": "verified",
+        "status": "verified_starter",
         "reviewed_on": "2026-12-30",
         "notes": "Read in a GST Council or PIB release. The notification itself was not opened."
       },
@@ -171,7 +171,7 @@
       "in_force_from": "2026-02-01",
       "source_url": "https://gstcouncil.gov.in/sites/default/files/2026-01/monthly_newsletter_december_2025_1.pdf",
       "verification": {
-        "status": "verified",
+        "status": "verified_starter",
         "reviewed_on": "2026-12-30",
         "notes": "Read in a GST Council or PIB release. The notification itself was not opened."
       }
@@ -231,19 +231,13 @@
     {
       "semantic_code": "zero",
       "treatment_id": "in-gst-export-zero",
-      "rule": "Use for exports of goods or services, and for supplies to a Special Economic Zone developer or unit for authorised operations, under IGST Act s 16.",
+      "rule": "Use for exports of goods or services, and for supplies to a Special Economic Zone developer or unit, under IGST Act s 16. From 1 October 2023 SEZ supplies count only when they are for authorised operations.",
       "local_name": "Zero-rated supply"
     },
     {
       "semantic_code": "exempt",
-      "treatment_id": "in-gst-nil-rated",
-      "rule": "Use for supplies in India that carry a nil rate in the rate schedules. They count as exempt supplies: no input tax credit. For exports and SEZ supplies use in-gst-export-zero.",
-      "local_name": "Nil rate"
-    },
-    {
-      "semantic_code": "exempt",
       "treatment_id": "in-gst-exempt",
-      "rule": "Use for supplies that the exemption notifications relieve from GST. The lists themselves are not copied here.",
+      "rule": "Use for supplies in India that the exemption notifications relieve from GST, goods with a nil rate included: for example UHT milk and individual life and health insurance from 22 September 2025, and psyllium seeds from 1 November 2026. No input tax credit. The lists themselves are not copied here. For exports and SEZ supplies use in-gst-export-zero.",
       "local_name": "Exempt"
     }
   ],
@@ -294,7 +288,7 @@
                 "reviewed_on": "2026-11-13",
                 "notes": "CBIC official rate-notification PDFs (including 1/2017-CT(Rate), 9/2025-CT(Rate), 10/2025-CT(Rate), and 19/2025-CT(Rate)) timed out from the research box. This version is verified_starter on the official GST Council / PIB press releases named in the citations, reviewed on 2026-11-13. Open the notification PDFs before marking the rate verified."
               },
-              "notes": "Combined GST (CGST+SGST/UTGST or IGST). The 18% standard slab has been part of the rate structure from the GST appointed day (1 July 2017; Notification 1/2017-CT(Rate) dated 28 June 2017 is named in the PIB FAQ but was not opened). The 56th GST Council restated 18% as the standard rate from 22 September 2025 under Notification 9/2025-CT(Rate) (also not opened). This pack keeps one open 18% version; the 2025 restatement is recorded in the policy diff. Beedi (2403 19 21, 2403 19 29) joined the 18% rate on 1 February 2026."
+              "notes": "Combined GST (CGST+SGST/UTGST or IGST). The 18% standard slab has been part of the rate structure from the GST appointed day (1 July 2017; Notification 1/2017-CT(Rate) dated 28 June 2017 is named in the PIB FAQ but was not opened). The 56th GST Council restated 18% as the standard rate from 22 September 2025 under Notification 9/2025-CT(Rate) (also not opened). This pack keeps one open 18% version; the 2025 restatement is recorded in the policy diff. Beedi (2403 19 21, 2403 19 29) joined the 18% rate on 1 February 2026. Most goods of the old 28% slab (for example cement, air conditioners, televisions, small cars) joined it on 22 September 2025."
             }
           ],
           "local_name": "GST standard rate",
@@ -421,7 +415,7 @@
                 "reviewed_on": "2026-12-30",
                 "notes": "Notification 02/2026 was read in a copy on a trade site, 06/2026 in secondary summaries."
               },
-              "notes": "Retreaded tractor tyres join from 18%. Delivery services through an e-commerce operator, other than post and courier, are at 5% without credit. Passenger transport and rental with an electric vehicle, battery charging included, may choose 5% with restricted credit. Hotels up to Rs 7,500 a day, restaurants and outdoor catering stay at 5% and may take credit for inputs in the same line of business."
+              "notes": "Retreaded tractor tyres join from 18%. Delivery services through an e-commerce operator, other than post and courier, are at 5% without credit. Passenger transport and rental with an electric vehicle, battery charging included, may choose 5% with restricted credit. Hotels up to Rs 7,500 a day, restaurants, outdoor catering, and gyms and fitness centres stay at 5% and may take credit for inputs in the same line of business."
             }
           ],
           "local_name": "GST merit rate",
@@ -753,7 +747,7 @@
                   "instrument": "IGST Act 2017, s 16",
                   "instrument_id": "igst-act-2017",
                   "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_IGST_Act/active/chaptervii/section16_v1.00.html",
-                  "pinpoint": "s 16(1): exports, and supplies to a Special Economic Zone developer or unit for authorised operations; s 16(2): input tax credit may be availed; s 16(3): refund",
+                  "pinpoint": "s 16(1) as it stood before 1 October 2023: exports, and supplies to a Special Economic Zone developer or unit; s 16(2): input tax credit may be availed; s 16(3): refund",
                   "publisher": "CBIC"
                 },
                 {
@@ -768,18 +762,13 @@
                 "status": "verified",
                 "reviewed_on": "2026-12-30"
               },
-              "notes": "The supplier keeps the input credit and may claim a refund. The refund routes changed on 1 October 2023 (Finance Act 2021 s 123); the zero rate did not."
-            }
-          ]
-        },
-        {
-          "id": "in-gst-nil-rated",
-          "name": "Nil-rated supplies in India (exempt, no credit)",
-          "semantic_code": "exempt",
-          "rates": [
+              "notes": "The supplier keeps the input credit and may claim a refund. In this period the Act did not limit SEZ supplies to authorised operations.",
+              "effective_to": "2023-09-30",
+              "superseded_by": "in-gst-export-zero-2023"
+            },
             {
-              "id": "in-gst-nil-rated-2017",
-              "effective_from": "2017-07-01",
+              "id": "in-gst-export-zero-2023",
+              "effective_from": "2023-10-01",
               "effective_from_bound": "exact",
               "rate": {
                 "kind": "ad_valorem",
@@ -787,53 +776,33 @@
               },
               "legal_citations": [
                 {
-                  "title": "FAQs-3 on decisions of the 56th GST Council (PIB, 18 Sep 2025)",
-                  "instrument": "PIB press release PRID 2168426",
-                  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2168426&lang=2&reg=3",
-                  "pinpoint": "Q1: Notification No. 9/2025-Central Tax (Rate) dt 17.9.2025 supersedes 1/2017-CT(Rate) dt 28.6.2017; Q2: 10/2025-CT(Rate) exemptions supersedes 2/2017; Q4: 2/2025-Compensation Cess (Rate)",
-                  "publisher": "Press Information Bureau"
-                },
-                {
-                  "title": "Recommendations of the 56th Meeting of the GST Council (PIB press release, 03 Sep 2025)",
-                  "instrument": "GST Council / PIB press release with Annexures",
-                  "url": "https://www.gstcouncil.gov.in/sites/default/files/2025-09/press_release_press_information_bureau.pdf",
-                  "pinpoint": "2-rate structure: Standard 18%, Merit 5%, special de-merit 40%; implementation paras a-d: services & most goods wef 22 Sep 2025; tobacco/pan masala deferred",
-                  "publisher": "GST Council"
+                  "title": "Integrated Goods and Services Tax Act, 2017",
+                  "instrument": "IGST Act 2017, s 16",
+                  "instrument_id": "igst-act-2017",
+                  "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_IGST_Act/active/chaptervii/section16_v1.00.html",
+                  "pinpoint": "s 16(1): exports, and supplies to a Special Economic Zone developer or unit for authorised operations; s 16(2): input tax credit may be availed; s 16(3): refund; footnotes: changed by s 123 of the Finance Act, 2021, in force 1 October 2023 (Notification 27/2023-C.T.)",
+                  "publisher": "CBIC"
                 },
                 {
                   "title": "Zero Rating of Supplies in GST",
                   "instrument": "GST flyer, Directorate General of Taxpayer Services, CBEC",
                   "url": "https://www.gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/Zero%20ratings%20of%20suplies.pdf",
-                  "pinpoint": "Exempt supply includes a supply that attracts a nil rate of tax; no ITC on exempted supplies",
-                  "publisher": "GST Council"
-                },
-                {
-                  "title": "FAQs on the decisions of the 56th GST Council",
-                  "instrument": "GST Council FAQ, September 2025",
-                  "url": "https://gstcouncil.gov.in/sites/default/files/2025-09/faq.pdf",
-                  "pinpoint": "Q13: UHT milk has been exempted",
+                  "pinpoint": "Zero-rated supply under s 16; ITC allowed on zero-rated supplies",
                   "publisher": "GST Council"
                 }
               ],
+              "successor_of": "in-gst-export-zero-2017",
               "verification": {
-                "status": "verified_starter",
-                "reviewed_on": "2026-12-30",
-                "notes": "CBIC official rate-notification PDFs (including 1/2017-CT(Rate), 9/2025-CT(Rate), 10/2025-CT(Rate), and 19/2025-CT(Rate)) timed out from the research box. This version is verified_starter on the official GST Council / PIB press releases named in the citations, reviewed on 2026-11-13. Open the notification PDFs before marking the rate verified."
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
               },
-              "notes": "Supplies with a nil rate, such as UHT milk from 22 September 2025. GST law counts a nil-rated supply as an exempt supply."
+              "notes": "The supplier keeps the input credit and may claim a refund. From this date SEZ supplies must be for authorised operations and the refund routes are narrower; the zero rate did not change."
             }
-          ],
-          "local_name": "GST nil rate",
-          "chargeability": "exempt",
-          "input_credit": "not_creditable",
-          "collection": {
-            "method": "invoice"
-          },
-          "notes": "Not the zero rate of IGST Act s 16: exports and SEZ supplies are in-gst-export-zero."
+          ]
         },
         {
           "id": "in-gst-exempt",
-          "name": "GST exemption",
+          "name": "GST exemption, nil-rated supplies included",
           "semantic_code": "exempt",
           "rates": [
             {
@@ -856,6 +825,13 @@
                   "instrument": "GST Council / PIB press release with Annexures",
                   "url": "https://www.gstcouncil.gov.in/sites/default/files/2025-09/press_release_press_information_bureau.pdf",
                   "pinpoint": "2-rate structure: Standard 18%, Merit 5%, special de-merit 40%; implementation paras a-d: services & most goods wef 22 Sep 2025; tobacco/pan masala deferred",
+                  "publisher": "GST Council"
+                },
+                {
+                  "title": "Zero Rating of Supplies in GST",
+                  "instrument": "GST flyer, Directorate General of Taxpayer Services, CBEC",
+                  "url": "https://www.gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/Zero%20ratings%20of%20suplies.pdf",
+                  "pinpoint": "Exempt supply includes a supply that attracts a nil rate of tax; no ITC on exempted supplies",
                   "publisher": "GST Council"
                 }
               ],
@@ -891,6 +867,20 @@
                   "publisher": "GST Council"
                 },
                 {
+                  "title": "Zero Rating of Supplies in GST",
+                  "instrument": "GST flyer, Directorate General of Taxpayer Services, CBEC",
+                  "url": "https://www.gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/Zero%20ratings%20of%20suplies.pdf",
+                  "pinpoint": "Exempt supply includes a supply that attracts a nil rate of tax; no ITC on exempted supplies",
+                  "publisher": "GST Council"
+                },
+                {
+                  "title": "FAQs on the decisions of the 56th GST Council",
+                  "instrument": "GST Council FAQ, September 2025",
+                  "url": "https://gstcouncil.gov.in/sites/default/files/2025-09/faq.pdf",
+                  "pinpoint": "Q13: UHT milk has been exempted",
+                  "publisher": "GST Council"
+                },
+                {
                   "title": "Notification No. 16/2025-Central Tax (Rate)",
                   "instrument": "Notification No. 16/2025-Central Tax (Rate), dated 17 September 2025, entries 36C to 36E (Heading 9971)",
                   "url": "https://www.financialservices.gov.in/beta/en/exemption-on-gst",
@@ -907,10 +897,10 @@
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-11-13",
+                "reviewed_on": "2026-12-30",
                 "notes": "CBIC official rate-notification PDFs (including 1/2017-CT(Rate), 9/2025-CT(Rate), 10/2025-CT(Rate), and 19/2025-CT(Rate)) timed out from the research box. Individual life and health insurance is cited to Notification 16/2025-CT(Rate) via the Department of Financial Services page. Open the notification PDFs before marking the rate verified."
               },
-              "notes": "Goods exemptions are under Notification 10/2025-CT(Rate), which the PIB FAQ says supersedes 2/2017 from 22 September 2025. Individual life and health insurance (Heading 9971), and reinsurance of those policies, are exempt under Notification 16/2025-CT(Rate) dated 17 September 2025, not under 10/2025. The lists themselves were not copied here. From 1 November 2026 psyllium seeds are exempt (Notification 03/2026-CT(Rate)), and so are several services under 07/2026-CT(Rate), read in secondary summaries.",
+              "notes": "Goods exemptions are under Notification 10/2025-CT(Rate), which the PIB FAQ says supersedes 2/2017 from 22 September 2025. Individual life and health insurance (Heading 9971), and reinsurance of those policies, are exempt under Notification 16/2025-CT(Rate) dated 17 September 2025, not under 10/2025. The lists themselves were not copied here. UHT milk, packed paneer, Indian breads, some medicines and school stationery moved to nil on 22 September 2025. From 1 November 2026 psyllium seeds are exempt (Notification 03/2026-CT(Rate)), and so are several services under 07/2026-CT(Rate), read in secondary summaries.",
               "successor_of": "in-gst-exempt-2017"
             }
           ],
@@ -920,7 +910,7 @@
           "collection": {
             "method": "none"
           },
-          "notes": "Category only. Exemption lists in 2/2017-CT(Rate) and 10/2025-CT(Rate) were not opened."
+          "notes": "Category only. Exemption lists in 2/2017-CT(Rate) and 10/2025-CT(Rate) were not opened. A supply with a nil rate is an exempt supply in GST law, so goods shown as \"nil\" in Council papers are here. It is not the zero rate of IGST Act s 16: exports and SEZ supplies are in-gst-export-zero."
         }
       ],
       "local_name": "GST",

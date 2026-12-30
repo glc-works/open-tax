@@ -1,10 +1,10 @@
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { test } from "node:test";
 import { fileURLToPath } from "node:url";
 import { resolveTaxAtDate, validatePack } from "../src/index.js";
-import type { Dictionary, Regime } from "../src/types.js";
+import type { Dictionary, PolicyDiff, Regime } from "../src/types.js";
 import { validateRepository } from "../src/cli.js";
 
 const repoRoot = join(dirname(fileURLToPath(import.meta.url)), "../../..");
@@ -154,12 +154,46 @@ test("Singapore withholding has dated S-REIT, author and entertainer rates", () 
   assert.equal(rate("2005-02-17", "sg-wht-sreit"), undefined);
   assert.equal(rate("2030-12-31", "sg-wht-sreit"), "0.10");
   assert.equal(rate("2031-01-01", "sg-wht-sreit"), undefined);
-  assert.equal(rate("2022-12-31", "sg-wht-author-royalty"), "0.22");
-  assert.equal(rate("2023-01-01", "sg-wht-author-royalty"), "0.24");
   assert.equal(rate("2022-03-31", "sg-wht-entertainer"), "0.10");
   assert.equal(rate("2022-04-01", "sg-wht-entertainer"), "0.15");
   assert.equal(rate("2024-06-01", "sg-wht-interest"), "0.15");
   assert.equal(rate("2024-06-01", "sg-wht-royalty"), "0.10");
+});
+
+test("Singapore taxes author royalties on a base that grows from 2026 to 2028", () => {
+  const regime = loadRegime("sg");
+  const on = (date: string) =>
+    resolveTaxAtDate(regime, { date, treatmentId: "sg-wht-author-royalty" })[0]?.rate;
+  const expected: [string, string, RegExp][] = [
+    ["2022-12-31", "0.22", /lower of net royalties and 10% of gross/],
+    ["2023-01-01", "0.24", /lower of net royalties and 10% of gross/],
+    ["2025-12-31", "0.24", /lower of net royalties and 10% of gross/],
+    ["2026-01-01", "0.24", /lower of net royalties and 40% of gross/],
+    ["2027-01-01", "0.24", /lower of net royalties and 70% of gross/],
+    ["2028-01-01", "0.24", /^net royalties/],
+  ];
+  for (const [date, statutory, base] of expected) {
+    assert.equal(on(date)?.value, undefined, date);
+    assert.equal(on(date)?.statutory_value, statutory, date);
+    assert.match(on(date)?.base_formula ?? "", base);
+  }
+});
+
+test("Singapore withholding under IRAS footnote 1 is final and names the other rates", () => {
+  const regime = loadRegime("sg");
+  for (const id of [
+    "sg-wht-interest",
+    "sg-wht-royalty",
+    "sg-wht-knowhow",
+    "sg-wht-movable-rent",
+    "sg-wht-aircraft-charter",
+  ]) {
+    const treatment = regime.taxes.flatMap((tax) => tax.treatments).find((item) => item.id === id);
+    assert.equal(treatment?.chargeability, "final_withheld", id);
+    assert.match(treatment?.rates[0]?.notes ?? "", /operations in Singapore .*17%.*24%/, id);
+    const rule = regime.semantic_mappings.find((item) => item.treatment_id === id)?.rule;
+    assert.match(rule ?? "", /operations outside Singapore/, id);
+  }
 });
 
 test("Singapore exempt supplies split where the list grew", () => {
@@ -225,6 +259,26 @@ test("Malaysia rental and leasing is 8% in 2025, then joins the First Schedule a
   assert.equal(first("2027-01-01")?.versionId, "my-service-tax-first-schedule-6-2027");
   assert.match(first("2027-01-01")?.notes ?? "", /aged person care/);
   assert.equal(first("2027-01-01")?.rate.value, "0.06");
+});
+
+test("Malaysia exempts aged person care up to a limit from 2027-01-01", () => {
+  const regime = loadRegime("my");
+  const on = (date: string) =>
+    resolveTaxAtDate(regime, { date, treatmentId: "my-service-tax-aged-care-exempt" })[0];
+  assert.equal(on("2026-12-31"), undefined);
+  assert.equal(on("2027-01-01")?.semanticCode, "exempt");
+  assert.equal(on("2027-01-01")?.rate.kind, "none");
+  const treatment = regime.taxes
+    .flatMap((tax) => tax.treatments)
+    .find((item) => item.id === "my-service-tax-aged-care-exempt");
+  assert.deepEqual(treatment?.parameters?.map((item) => item.value), ["8000", "267"]);
+});
+
+test("Malaysia withholding under s 109F is final, by Public Ruling 1/2010", () => {
+  const row = resolveTaxAtDate(loadRegime("my"), { date: "2009-01-01", treatmentId: "my-wht-109f" })[0];
+  assert.equal(row?.rate.value, "0.10");
+  assert.equal(row?.effectiveFromBound, "in_force_by");
+  assert.ok(row?.legalCitations.some((citation) => citation.instrument.includes("No. 1/2010")));
 });
 
 test("Malaysia card service tax is RM25 from the 2018 Order", () => {
@@ -356,6 +410,27 @@ test("China 1% and 5% collection rates end on 2027-12-31, with no 1% while 2022 
   assert.equal(rate("2028-01-01", "cn-vat-simplified-5"), undefined);
 });
 
+test("China sends property of small-scale taxpayers to 5% until 2025 and to 3% after", () => {
+  const regime = loadRegime("cn");
+  const rule = (id: string) =>
+    regime.semantic_mappings.find((item) => item.treatment_id === id)?.rule ?? "";
+  assert.match(rule("cn-vat-simplified-5"), /31 December 2025 use it also for small-scale taxpayers/);
+  assert.match(rule("cn-vat-simplified-3"), /are here from 1 January 2026/);
+});
+
+test("China has the sales limits below which small-scale taxpayers are exempt", () => {
+  const treatments = loadRegime("cn").taxes.flatMap((tax) => tax.treatments);
+  for (const id of ["cn-vat-small-scale-1", "cn-vat-simplified-3"]) {
+    const parameters = treatments.find((item) => item.id === id)?.parameters ?? [];
+    const value = (parameter: string) => parameters.find((item) => item.id === parameter);
+    assert.equal(value("cn-vat-threshold-month")?.value, "100000", id);
+    assert.equal(value("cn-vat-threshold-quarter")?.value, "300000", id);
+    assert.equal(value("cn-vat-threshold-transaction")?.value, "1000", id);
+    assert.equal(value("cn-vat-threshold-month")?.effective_from, "2026-01-01", id);
+    assert.equal(value("cn-vat-threshold-month")?.effective_to, "2027-12-31", id);
+  }
+});
+
 test("China withholds 10%, with 20% kept as the statutory rate", () => {
   const regime = loadRegime("cn");
   const rows = resolveTaxAtDate(regime, { date: "2008-01-01", semanticCode: "withholding" });
@@ -432,11 +507,80 @@ test("India zero is only exports and SEZ supplies; nil-rated supplies are exempt
   const zero = resolveTaxAtDate(regime, { date: "2026-03-01", semanticCode: "zero" });
   assert.deepEqual(zero.map((row) => row.treatmentId), ["in-gst-export-zero"]);
   assert.equal(zero[0]?.inputCredit, "creditable");
-  const nil = resolveTaxAtDate(regime, { date: "2026-03-01", treatmentId: "in-gst-nil-rated" })[0];
-  assert.equal(nil?.semanticCode, "exempt");
-  assert.equal(nil?.inputCredit, "not_creditable");
+  const exempt = resolveTaxAtDate(regime, { date: "2026-03-01", semanticCode: "exempt" });
+  assert.deepEqual(exempt.map((row) => row.treatmentId), ["in-gst-exempt"]);
+  assert.equal(exempt[0]?.inputCredit, "not_creditable");
   const milk = loadDictionary("in", "hsn-sac.sample.json").entries.find((entry) => entry.code === "0401");
-  assert.equal(milk?.maps_to?.treatment_id, "in-gst-nil-rated");
+  assert.equal(milk?.maps_to?.treatment_id, "in-gst-exempt");
+});
+
+test("India limits zero-rated SEZ supplies to authorised operations from 2023-10-01", () => {
+  const regime = loadRegime("in");
+  const on = (date: string) =>
+    resolveTaxAtDate(regime, { date, treatmentId: "in-gst-export-zero" })[0]?.versionId;
+  assert.equal(on("2023-09-30"), "in-gst-export-zero-2017");
+  assert.equal(on("2023-10-01"), "in-gst-export-zero-2023");
+});
+
+test("India diff of 2025-09-22 records the move from 28% to 18% and the new exemptions", () => {
+  const diff = JSON.parse(
+    readFileSync(
+      join(repoRoot, "packs/in/diffs/2025-09-22-gst-council-56-rationalisation.json"),
+      "utf8",
+    ),
+  ) as PolicyDiff;
+  const change = (id: string) => diff.changes.find((item) => item.id === id);
+  assert.equal(change("in-gst-28-to-18")?.before?.effective_rate, "0.28");
+  assert.equal(change("in-gst-28-to-18")?.after?.effective_rate, "0.18");
+  assert.deepEqual(change("in-gst-nil-exempt-2025")?.affected.treatment_ids, ["in-gst-exempt"]);
+});
+
+test("a rate with both values has a base_formula that leads from the law's rate to value", () => {
+  for (const packId of ["sg", "my", "cn", "in"]) {
+    for (const version of loadRegime(packId).taxes.flatMap((tax) =>
+      tax.treatments.flatMap((treatment) => treatment.rates),
+    )) {
+      const { value, statutory_value: statutory, base_formula: base } = version.rate;
+      if (value === undefined || statutory === undefined) continue;
+      const share = /x (\d+)%/.exec(base ?? "");
+      const target = /rate (?:is reduced )?to (\d+)%/.exec(base ?? "");
+      assert.ok(share || target, version.id);
+      const result = share
+        ? (Number(statutory) * Number(share[1])) / 100
+        : Number(target?.[1]) / 100;
+      assert.ok(Math.abs(result - Number(value)) < 1e-9, version.id);
+    }
+  }
+});
+
+test("every treatment id written in the four packs exists", () => {
+  for (const packId of ["sg", "my", "cn", "in"]) {
+    const regime = loadRegime(packId);
+    const known = new Set<string>();
+    for (const tax of regime.taxes) {
+      for (const treatment of tax.treatments) {
+        known.add(treatment.id);
+        treatment.rates.forEach((version) => known.add(version.id));
+        treatment.parameters?.forEach((parameter) => known.add(parameter.id));
+      }
+    }
+    regime.instruments?.forEach((instrument) => known.add(instrument.id));
+    const folder = join(repoRoot, "packs", packId);
+    const files = readdirSync(folder, { recursive: true, encoding: "utf8" }).filter((file) =>
+      /\.(json|md)$/.test(file),
+    );
+    const texts = files.map((file) => readFileSync(join(folder, file), "utf8"));
+    for (const text of texts) {
+      for (const [, id] of text.matchAll(/"id": "([^"]+)"/g)) known.add(id ?? "");
+      for (const [, id] of text.matchAll(/"dictionary_id": "([^"]+)"/g)) known.add(id ?? "");
+    }
+    const pattern = new RegExp(`(?<![\\w./-])${packId}-(?:[a-z0-9]+-)*[a-z0-9]+(?![\\w/-])`, "g");
+    texts.forEach((text, index) => {
+      for (const [id] of text.matchAll(pattern)) {
+        assert.ok(known.has(id), `${packId}/${files[index]}: ${id}`);
+      }
+    });
+  }
 });
 
 test("India bricks have a 6% option without credit from 2022-04-01", () => {

@@ -35,7 +35,7 @@ amendment or establish commencement dates for missing packs.
 | Real-world scenario and required facts | Indonesia | Singapore | Other verified comparison / coverage limit |
 | --- | --- | --- | --- |
 | Domestic B2B ordinary SaaS/consultancy; registered supplier, domestic taxable supply, no exemption | PPN `standard`, `ppn-standard`; ordinary JKP under Pasal 4(1)(c) [UU PPN][id-vat]. A software licence must be classified separately if its legal character differs. | GST `standard`, `sg-gst-standard`, under the domestic supply rule [IRAS][sg-types]. B2B status alone creates no exemption. | Other jurisdictions: not verified at this scenario level. |
-| Exported goods with export evidence; distinguish services from goods | PPN `zero`, `ppn-export`, Pasal 7(2) [UU PPN][id-vat]. Export services require their own statutory conditions; an overseas customer alone is insufficient. | GST `zero`, `sg-gst-zero`, for exports meeting the documentary requirements [IRAS][sg-types]. International services need their own qualifying conditions. | IN: eligible exports and supplies to SEZ developers/units for authorised operations are zero-rated under [IGST s.16][in-zero]: `in-gst-export-zero`. Nil-rated supplies in India are `exempt`: `in-gst-nil-rated`. |
+| Exported goods with export evidence; distinguish services from goods | PPN `zero`, `ppn-export`, Pasal 7(2) [UU PPN][id-vat]. Export services require their own statutory conditions; an overseas customer alone is insufficient. | GST `zero`, `sg-gst-zero`, for exports meeting the documentary requirements [IRAS][sg-types]. International services need their own qualifying conditions. | IN: eligible exports and supplies to SEZ developers/units for authorised operations are zero-rated under [IGST s.16][in-zero]: `in-gst-export-zero`. Nil-rated supplies in India are `exempt`: `in-gst-exempt`. |
 | Listed exempt domestic financial service; exclude a separately taxable advisory fee | PPN `exempt` only where the listed facility applies; [PP 49/2022][id-finance], Pasal 10 and financial-services provisions. Existing `ppn-dibebaskan` is a facility category, not a full product list. | GST `exempt`, `sg-gst-exempt`, for listed financial services [IRAS][sg-exempt]. Input credit is conditional: De Minimis and Regulation 33 exceptions require [separate review][sg-input]. | “Financial service” alone is too broad to classify; other jurisdictions not verified. |
 | Goods entering or sold within an authorised bonded/FTZ facility; distinguish domestic entry from overseas-goods sale | Qualifying domestic entry to Kawasan Berikat → PPN `not_collected`, subject to goods, production and documentation conditions [PMK 65/2021][id-bonded]. This does not cover all purchases by a business located in the zone. | A sale of overseas goods within an FTZ/Zero GST Warehouse can be `out_of_scope` [IRAS][sg-outside]. Import GST on stored goods is **suspended**, not an exemption or a general `not_collected` mapping [Customs][sg-ftz]. | Similar zone labels do not imply the same taxable event or semantic key. Removal for domestic consumption requires a fresh classification. No zone-specific pack treatment is added by this table. |
 | Offshore B2B digital/service import; recipient is liable rather than an appointed overseas supplier | Recipient self-assessed PPN → `reverse_charge`, `ppn-inbound`, Pasal 4(1)(d)/(e) [UU PPN][id-vat]. Check whether a designated collector already collects PPN; do not charge twice. | `reverse_charge`, `sg-gst-reverse-charge`, for an in-scope RC business, including the input-credit/GST-group conditions [IRAS][sg-import]. Full input-credit entitlement can change applicability; “B2B import” alone is insufficient. | Vendor-collected GST/PPN must be distinguished from reverse charge. No universal import classification asserted. |
@@ -91,7 +91,7 @@ Choose the key from the legal character of the rule, not from the size of the pe
 - `not_collected` means the tax is due and collection is waived. Indonesia's word is tidak dipungut. Pasal 16B ayat (2) says input VAT on that supply can still be credited. Mapping tidak dipungut to `exempt` is the mistake this key exists to prevent.
 - `reverse_charge` means the customer accounts for the tax.
 - `withholding` means the payer deducts it. If the deduction is an interim calculation, set `collection.interim` and `collection.reconciled_annually`. Indonesia's monthly TER is interim. The annual Pasal 17 layers are the reconciliation, and they are a separate treatment that is also `withholding`.
-- `final` means the withholding is the tax. Do not also treat it as a credit against an assessed income tax unless the statute says so.
+- `final` means the withholding is the tax. Do not also treat it as a credit against an assessed income tax unless the statute says so. One exception: withholding on payments to non-residents keeps `withholding` even when it is final, as with Indonesia's PPh 26, interest in Singapore and Malaysia, and the 10% on non-resident enterprises in China. Distributions of real estate investment trusts use `final`. To find every final tax, read `chargeability`: `final_withheld` says that the tax is final, whatever the key.
 - `luxury` is a special higher path of the same tax. Use it when the luxury rule changes the rate or the base, as PMK 131/2024 does for PPnBM goods. Do not use it as a drawer for a different tax. Indonesian PPnBM uses its own `ppnbm` tax ID.
 
 When one key has two treatments on the same day, return both and let `local_code` distinguish them. The Indonesia pack does this for luxury goods in January 2025: the general full base, and the final-consumer 11/12 transition.
@@ -149,6 +149,7 @@ India's slab table moves. This benchmark does not freeze today's percentages. A 
 
 - the slab the pack's own mapping rule calls the ordinary rate → `standard`
 - lower positive slabs → `reduced` (one treatment per slab, so 5% and 12% do not share a version)
+- the 28% slab, and the 40% special rate that followed it → `luxury`
 - a nil rate that is still a taxable supply with input credit → `zero`
 - a nil rate that is an exemption → `exempt`
 - supplies outside GST → `out_of_scope`
@@ -191,7 +192,8 @@ Do not average ICMS and PIS into one `standard` rate. A situation code that mean
 Sales and Service Tax is two taxes, not a credit-invoice VAT. A Malaysia pack should use two tax ids.
 
 - Taxable goods under a sales-tax order → `standard`, or `reduced` where the order has a lower rate
-- Taxable services under a service-tax order → `standard` on the service-tax id
+- Taxable services under a service-tax order → `standard` on the service-tax id, or `reduced` where the order has a lower rate (the First Schedule since March 2024)
+- Persons, goods or services relieved by an exemption order → `exempt`
 - Goods and services not in those orders → `out_of_scope`
 - Do not mark SST `input_credit` as `creditable` the way a VAT pack would. The mapping rule should say SST is not an input-credit invoice tax.
 

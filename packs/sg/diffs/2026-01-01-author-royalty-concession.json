@@ -1,0 +1,129 @@
+{
+  "$schema": "https://raw.githubusercontent.com/glc-works/open-tax/main/schemas/policy-diff.schema.json",
+  "schema_version": "1.1.0",
+  "id": "2026-01-01-author-royalty-concession",
+  "jurisdiction": "SG",
+  "pack_id": "sg",
+  "title": "Royalties of authors, composers and choreographers: the concession ends in steps from YA 2027",
+  "summary": "Withholding at 24% applied to the lower of net royalties and 10% of gross royalties. As announced in Budget 2024, the share of gross royalties rises to 40% for YA 2027 and 70% for YA 2028. From YA 2029 net royalties are taxed. The rate does not change.",
+  "legal_basis": [
+    {
+      "title": "IRAS | Types of Payment & the Applicable Withholding Tax Rates",
+      "instrument": "IRAS webpage; Income Tax Act 1947 s 45 (withholding) and s 12(6)/12(7) source rules",
+      "instrument_id": "ita-1947",
+      "url": "https://www.iras.gov.sg/taxes/withholding-tax/basics-of-withholding-tax/types-of-payment-and-withholding-tax-rates",
+      "pinpoint": "Royalties and other payments to an author, composer or choreographer: 24% (22% from 01 Jan 2016 to 31 Dec 2022); footnote 2: the lower of net royalties and a share of gross royalties, 10% up to YA 2026, 40% for YA 2027, 70% for YA 2028; net royalties from YA 2029",
+      "publisher": "IRAS"
+    },
+    {
+      "title": "IRAS | Royalty",
+      "instrument": "IRAS webpage, share of gross royalties taxed by year of assessment",
+      "url": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/what-is-taxable-what-is-not/royalty",
+      "pinpoint": "Lower of net royalties and 10% of gross royalties; share of gross 40% for YA 2027, 70% for YA 2028, concession withdrawn from YA 2029",
+      "publisher": "IRAS"
+    }
+  ],
+  "changes": [
+    {
+      "id": "sg-wht-author-share-40",
+      "effective_from": "2026-01-01",
+      "change_type": "base_change",
+      "summary": "The taxed share of gross royalties rises from 10% to 40% for income of 2026 (YA 2027).",
+      "affected": {
+        "semantic_codes": [
+          "withholding"
+        ],
+        "treatment_ids": [
+          "sg-wht-author-royalty"
+        ],
+        "tax_ids": [
+          "wht"
+        ]
+      },
+      "migration_impact": {
+        "severity": "high",
+        "summary": "Withhold 24% of the lower of net royalties and 40% of gross royalties, at most 9.6% of the gross.",
+        "systems": [
+          "filing"
+        ]
+      },
+      "before": {
+        "statutory_rate": "0.24",
+        "base_formula": "the lower of net royalties and 10% of gross royalties"
+      },
+      "after": {
+        "statutory_rate": "0.24",
+        "base_formula": "the lower of net royalties and 40% of gross royalties"
+      }
+    },
+    {
+      "id": "sg-wht-author-share-70",
+      "effective_from": "2027-01-01",
+      "change_type": "base_change",
+      "summary": "The taxed share rises from 40% to 70% for income of 2027 (YA 2028).",
+      "affected": {
+        "semantic_codes": [
+          "withholding"
+        ],
+        "treatment_ids": [
+          "sg-wht-author-royalty"
+        ],
+        "tax_ids": [
+          "wht"
+        ]
+      },
+      "migration_impact": {
+        "severity": "medium",
+        "summary": "Withhold 24% of the lower of net royalties and 70% of gross royalties, at most 16.8% of the gross.",
+        "systems": [
+          "filing"
+        ]
+      },
+      "before": {
+        "statutory_rate": "0.24",
+        "base_formula": "the lower of net royalties and 40% of gross royalties"
+      },
+      "after": {
+        "statutory_rate": "0.24",
+        "base_formula": "the lower of net royalties and 70% of gross royalties"
+      }
+    },
+    {
+      "id": "sg-wht-author-net",
+      "effective_from": "2028-01-01",
+      "change_type": "base_change",
+      "summary": "Net royalties are taxed for income of 2028 and later (from YA 2029).",
+      "affected": {
+        "semantic_codes": [
+          "withholding"
+        ],
+        "treatment_ids": [
+          "sg-wht-author-royalty"
+        ],
+        "tax_ids": [
+          "wht"
+        ]
+      },
+      "migration_impact": {
+        "severity": "medium",
+        "summary": "Withhold 24% of net royalties. Without a claim for expenses that is 24% of the gross.",
+        "systems": [
+          "filing"
+        ]
+      },
+      "before": {
+        "statutory_rate": "0.24",
+        "base_formula": "the lower of net royalties and 70% of gross royalties"
+      },
+      "after": {
+        "statutory_rate": "0.24",
+        "base_formula": "net royalties: gross royalties less allowable deductions and capital allowances"
+      }
+    }
+  ],
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-30",
+    "notes": "IRAS gives the share by year of assessment, not by payment date. The dates here take a year of assessment as the income of the calendar year before it."
+  }
+}

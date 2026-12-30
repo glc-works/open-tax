@@ -5,7 +5,7 @@
   "jurisdiction": "SG",
   "pack_id": "sg",
   "title": "GST reverse charge and Overseas Vendor Registration from 1 January 2020",
-  "summary": "From 1 January 2020, GST-registered persons not entitled to full input tax credit must account for GST under reverse charge on B2B imported services, and overseas vendors must register and collect the prevailing standard GST rate on B2C digital services (Overseas Vendor Registration). Both paths use the then-prevailing 7% standard rate. From 1 January 2023 the same regimes were extended to low-value goods (and OVR also to B2C remote non-digital services); that later extension is recorded in the 8% rate versions and is not a separate pack diff.",
+  "summary": "From 1 January 2020, GST-registered persons not entitled to full input tax credit must account for GST under reverse charge on B2B imported services, and overseas vendors must register and collect the prevailing standard GST rate on B2C digital services (Overseas Vendor Registration). Both paths use the then-prevailing 7% standard rate. From 1 January 2023 the same regimes were extended to low-value goods (and OVR also to B2C remote non-digital services); that later extension is change sg-gst-2023-lvg-scope in 2023-01-01-gst-8.json.",
   "legal_basis": [
     {
       "title": "Goods and Services Tax Act 1993",
