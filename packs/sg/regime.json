@@ -14,7 +14,67 @@
     "short_name": "IRAS",
     "website": "https://www.iras.gov.sg"
   },
-  "notes": "Starter pack for Singapore GST, corporate income tax, and non-resident withholding. It is a software reference, not a filing position. Reviewed against the cited IRAS and AGC pages on 2026-11-13.",
+  "notes": "Starter pack for Singapore GST, corporate income tax, and non-resident withholding. It is a software reference, not a filing position. First reviewed against the cited IRAS and AGC pages on 2026-11-13; changes checked to 2026-12-30.",
+  "instruments": [
+    {
+      "id": "gst-act-1993",
+      "instrument": "Goods and Services Tax Act 1993",
+      "title": "Goods and Services Tax Act 1993 (2020 Revised Edition)",
+      "status": "amended",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "1993-11-26",
+      "amended_by": [
+        {
+          "instrument": "Act 34 of 2021",
+          "effective_from": "2022-01-01"
+        },
+        {
+          "instrument": "Act 33 of 2022",
+          "effective_from": "2022-11-04"
+        },
+        {
+          "instrument": "Act 35 of 2022",
+          "effective_from": "2022-12-05",
+          "pinpoint": "s 16"
+        },
+        {
+          "instrument": "Act 24 of 2024",
+          "effective_from": "2024-11-14"
+        },
+        {
+          "instrument": "Act 5 of 2025",
+          "effective_from": "2025-03-09"
+        }
+      ],
+      "source_url": "https://sso.agc.gov.sg/Act/GSTA1993?ViewType=Pdf&_=20171104014631",
+      "verification": {
+        "status": "verified_starter",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the consolidated text in force from 9 March 2025. Later amendments were not checked."
+      },
+      "notes": "Tax was first charged on 1 April 1994. amended_by lists only changes after the 2020 Revised Edition that were visible in the part of the text read."
+    },
+    {
+      "id": "ita-1947",
+      "instrument": "Income Tax Act 1947",
+      "title": "Income Tax Act 1947 (2020 Revised Edition)",
+      "status": "amended",
+      "status_as_of": "2026-12-30",
+      "amended_by": [
+        {
+          "instrument": "Income Tax (Amendment) Act 2024 (No. 35 of 2024)",
+          "effective_from": "2024-11-27",
+          "notes": "Main commencement. Some sections apply from other dates in 2024 and from 1 January 2025."
+        }
+      ],
+      "source_url": "https://sso.agc.gov.sg/Acts-Supp/35-2024/Published/20241127?DocDate=20241127",
+      "verification": {
+        "status": "verified_starter",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the 2024 amending Act. Later amendments were not checked."
+      }
+    }
+  ],
   "semantic_mappings": [
     {
       "semantic_code": "standard",
@@ -31,7 +91,7 @@
     {
       "semantic_code": "exempt",
       "treatment_id": "sg-gst-exempt",
-      "rule": "Use for Fourth Schedule exempt supplies (residential property, prescribed financial services, investment precious metals, digital payment tokens). Input tax is not creditable unless the De Minimis Rule is met or Regulation 33 of the GST (General) Regulations allows the claim. Read see_citation before denying the credit.",
+      "rule": "Use for Fourth Schedule exempt supplies: residential property, prescribed financial services, investment precious metals (from 1 October 2012) and digital payment tokens (from 1 January 2020). Input tax is not creditable unless the De Minimis Rule is met or Regulation 33 of the GST (General) Regulations allows the claim. Read see_citation before denying the credit.",
       "local_name": "Exempt supplies"
     },
     {
@@ -49,7 +109,7 @@
     {
       "semantic_code": "standard",
       "treatment_id": "sg-gst-ovr",
-      "rule": "Use for B2C imported digital services, remote non-digital services, or low-value goods on which an overseas vendor (or marketplace/redeliverer) collects the prevailing standard GST rate under the Overseas Vendor Registration regime. Do not use reverse_charge for this collection path.",
+      "rule": "Use when an overseas vendor or a marketplace operator regarded as the supplier charges GST on B2C digital services (from 1 January 2020), or when a vendor, marketplace or redeliverer charges it on B2C remote non-digital services or low-value goods (from 1 January 2023). Do not use reverse_charge for this collection path.",
       "local_name": "Overseas Vendor Registration"
     },
     {
@@ -61,13 +121,13 @@
     {
       "semantic_code": "reduced",
       "treatment_id": "sg-cit-pte",
-      "rule": "Use for the partial tax exemption schedule under s 43 (YA 2020 onwards: 75% of the first S$10,000 and 50% of the next S$190,000).",
+      "rule": "Use for a company on the partial tax exemption under s 43: from YA 2020, 75% of the first S$10,000 and 50% of the next S$190,000 of chargeable income is exempt. The brackets give the resulting tax rates.",
       "local_name": "Partial tax exemption"
     },
     {
       "semantic_code": "reduced",
       "treatment_id": "sg-cit-sute",
-      "rule": "Use for the start-up tax exemption schedule under s 43 (YA 2020 onwards, first 3 YAs: 75% of the first S$100,000 and 50% of the next S$100,000), when the company meets the IRAS conditions.",
+      "rule": "Use for a new start-up company in its first 3 YAs that meets the IRAS conditions: from YA 2020, 75% of the first S$100,000 and 50% of the next S$100,000 of chargeable income is exempt. The brackets give the resulting tax rates.",
       "local_name": "Start-up tax exemption"
     },
     {
@@ -78,7 +138,12 @@
     {
       "semantic_code": "withholding",
       "treatment_id": "sg-wht-royalty",
-      "rule": "Use for withholding on royalties or lump sums for use of movable property paid to a non-resident."
+      "rule": "Use for withholding on royalties or lump sums for use of movable property paid to a non-resident. Not for royalties paid to an author, composer or choreographer: use sg-wht-author-royalty."
+    },
+    {
+      "semantic_code": "withholding",
+      "treatment_id": "sg-wht-author-royalty",
+      "rule": "Use for withholding on royalties and other payments to a non-resident author, composer or choreographer."
     },
     {
       "semantic_code": "withholding",
@@ -119,6 +184,16 @@
       "semantic_code": "withholding",
       "treatment_id": "sg-wht-casino-agent",
       "rule": "Use for withholding on payments to a non-resident international market agent in the casino sector."
+    },
+    {
+      "semantic_code": "final",
+      "treatment_id": "sg-wht-sreit",
+      "rule": "Use for distributions that the trustee of a Singapore REIT makes to a qualifying non-resident unit holder that is not an individual, or, from 1 July 2019, to a qualifying non-resident fund. Other non-resident non-individual holders are at the corporate tax rate."
+    },
+    {
+      "semantic_code": "withholding",
+      "treatment_id": "sg-wht-aircraft-charter",
+      "rule": "Use for withholding on time or voyage charter fees for aircraft paid to a non-resident without treaty relief. Ship charter fees are nil and bareboat aircraft charters are not encoded."
     }
   ],
   "taxes": [
@@ -169,6 +244,7 @@
                 {
                   "title": "Goods and Services Tax Act 1993",
                   "instrument": "Goods and Services Tax Act 1993, s 16 (Rate of tax)",
+                  "instrument_id": "gst-act-1993",
                   "url": "https://sso.agc.gov.sg/Act/GSTA1993?ProvIds=pr16-",
                   "pinpoint": "s 16(a)-(cb): 4% 2003; 5% 1 Jan 2004-30 Jun 2007; 7% 1 Jul 2007-31 Dec 2022; 8% 1 Jan 2023-31 Dec 2023; 9% from 1 Jan 2024 [Act 35 of 2022 wef 05/12/2022]",
                   "publisher": "Attorney-General's Chambers (SSO)"
@@ -201,6 +277,7 @@
                 {
                   "title": "Goods and Services Tax Act 1993",
                   "instrument": "Goods and Services Tax Act 1993, s 16 (Rate of tax)",
+                  "instrument_id": "gst-act-1993",
                   "url": "https://sso.agc.gov.sg/Act/GSTA1993?ProvIds=pr16-",
                   "pinpoint": "s 16(a)-(cb): 4% 2003; 5% 1 Jan 2004-30 Jun 2007; 7% 1 Jul 2007-31 Dec 2022; 8% 1 Jan 2023-31 Dec 2023; 9% from 1 Jan 2024 [Act 35 of 2022 wef 05/12/2022]",
                   "publisher": "Attorney-General's Chambers (SSO)"
@@ -233,6 +310,7 @@
                 {
                   "title": "Goods and Services Tax Act 1993",
                   "instrument": "Goods and Services Tax Act 1993, s 16 (Rate of tax)",
+                  "instrument_id": "gst-act-1993",
                   "url": "https://sso.agc.gov.sg/Act/GSTA1993?ProvIds=pr16-",
                   "pinpoint": "s 16(a)-(cb): 4% 2003; 5% 1 Jan 2004-30 Jun 2007; 7% 1 Jul 2007-31 Dec 2022; 8% 1 Jan 2023-31 Dec 2023; 9% from 1 Jan 2024 [Act 35 of 2022 wef 05/12/2022]",
                   "publisher": "Attorney-General's Chambers (SSO)"
@@ -265,6 +343,7 @@
                 {
                   "title": "Goods and Services Tax Act 1993",
                   "instrument": "Goods and Services Tax Act 1993, s 16 (Rate of tax)",
+                  "instrument_id": "gst-act-1993",
                   "url": "https://sso.agc.gov.sg/Act/GSTA1993?ProvIds=pr16-",
                   "pinpoint": "s 16(a)-(cb): 4% 2003; 5% 1 Jan 2004-30 Jun 2007; 7% 1 Jul 2007-31 Dec 2022; 8% 1 Jan 2023-31 Dec 2023; 9% from 1 Jan 2024 [Act 35 of 2022 wef 05/12/2022]",
                   "publisher": "Attorney-General's Chambers (SSO)"
@@ -297,6 +376,7 @@
                 {
                   "title": "Goods and Services Tax Act 1993",
                   "instrument": "Goods and Services Tax Act 1993, s 16 (Rate of tax)",
+                  "instrument_id": "gst-act-1993",
                   "url": "https://sso.agc.gov.sg/Act/GSTA1993?ProvIds=pr16-",
                   "pinpoint": "s 16(a)-(cb): 4% 2003; 5% 1 Jan 2004-30 Jun 2007; 7% 1 Jul 2007-31 Dec 2022; 8% 1 Jan 2023-31 Dec 2023; 9% from 1 Jan 2024 [Act 35 of 2022 wef 05/12/2022]",
                   "publisher": "Attorney-General's Chambers (SSO)"
@@ -341,6 +421,7 @@
                 {
                   "title": "Goods and Services Tax Act 1993",
                   "instrument": "GST Act 1993, s 21 (Zero-rating for exports and international services); also ss 21A-21C",
+                  "instrument_id": "gst-act-1993",
                   "url": "https://sso.agc.gov.sg/Act/GSTA1993",
                   "pinpoint": "s 21(3) international services"
                 },
@@ -381,6 +462,7 @@
                 {
                   "title": "Goods and Services Tax Act 1993",
                   "instrument": "GST Act 1993, s 22 (Exempt supply and exempt import) and Fourth Schedule",
+                  "instrument_id": "gst-act-1993",
                   "url": "https://sso.agc.gov.sg/Act/GSTA1993"
                 },
                 {
@@ -400,7 +482,93 @@
                 "status": "verified_starter",
                 "reviewed_on": "2026-11-13"
               },
-              "notes": "Fourth Schedule supplies: sale and lease of residential property; prescribed financial services; sale/import of investment precious metals (IPM); digital payment tokens (wef 1 Jan 2020). Input tax is not an automatic denial: the De Minimis Rule and Regulation 33 can allow a claim."
+              "notes": "Fourth Schedule supplies: sale and lease of residential property and prescribed financial services. Investment precious metals were not yet exempt.",
+              "effective_to": "2012-09-30",
+              "superseded_by": "sg-gst-exempt-2012"
+            },
+            {
+              "id": "sg-gst-exempt-2012",
+              "effective_from": "2012-10-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "none"
+              },
+              "legal_citations": [
+                {
+                  "title": "Goods and Services Tax Act 1993",
+                  "instrument": "GST Act 1993, s 22 (Exempt supply and exempt import) and Fourth Schedule",
+                  "instrument_id": "gst-act-1993",
+                  "url": "https://sso.agc.gov.sg/Act/GSTA1993"
+                },
+                {
+                  "title": "IRAS | Completing GST Return",
+                  "instrument": "IRAS webpage: GST F5 box-by-box guidance",
+                  "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/filing-gst/completing-gst-returns",
+                  "publisher": "IRAS"
+                },
+                {
+                  "title": "IRAS | Claiming Input Tax Incurred to Make Exempt Supplies",
+                  "instrument": "IRAS webpage: De Minimis Rule and Regulation 33 of the GST (General) Regulations",
+                  "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/claiming-gst-(input-tax)/claiming-input-tax-incurred-to-make-exempt-supplies",
+                  "publisher": "IRAS"
+                },
+                {
+                  "title": "GST: Guide on Exemption of Investment Precious Metals (IPM)",
+                  "instrument": "IRAS e-Tax Guide, fifteenth edition, footnote 1",
+                  "url": "https://www.iras.gov.sg/media/docs/default-source/e-tax/gst-guide-on-exemption-of-investment-precious-metals7f0062ff-780a-4a53-90fa-e1f3b1e257701560.pdf?sfvrsn=475e50d2_9",
+                  "pinpoint": "The exemption of IPM took effect from 1 Oct 2012",
+                  "publisher": "IRAS"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30"
+              },
+              "notes": "Adds the sale and import of investment precious metals.",
+              "effective_to": "2019-12-31",
+              "successor_of": "sg-gst-exempt-1994",
+              "superseded_by": "sg-gst-exempt-2020"
+            },
+            {
+              "id": "sg-gst-exempt-2020",
+              "effective_from": "2020-01-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "none"
+              },
+              "legal_citations": [
+                {
+                  "title": "Goods and Services Tax Act 1993",
+                  "instrument": "GST Act 1993, s 22 (Exempt supply and exempt import) and Fourth Schedule",
+                  "instrument_id": "gst-act-1993",
+                  "url": "https://sso.agc.gov.sg/Act/GSTA1993"
+                },
+                {
+                  "title": "IRAS | Completing GST Return",
+                  "instrument": "IRAS webpage: GST F5 box-by-box guidance",
+                  "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/filing-gst/completing-gst-returns",
+                  "publisher": "IRAS"
+                },
+                {
+                  "title": "IRAS | Claiming Input Tax Incurred to Make Exempt Supplies",
+                  "instrument": "IRAS webpage: De Minimis Rule and Regulation 33 of the GST (General) Regulations",
+                  "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/claiming-gst-(input-tax)/claiming-input-tax-incurred-to-make-exempt-supplies",
+                  "publisher": "IRAS"
+                },
+                {
+                  "title": "GST: Guide on Exemption of Investment Precious Metals (IPM)",
+                  "instrument": "IRAS e-Tax Guide, fifteenth edition, footnote 1",
+                  "url": "https://www.iras.gov.sg/media/docs/default-source/e-tax/gst-guide-on-exemption-of-investment-precious-metals7f0062ff-780a-4a53-90fa-e1f3b1e257701560.pdf?sfvrsn=475e50d2_9",
+                  "pinpoint": "The exemption of IPM took effect from 1 Oct 2012",
+                  "publisher": "IRAS"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30"
+              },
+              "notes": "Adds digital payment tokens.",
+              "successor_of": "sg-gst-exempt-2012"
             }
           ],
           "local_name": "Exempt supplies",
@@ -409,7 +577,7 @@
           "collection": {
             "method": "none"
           },
-          "notes": "Reported in GST F5 Box 3. Input tax attributable to exempt supplies is blocked unless the De Minimis Rule applies (IRAS: the value of exempt supplies does not exceed an average of S$40,000 a month and 5% of the total value of taxable and exempt supplies) or Regulation 33 of the GST (General) Regulations provides an exception. Digital payment tokens were added as an exempt supply from 1 January 2020; this pack does not split a separate rate version for that scope change (the rate remains none)."
+          "notes": "Reported in GST F5 Box 3. Input tax attributable to exempt supplies is blocked unless the De Minimis Rule applies (IRAS: the value of exempt supplies does not exceed an average of S$40,000 a month and 5% of the total value of taxable and exempt supplies) or Regulation 33 of the GST (General) Regulations provides an exception. Versions split where the list of exempt supplies grew."
         },
         {
           "id": "sg-gst-out-of-scope",
@@ -471,6 +639,7 @@
                 {
                   "title": "Goods and Services Tax Act 1993",
                   "instrument": "GST Act 1993, s 14 (Reverse charge on supplies received from abroad); s 16 includes reverse charge supplies",
+                  "instrument_id": "gst-act-1993",
                   "url": "https://sso.agc.gov.sg/Act/GSTA1993"
                 },
                 {
@@ -494,6 +663,7 @@
                 {
                   "title": "Goods and Services Tax Act 1993",
                   "instrument": "Goods and Services Tax Act 1993, s 16 (Rate of tax)",
+                  "instrument_id": "gst-act-1993",
                   "url": "https://sso.agc.gov.sg/Act/GSTA1993?ProvIds=pr16-",
                   "pinpoint": "s 16(a)-(cb): 4% 2003; 5% 1 Jan 2004-30 Jun 2007; 7% 1 Jul 2007-31 Dec 2022; 8% 1 Jan 2023-31 Dec 2023; 9% from 1 Jan 2024 [Act 35 of 2022 wef 05/12/2022]",
                   "publisher": "Attorney-General's Chambers (SSO)"
@@ -519,6 +689,7 @@
                 {
                   "title": "Goods and Services Tax Act 1993",
                   "instrument": "GST Act 1993, s 14 (Reverse charge on supplies received from abroad); s 16 includes reverse charge supplies",
+                  "instrument_id": "gst-act-1993",
                   "url": "https://sso.agc.gov.sg/Act/GSTA1993"
                 },
                 {
@@ -542,6 +713,7 @@
                 {
                   "title": "Goods and Services Tax Act 1993",
                   "instrument": "Goods and Services Tax Act 1993, s 16 (Rate of tax)",
+                  "instrument_id": "gst-act-1993",
                   "url": "https://sso.agc.gov.sg/Act/GSTA1993?ProvIds=pr16-",
                   "pinpoint": "s 16(a)-(cb): 4% 2003; 5% 1 Jan 2004-30 Jun 2007; 7% 1 Jul 2007-31 Dec 2022; 8% 1 Jan 2023-31 Dec 2023; 9% from 1 Jan 2024 [Act 35 of 2022 wef 05/12/2022]",
                   "publisher": "Attorney-General's Chambers (SSO)"
@@ -568,6 +740,7 @@
                 {
                   "title": "Goods and Services Tax Act 1993",
                   "instrument": "GST Act 1993, s 14 (Reverse charge on supplies received from abroad); s 16 includes reverse charge supplies",
+                  "instrument_id": "gst-act-1993",
                   "url": "https://sso.agc.gov.sg/Act/GSTA1993"
                 },
                 {
@@ -591,6 +764,7 @@
                 {
                   "title": "Goods and Services Tax Act 1993",
                   "instrument": "Goods and Services Tax Act 1993, s 16 (Rate of tax)",
+                  "instrument_id": "gst-act-1993",
                   "url": "https://sso.agc.gov.sg/Act/GSTA1993?ProvIds=pr16-",
                   "pinpoint": "s 16(a)-(cb): 4% 2003; 5% 1 Jan 2004-30 Jun 2007; 7% 1 Jul 2007-31 Dec 2022; 8% 1 Jan 2023-31 Dec 2023; 9% from 1 Jan 2024 [Act 35 of 2022 wef 05/12/2022]",
                   "publisher": "Attorney-General's Chambers (SSO)"
@@ -629,6 +803,7 @@
                 {
                   "title": "Goods and Services Tax Act 1993",
                   "instrument": "GST Act 1993, s 14 (Reverse charge on supplies received from abroad); s 16 includes reverse charge supplies",
+                  "instrument_id": "gst-act-1993",
                   "url": "https://sso.agc.gov.sg/Act/GSTA1993"
                 },
                 {
@@ -652,17 +827,25 @@
                 {
                   "title": "Goods and Services Tax Act 1993",
                   "instrument": "Goods and Services Tax Act 1993, s 16 (Rate of tax)",
+                  "instrument_id": "gst-act-1993",
                   "url": "https://sso.agc.gov.sg/Act/GSTA1993?ProvIds=pr16-",
                   "pinpoint": "s 16(a)-(cb): 4% 2003; 5% 1 Jan 2004-30 Jun 2007; 7% 1 Jul 2007-31 Dec 2022; 8% 1 Jan 2023-31 Dec 2023; 9% from 1 Jan 2024 [Act 35 of 2022 wef 05/12/2022]",
                   "publisher": "Attorney-General's Chambers (SSO)"
+                },
+                {
+                  "title": "GST on imported services by way of overseas vendor registration (seminar slides)",
+                  "instrument": "IRAS slides",
+                  "url": "https://www.iras.gov.sg/media/docs/default-source/uploadedfiles/pdf/ovr-seminar-slides(1).pdf",
+                  "pinpoint": "Marketplace operators regarded as the supplier of digital services; thresholds from 1 January 2020",
+                  "publisher": "IRAS"
                 }
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
               "effective_to": "2022-12-31",
-              "notes": "Overseas Vendor Registration for B2C digital services. The overseas vendor collects the prevailing standard GST rate. Liability if global turnover > S$1m and B2C supplies to Singapore > S$100,000. This is not reverse charge.",
+              "notes": "B2C digital services, sold by overseas vendors directly or through a marketplace regarded as the supplier. Not reverse charge.",
               "superseded_by": "sg-gst-ovr-8"
             },
             {
@@ -677,6 +860,7 @@
                 {
                   "title": "Goods and Services Tax Act 1993",
                   "instrument": "GST Act 1993, s 14 (Reverse charge on supplies received from abroad); s 16 includes reverse charge supplies",
+                  "instrument_id": "gst-act-1993",
                   "url": "https://sso.agc.gov.sg/Act/GSTA1993"
                 },
                 {
@@ -700,6 +884,7 @@
                 {
                   "title": "Goods and Services Tax Act 1993",
                   "instrument": "Goods and Services Tax Act 1993, s 16 (Rate of tax)",
+                  "instrument_id": "gst-act-1993",
                   "url": "https://sso.agc.gov.sg/Act/GSTA1993?ProvIds=pr16-",
                   "pinpoint": "s 16(a)-(cb): 4% 2003; 5% 1 Jan 2004-30 Jun 2007; 7% 1 Jul 2007-31 Dec 2022; 8% 1 Jan 2023-31 Dec 2023; 9% from 1 Jan 2024 [Act 35 of 2022 wef 05/12/2022]",
                   "publisher": "Attorney-General's Chambers (SSO)"
@@ -726,6 +911,7 @@
                 {
                   "title": "Goods and Services Tax Act 1993",
                   "instrument": "GST Act 1993, s 14 (Reverse charge on supplies received from abroad); s 16 includes reverse charge supplies",
+                  "instrument_id": "gst-act-1993",
                   "url": "https://sso.agc.gov.sg/Act/GSTA1993"
                 },
                 {
@@ -749,6 +935,7 @@
                 {
                   "title": "Goods and Services Tax Act 1993",
                   "instrument": "Goods and Services Tax Act 1993, s 16 (Rate of tax)",
+                  "instrument_id": "gst-act-1993",
                   "url": "https://sso.agc.gov.sg/Act/GSTA1993?ProvIds=pr16-",
                   "pinpoint": "s 16(a)-(cb): 4% 2003; 5% 1 Jan 2004-30 Jun 2007; 7% 1 Jul 2007-31 Dec 2022; 8% 1 Jan 2023-31 Dec 2023; 9% from 1 Jan 2024 [Act 35 of 2022 wef 05/12/2022]",
                   "publisher": "Attorney-General's Chambers (SSO)"
@@ -768,7 +955,7 @@
           "collection": {
             "method": "invoice"
           },
-          "notes": "OVR is not reverse charge. Overseas vendors (and from 1 January 2023, electronic marketplaces and redeliverers in the extended regime) collect the prevailing standard GST rate on B2C digital services (from 1 January 2020) and, from 1 January 2023, on B2C remote non-digital services and imported low-value goods. Thresholds: global turnover > S$1m and B2C supplies to Singapore > S$100,000."
+          "notes": "OVR is not reverse charge. From 1 January 2020 overseas vendors, and marketplace operators regarded as the supplier, charge the standard GST rate on B2C digital services. From 1 January 2023 the regime also covers B2C remote non-digital services and imported low-value goods, and redeliverers. Thresholds: global turnover above S$1 million and B2C supplies to Singapore above S$100,000. A local marketplace operator counts the sales it is regarded as making toward the S$1 million threshold only."
         }
       ],
       "local_name": "GST",
@@ -803,6 +990,7 @@
                 {
                   "title": "IRAS | Corporate Income Tax Rates",
                   "instrument": "IRAS webpage; Income Tax Act 1947 s 43",
+                  "instrument_id": "ita-1947",
                   "url": "https://www.iras.gov.sg/quick-links/tax-rates/corporate-income-tax-rates",
                   "pinpoint": "Corporate Income Tax (CIT) Rate: flat rate of 17% of chargeable income, local and foreign companies (does not itself state the YA 2010 start)",
                   "publisher": "IRAS"
@@ -810,6 +998,7 @@
                 {
                   "title": "IRAS | Corporate Income Tax Rate, Rebates & Tax Exemption Schemes",
                   "instrument": "Income Tax Act 1947, s 43 (start-up and partial tax exemption) as described by IRAS",
+                  "instrument_id": "ita-1947",
                   "url": "https://www.iras.gov.sg/taxes/corporate-income-tax/basics-of-corporate-income-tax/corporate-income-tax-rate-rebates-and-tax-exemption-schemes",
                   "pinpoint": "Tables 1-2 (SUTE) and PTE table; also restates the flat 17% CIT rate",
                   "publisher": "IRAS"
@@ -838,9 +1027,64 @@
         },
         {
           "id": "sg-cit-pte",
-          "name": "Partial tax exemption (PTE)",
+          "name": "Partial tax exemption (PTE), rates after exemption",
           "semantic_code": "reduced",
           "rates": [
+            {
+              "id": "sg-cit-pte-ya2010",
+              "effective_from": "2010-01-01",
+              "effective_from_bound": "in_force_by",
+              "effective_to": "2019-12-31",
+              "rate": {
+                "kind": "schedule",
+                "bracket_method": "marginal",
+                "brackets": [
+                  {
+                    "label": "First S$10,000 of chargeable income",
+                    "over": "0",
+                    "up_to": "10000",
+                    "rate": "0.0425",
+                    "notes": "75% of this band is exempt: 17% x 25%."
+                  },
+                  {
+                    "label": "Next S$290,000 of chargeable income",
+                    "over": "10000",
+                    "up_to": "300000",
+                    "rate": "0.085",
+                    "notes": "50% of this band is exempt: 17% x 50%."
+                  },
+                  {
+                    "label": "Chargeable income above S$300,000",
+                    "over": "300000",
+                    "rate": "0.17"
+                  }
+                ],
+                "notes": "Exempt shares: 75% of the first S$10,000 and 50% of the next S$290,000."
+              },
+              "legal_citations": [
+                {
+                  "title": "IRAS appendices, FY2010/11",
+                  "instrument": "IRAS appendix on corporate income tax rates and the partial tax exemption",
+                  "url": "https://www.iras.gov.sg/media/docs/default-source/uploadedfiles/pdf/appendices(2).pdf?sfvrsn=e49acf32_2",
+                  "pinpoint": "Partial exemption from YA 2008: 75% of the first S$10,000 and 50% of the next S$290,000",
+                  "publisher": "IRAS"
+                },
+                {
+                  "title": "IRAS | Corporate Income Tax Rate, Rebates & Tax Exemption Schemes",
+                  "instrument": "Income Tax Act 1947, s 43 (start-up and partial tax exemption) as described by IRAS",
+                  "instrument_id": "ita-1947",
+                  "url": "https://www.iras.gov.sg/taxes/corporate-income-tax/basics-of-corporate-income-tax/corporate-income-tax-rate-rebates-and-tax-exemption-schemes",
+                  "pinpoint": "Tables 1-2 (SUTE) and PTE table; also restates the flat 17% CIT rate",
+                  "publisher": "IRAS"
+                }
+              ],
+              "superseded_by": "sg-cit-pte-ya2020",
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              },
+              "notes": "YA 2010 to YA 2019. The exempt shares date from YA 2008; this version starts with YA 2010, when the 17% rate began, because the rates in the bands depend on it."
+            },
             {
               "id": "sg-cit-pte-ya2020",
               "effective_from": "2020-01-01",
@@ -853,23 +1097,29 @@
                     "label": "First S$10,000 of chargeable income",
                     "over": "0",
                     "up_to": "10000",
-                    "rate": "0.75",
-                    "notes": "Exemption fraction, not a tax rate. 75% of this band is exempt; the remainder is taxed at the prevailing CIT rate."
+                    "rate": "0.0425",
+                    "notes": "75% of this band is exempt: 17% x 25%."
                   },
                   {
                     "label": "Next S$190,000 of chargeable income",
                     "over": "10000",
                     "up_to": "200000",
-                    "rate": "0.50",
-                    "notes": "Exemption fraction, not a tax rate. 50% of this band is exempt. IRAS states the resulting maximum exemption as S$102,500 (S$7,500 + S$95,000)."
+                    "rate": "0.085",
+                    "notes": "50% of this band is exempt: 17% x 50%."
+                  },
+                  {
+                    "label": "Chargeable income above S$200,000",
+                    "over": "200000",
+                    "rate": "0.17"
                   }
                 ],
-                "notes": "Partial tax exemption (PTE) under Income Tax Act 1947 s 43, YA 2020 onwards. Chargeable income above S$200,000 is taxed in full at the prevailing CIT rate. These bracket rates are exemption percentages."
+                "notes": "Tax rates on chargeable income before the exemption. IRAS states the relief as exempt shares: 75% of the first S$10,000 and 50% of the next S$190,000, at most S$102,500 exempt."
               },
               "legal_citations": [
                 {
                   "title": "IRAS | Corporate Income Tax Rate, Rebates & Tax Exemption Schemes",
                   "instrument": "Income Tax Act 1947, s 43 (start-up and partial tax exemption) as described by IRAS",
+                  "instrument_id": "ita-1947",
                   "url": "https://www.iras.gov.sg/taxes/corporate-income-tax/basics-of-corporate-income-tax/corporate-income-tax-rate-rebates-and-tax-exemption-schemes",
                   "pinpoint": "Tables 1-2 (SUTE) and PTE table; also restates the flat 17% CIT rate",
                   "publisher": "IRAS"
@@ -877,9 +1127,10 @@
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
-              "notes": "YA 2020 onwards. Bracket rates are exemption fractions, not CIT percentages."
+              "notes": "YA 2020 onwards. effective_from is the first day of YA 2020.",
+              "successor_of": "sg-cit-pte-ya2010"
             }
           ],
           "chargeability": "charged",
@@ -888,13 +1139,61 @@
             "method": "self_assessment",
             "reconciled_annually": true
           },
-          "notes": "Partial tax exemption under s 43. Pre-YA 2020 brackets (75% of first S$10,000 and 50% of the next S$290,000, through YA 2019) are described on the same IRAS page but are not encoded as a prior version because a legal start date for that earlier schedule was not pinned in the source research."
+          "notes": "Partial tax exemption under s 43. The brackets hold the tax rate left after the exemption, at the 17% corporate rate. A company on the start-up scheme uses sg-cit-sute instead."
         },
         {
           "id": "sg-cit-sute",
-          "name": "Tax exemption scheme for new start-up companies (SUTE)",
+          "name": "Start-up tax exemption (SUTE), rates after exemption",
           "semantic_code": "reduced",
           "rates": [
+            {
+              "id": "sg-cit-sute-ya2019",
+              "effective_from": "2019-01-01",
+              "effective_from_bound": "in_force_by",
+              "effective_to": "2019-12-31",
+              "rate": {
+                "kind": "schedule",
+                "bracket_method": "marginal",
+                "brackets": [
+                  {
+                    "label": "First S$100,000 of chargeable income",
+                    "over": "0",
+                    "up_to": "100000",
+                    "rate": "0",
+                    "notes": "The whole band is exempt."
+                  },
+                  {
+                    "label": "Next S$200,000 of chargeable income",
+                    "over": "100000",
+                    "up_to": "300000",
+                    "rate": "0.085",
+                    "notes": "50% of this band is exempt: 17% x 50%."
+                  },
+                  {
+                    "label": "Chargeable income above S$300,000",
+                    "over": "300000",
+                    "rate": "0.17"
+                  }
+                ],
+                "notes": "Exempt shares: 100% of the first S$100,000 and 50% of the next S$200,000, at most S$200,000 exempt."
+              },
+              "legal_citations": [
+                {
+                  "title": "IRAS | Corporate Income Tax Rate, Rebates & Tax Exemption Schemes",
+                  "instrument": "Income Tax Act 1947, s 43 (start-up and partial tax exemption) as described by IRAS",
+                  "instrument_id": "ita-1947",
+                  "url": "https://www.iras.gov.sg/taxes/corporate-income-tax/basics-of-corporate-income-tax/corporate-income-tax-rate-rebates-and-tax-exemption-schemes",
+                  "pinpoint": "Tables 1-2 (SUTE) and PTE table; also restates the flat 17% CIT rate",
+                  "publisher": "IRAS"
+                }
+              ],
+              "superseded_by": "sg-cit-sute-ya2020",
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-11-13"
+              },
+              "notes": "The schedule IRAS shows for YA 2019 and before. Its first year was not established, so this version covers YA 2019 only."
+            },
             {
               "id": "sg-cit-sute-ya2020",
               "effective_from": "2020-01-01",
@@ -907,23 +1206,29 @@
                     "label": "First S$100,000 of chargeable income",
                     "over": "0",
                     "up_to": "100000",
-                    "rate": "0.75",
-                    "notes": "Exemption fraction, not a tax rate. 75% of this band is exempt."
+                    "rate": "0.0425",
+                    "notes": "75% of this band is exempt: 17% x 25%."
                   },
                   {
                     "label": "Next S$100,000 of chargeable income",
                     "over": "100000",
                     "up_to": "200000",
-                    "rate": "0.50",
-                    "notes": "Exemption fraction, not a tax rate. 50% of this band is exempt. IRAS states the resulting maximum exemption as S$125,000."
+                    "rate": "0.085",
+                    "notes": "50% of this band is exempt: 17% x 50%."
+                  },
+                  {
+                    "label": "Chargeable income above S$200,000",
+                    "over": "200000",
+                    "rate": "0.17"
                   }
                 ],
-                "notes": "Tax exemption scheme for new start-up companies (SUTE), YA 2020 onwards, first 3 consecutive YAs. Conditions (IRAS): Singapore-incorporated, Singapore tax resident, no more than 20 shareholders (all individuals, or at least one individual holding at least 10%); excludes investment holding and property development. Bracket rates are exemption percentages."
+                "notes": "Tax rates on chargeable income before the exemption. IRAS states the relief as exempt shares: 75% of the first S$100,000 and 50% of the next S$100,000, at most S$125,000 exempt. First 3 consecutive YAs only. Conditions (IRAS): Singapore-incorporated, Singapore tax resident, no more than 20 shareholders (all individuals, or at least one individual holding at least 10%); excludes investment holding and property development."
               },
               "legal_citations": [
                 {
                   "title": "IRAS | Corporate Income Tax Rate, Rebates & Tax Exemption Schemes",
                   "instrument": "Income Tax Act 1947, s 43 (start-up and partial tax exemption) as described by IRAS",
+                  "instrument_id": "ita-1947",
                   "url": "https://www.iras.gov.sg/taxes/corporate-income-tax/basics-of-corporate-income-tax/corporate-income-tax-rate-rebates-and-tax-exemption-schemes",
                   "pinpoint": "Tables 1-2 (SUTE) and PTE table; also restates the flat 17% CIT rate",
                   "publisher": "IRAS"
@@ -931,9 +1236,10 @@
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
-              "notes": "YA 2020 onwards, first 3 consecutive YAs. Bracket rates are exemption fractions, not CIT percentages."
+              "notes": "YA 2020 onwards, first 3 consecutive YAs. effective_from is the first day of YA 2020.",
+              "successor_of": "sg-cit-sute-ya2019"
             }
           ],
           "chargeability": "charged",
@@ -942,7 +1248,7 @@
             "method": "self_assessment",
             "reconciled_annually": true
           },
-          "notes": "Start-up tax exemption under s 43. Pre-YA 2020 brackets (100% of first S$100,000 and 50% of the next S$200,000, maximum exemption S$200,000, through YA 2019) are described on the same IRAS page but are not encoded as a prior version because a legal start date for that earlier schedule was not pinned."
+          "notes": "Start-up tax exemption under s 43. The brackets hold the tax rate left after the exemption, at the 17% corporate rate."
         }
       ],
       "local_name": "CIT"
@@ -959,7 +1265,7 @@
           "rates": [
             {
               "id": "sg-wht-interest-15",
-              "effective_from": "2026-11-13",
+              "effective_from": "2016-01-01",
               "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
@@ -969,18 +1275,27 @@
                 {
                   "title": "IRAS | Types of Payment & the Applicable Withholding Tax Rates",
                   "instrument": "IRAS webpage; Income Tax Act 1947 s 45 (withholding) and s 12(6)/12(7) source rules",
+                  "instrument_id": "ita-1947",
                   "url": "https://www.iras.gov.sg/taxes/withholding-tax/basics-of-withholding-tax/types-of-payment-and-withholding-tax-rates",
                   "publisher": "IRAS"
+                },
+                {
+                  "title": "Withholding tax rates for individuals",
+                  "instrument": "IRAS table of withholding tax rates for non-resident individuals",
+                  "url": "https://www.iras.gov.sg/media/docs/default-source/uploadedfiles/pdf/wht-rate-for-individuals.pdf?sfvrsn=60d832cd_2",
+                  "publisher": "IRAS",
+                  "pinpoint": "Interest, commission, fees or other payments on any loan or indebtedness: 15%"
                 }
               ],
               "verification": {
-                "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "The rate is on the live IRAS page. The start bound rests on an undated IRAS table for individuals."
               },
-              "notes": "Interest, commissions and fees in connection with any loan or indebtedness. IRAS footnote: final tax on gross where the non-resident operates outside Singapore; a DTA may reduce the rate. Legal commencement of the 15% figure was not pinned on the fetched page."
+              "notes": "Interest, commissions and fees in connection with any loan or indebtedness. IRAS footnote: final tax on the gross amount where the non-resident operates outside Singapore; a DTA may reduce the rate. The table still shows 20% for directors, a rate IRAS replaced on 1 January 2016, so the rate was in force by then."
             }
           ],
-          "chargeability": "withheld",
+          "chargeability": "final_withheld",
           "input_credit": "not_applicable",
           "collection": {
             "method": "withholding"
@@ -994,7 +1309,7 @@
           "rates": [
             {
               "id": "sg-wht-royalty-10",
-              "effective_from": "2026-11-13",
+              "effective_from": "2005-01-01",
               "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
@@ -1004,15 +1319,32 @@
                 {
                   "title": "IRAS | Types of Payment & the Applicable Withholding Tax Rates",
                   "instrument": "IRAS webpage; Income Tax Act 1947 s 45 (withholding) and s 12(6)/12(7) source rules",
+                  "instrument_id": "ita-1947",
                   "url": "https://www.iras.gov.sg/taxes/withholding-tax/basics-of-withholding-tax/types-of-payment-and-withholding-tax-rates",
+                  "publisher": "IRAS"
+                },
+                {
+                  "title": "Withholding tax rates for individuals",
+                  "instrument": "IRAS table of withholding tax rates for non-resident individuals",
+                  "url": "https://www.iras.gov.sg/media/docs/default-source/uploadedfiles/pdf/wht-rate-for-individuals.pdf?sfvrsn=60d832cd_2",
+                  "publisher": "IRAS",
+                  "pinpoint": "Royalties or other lump-sum payments for the use of movable property: 10% for payments due and payable on or after 1 Jan 2005"
+                },
+                {
+                  "title": "IRAS e-Tax Guide: Rights-Based Approach for Characterising Software Payments and Payments for the Use of or the Right to Use Information and Digitised Goods",
+                  "instrument": "IRAS e-Tax Guide, third edition (30 Jan 2026), para 5.1.1; Income Tax Act 1947 ss 43(3A) and 45A",
+                  "instrument_id": "ita-1947",
+                  "url": "https://www.iras.gov.sg/media/docs/default-source/e-tax/etaxguides_cit_rights-based-approach_2013-02-08.pdf?sfvrsn=9f5ba6e2_14",
+                  "pinpoint": "Royalties paid to non-residents: 10%, or the treaty rate",
                   "publisher": "IRAS"
                 }
               ],
               "verification": {
-                "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "The rate is on the live IRAS pages. The 2005 date is stated in the IRAS table for individuals and was not read in a source for companies."
               },
-              "notes": "Royalties or lump sum for use of movable property (for example IP). Legal commencement was not pinned on the fetched page."
+              "notes": "Royalties or lump sum for use of movable property, for example intellectual property. IRAS dates the 10% rate to payments due and payable on or after 1 January 2005."
             }
           ],
           "chargeability": "withheld",
@@ -1020,6 +1352,68 @@
           "collection": {
             "method": "withholding"
           }
+        },
+        {
+          "id": "sg-wht-author-royalty",
+          "name": "Withholding on royalties of an author, composer or choreographer",
+          "semantic_code": "withholding",
+          "chargeability": "withheld",
+          "input_credit": "not_applicable",
+          "collection": {
+            "method": "withholding"
+          },
+          "rates": [
+            {
+              "id": "sg-wht-author-royalty-22",
+              "effective_from": "2016-01-01",
+              "effective_from_bound": "exact",
+              "effective_to": "2022-12-31",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.22"
+              },
+              "legal_citations": [
+                {
+                  "title": "IRAS | Types of Payment & the Applicable Withholding Tax Rates",
+                  "instrument": "IRAS webpage; Income Tax Act 1947 s 45 (withholding) and s 12(6)/12(7) source rules",
+                  "instrument_id": "ita-1947",
+                  "url": "https://www.iras.gov.sg/taxes/withholding-tax/basics-of-withholding-tax/types-of-payment-and-withholding-tax-rates",
+                  "pinpoint": "Royalties and other payments to an author, composer or choreographer: 24% (22% from 01 Jan 2016 to 31 Dec 2022)",
+                  "publisher": "IRAS"
+                }
+              ],
+              "superseded_by": "sg-wht-author-royalty-24",
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              }
+            },
+            {
+              "id": "sg-wht-author-royalty-24",
+              "effective_from": "2023-01-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.24"
+              },
+              "legal_citations": [
+                {
+                  "title": "IRAS | Types of Payment & the Applicable Withholding Tax Rates",
+                  "instrument": "IRAS webpage; Income Tax Act 1947 s 45 (withholding) and s 12(6)/12(7) source rules",
+                  "instrument_id": "ita-1947",
+                  "url": "https://www.iras.gov.sg/taxes/withholding-tax/basics-of-withholding-tax/types-of-payment-and-withholding-tax-rates",
+                  "pinpoint": "Royalties and other payments to an author, composer or choreographer: 24% (22% from 01 Jan 2016 to 31 Dec 2022)",
+                  "publisher": "IRAS"
+                }
+              ],
+              "successor_of": "sg-wht-author-royalty-22",
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              }
+            }
+          ],
+          "notes": "A separate line of the IRAS table. Other royalties are at 10%: sg-wht-royalty."
         },
         {
           "id": "sg-wht-knowhow",
@@ -1038,6 +1432,7 @@
                 {
                   "title": "IRAS | Types of Payment & the Applicable Withholding Tax Rates",
                   "instrument": "IRAS webpage; Income Tax Act 1947 s 45 (withholding) and s 12(6)/12(7) source rules",
+                  "instrument_id": "ita-1947",
                   "url": "https://www.iras.gov.sg/taxes/withholding-tax/basics-of-withholding-tax/types-of-payment-and-withholding-tax-rates",
                   "publisher": "IRAS"
                 }
@@ -1072,6 +1467,7 @@
                 {
                   "title": "IRAS | Types of Payment & the Applicable Withholding Tax Rates",
                   "instrument": "IRAS webpage; Income Tax Act 1947 s 45 (withholding) and s 12(6)/12(7) source rules",
+                  "instrument_id": "ita-1947",
                   "url": "https://www.iras.gov.sg/taxes/withholding-tax/basics-of-withholding-tax/types-of-payment-and-withholding-tax-rates",
                   "publisher": "IRAS"
                 }
@@ -1106,12 +1502,14 @@
                 {
                   "title": "IRAS | Types of Payment & the Applicable Withholding Tax Rates",
                   "instrument": "IRAS webpage; Income Tax Act 1947 s 45 (withholding) and s 12(6)/12(7) source rules",
+                  "instrument_id": "ita-1947",
                   "url": "https://www.iras.gov.sg/taxes/withholding-tax/basics-of-withholding-tax/types-of-payment-and-withholding-tax-rates",
                   "publisher": "IRAS"
                 },
                 {
                   "title": "IRAS | Corporate Income Tax Rates",
                   "instrument": "IRAS webpage; Income Tax Act 1947 s 43",
+                  "instrument_id": "ita-1947",
                   "url": "https://www.iras.gov.sg/quick-links/tax-rates/corporate-income-tax-rates",
                   "pinpoint": "Corporate Income Tax (CIT) Rate: flat rate of 17% of chargeable income, local and foreign companies (does not itself state the YA 2010 start)",
                   "publisher": "IRAS"
@@ -1148,6 +1546,7 @@
                 {
                   "title": "IRAS | Types of Payment & the Applicable Withholding Tax Rates",
                   "instrument": "IRAS webpage; Income Tax Act 1947 s 45 (withholding) and s 12(6)/12(7) source rules",
+                  "instrument_id": "ita-1947",
                   "url": "https://www.iras.gov.sg/taxes/withholding-tax/basics-of-withholding-tax/types-of-payment-and-withholding-tax-rates",
                   "publisher": "IRAS"
                 },
@@ -1186,6 +1585,7 @@
                 {
                   "title": "IRAS | Types of Payment & the Applicable Withholding Tax Rates",
                   "instrument": "IRAS webpage; Income Tax Act 1947 s 45 (withholding) and s 12(6)/12(7) source rules",
+                  "instrument_id": "ita-1947",
                   "url": "https://www.iras.gov.sg/taxes/withholding-tax/basics-of-withholding-tax/types-of-payment-and-withholding-tax-rates",
                   "pinpoint": "Payment to non-resident director: 24% (22% from 01 Jan 2016 to 31 Dec 2022)",
                   "publisher": "IRAS"
@@ -1219,7 +1619,7 @@
           "rates": [
             {
               "id": "sg-wht-professional-15",
-              "effective_from": "2026-11-13",
+              "effective_from": "2016-01-01",
               "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
@@ -1229,15 +1629,31 @@
                 {
                   "title": "IRAS | Types of Payment & the Applicable Withholding Tax Rates",
                   "instrument": "IRAS webpage; Income Tax Act 1947 s 45 (withholding) and s 12(6)/12(7) source rules",
+                  "instrument_id": "ita-1947",
                   "url": "https://www.iras.gov.sg/taxes/withholding-tax/basics-of-withholding-tax/types-of-payment-and-withholding-tax-rates",
+                  "publisher": "IRAS"
+                },
+                {
+                  "title": "Withholding tax rates for individuals",
+                  "instrument": "IRAS table of withholding tax rates for non-resident individuals",
+                  "url": "https://www.iras.gov.sg/media/docs/default-source/uploadedfiles/pdf/wht-rate-for-individuals.pdf?sfvrsn=60d832cd_2",
+                  "publisher": "IRAS",
+                  "pinpoint": "Non-resident professionals: 15% of gross income"
+                },
+                {
+                  "title": "IRAS | Tax Obligations for Non-Resident Professional",
+                  "instrument": "IRAS webpage",
+                  "url": "https://www.iras.gov.sg/taxes/withholding-tax/payments-to-non-resident-professional-(consultant-trainer-coach-etc-)/tax-obligations-for-non-resident-professional",
+                  "pinpoint": "15% of gross income, or by election 24% of net income (22% for income due and payable from 1 Jan 2016 to 31 Dec 2022)",
                   "publisher": "IRAS"
                 }
               ],
               "verification": {
-                "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "The rate is on the live IRAS page. The start bound rests on an undated IRAS table for individuals."
               },
-              "notes": "On gross, or the prevailing non-resident individual rate on net, as described by IRAS. Legal commencement was not pinned on the fetched page."
+              "notes": "15% of gross income. By election the professional is taxed on net income instead: 22% for income due and payable from 1 January 2016 to 31 December 2022, 24% after that. No withholding on services performed wholly outside Singapore. The table still shows 20% for directors, a rate IRAS replaced on 1 January 2016, so the rate was in force by then."
             }
           ],
           "chargeability": "withheld",
@@ -1252,9 +1668,34 @@
           "semantic_code": "withholding",
           "rates": [
             {
+              "id": "sg-wht-entertainer-10",
+              "effective_from": "2010-02-22",
+              "effective_from_bound": "exact",
+              "effective_to": "2022-03-31",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10"
+              },
+              "legal_citations": [
+                {
+                  "title": "IRAS | Withholding Tax Calculations for Non-Resident Public Entertainer",
+                  "instrument": "IRAS webpage",
+                  "url": "https://www.iras.gov.sg/taxes/withholding-tax/payments-to-non-resident-public-entertainer-(artiste-musician-sportsman-etc-)/withholding-tax-calculations-for-non-resident-public-entertainer",
+                  "pinpoint": "10% for income due and payable from 22 Feb 2010 to 31 Mar 2022; 15% from 1 Apr 2022",
+                  "publisher": "IRAS"
+                }
+              ],
+              "superseded_by": "sg-wht-entertainer-15",
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              },
+              "notes": "Concession rate for income due and payable from 22 February 2010 to 31 March 2022, both days included."
+            },
+            {
               "id": "sg-wht-entertainer-15",
-              "effective_from": "2026-11-13",
-              "effective_from_bound": "in_force_by",
+              "effective_from": "2022-04-01",
+              "effective_from_bound": "exact",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.15"
@@ -1263,15 +1704,24 @@
                 {
                   "title": "IRAS | Types of Payment & the Applicable Withholding Tax Rates",
                   "instrument": "IRAS webpage; Income Tax Act 1947 s 45 (withholding) and s 12(6)/12(7) source rules",
+                  "instrument_id": "ita-1947",
                   "url": "https://www.iras.gov.sg/taxes/withholding-tax/basics-of-withholding-tax/types-of-payment-and-withholding-tax-rates",
+                  "publisher": "IRAS"
+                },
+                {
+                  "title": "IRAS | Withholding Tax Calculations for Non-Resident Public Entertainer",
+                  "instrument": "IRAS webpage",
+                  "url": "https://www.iras.gov.sg/taxes/withholding-tax/payments-to-non-resident-public-entertainer-(artiste-musician-sportsman-etc-)/withholding-tax-calculations-for-non-resident-public-entertainer",
+                  "pinpoint": "10% for income due and payable from 22 Feb 2010 to 31 Mar 2022; 15% from 1 Apr 2022",
                   "publisher": "IRAS"
                 }
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
-              "notes": "Legal commencement was not pinned on the fetched page."
+              "notes": "15% of gross income for services performed in Singapore, due and payable on or after 1 April 2022.",
+              "successor_of": "sg-wht-entertainer-10"
             }
           ],
           "chargeability": "withheld",
@@ -1297,6 +1747,7 @@
                 {
                   "title": "IRAS | Types of Payment & the Applicable Withholding Tax Rates",
                   "instrument": "IRAS webpage; Income Tax Act 1947 s 45 (withholding) and s 12(6)/12(7) source rules",
+                  "instrument_id": "ita-1947",
                   "url": "https://www.iras.gov.sg/taxes/withholding-tax/basics-of-withholding-tax/types-of-payment-and-withholding-tax-rates",
                   "publisher": "IRAS"
                 }
@@ -1321,7 +1772,7 @@
           "rates": [
             {
               "id": "sg-wht-casino-agent-3",
-              "effective_from": "2026-11-13",
+              "effective_from": "2022-10-04",
               "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
@@ -1331,15 +1782,24 @@
                 {
                   "title": "IRAS | Types of Payment & the Applicable Withholding Tax Rates",
                   "instrument": "IRAS webpage; Income Tax Act 1947 s 45 (withholding) and s 12(6)/12(7) source rules",
+                  "instrument_id": "ita-1947",
                   "url": "https://www.iras.gov.sg/taxes/withholding-tax/basics-of-withholding-tax/types-of-payment-and-withholding-tax-rates",
+                  "publisher": "IRAS"
+                },
+                {
+                  "title": "IRAS | Income Tax Treatment for International Market Agents and Representatives",
+                  "instrument": "IRAS webpage, last updated 4 October 2022; Income Tax Act 1947 s 45H",
+                  "instrument_id": "ita-1947",
+                  "url": "https://www.iras.gov.sg/taxes/other-taxes/casino-tax/income-tax-treatment-for-international-market-agents-representatives",
+                  "pinpoint": "Non-resident licensed international market agents: 3%",
                   "publisher": "IRAS"
                 }
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
-              "notes": "Legal commencement was not pinned on the fetched page."
+              "notes": "Commissions and other payments from a casino operator to a non-resident licensed international market agent. In force by the date of the IRAS page, 4 October 2022."
             }
           ],
           "chargeability": "withheld",
@@ -1347,9 +1807,82 @@
           "collection": {
             "method": "withholding"
           }
+        },
+        {
+          "id": "sg-wht-sreit",
+          "name": "Final tax on S-REIT distributions to non-resident non-individuals",
+          "semantic_code": "final",
+          "chargeability": "final_withheld",
+          "input_credit": "not_applicable",
+          "collection": {
+            "method": "withholding"
+          },
+          "rates": [
+            {
+              "id": "sg-wht-sreit-10",
+              "effective_from": "2005-02-18",
+              "effective_from_bound": "exact",
+              "effective_to": "2030-12-31",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10"
+              },
+              "legal_citations": [
+                {
+                  "title": "IRAS e-Tax Guide: Income Tax Treatment of Real Estate Investment Trusts and Approved Sub-Trusts",
+                  "instrument": "IRAS e-Tax Guide, twelfth edition (4 Dec 2025), paras 7.1 and 7.2; Income Tax Act 1947 s 45G",
+                  "instrument_id": "ita-1947",
+                  "url": "https://www.iras.gov.sg/media/docs/default-source/e-tax/e-taxguide_income-tax-treatment-of-reits-and-approved-sub-trusts.pdf?sfvrsn=69897e04_49",
+                  "pinpoint": "10% from 18 February 2005 to 31 December 2030; the tax deducted is a final tax",
+                  "publisher": "IRAS"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              },
+              "notes": "The end date is fixed in the guide. Qualifying non-resident funds have had the same rate since 1 July 2019, also to 31 December 2030."
+            }
+          ]
+        },
+        {
+          "id": "sg-wht-aircraft-charter",
+          "name": "Withholding on aircraft time and voyage charter fees",
+          "semantic_code": "withholding",
+          "chargeability": "withheld",
+          "input_credit": "not_applicable",
+          "collection": {
+            "method": "withholding"
+          },
+          "rates": [
+            {
+              "id": "sg-wht-aircraft-charter-2",
+              "effective_from": "2026-12-28",
+              "effective_from_bound": "in_force_by",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.02"
+              },
+              "legal_citations": [
+                {
+                  "title": "IRAS | Types of Payment & the Applicable Withholding Tax Rates",
+                  "instrument": "IRAS webpage; Income Tax Act 1947 s 45 (withholding) and s 12(6)/12(7) source rules",
+                  "instrument_id": "ita-1947",
+                  "url": "https://www.iras.gov.sg/taxes/withholding-tax/basics-of-withholding-tax/types-of-payment-and-withholding-tax-rates",
+                  "pinpoint": "Time and voyage charter fees for aircraft, paid to a resident of a country without a DTA: 2%",
+                  "publisher": "IRAS"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              },
+              "notes": "2% is the rate without a treaty. IRAS shows nil where a treaty exempts the income in full, 1% where it exempts half, and otherwise the lower of 2% and the treaty rate."
+            }
+          ]
         }
       ],
-      "notes": "Rates copied from the IRAS WHT types-of-payment page, reviewed on 2026-11-13. DTA rates are not encoded. The S-REIT 10% concession is omitted because the Budget 2025 extension end date was not confirmed (the fetched IRAS page was truncated)."
+      "notes": "Rates copied from the IRAS WHT types-of-payment page, first reviewed on 2026-11-13 and checked again on 2026-12-30. DTA rates are not encoded. An in_force_by start is the earliest dated official reading, not the start of the rate: an empty result before it does not mean that no tax was withheld."
     }
   ],
   "maintainer": {

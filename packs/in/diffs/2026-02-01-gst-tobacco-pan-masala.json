@@ -5,7 +5,7 @@
   "jurisdiction": "IN",
   "pack_id": "in",
   "title": "1 February 2026: tobacco, pan masala, and related goods move to 40% GST",
-  "summary": "As summarised in the GST Council December 2025 newsletter, from 1 February 2026 pan masala, manufactured tobacco products other than bidis, cigarettes, and nicotine inhalation products move to 40% GST, and compensation cess on those goods is nil. Unmanufactured tobacco in that 40% scope excludes tobacco leaves; the GST Council FAQ states tobacco leaves were already at 5%, and that leaf rate is not encoded here. The underlying Notifications 19/2025-CT(Rate) and 03/2025-Compensation Cess (Rate), dated 31 December 2025, were not opened. Bidis move from 28% to 18% in the 56th Council annexure, not to 40%. Whether any goods remain at 28% after this date was not confirmed.",
+  "summary": "From 1 February 2026 pan masala, cigarettes and other tobacco goods move from 28% to 40% GST, worked out from the retail price printed on the pack, and compensation cess on them is nil. Beedi moves from 28% to 18%. No goods remain at 28%. Tobacco leaves stay at 5%. Read in the GST Council December 2025 newsletter; Notifications 19/2025-CT(Rate), 19/2025-CT, 20/2025-CT and 03/2025-Compensation Cess (Rate), all dated 31 December 2025, were not opened.",
   "legal_basis": [
     {
       "title": "GST Council Monthly Newsletter, December 2025",
@@ -20,20 +20,27 @@
       "url": "https://www.gstcouncil.gov.in/sites/default/files/2025-09/press_release_press_information_bureau.pdf",
       "pinpoint": "2-rate structure: Standard 18%, Merit 5%, special de-merit 40%; implementation paras a-d: services & most goods wef 22 Sep 2025; tobacco/pan masala deferred",
       "publisher": "GST Council"
+    },
+    {
+      "title": "GST Council Monthly Newsletter, December 2025",
+      "instrument": "GST Council newsletter summarising Notifications No. 19/2025 and 20/2025-Central Tax, dated 31 December 2025 (CGST Act s 15(5) and Rule 31D)",
+      "url": "https://gstcouncil.gov.in/sites/default/files/2026-01/monthly_newsletter_december_2025_1.pdf",
+      "pinpoint": "Value of supply deemed to be the declared retail sale price less the tax included; in force 1 February 2026",
+      "publisher": "GST Council"
     }
   ],
   "changes": [
     {
       "id": "in-gst-40-tobacco",
       "effective_from": "2026-02-01",
-      "change_type": "scope_change",
-      "summary": "The 40% de-merit GST rate is extended to pan masala, manufactured tobacco products other than bidis, cigarettes, and nicotine inhalation products. Unmanufactured tobacco in this scope excludes tobacco leaves. Compensation cess on the named goods is described as nil. Bidi is not described as joining the 40% band.",
+      "change_type": "rate_change",
+      "summary": "Pan masala, cigarettes, manufactured tobacco other than beedi, unmanufactured tobacco other than leaves, and tobacco or nicotine goods inhaled without combustion move from 28% to 40%. Compensation cess on them is nil.",
       "affected": {
         "semantic_codes": [
           "luxury"
         ],
         "treatment_ids": [
-          "in-gst-luxury-28-40"
+          "in-gst-tobacco-pan-masala"
         ],
         "tax_ids": [
           "gst"
@@ -41,7 +48,7 @@
       },
       "migration_impact": {
         "severity": "high",
-        "summary": "From 1 February 2026, invoices for the named tobacco and pan masala goods use 40% GST and should not add compensation cess if the newsletter summary is borne out by the unopened notifications. Bidi should be recoded from the annexure (28% to 18%), not assumed to be 40%. Confirm against 19/2025-CT(Rate) and 03/2025-Compensation Cess (Rate) before filing.",
+        "summary": "Charge 40% and no compensation cess on these goods from 1 February 2026. Confirm against 19/2025-CT(Rate) and 03/2025-Compensation Cess (Rate) before filing.",
         "systems": [
           "invoicing",
           "filing",
@@ -52,16 +59,88 @@
         "statutory_rate": "0.40",
         "effective_rate": "0.40"
       },
+      "before": {
+        "statutory_rate": "0.28",
+        "effective_rate": "0.28",
+        "description": "Plus compensation cess."
+      },
       "after": {
         "statutory_rate": "0.40",
         "effective_rate": "0.40",
-        "description": "40% de-merit rate for the deferred pan masala and manufactured tobacco goods, other than bidis and other than tobacco leaves."
+        "description": "No compensation cess."
+      }
+    },
+    {
+      "id": "in-gst-tobacco-rsp-base",
+      "effective_from": "2026-02-01",
+      "change_type": "base_change",
+      "summary": "The value of supply for these goods becomes the retail sale price printed on the pack, less the tax included in it (CGST Act s 15(5), Rule 31D).",
+      "affected": {
+        "semantic_codes": [
+          "luxury"
+        ],
+        "treatment_ids": [
+          "in-gst-tobacco-pan-masala"
+        ],
+        "tax_ids": [
+          "gst"
+        ]
+      },
+      "migration_impact": {
+        "severity": "high",
+        "summary": "Compute tax from the printed retail price at every stage, not from the invoice price. Store the retail price per pack.",
+        "systems": [
+          "invoicing",
+          "ecommerce",
+          "filing"
+        ]
+      },
+      "before": {
+        "base_formula": "transaction value"
+      },
+      "after": {
+        "base_formula": "retail sale price printed on the package, less the GST included in it"
+      }
+    },
+    {
+      "id": "in-gst-bidi-18",
+      "effective_from": "2026-02-01",
+      "change_type": "rate_change",
+      "summary": "Beedi (2403 19 21 and 2403 19 29) moves from 28% to 18%.",
+      "affected": {
+        "semantic_codes": [
+          "luxury",
+          "standard"
+        ],
+        "treatment_ids": [
+          "in-gst-tobacco-pan-masala",
+          "in-gst-standard"
+        ],
+        "tax_ids": [
+          "gst"
+        ]
+      },
+      "migration_impact": {
+        "severity": "medium",
+        "summary": "Recode beedi to the standard 18% rate from 1 February 2026.",
+        "systems": [
+          "invoicing",
+          "filing"
+        ]
+      },
+      "before": {
+        "statutory_rate": "0.28",
+        "effective_rate": "0.28"
+      },
+      "after": {
+        "statutory_rate": "0.18",
+        "effective_rate": "0.18"
       }
     }
   ],
   "verification": {
     "status": "verified_starter",
-    "reviewed_on": "2026-11-13",
-    "notes": "CBIC official rate-notification PDFs (including 1/2017-CT(Rate), 9/2025-CT(Rate), 10/2025-CT(Rate), and 19/2025-CT(Rate)) timed out from the research box. This version is verified_starter on the official GST Council / PIB press releases named in the citations, reviewed on 2026-11-13. Open the notification PDFs before marking the rate verified."
+    "reviewed_on": "2026-12-30",
+    "notes": "Read in the GST Council newsletter and the 56th Council press release. The notifications were not opened."
   }
 }

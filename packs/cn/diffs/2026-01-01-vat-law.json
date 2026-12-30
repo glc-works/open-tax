@@ -5,7 +5,7 @@
   "jurisdiction": "CN",
   "pack_id": "cn",
   "title": "PRC Value-Added Tax Law commences on 1 January 2026",
-  "summary": "The PRC Value-Added Tax Law (adopted 25 December 2024) commences on 1 January 2026 and repeals the Provisional VAT Regulations. Art. 10 restates the 13%, 9%, 6%, and zero-rate bands. Art. 11 restates the 3% simplified collection rate. Art. 24 lists exemptions. The percentages of the general-method bands do not change on this date; the legal instrument does.",
+  "summary": "The PRC Value-Added Tax Law (adopted 25 December 2024) commences on 1 January 2026 and repeals the Provisional VAT Regulations. Art. 10 restates the 13%, 9%, 6%, and zero-rate bands. Art. 11 restates the 3% simplified collection rate. Art. 24 lists exemptions. The percentages of the general-method bands do not change on this date; the legal instrument does. Announcement 2026 No. 10 restates the reliefs from the same day, among them the 1% rate for small-scale taxpayers and the 5% rate for property acquired by 30 April 2016, both to 31 December 2027.",
   "legal_basis": [
     {
       "title": "中华人民共和国增值税法",
@@ -13,6 +13,13 @@
       "url": "https://www.gov.cn/yaowen/liebiao/202412/content_6994557.htm",
       "pinpoint": "第十条（一）13%（二）9%（三）6%（四）出口货物税率为零（五）跨境服务/无形资产零税率；第十一条 简易计税征收率3%；第三十八条 自2026年1月1日起施行，《增值税暂行条例》同时废止",
       "publisher": "中国政府网 gov.cn"
+    },
+    {
+      "title": "关于增值税法施行后增值税优惠政策衔接事项的公告",
+      "instrument": "财政部 税务总局公告2026年第10号",
+      "url": "https://www.mof.gov.cn/jrttts/202602/t20260203_3983175.htm",
+      "pinpoint": "三、六：自2026年1月1日起实施",
+      "publisher": "财政部"
     }
   ],
   "changes": [
@@ -52,10 +59,36 @@
       "after": {
         "description": "VAT Law Arts. 10, 11 and 24 in force; Provisional Regulations repealed."
       }
+    },
+    {
+      "id": "cn-vat-simplified-reliefs-2026",
+      "effective_from": "2026-01-01",
+      "change_type": "clarification",
+      "summary": "The 1% and 5% collection rates continue under Announcement 2026 No. 10 to 31 December 2027. The 1% rate leaves out property and land-use rights.",
+      "affected": {
+        "semantic_codes": [
+          "reduced"
+        ],
+        "treatment_ids": [
+          "cn-vat-small-scale-1",
+          "cn-vat-simplified-5"
+        ],
+        "tax_ids": [
+          "vat"
+        ]
+      },
+      "migration_impact": {
+        "severity": "medium",
+        "summary": "Cite Announcement 10 from 1 January 2026 and set an end date of 31 December 2027.",
+        "systems": [
+          "invoicing",
+          "filing"
+        ]
+      }
     }
   ],
   "verification": {
     "status": "verified",
-    "reviewed_on": "2026-11-13"
+    "reviewed_on": "2026-12-30"
   }
 }

@@ -5,7 +5,7 @@
   "jurisdiction": "IN",
   "pack_id": "in",
   "title": "56th GST Council: rate rationalisation from 22 September 2025",
-  "summary": "The 56th GST Council recommended a two-rate structure of a 18% standard rate, a 5% merit rate, and a special 40% de-merit rate, implemented from 22 September 2025 for services and most goods. The 12% slab is abolished except for listed bricks and tiles; the other supplies in it migrate to 5% or 18% (or another surviving treatment). The 28% de-merit slab becomes 40% for goods that move on this date. Pan masala, gutkha, cigarettes, chewing tobacco, unmanufactured tobacco, and bidi stay at 28% plus compensation cess until 1 February 2026. These figures rest on official GST Council / PIB releases; the underlying CBIC notification PDFs were not opened.",
+  "summary": "The 56th GST Council recommended a two-rate structure of a 18% standard rate, a 5% merit rate, and a special 40% de-merit rate, implemented from 22 September 2025 for services and most goods. The 12% slab is abolished except for listed bricks and tiles; the other supplies in it migrate to 5% or 18% (or another surviving treatment). The 28% de-merit slab becomes 40% for the goods and services that move on this date. Pan masala, gutkha, cigarettes, chewing tobacco, unmanufactured tobacco, and bidi stay at 28% plus compensation cess until 1 February 2026. These figures rest on official GST Council / PIB releases; the underlying CBIC notification PDFs were not opened.",
   "legal_basis": [
     {
       "title": "Recommendations of the 56th Meeting of the GST Council (PIB press release, 03 Sep 2025)",
@@ -27,6 +27,13 @@
       "url": "https://gst.kar.nic.in/Documents/NOTIFICATIONS/STR1419925.pdf",
       "pinpoint": "6815 fly ash bricks, aggregates and blocks; 6901 00 10; 6904 10 00; 6905 10 00; in force 22 September 2025",
       "publisher": "Government of Karnataka"
+    },
+    {
+      "title": "FAQs on the decisions of the 56th GST Council",
+      "instrument": "GST Council FAQ, September 2025",
+      "url": "https://gstcouncil.gov.in/sites/default/files/2025-09/faq.pdf",
+      "pinpoint": "Q73 to Q75: specified actionable claims and sporting events at 40%",
+      "publisher": "GST Council"
     }
   ],
   "changes": [
@@ -104,14 +111,14 @@
       "id": "in-gst-40",
       "effective_from": "2025-09-22",
       "change_type": "rate_change",
-      "summary": "The de-merit path for goods that move on this date changes from 28% to 40%. Selected tobacco and pan masala goods are deferred to 1 February 2026.",
+      "summary": "The de-merit rate for goods and services that move on this date changes from 28% to 40%: for example aerated drinks, large cars, betting, casinos, gambling, horse racing, lottery, online money gaming, admission to events such as the IPL, and leasing of 40% goods. Pan masala and tobacco goods are deferred to 1 February 2026.",
       "affected": {
         "semantic_codes": [
           "luxury"
         ],
         "treatment_ids": [
           "in-gst-luxury-28-40",
-          "in-gst-demerit-deferred"
+          "in-gst-tobacco-pan-masala"
         ],
         "tax_ids": [
           "gst"
@@ -119,7 +126,7 @@
       },
       "migration_impact": {
         "severity": "high",
-        "summary": "Invoices for de-merit goods that the annexure moves on 22 September 2025 use 40%. Deferred tobacco and pan masala goods stay at 28% plus compensation cess until 1 February 2026.",
+        "summary": "Invoices for de-merit goods and services that the annexure moves on 22 September 2025 use 40%. Deferred tobacco and pan masala goods stay at 28% plus compensation cess until 1 February 2026.",
         "systems": [
           "invoicing",
           "filing",
@@ -173,7 +180,7 @@
   ],
   "verification": {
     "status": "verified_starter",
-    "reviewed_on": "2026-11-13",
+    "reviewed_on": "2026-12-30",
     "notes": "CBIC official rate-notification PDFs (including 1/2017-CT(Rate), 9/2025-CT(Rate), 10/2025-CT(Rate), and 19/2025-CT(Rate)) timed out from the research box. This version is verified_starter on the official GST Council / PIB press releases named in the citations, reviewed on 2026-11-13. Open the notification PDFs before marking the rate verified."
   }
 }

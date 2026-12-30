@@ -13,7 +13,314 @@
     "short_name": "RMCD",
     "website": "https://mysst.customs.gov.my"
   },
-  "notes": "Primary authority is RMCD (SST). Corporate income tax and withholding are administered by the Inland Revenue Board of Malaysia (LHDN / IRBM, https://www.hasil.gov.my) and are cited to LHDN sources. Sales tax and service tax are two separate tax ids; SST is not an input-credit VAT. Starter pack, not a filing position. Reviewed on 2026-11-13.",
+  "notes": "Primary authority is RMCD (SST). Corporate income tax and withholding are administered by the Inland Revenue Board of Malaysia (LHDN / IRBM, https://www.hasil.gov.my) and are cited to LHDN sources. Sales tax and service tax are two separate tax ids; SST is not an input-credit VAT. Starter pack, not a filing position. First reviewed on 2026-11-13; changes checked to 2026-12-30.",
+  "instruments": [
+    {
+      "id": "pua-221-2018",
+      "instrument": "P.U. (A) 221/2018",
+      "title": "Sales Tax (Rates of Tax) Order 2018",
+      "status": "revoked",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2018-09-01",
+      "in_force_to": "2022-05-31",
+      "revoked_by": [
+        {
+          "instrument": "P.U. (A) 176/2022",
+          "instrument_id": "pua-176-2022",
+          "effective_from": "2022-06-01",
+          "scope": "whole"
+        }
+      ],
+      "source_url": "https://mysst.customs.gov.my/wp-content/uploads/2025/03/Sales-Tax-Rates-Of-Tax-Order-2022_PUA176.pdf",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the text of the instrument, or of the one that changes it."
+      },
+      "notes": "The MySST orders page also lists amendment orders of 2018 and 2019. They were not opened."
+    },
+    {
+      "id": "pua-176-2022",
+      "instrument": "P.U. (A) 176/2022",
+      "title": "Sales Tax (Rates of Tax) Order 2022",
+      "status": "revoked",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2022-06-01",
+      "in_force_to": "2025-06-30",
+      "amended_by": [
+        {
+          "instrument": "P.U. (A) 102/2023",
+          "effective_from": "2023-04-01",
+          "pinpoint": "para 2(1)(b)"
+        }
+      ],
+      "revoked_by": [
+        {
+          "instrument": "P.U. (A) 170/2025",
+          "instrument_id": "pua-170-2025",
+          "effective_from": "2025-07-01",
+          "scope": "whole",
+          "pinpoint": "para 4"
+        }
+      ],
+      "source_url": "https://mysst.customs.gov.my/wp-content/uploads/2025/07/1-PUA-170_2025.pdf",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the text of the instrument, or of the one that changes it."
+      }
+    },
+    {
+      "id": "pua-170-2025",
+      "instrument": "P.U. (A) 170/2025",
+      "title": "Sales Tax (Rate of Sales Tax) Order 2025",
+      "status": "amended",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2025-07-01",
+      "amended_by": [
+        {
+          "instrument": "P.U. (A) 199/2025",
+          "instrument_id": "pua-199-2025",
+          "effective_from": "2025-07-01"
+        },
+        {
+          "instrument": "P.U. (A) 281/2026",
+          "instrument_id": "pua-281-2026",
+          "effective_from": "2026-08-01"
+        }
+      ],
+      "source_url": "https://pub-359af8e1f79c472292a7e44ec60f3027.r2.dev/SST%20Orders/PUA%20281%20PERINTAH%20CUKAI%20JUALAN%20(KADAR%20CUKAI%20JUALAN)%20(PINDAAN)%202026.pdf",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the text of the instrument, or of the one that changes it."
+      }
+    },
+    {
+      "id": "pua-199-2025",
+      "instrument": "P.U. (A) 199/2025",
+      "title": "Sales Tax (Rate of Sales Tax) (Amendment) Order 2025",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2025-07-01",
+      "source_url": "https://mysst.customs.gov.my/wp-content/uploads/2025/07/2-PUA-199.2025.pdf",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the text of the instrument, or of the one that changes it."
+      }
+    },
+    {
+      "id": "pua-281-2026",
+      "instrument": "P.U. (A) 281/2026",
+      "title": "Sales Tax (Rate of Sales Tax) (Amendment) Order 2026",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2026-08-01",
+      "source_url": "https://pub-359af8e1f79c472292a7e44ec60f3027.r2.dev/SST%20Orders/PUA%20281%20PERINTAH%20CUKAI%20JUALAN%20(KADAR%20CUKAI%20JUALAN)%20(PINDAAN)%202026.pdf",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the text of the instrument, or of the one that changes it."
+      }
+    },
+    {
+      "id": "pua-171-2025",
+      "instrument": "P.U. (A) 171/2025",
+      "title": "Sales Tax (Goods Exempted from Sales Tax) Order 2025",
+      "status": "amended",
+      "status_as_of": "2026-12-30",
+      "amended_by": [
+        {
+          "instrument": "P.U. (A) 200/2025",
+          "effective_from": "2025-07-01"
+        },
+        {
+          "instrument": "P.U. (A) 276/2026",
+          "instrument_id": "pua-276-2026",
+          "effective_from": "2026-08-01"
+        }
+      ],
+      "source_url": "https://pub-359af8e1f79c472292a7e44ec60f3027.r2.dev/SST%20Orders/PUA%20276%20PERINTAH%20CUKAI%20JUALAN%20(ORANG%20YANG%20DIKECUALIKAN).pdf",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the text of the instrument, or of the one that changes it."
+      },
+      "notes": "The order itself was not opened. Its amendments were."
+    },
+    {
+      "id": "pua-276-2026",
+      "instrument": "P.U. (A) 276/2026",
+      "title": "Sales Tax (Goods Exempted from Sales Tax) (Amendment) Order 2026",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2026-08-01",
+      "source_url": "https://pub-359af8e1f79c472292a7e44ec60f3027.r2.dev/SST%20Orders/PUA%20276%20PERINTAH%20CUKAI%20JUALAN%20(ORANG%20YANG%20DIKECUALIKAN).pdf",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the text of the instrument, or of the one that changes it."
+      }
+    },
+    {
+      "id": "pua-403-2023",
+      "instrument": "P.U. (A) 403/2023",
+      "title": "Sales Tax (Determination of Low Value Goods) Order 2023",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2024-01-01",
+      "source_url": "https://mysst.customs.gov.my/wp-content/uploads/2025/03/Perintah-Cukai-Jualan-Penentuan-Barang-Bernilai-Rendah-2023.pdf",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the text of the instrument, or of the one that changes it."
+      }
+    },
+    {
+      "id": "pua-404-2023",
+      "instrument": "P.U. (A) 404/2023",
+      "title": "Sales Tax (Rate of Tax for Low Value Goods) Order 2023",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2024-01-01",
+      "source_url": "https://mysst.customs.gov.my/wp-content/uploads/2025/03/Perintah-Cukai-Jualan-Kadar-Cukai-Bagi-Barang-Bernilai-Rendah-2023.pdf",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the text of the instrument, or of the one that changes it."
+      }
+    },
+    {
+      "id": "pua-213-2018",
+      "instrument": "P.U. (A) 213/2018",
+      "title": "Service Tax (Rate of Tax) Order 2018",
+      "status": "amended",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2018-09-01",
+      "amended_by": [
+        {
+          "instrument": "P.U. (A) 64/2024",
+          "instrument_id": "pua-64-2024",
+          "effective_from": "2024-03-01"
+        },
+        {
+          "instrument": "P.U. (A) 173/2025",
+          "instrument_id": "pua-173-2025",
+          "effective_from": "2025-07-01"
+        },
+        {
+          "instrument": "P.U. (A) 125/2026",
+          "instrument_id": "pua-125-2026",
+          "effective_from": "2026-01-01"
+        },
+        {
+          "instrument": "P.U. (A) 429/2026",
+          "instrument_id": "pua-429-2026",
+          "effective_from": "2027-01-01"
+        }
+      ],
+      "source_url": "https://mysst.customs.gov.my/sst-orders/",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the text of the instrument, or of the one that changes it."
+      }
+    },
+    {
+      "id": "pua-64-2024",
+      "instrument": "P.U. (A) 64/2024",
+      "title": "Service Tax (Rate of Tax) (Amendment) Order 2024",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2024-03-01",
+      "source_url": "https://mysst.customs.gov.my/wp-content/uploads/2025/03/PERINTAH-CUKAI-PERKHIDMATAN-KADAR-CUKAI-PINDAAN-2024.pdf",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the text of the instrument, or of the one that changes it."
+      },
+      "notes": "Its rate paragraph was replaced by P.U.(A) 173/2025 from 1 July 2025."
+    },
+    {
+      "id": "pua-173-2025",
+      "instrument": "P.U. (A) 173/2025",
+      "title": "Service Tax (Rate of Tax) (Amendment) Order 2025",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2025-07-01",
+      "source_url": "https://mysst.customs.gov.my/wp-content/uploads/2025/11/Perintah-CP-Kadar-CukaiPindaan-2025.pdf",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the text of the instrument, or of the one that changes it."
+      }
+    },
+    {
+      "id": "pua-125-2026",
+      "instrument": "P.U. (A) 125/2026",
+      "title": "Service Tax (Rate of Tax) (Amendment) Order 2026",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2026-01-01",
+      "source_url": "https://kpmg.com/my/en/insights/2026/03/6-percent-service-tax-rate-for-rental-or-leasing-services.html",
+      "verification": {
+        "status": "verified_starter",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in a secondary summary. Confirm it in the official text before relying on it."
+      }
+    },
+    {
+      "id": "pua-429-2026",
+      "instrument": "P.U. (A) 429/2026",
+      "title": "Service Tax (Rate of Tax) (Amendment) (No. 2) Order 2026",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2027-01-01",
+      "source_url": "https://mysst.customs.gov.my/sst-orders/",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the text of the instrument, or of the one that changes it."
+      },
+      "notes": "Gazetted in December 2026. It takes effect on 1 January 2027."
+    },
+    {
+      "id": "pua-271-2019",
+      "instrument": "P.U. (A) 271/2019",
+      "title": "Service Tax (Rate of Digital Services Tax) Order 2019",
+      "status": "amended",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2020-01-01",
+      "amended_by": [
+        {
+          "instrument": "P.U. (A) 67/2024",
+          "instrument_id": "pua-67-2024",
+          "effective_from": "2024-03-01"
+        }
+      ],
+      "source_url": "https://ccs-co.com/post/service-tax-rate-of-digital-services-tax-amendment-order-2024/",
+      "verification": {
+        "status": "verified_starter",
+        "reviewed_on": "2026-12-30",
+        "notes": "The order was read in the gazette, its amendment in a secondary summary."
+      }
+    },
+    {
+      "id": "pua-67-2024",
+      "instrument": "P.U. (A) 67/2024",
+      "title": "Service Tax (Rate of Digital Services Tax) (Amendment) Order 2024",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2024-03-01",
+      "source_url": "https://ccs-co.com/post/service-tax-rate-of-digital-services-tax-amendment-order-2024/",
+      "verification": {
+        "status": "verified_starter",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in a secondary summary. Confirm it in the official text before relying on it."
+      }
+    }
+  ],
   "semantic_mappings": [
     {
       "semantic_code": "standard",
@@ -24,7 +331,7 @@
     {
       "semantic_code": "reduced",
       "treatment_id": "my-service-tax-first-schedule-6",
-      "rule": "Use for taxable services listed in the First Schedule at 6%: F&B, telecoms, parking, logistics from 1 March 2024; the expanded list from 1 July 2025; rental or leasing from 1 January 2026; aged person care from 1 January 2027.",
+      "rule": "Use for taxable services listed in the First Schedule at 6%: food and drink, telecoms, parking and logistics from 1 March 2024; the wider list from 1 July 2025; rental or leasing from 1 January 2026; aged person care from 1 January 2027. Limits on the 2025 items: private healthcare, traditional medicine and allied health only when provided to non-citizens; private schools only above RM60,000 a year per student, and higher education and language centres for non-citizens, with Malaysian citizens and disabled card holders exempt; construction excludes residential buildings and their public facilities.",
       "local_name": "Jadual Pertama"
     },
     {
@@ -41,15 +348,27 @@
     },
     {
       "semantic_code": "standard",
+      "treatment_id": "my-service-tax-digital",
+      "rule": "Use for digital services that a foreign registered person provides to a consumer in Malaysia. For digital services by a local provider use my-service-tax-standard.",
+      "local_name": "Perkhidmatan digital"
+    },
+    {
+      "semantic_code": "standard",
       "treatment_id": "my-sales-tax-standard",
-      "rule": "Use for taxable goods that take the general 10% sales-tax rate under P.U.(A) 170/2025.",
+      "rule": "Use for taxable goods that take the general 10% sales-tax rate. Not for goods on the 5% list, exempt goods, petroleum goods at specific rates, or low value goods sold from abroad (my-sales-tax-low-value-goods).",
       "local_name": "Kadar umum cukai jualan"
     },
     {
       "semantic_code": "reduced",
       "treatment_id": "my-sales-tax-reduced",
-      "rule": "Use for taxable goods in the First Schedule of P.U.(A) 170/2025, charged at 5%.",
+      "rule": "Use for taxable goods in the First Schedule of the sales-tax rate order in force on the date, charged at 5%.",
       "local_name": "Jadual Pertama cukai jualan"
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "my-sales-tax-low-value-goods",
+      "rule": "Use for goods sold at not more than RM500 and brought into Malaysia by land, sea or air, charged by a registered seller. Not for cigarettes, tobacco products, liquor, smoking pipes, electronic cigarettes and vaporisers, or their liquids and gels.",
+      "local_name": "Barang bernilai rendah"
     },
     {
       "semantic_code": "standard",
@@ -60,8 +379,18 @@
     {
       "semantic_code": "reduced",
       "treatment_id": "my-cit-msme",
-      "rule": "Use for resident Malaysian-incorporated companies that meet the Sch 1 para 2A/2B SME conditions, on the 15% / 17% / 24% YA 2023+ schedule.",
+      "rule": "Use for resident Malaysian-incorporated companies that meet the SME conditions of Schedule 1 paras 2A to 2C: a lower rate on the first RM500,000 (YA 2016 to 2019) or RM600,000 (YA 2020 to 2022), and 15% / 17% / 24% from YA 2023.",
       "local_name": "Kadar MSME"
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "my-cgt-net",
+      "rule": "Use for a gain on unlisted shares disposed of by a company, limited liability partnership, trust body or co-operative society from 1 March 2024. The only rate for shares acquired on or after 1 January 2024."
+    },
+    {
+      "semantic_code": "reduced",
+      "treatment_id": "my-cgt-gross-option",
+      "rule": "Use when the seller chooses 2% of the gross disposal price for unlisted shares acquired before 1 January 2024."
     },
     {
       "semantic_code": "withholding",
@@ -87,6 +416,26 @@
       "semantic_code": "withholding",
       "treatment_id": "my-wht-109f",
       "rule": "Use for withholding on income under s 4(f) / s 109F."
+    },
+    {
+      "semantic_code": "withholding",
+      "treatment_id": "my-wht-107a-contractor",
+      "rule": "Use for the 10% held back for the contractor's own tax on contract payments to a non-resident contractor for services. Apply together with my-wht-107a-employees."
+    },
+    {
+      "semantic_code": "withholding",
+      "treatment_id": "my-wht-107a-employees",
+      "rule": "Use for the 3% held back for tax of the contractor's employees on the same contract payments as my-wht-107a-contractor."
+    },
+    {
+      "semantic_code": "final",
+      "treatment_id": "my-wht-reit-company",
+      "rule": "Use for distributions of a real estate investment trust or property trust fund to a non-resident company under s 109D. Resident companies are not subject to withholding."
+    },
+    {
+      "semantic_code": "final",
+      "treatment_id": "my-wht-reit-other",
+      "rule": "Use for s 109D distributions, up to YA 2025, to unit holders other than companies: individuals, foreign institutional investors and others. From YA 2026 they report the distribution and no tax is withheld."
     }
   ],
   "taxes": [
@@ -112,6 +461,7 @@
                 {
                   "title": "Service Tax (Rate of Tax) Order 2018",
                   "instrument": "P.U. (A) 213/2018, made under the Service Tax Act 2018 [Act 807]",
+                  "instrument_id": "pua-213-2018",
                   "url": "https://mysst.customs.gov.my/wp-content/uploads/2025/03/Service-Tax-Rate-Of-Tax-Order-2018.pdf",
                   "pinpoint": "In operation 1 September 2018; RM25.00 for each principal or supplementary credit or charge card",
                   "publisher": "Federal Government Gazette / AGC"
@@ -143,6 +493,7 @@
                 {
                   "title": "Perintah Cukai Perkhidmatan (Kadar Cukai) (Pindaan) 2024",
                   "instrument": "P.U. (A) 64/2024, amending Service Tax (Rate of Tax) Order 2018 [P.U. (A) 213/2018]",
+                  "instrument_id": "pua-64-2024",
                   "url": "https://mysst.customs.gov.my/wp-content/uploads/2025/03/PERINTAH-CUKAI-PERKHIDMATAN-KADAR-CUKAI-PINDAAN-2024.pdf",
                   "pinpoint": "para 1(2) in force 1 Mac 2024; F&B, telecommunication, parking, logistics stay at enam peratus; others lapan peratus",
                   "publisher": "Federal Government Gazette / AGC"
@@ -150,6 +501,7 @@
                 {
                   "title": "Perintah Cukai Perkhidmatan (Kadar Cukai) (Pindaan) 2025 / Service Tax (Rate of Tax) (Amendment) Order 2025",
                   "instrument": "P.U. (A) 173/2025, made under s 10(2) Service Tax Act 2018 [Act 807]; amends P.U. (A) 213/2018",
+                  "instrument_id": "pua-173-2025",
                   "url": "https://mysst.customs.gov.my/wp-content/uploads/2025/11/Perintah-CP-Kadar-CukaiPindaan-2025.pdf",
                   "pinpoint": "para 1(2) in force 1 Julai 2025; para 3 substituted (general 8%; Jadual Pertama 6%; Jadual Kedua RM25/card)",
                   "publisher": "Federal Government Gazette / AGC"
@@ -181,6 +533,56 @@
           "id": "my-service-tax-first-schedule-6",
           "name": "First Schedule service tax (6%)",
           "semantic_code": "reduced",
+          "parameters": [
+            {
+              "id": "my-st-healthcare-threshold",
+              "name": "Registration threshold, private healthcare",
+              "value": "1500000",
+              "unit": "MYR in 12 months",
+              "effective_from": "2025-07-01",
+              "legal_citations": [
+                {
+                  "title": "FAQ on the expansion of service tax scope 2025",
+                  "instrument": "RMCD MySST webpage",
+                  "url": "https://mysst.customs.gov.my/faq-expansion-of-service-tax-scope-2025/",
+                  "pinpoint": "Healthcare, education and construction: who is charged, thresholds and exclusions",
+                  "publisher": "Royal Malaysian Customs Department"
+                }
+              ]
+            },
+            {
+              "id": "my-st-education-fee",
+              "name": "Private schools: yearly fee per student above which the service is taxable",
+              "value": "60000",
+              "unit": "MYR per student per academic year",
+              "effective_from": "2025-07-01",
+              "legal_citations": [
+                {
+                  "title": "FAQ on the expansion of service tax scope 2025",
+                  "instrument": "RMCD MySST webpage",
+                  "url": "https://mysst.customs.gov.my/faq-expansion-of-service-tax-scope-2025/",
+                  "pinpoint": "Healthcare, education and construction: who is charged, thresholds and exclusions",
+                  "publisher": "Royal Malaysian Customs Department"
+                }
+              ]
+            },
+            {
+              "id": "my-st-construction-threshold",
+              "name": "Registration threshold, construction work",
+              "value": "1500000",
+              "unit": "MYR in 12 months",
+              "effective_from": "2025-07-01",
+              "legal_citations": [
+                {
+                  "title": "FAQ on the expansion of service tax scope 2025",
+                  "instrument": "RMCD MySST webpage",
+                  "url": "https://mysst.customs.gov.my/faq-expansion-of-service-tax-scope-2025/",
+                  "pinpoint": "Healthcare, education and construction: who is charged, thresholds and exclusions",
+                  "publisher": "Royal Malaysian Customs Department"
+                }
+              ]
+            }
+          ],
           "rates": [
             {
               "id": "my-service-tax-first-schedule-6-2024",
@@ -194,6 +596,7 @@
                 {
                   "title": "Perintah Cukai Perkhidmatan (Kadar Cukai) (Pindaan) 2024",
                   "instrument": "P.U. (A) 64/2024, amending Service Tax (Rate of Tax) Order 2018 [P.U. (A) 213/2018]",
+                  "instrument_id": "pua-64-2024",
                   "url": "https://mysst.customs.gov.my/wp-content/uploads/2025/03/PERINTAH-CUKAI-PERKHIDMATAN-KADAR-CUKAI-PINDAAN-2024.pdf",
                   "pinpoint": "para 1(2) in force 1 Mac 2024; F&B, telecommunication, parking, logistics stay at enam peratus; others lapan peratus",
                   "publisher": "Federal Government Gazette / AGC"
@@ -219,9 +622,17 @@
                 {
                   "title": "Perintah Cukai Perkhidmatan (Kadar Cukai) (Pindaan) 2025 / Service Tax (Rate of Tax) (Amendment) Order 2025",
                   "instrument": "P.U. (A) 173/2025, made under s 10(2) Service Tax Act 2018 [Act 807]; amends P.U. (A) 213/2018",
+                  "instrument_id": "pua-173-2025",
                   "url": "https://mysst.customs.gov.my/wp-content/uploads/2025/11/Perintah-CP-Kadar-CukaiPindaan-2025.pdf",
                   "pinpoint": "para 1(2) in force 1 Julai 2025; para 3 substituted (general 8%; Jadual Pertama 6%; Jadual Kedua RM25/card)",
                   "publisher": "Federal Government Gazette / AGC"
+                },
+                {
+                  "title": "FAQ on the expansion of service tax scope 2025",
+                  "instrument": "RMCD MySST webpage",
+                  "url": "https://mysst.customs.gov.my/faq-expansion-of-service-tax-scope-2025/",
+                  "pinpoint": "Healthcare, education and construction: who is charged, thresholds and exclusions",
+                  "publisher": "Royal Malaysian Customs Department"
                 }
               ],
               "verification": {
@@ -245,6 +656,7 @@
                 {
                   "title": "Service Tax (Rate of Tax) (Amendment) Order 2026",
                   "instrument": "P.U. (A) 125/2026, amending the First Schedule of P.U. (A) 213/2018",
+                  "instrument_id": "pua-125-2026",
                   "url": "https://kpmg.com/my/en/insights/2026/03/6-percent-service-tax-rate-for-rental-or-leasing-services.html",
                   "pinpoint": "Gazetted 13 March 2026, deemed in operation 1 January 2026. Read through KPMG and BDO summaries; the gazette PDF did not load",
                   "publisher": "KPMG Malaysia (secondary)"
@@ -278,6 +690,7 @@
                 {
                   "title": "Service Tax (Rate of Tax) (Amendment) (No. 2) Order 2026",
                   "instrument": "P.U. (A) 429/2026, amending the First Schedule of P.U. (A) 213/2018",
+                  "instrument_id": "pua-429-2026",
                   "url": "https://mysst.customs.gov.my/sst-orders/",
                   "pinpoint": "In operation 1 January 2027; inserts item 15, provision of aged person care services, after item 14. The PDF is linked from the MySST orders page",
                   "publisher": "Federal Government Gazette / AGC"
@@ -319,6 +732,7 @@
                 {
                   "title": "Service Tax (Rate of Tax) Order 2018",
                   "instrument": "P.U. (A) 213/2018, made under the Service Tax Act 2018 [Act 807]",
+                  "instrument_id": "pua-213-2018",
                   "url": "https://mysst.customs.gov.my/wp-content/uploads/2025/03/Service-Tax-Rate-Of-Tax-Order-2018.pdf",
                   "pinpoint": "In operation 1 September 2018; RM25.00 for each principal or supplementary credit or charge card",
                   "publisher": "Federal Government Gazette / AGC"
@@ -326,6 +740,7 @@
                 {
                   "title": "Perintah Cukai Perkhidmatan (Kadar Cukai) (Pindaan) 2025 / Service Tax (Rate of Tax) (Amendment) Order 2025",
                   "instrument": "P.U. (A) 173/2025, made under s 10(2) Service Tax Act 2018 [Act 807]; amends P.U. (A) 213/2018",
+                  "instrument_id": "pua-173-2025",
                   "url": "https://mysst.customs.gov.my/wp-content/uploads/2025/11/Perintah-CP-Kadar-CukaiPindaan-2025.pdf",
                   "pinpoint": "para 1(2) in force 1 Julai 2025; para 3 substituted (general 8%; Jadual Pertama 6%; Jadual Kedua RM25/card)",
                   "publisher": "Federal Government Gazette / AGC"
@@ -363,6 +778,7 @@
                 {
                   "title": "Perintah Cukai Perkhidmatan (Kadar Cukai) (Pindaan) 2025 / Service Tax (Rate of Tax) (Amendment) Order 2025",
                   "instrument": "P.U. (A) 173/2025, made under s 10(2) Service Tax Act 2018 [Act 807]; amends P.U. (A) 213/2018",
+                  "instrument_id": "pua-173-2025",
                   "url": "https://mysst.customs.gov.my/wp-content/uploads/2025/11/Perintah-CP-Kadar-CukaiPindaan-2025.pdf",
                   "pinpoint": "para 1(2) in force 1 Julai 2025; para 3 substituted (general 8%; Jadual Pertama 6%; Jadual Kedua RM25/card)",
                   "publisher": "Federal Government Gazette / AGC"
@@ -389,10 +805,81 @@
             "method": "invoice"
           },
           "notes": "Closed on 31 December 2025. P.U.(A) 125/2026 moved rental or leasing into the First Schedule at a statutory 6%, deemed from 1 January 2026."
+        },
+        {
+          "id": "my-service-tax-digital",
+          "name": "Service tax on digital services by foreign registered persons",
+          "local_name": "Cukai Perkhidmatan (perkhidmatan digital)",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_creditable",
+          "collection": {
+            "method": "invoice"
+          },
+          "rates": [
+            {
+              "id": "my-service-tax-digital-6",
+              "effective_from": "2020-01-01",
+              "effective_from_bound": "exact",
+              "effective_to": "2024-02-29",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.06"
+              },
+              "legal_citations": [
+                {
+                  "title": "Service Tax (Rate of Digital Services Tax) Order 2019",
+                  "instrument": "P.U. (A) 271/2019",
+                  "instrument_id": "pua-271-2019",
+                  "url": "https://mysst.customs.gov.my/wp-content/uploads/2025/03/Service-Tax-Rate-Of-Digital-Services-Tax-Order-2019.pdf",
+                  "pinpoint": "In operation 1 January 2020; para 2: six percent of the value charged by a foreign registered person",
+                  "publisher": "Federal Government Gazette / AGC"
+                }
+              ],
+              "superseded_by": "my-service-tax-digital-8",
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              }
+            },
+            {
+              "id": "my-service-tax-digital-8",
+              "effective_from": "2024-03-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.08"
+              },
+              "legal_citations": [
+                {
+                  "title": "Service Tax (Rate of Digital Services Tax) (Amendment) Order 2024",
+                  "instrument": "P.U. (A) 67/2024, amending P.U. (A) 271/2019",
+                  "instrument_id": "pua-67-2024",
+                  "url": "https://ccs-co.com/post/service-tax-rate-of-digital-services-tax-amendment-order-2024/",
+                  "pinpoint": "6% to 8% from 1 March 2024",
+                  "publisher": "CCS (secondary)"
+                },
+                {
+                  "title": "Service Tax (Amendment) Orders 2024",
+                  "instrument": "KPMG summary of the four amendment orders in operation on 1 March 2024",
+                  "url": "https://assets.kpmg.com/content/dam/kpmg/my/pdf/service-tax-amendment-orders.pdf",
+                  "pinpoint": "Digital services by foreign registered persons: 8% from 1 March 2024; 6% stays on payments received before that date",
+                  "publisher": "KPMG Malaysia (secondary)"
+                }
+              ],
+              "successor_of": "my-service-tax-digital-6",
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in two secondary summaries. The amendment order was not opened."
+              },
+              "notes": "A payment received before 1 March 2024 for a service provided on or after it stays at 6%."
+            }
+          ]
         }
       ],
       "local_name": "Cukai Perkhidmatan",
-      "notes": "Separate tax id from sales tax. SST is not an input-credit VAT. Imported taxable services have been in scope from 1 January 2019 per the MySST Background page (not encoded as a separate treatment)."
+      "notes": "Separate tax id from sales tax. SST is not an input-credit VAT. Imported taxable services other than digital services have been in scope from 1 January 2019 per the MySST Background page and are not encoded as a separate treatment."
     },
     {
       "id": "sales-tax",
@@ -405,6 +892,59 @@
           "semantic_code": "standard",
           "rates": [
             {
+              "id": "my-sales-tax-standard-10-2018",
+              "effective_from": "2018-09-01",
+              "effective_from_bound": "exact",
+              "effective_to": "2022-05-31",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10"
+              },
+              "legal_citations": [
+                {
+                  "title": "Sales Tax (Rates of Tax) Order 2018",
+                  "instrument": "P.U. (A) 221/2018",
+                  "instrument_id": "pua-221-2018",
+                  "url": "https://mysst.customs.gov.my/wp-content/uploads/2025/03/Sales-Tax-Rates-Of-Tax-Order-2018.pdf",
+                  "pinpoint": "In operation 1 September 2018; para 2(1) ten per cent; para 2(2)(a) First Schedule five per cent; para 2(2)(b) Second Schedule specific rates",
+                  "publisher": "Federal Government Gazette / AGC"
+                }
+              ],
+              "superseded_by": "my-sales-tax-standard-10-2022",
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              },
+              "notes": "All goods except goods in s 35 exemption orders, non-commercial baggage, First Schedule goods (5%) and Second Schedule goods (specific rates)."
+            },
+            {
+              "id": "my-sales-tax-standard-10-2022",
+              "effective_from": "2022-06-01",
+              "effective_from_bound": "exact",
+              "effective_to": "2025-06-30",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10"
+              },
+              "legal_citations": [
+                {
+                  "title": "Sales Tax (Rates of Tax) Order 2022",
+                  "instrument": "P.U. (A) 176/2022",
+                  "instrument_id": "pua-176-2022",
+                  "url": "https://mysst.customs.gov.my/wp-content/uploads/2025/03/Sales-Tax-Rates-Of-Tax-Order-2022_PUA176.pdf",
+                  "pinpoint": "In operation 1 June 2022; para 2(1) ten per cent; para 2(2)(a) First Schedule five per cent; revokes P.U.(A) 221/2018",
+                  "publisher": "Federal Government Gazette / AGC"
+                }
+              ],
+              "successor_of": "my-sales-tax-standard-10-2018",
+              "superseded_by": "my-sales-tax-standard-10",
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              },
+              "notes": "Same rate and structure under a new order."
+            },
+            {
               "id": "my-sales-tax-standard-10",
               "effective_from": "2025-07-01",
               "effective_from_bound": "exact",
@@ -416,16 +956,26 @@
                 {
                   "title": "Perintah Cukai Jualan (Kadar Cukai Jualan) 2025 / Sales Tax (Rate of Sales Tax) Order 2025",
                   "instrument": "P.U. (A) 170/2025, made under s 10(2) Sales Tax Act 2018 [Act 806]",
+                  "instrument_id": "pua-170-2025",
                   "url": "https://mysst.customs.gov.my/wp-content/uploads/2025/07/1-PUA-170_2025.pdf",
                   "pinpoint": "para 1(2) in force 1 Julai 2025; para 2(1) sepuluh peratus on all taxable goods except s 35 exemption orders & non-commercial baggage; para 2(3)(a) Jadual Pertama lima peratus; 2(3)(b) Jadual Kedua specific rates",
+                  "publisher": "Federal Government Gazette / AGC"
+                },
+                {
+                  "title": "Sales Tax (Rate of Sales Tax) (Amendment) Order 2025",
+                  "instrument": "P.U. (A) 199/2025, amending P.U. (A) 170/2025",
+                  "instrument_id": "pua-199-2025",
+                  "url": "https://mysst.customs.gov.my/wp-content/uploads/2025/07/2-PUA-199.2025.pdf",
+                  "pinpoint": "In operation 1 July 2025; replaces para 3(2) and (3) and amends the First Schedule, for example removes 0804.10.00 00, 0808.10.00 00 and heading 86.09 and adds heading 70.07",
                   "publisher": "Federal Government Gazette / AGC"
                 }
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
-              "notes": "Ten per cent on all taxable goods except goods in s 35 exemption orders, non-commercial baggage, First Schedule (5%), and Second Schedule (specific rates)."
+              "notes": "Ten per cent on all taxable goods except goods in s 35 exemption orders, non-commercial baggage, First Schedule (5%), and Second Schedule (specific rates).",
+              "successor_of": "my-sales-tax-standard-10-2022"
             }
           ],
           "local_name": "Cukai Jualan (kadar umum)",
@@ -434,13 +984,66 @@
           "collection": {
             "method": "invoice"
           },
-          "notes": "The widely published 10% rate from the 1 September 2018 SST restart is not encoded: the 2018 Rate Order text and P.U. number were not opened in the source research. This version starts on the verified commencement of P.U.(A) 170/2025."
+          "notes": "10% since the 1 September 2018 start of sales tax, under three rate orders. The Second Schedule rates per litre or kilogram for petroleum goods are not encoded."
         },
         {
           "id": "my-sales-tax-reduced",
           "name": "Reduced sales tax (5%)",
           "semantic_code": "reduced",
           "rates": [
+            {
+              "id": "my-sales-tax-reduced-5-2018",
+              "effective_from": "2018-09-01",
+              "effective_from_bound": "exact",
+              "effective_to": "2022-05-31",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.05"
+              },
+              "legal_citations": [
+                {
+                  "title": "Sales Tax (Rates of Tax) Order 2018",
+                  "instrument": "P.U. (A) 221/2018",
+                  "instrument_id": "pua-221-2018",
+                  "url": "https://mysst.customs.gov.my/wp-content/uploads/2025/03/Sales-Tax-Rates-Of-Tax-Order-2018.pdf",
+                  "pinpoint": "In operation 1 September 2018; para 2(1) ten per cent; para 2(2)(a) First Schedule five per cent; para 2(2)(b) Second Schedule specific rates",
+                  "publisher": "Federal Government Gazette / AGC"
+                }
+              ],
+              "superseded_by": "my-sales-tax-reduced-5-2022",
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              },
+              "notes": "Goods in the First Schedule of P.U.(A) 221/2018. Amendments of 2018 and 2019 to that list were not opened."
+            },
+            {
+              "id": "my-sales-tax-reduced-5-2022",
+              "effective_from": "2022-06-01",
+              "effective_from_bound": "exact",
+              "effective_to": "2025-06-30",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.05"
+              },
+              "legal_citations": [
+                {
+                  "title": "Sales Tax (Rates of Tax) Order 2022",
+                  "instrument": "P.U. (A) 176/2022",
+                  "instrument_id": "pua-176-2022",
+                  "url": "https://mysst.customs.gov.my/wp-content/uploads/2025/03/Sales-Tax-Rates-Of-Tax-Order-2022_PUA176.pdf",
+                  "pinpoint": "In operation 1 June 2022; para 2(1) ten per cent; para 2(2)(a) First Schedule five per cent; revokes P.U.(A) 221/2018",
+                  "publisher": "Federal Government Gazette / AGC"
+                }
+              ],
+              "successor_of": "my-sales-tax-reduced-5-2018",
+              "superseded_by": "my-sales-tax-reduced-5",
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              },
+              "notes": "Goods in the First Schedule of P.U.(A) 176/2022."
+            },
             {
               "id": "my-sales-tax-reduced-5",
               "effective_from": "2025-07-01",
@@ -453,16 +1056,69 @@
                 {
                   "title": "Perintah Cukai Jualan (Kadar Cukai Jualan) 2025 / Sales Tax (Rate of Sales Tax) Order 2025",
                   "instrument": "P.U. (A) 170/2025, made under s 10(2) Sales Tax Act 2018 [Act 806]",
+                  "instrument_id": "pua-170-2025",
                   "url": "https://mysst.customs.gov.my/wp-content/uploads/2025/07/1-PUA-170_2025.pdf",
                   "pinpoint": "para 1(2) in force 1 Julai 2025; para 2(1) sepuluh peratus on all taxable goods except s 35 exemption orders & non-commercial baggage; para 2(3)(a) Jadual Pertama lima peratus; 2(3)(b) Jadual Kedua specific rates",
+                  "publisher": "Federal Government Gazette / AGC"
+                },
+                {
+                  "title": "Sales Tax (Rate of Sales Tax) (Amendment) Order 2025",
+                  "instrument": "P.U. (A) 199/2025, amending P.U. (A) 170/2025",
+                  "instrument_id": "pua-199-2025",
+                  "url": "https://mysst.customs.gov.my/wp-content/uploads/2025/07/2-PUA-199.2025.pdf",
+                  "pinpoint": "In operation 1 July 2025; replaces para 3(2) and (3) and amends the First Schedule, for example removes 0804.10.00 00, 0808.10.00 00 and heading 86.09 and adds heading 70.07",
                   "publisher": "Federal Government Gazette / AGC"
                 }
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
-              "notes": "Goods in the First Schedule of P.U.(A) 170/2025."
+              "notes": "Goods in the First Schedule of P.U.(A) 170/2025, as amended from the same day by P.U.(A) 199/2025.",
+              "successor_of": "my-sales-tax-reduced-5-2022",
+              "superseded_by": "my-sales-tax-reduced-5-2026",
+              "effective_to": "2026-07-31"
+            },
+            {
+              "id": "my-sales-tax-reduced-5-2026",
+              "effective_from": "2026-08-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.05"
+              },
+              "legal_citations": [
+                {
+                  "title": "Perintah Cukai Jualan (Kadar Cukai Jualan) 2025 / Sales Tax (Rate of Sales Tax) Order 2025",
+                  "instrument": "P.U. (A) 170/2025, made under s 10(2) Sales Tax Act 2018 [Act 806]",
+                  "instrument_id": "pua-170-2025",
+                  "url": "https://mysst.customs.gov.my/wp-content/uploads/2025/07/1-PUA-170_2025.pdf",
+                  "pinpoint": "para 1(2) in force 1 Julai 2025; para 2(1) sepuluh peratus on all taxable goods except s 35 exemption orders & non-commercial baggage; para 2(3)(a) Jadual Pertama lima peratus; 2(3)(b) Jadual Kedua specific rates",
+                  "publisher": "Federal Government Gazette / AGC"
+                },
+                {
+                  "title": "Sales Tax (Rate of Sales Tax) (Amendment) Order 2026",
+                  "instrument": "P.U. (A) 281/2026, amending P.U. (A) 170/2025",
+                  "instrument_id": "pua-281-2026",
+                  "url": "https://pub-359af8e1f79c472292a7e44ec60f3027.r2.dev/SST%20Orders/PUA%20281%20PERINTAH%20CUKAI%20JUALAN%20(KADAR%20CUKAI%20JUALAN)%20(PINDAAN)%202026.pdf",
+                  "pinpoint": "In operation 1 August 2026; deletes headings 89.01, 89.05, 89.06, 89.07 and 89.08 from the First Schedule",
+                  "publisher": "Federal Government Gazette / AGC"
+                },
+                {
+                  "title": "Sales Tax (Goods Exempted from Sales Tax) (Amendment) Order 2026",
+                  "instrument": "P.U. (A) 276/2026, amending P.U. (A) 171/2025",
+                  "instrument_id": "pua-276-2026",
+                  "url": "https://pub-359af8e1f79c472292a7e44ec60f3027.r2.dev/SST%20Orders/PUA%20276%20PERINTAH%20CUKAI%20JUALAN%20(ORANG%20YANG%20DIKECUALIKAN).pdf",
+                  "pinpoint": "In operation 1 August 2026; adds vessels of headings 89.01, 89.04, 89.05, 89.06, 89.07 and 89.08 to the exempt goods and replaces heading 89.03",
+                  "publisher": "Federal Government Gazette / AGC"
+                }
+              ],
+              "successor_of": "my-sales-tax-reduced-5",
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              },
+              "notes": "Vessels of headings 89.01, 89.05, 89.06, 89.07 and 89.08 leave the 5% list. On the same day P.U.(A) 276/2026 adds vessels of those headings to the exempt goods; the two lists were compared by heading, not line by line."
             }
           ],
           "local_name": "Cukai Jualan (Jadual Pertama)",
@@ -471,7 +1127,70 @@
           "collection": {
             "method": "invoice"
           },
-          "notes": "The 2018 5% band is omitted for the same reason as the 2018 10% band: the 2018 Rate Order was not opened."
+          "notes": "The rate has been 5% since 1 September 2018. The versions follow the lists of goods. The lists themselves are not copied here."
+        },
+        {
+          "id": "my-sales-tax-low-value-goods",
+          "name": "Sales tax on low value goods sold from abroad (10%)",
+          "local_name": "Cukai Jualan (barang bernilai rendah)",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_creditable",
+          "collection": {
+            "method": "invoice"
+          },
+          "parameters": [
+            {
+              "id": "my-lvg-price-limit",
+              "name": "Highest sale price of a low value good",
+              "value": "500",
+              "unit": "MYR",
+              "effective_from": "2024-01-01",
+              "legal_citations": [
+                {
+                  "title": "Sales Tax (Determination of Low Value Goods) Order 2023",
+                  "instrument": "P.U. (A) 403/2023",
+                  "instrument_id": "pua-403-2023",
+                  "url": "https://mysst.customs.gov.my/wp-content/uploads/2025/03/Perintah-Cukai-Jualan-Penentuan-Barang-Bernilai-Rendah-2023.pdf",
+                  "pinpoint": "In operation 1 January 2024; para 2(1): sold at not more than RM500 and brought in by land, sea or air; the Schedule lists the goods left out",
+                  "publisher": "Federal Government Gazette / AGC"
+                }
+              ]
+            }
+          ],
+          "rates": [
+            {
+              "id": "my-sales-tax-low-value-goods-10",
+              "effective_from": "2024-01-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10"
+              },
+              "legal_citations": [
+                {
+                  "title": "Sales Tax (Rate of Tax for Low Value Goods) Order 2023",
+                  "instrument": "P.U. (A) 404/2023",
+                  "instrument_id": "pua-404-2023",
+                  "url": "https://mysst.customs.gov.my/wp-content/uploads/2025/03/Perintah-Cukai-Jualan-Kadar-Cukai-Bagi-Barang-Bernilai-Rendah-2023.pdf",
+                  "pinpoint": "In operation 1 January 2024; para 2: ten per cent",
+                  "publisher": "Federal Government Gazette / AGC"
+                },
+                {
+                  "title": "Sales Tax (Determination of Low Value Goods) Order 2023",
+                  "instrument": "P.U. (A) 403/2023",
+                  "instrument_id": "pua-403-2023",
+                  "url": "https://mysst.customs.gov.my/wp-content/uploads/2025/03/Perintah-Cukai-Jualan-Penentuan-Barang-Bernilai-Rendah-2023.pdf",
+                  "pinpoint": "In operation 1 January 2024; para 2(1): sold at not more than RM500 and brought in by land, sea or air; the Schedule lists the goods left out",
+                  "publisher": "Federal Government Gazette / AGC"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              }
+            }
+          ]
         }
       ],
       "local_name": "Cukai Jualan",
@@ -532,6 +1251,165 @@
           "semantic_code": "reduced",
           "rates": [
             {
+              "id": "my-cit-msme-ya2016",
+              "effective_from": "2016-01-01",
+              "effective_from_bound": "exact",
+              "effective_to": "2016-12-31",
+              "rate": {
+                "kind": "schedule",
+                "bracket_method": "marginal",
+                "brackets": [
+                  {
+                    "label": "First RM500,000",
+                    "over": "0",
+                    "up_to": "500000",
+                    "rate": "0.19"
+                  },
+                  {
+                    "label": "Chargeable income exceeding RM500,000",
+                    "over": "500000",
+                    "rate": "0.24"
+                  }
+                ],
+                "notes": "Paid-up ordinary capital not more than RM2.5 million at the start of the basis period."
+              },
+              "legal_citations": [
+                {
+                  "title": "Tax Rate of Company",
+                  "instrument": "LHDN webpage",
+                  "url": "https://www.hasil.gov.my/en/syarikat/kadar-cukai-syarikat/",
+                  "pinpoint": "Table for YA 2016",
+                  "publisher": "LHDN"
+                }
+              ],
+              "superseded_by": "my-cit-msme-ya2017",
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              },
+              "notes": "YA 2016. The dates are the first and last day of the years of assessment."
+            },
+            {
+              "id": "my-cit-msme-ya2017",
+              "effective_from": "2017-01-01",
+              "effective_from_bound": "exact",
+              "effective_to": "2018-12-31",
+              "rate": {
+                "kind": "schedule",
+                "bracket_method": "marginal",
+                "brackets": [
+                  {
+                    "label": "First RM500,000",
+                    "over": "0",
+                    "up_to": "500000",
+                    "rate": "0.18"
+                  },
+                  {
+                    "label": "Chargeable income exceeding RM500,000",
+                    "over": "500000",
+                    "rate": "0.24"
+                  }
+                ],
+                "notes": "Paid-up ordinary capital not more than RM2.5 million at the start of the basis period."
+              },
+              "legal_citations": [
+                {
+                  "title": "Tax Rate of Company",
+                  "instrument": "LHDN webpage",
+                  "url": "https://www.hasil.gov.my/en/syarikat/kadar-cukai-syarikat/",
+                  "pinpoint": "Table for YA 2017 and 2018",
+                  "publisher": "LHDN"
+                }
+              ],
+              "successor_of": "my-cit-msme-ya2016",
+              "superseded_by": "my-cit-msme-ya2019",
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              },
+              "notes": "YA 2017 and 2018. The dates are the first and last day of the years of assessment."
+            },
+            {
+              "id": "my-cit-msme-ya2019",
+              "effective_from": "2019-01-01",
+              "effective_from_bound": "exact",
+              "effective_to": "2019-12-31",
+              "rate": {
+                "kind": "schedule",
+                "bracket_method": "marginal",
+                "brackets": [
+                  {
+                    "label": "First RM500,000",
+                    "over": "0",
+                    "up_to": "500000",
+                    "rate": "0.17"
+                  },
+                  {
+                    "label": "Chargeable income exceeding RM500,000",
+                    "over": "500000",
+                    "rate": "0.24"
+                  }
+                ],
+                "notes": "Paid-up ordinary capital not more than RM2.5 million at the start of the basis period."
+              },
+              "legal_citations": [
+                {
+                  "title": "Tax Rate of Company",
+                  "instrument": "LHDN webpage",
+                  "url": "https://www.hasil.gov.my/en/syarikat/kadar-cukai-syarikat/",
+                  "pinpoint": "Table for YA 2019",
+                  "publisher": "LHDN"
+                }
+              ],
+              "successor_of": "my-cit-msme-ya2017",
+              "superseded_by": "my-cit-msme-ya2020",
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              },
+              "notes": "YA 2019. The dates are the first and last day of the years of assessment."
+            },
+            {
+              "id": "my-cit-msme-ya2020",
+              "effective_from": "2020-01-01",
+              "effective_from_bound": "exact",
+              "effective_to": "2022-12-31",
+              "rate": {
+                "kind": "schedule",
+                "bracket_method": "marginal",
+                "brackets": [
+                  {
+                    "label": "First RM600,000",
+                    "over": "0",
+                    "up_to": "600000",
+                    "rate": "0.17"
+                  },
+                  {
+                    "label": "Chargeable income exceeding RM600,000",
+                    "over": "600000",
+                    "rate": "0.24"
+                  }
+                ],
+                "notes": "Paid-up ordinary capital not more than RM2.5 million at the start of the basis period. Gross business income not more than RM50 million."
+              },
+              "legal_citations": [
+                {
+                  "title": "Tax Rate of Company",
+                  "instrument": "LHDN webpage",
+                  "url": "https://www.hasil.gov.my/en/syarikat/kadar-cukai-syarikat/",
+                  "pinpoint": "Table for YA 2020 to 2022",
+                  "publisher": "LHDN"
+                }
+              ],
+              "successor_of": "my-cit-msme-ya2019",
+              "superseded_by": "my-cit-msme-ya2023",
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              },
+              "notes": "YA 2020 to 2022. The dates are the first and last day of the years of assessment."
+            },
+            {
               "id": "my-cit-msme-ya2023",
               "effective_from": "2023-01-01",
               "effective_from_bound": "exact",
@@ -579,7 +1457,8 @@
                 "status": "verified",
                 "reviewed_on": "2026-11-13"
               },
-              "notes": "YA 2023 onwards as stated on the LHDN YA 2023–2024 table. Earlier LHDN-page history (for example 17% on the first RM600,000 in YA 2020–2022) is not encoded as prior versions. Budget 2027 proposes 14% / 16% / 24% from YA 2027. Both Houses are reported to have passed the Finance Bill 2026, but royal assent and gazettement were not confirmed on 29 December 2026, so that step is not encoded."
+              "notes": "YA 2023 onwards as stated on the LHDN YA 2023–2024 table. The LHDN company return guidebook for YA 2025 repeats the same bands. Budget 2027 proposes 14% / 16% / 24% from YA 2027. Both Houses are reported to have passed the Finance Bill 2026, but royal assent and gazettement were not confirmed on 29 December 2026, so that step is not encoded.",
+              "successor_of": "my-cit-msme-ya2020"
             }
           ],
           "chargeability": "charged",
@@ -595,6 +1474,86 @@
       "notes": "Administered by the Inland Revenue Board of Malaysia (LHDN / IRBM), https://www.hasil.gov.my."
     },
     {
+      "id": "cgt",
+      "name": "Capital Gains Tax on companies",
+      "kind": "income",
+      "treatments": [
+        {
+          "id": "my-cgt-net",
+          "name": "Capital gains tax on the gain (10%)",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "collection": {
+            "method": "self_assessment"
+          },
+          "rates": [
+            {
+              "id": "my-cgt-net-10",
+              "effective_from": "2024-03-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "chargeable income from the disposal"
+              },
+              "legal_citations": [
+                {
+                  "title": "Guidelines on Capital Gains Tax for Unlisted Shares",
+                  "instrument": "LHDN.AG.H.600-1/10/3 (21 September 2026), para 15; Income Tax Act 1967, Schedule 1 Part XXI",
+                  "url": "https://www.hasil.gov.my/wp-content/uploads/Guidelines-on-Capital-Gains-Tax-for-Unlisted-Shares.pdf",
+                  "pinpoint": "10% of chargeable income; takes effect from 1 March 2024",
+                  "publisher": "LHDN"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              },
+              "notes": "Disposals from 1 January to 29 February 2024 are exempt."
+            }
+          ]
+        },
+        {
+          "id": "my-cgt-gross-option",
+          "name": "Capital gains tax on the gross price, by choice, for assets acquired before 2024 (2%)",
+          "semantic_code": "reduced",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "collection": {
+            "method": "self_assessment"
+          },
+          "rates": [
+            {
+              "id": "my-cgt-gross-option-2",
+              "effective_from": "2024-03-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.02",
+                "base_formula": "gross disposal price"
+              },
+              "legal_citations": [
+                {
+                  "title": "Guidelines on Capital Gains Tax for Unlisted Shares",
+                  "instrument": "LHDN.AG.H.600-1/10/3 (21 September 2026), para 15; Income Tax Act 1967, Schedule 1 Part XXI",
+                  "url": "https://www.hasil.gov.my/wp-content/uploads/Guidelines-on-Capital-Gains-Tax-for-Unlisted-Shares.pdf",
+                  "pinpoint": "Acquired before 1 January 2024: choice between 10% of chargeable income and 2% of the gross disposal price",
+                  "publisher": "LHDN"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              },
+              "notes": "Disposals from 1 January to 29 February 2024 are exempt."
+            }
+          ]
+        }
+      ],
+      "notes": "Charged under the Income Tax Act 1967 on companies, limited liability partnerships, trust bodies and co-operative societies. Read in the guideline for unlisted shares; rules for other assets, exemptions and foreign assets are not encoded."
+    },
+    {
       "id": "wht",
       "name": "Withholding tax on payments to non-residents",
       "kind": "withholding",
@@ -606,7 +1565,7 @@
           "rates": [
             {
               "id": "my-wht-interest-15",
-              "effective_from": "2026-11-13",
+              "effective_from": "2020-01-01",
               "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
@@ -618,16 +1577,23 @@
                   "instrument": "LHDN webpage (WHT rates table); ITA 1967 ss 109, 109A, 109B, 109F, Sch 1",
                   "url": "https://www.hasil.gov.my/en/perundangan/cukai-pegangan/",
                   "publisher": "LHDN"
+                },
+                {
+                  "title": "Explanatory Notes for Form P, Year of Assessment 2020",
+                  "instrument": "LHDN explanatory notes, YA 2020",
+                  "url": "https://www.hasil.gov.my/wp-content/uploads/ExplanatoryNotes_P2020_2.pdf",
+                  "pinpoint": "s 109: interest, 15% of gross amount",
+                  "publisher": "LHDN"
                 }
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
-              "notes": "s 109, Sch 1 Part II; form CP37. Legal commencement of the 15% figure was not pinned on the fetched page."
+              "notes": "s 109, Sch 1 Part II; form CP37. In force by YA 2020, the earliest dated LHDN text read."
             }
           ],
-          "chargeability": "withheld",
+          "chargeability": "final_withheld",
           "input_credit": "not_applicable",
           "collection": {
             "method": "withholding"
@@ -640,7 +1606,7 @@
           "rates": [
             {
               "id": "my-wht-royalty-10",
-              "effective_from": "2026-11-13",
+              "effective_from": "2020-01-01",
               "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
@@ -652,16 +1618,23 @@
                   "instrument": "LHDN webpage (WHT rates table); ITA 1967 ss 109, 109A, 109B, 109F, Sch 1",
                   "url": "https://www.hasil.gov.my/en/perundangan/cukai-pegangan/",
                   "publisher": "LHDN"
+                },
+                {
+                  "title": "Explanatory Notes for Form P, Year of Assessment 2020",
+                  "instrument": "LHDN explanatory notes, YA 2020",
+                  "url": "https://www.hasil.gov.my/wp-content/uploads/ExplanatoryNotes_P2020_2.pdf",
+                  "pinpoint": "s 109: royalty, 10% of gross amount",
+                  "publisher": "LHDN"
                 }
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
-              "notes": "s 109, Sch 1 Part II; form CP37. Legal commencement was not pinned on the fetched page."
+              "notes": "s 109, Sch 1 Part II; form CP37. In force by YA 2020, the earliest dated LHDN text read."
             }
           ],
-          "chargeability": "withheld",
+          "chargeability": "final_withheld",
           "input_credit": "not_applicable",
           "collection": {
             "method": "withholding"
@@ -674,7 +1647,7 @@
           "rates": [
             {
               "id": "my-wht-109b-10",
-              "effective_from": "2026-11-13",
+              "effective_from": "2014-01-23",
               "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
@@ -686,16 +1659,23 @@
                   "instrument": "LHDN webpage (WHT rates table); ITA 1967 ss 109, 109A, 109B, 109F, Sch 1",
                   "url": "https://www.hasil.gov.my/en/perundangan/cukai-pegangan/",
                   "publisher": "LHDN"
+                },
+                {
+                  "title": "Public Ruling No. 1/2014: Withholding Tax on Special Classes of Income",
+                  "instrument": "LHDN Public Ruling No. 1/2014 (23 January 2014), para 14.1",
+                  "url": "https://www.hasil.gov.my/wp-content/uploads/PR_1_2014.pdf",
+                  "pinpoint": "10% on the gross amount",
+                  "publisher": "LHDN"
                 }
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
-              "notes": "Special classes of income under s 4A: technical or management services, use of movable property or rental, and similar. s 109B, Sch 1 Part V; form CP37D. Legal commencement was not pinned on the fetched page."
+              "notes": "Special classes of income under s 4A: technical or management services, use of movable property or rental, and similar. s 109B, Sch 1 Part V; form CP37D. In force by the date of the first public ruling, 23 January 2014. Services performed outside Malaysia are exempt from 6 September 2017 (P.U.(A) 323/2017, as described in Public Ruling 11/2018)."
             }
           ],
-          "chargeability": "withheld",
+          "chargeability": "final_withheld",
           "input_credit": "not_applicable",
           "collection": {
             "method": "withholding"
@@ -708,7 +1688,7 @@
           "rates": [
             {
               "id": "my-wht-entertainer-15",
-              "effective_from": "2026-11-13",
+              "effective_from": "2020-01-01",
               "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
@@ -720,13 +1700,20 @@
                   "instrument": "LHDN webpage (WHT rates table); ITA 1967 ss 109, 109A, 109B, 109F, Sch 1",
                   "url": "https://www.hasil.gov.my/en/perundangan/cukai-pegangan/",
                   "publisher": "LHDN"
+                },
+                {
+                  "title": "Explanatory Notes for Form P, Year of Assessment 2020",
+                  "instrument": "LHDN explanatory notes, YA 2020",
+                  "url": "https://www.hasil.gov.my/wp-content/uploads/ExplanatoryNotes_P2020_2.pdf",
+                  "pinpoint": "s 109A: 15% of gross amount",
+                  "publisher": "LHDN"
                 }
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
-              "notes": "s 109A, Sch 1 Part II; form CP154. Legal commencement was not pinned on the fetched page."
+              "notes": "s 109A, Sch 1 Part II; form CP154. In force by YA 2020, the earliest dated LHDN text read."
             }
           ],
           "chargeability": "withheld",
@@ -742,7 +1729,7 @@
           "rates": [
             {
               "id": "my-wht-109f-10",
-              "effective_from": "2026-11-13",
+              "effective_from": "2020-01-01",
               "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
@@ -754,23 +1741,193 @@
                   "instrument": "LHDN webpage (WHT rates table); ITA 1967 ss 109, 109A, 109B, 109F, Sch 1",
                   "url": "https://www.hasil.gov.my/en/perundangan/cukai-pegangan/",
                   "publisher": "LHDN"
+                },
+                {
+                  "title": "Explanatory Notes for Form P, Year of Assessment 2020",
+                  "instrument": "LHDN explanatory notes, YA 2020",
+                  "url": "https://www.hasil.gov.my/wp-content/uploads/ExplanatoryNotes_P2020_2.pdf",
+                  "pinpoint": "s 109F: 10% of gross amount",
+                  "publisher": "LHDN"
                 }
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
-              "notes": "s 109F, Sch 1 Part XIII; form CP37F. Legal commencement was not pinned on the fetched page."
+              "notes": "s 109F, Sch 1 Part XIII; form CP37F. In force by YA 2020, the earliest dated LHDN text read."
             }
           ],
-          "chargeability": "withheld",
+          "chargeability": "final_withheld",
           "input_credit": "not_applicable",
           "collection": {
             "method": "withholding"
           }
+        },
+        {
+          "id": "my-wht-107a-contractor",
+          "name": "Withholding on contract payments, for the contractor's tax (s 107A(1)(a))",
+          "semantic_code": "withholding",
+          "chargeability": "withheld",
+          "input_credit": "not_applicable",
+          "collection": {
+            "method": "withholding"
+          },
+          "rates": [
+            {
+              "id": "my-wht-107a-contractor-10",
+              "effective_from": "2020-01-01",
+              "effective_from_bound": "in_force_by",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "service part of the contract payment"
+              },
+              "legal_citations": [
+                {
+                  "title": "Withholding Tax",
+                  "instrument": "LHDN webpage (WHT rates table), last updated 5 October 2026",
+                  "url": "https://www.hasil.gov.my/en/perundangan/cukai-pegangan/",
+                  "pinpoint": "107A: 10%",
+                  "publisher": "LHDN"
+                },
+                {
+                  "title": "Explanatory Notes for Form P, Year of Assessment 2020",
+                  "instrument": "LHDN explanatory notes, YA 2020",
+                  "url": "https://www.hasil.gov.my/wp-content/uploads/ExplanatoryNotes_P2020_2.pdf",
+                  "pinpoint": "s 107A(1)(a): 10% of gross amount",
+                  "publisher": "LHDN"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              },
+              "notes": "In force by YA 2020, the earliest dated LHDN text read. Form CP37A."
+            }
+          ]
+        },
+        {
+          "id": "my-wht-107a-employees",
+          "name": "Withholding on contract payments, for the contractor's employees (s 107A(1)(b))",
+          "semantic_code": "withholding",
+          "chargeability": "withheld",
+          "input_credit": "not_applicable",
+          "collection": {
+            "method": "withholding"
+          },
+          "rates": [
+            {
+              "id": "my-wht-107a-employees-3",
+              "effective_from": "2020-01-01",
+              "effective_from_bound": "in_force_by",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.03",
+                "base_formula": "service part of the contract payment"
+              },
+              "legal_citations": [
+                {
+                  "title": "Withholding Tax",
+                  "instrument": "LHDN webpage (WHT rates table), last updated 5 October 2026",
+                  "url": "https://www.hasil.gov.my/en/perundangan/cukai-pegangan/",
+                  "pinpoint": "107A: 3%",
+                  "publisher": "LHDN"
+                },
+                {
+                  "title": "Explanatory Notes for Form P, Year of Assessment 2020",
+                  "instrument": "LHDN explanatory notes, YA 2020",
+                  "url": "https://www.hasil.gov.my/wp-content/uploads/ExplanatoryNotes_P2020_2.pdf",
+                  "pinpoint": "s 107A(1)(b): 3% of gross amount",
+                  "publisher": "LHDN"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              },
+              "notes": "In force by YA 2020, the earliest dated LHDN text read. Form CP37A."
+            }
+          ]
+        },
+        {
+          "id": "my-wht-reit-company",
+          "name": "Final tax on REIT distributions to a non-resident company (s 109D)",
+          "semantic_code": "final",
+          "chargeability": "final_withheld",
+          "input_credit": "not_applicable",
+          "collection": {
+            "method": "withholding"
+          },
+          "rates": [
+            {
+              "id": "my-wht-reit-company-24",
+              "effective_from": "2016-01-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.24"
+              },
+              "legal_citations": [
+                {
+                  "title": "Practice Note No. 2/2026: Tax Treatment for Unit Holders of REIT / PTF for YA 2026 and Subsequent Years of Assessment",
+                  "instrument": "LHDN Practice Note No. 2/2026 (18 March 2026)",
+                  "url": "https://www.hasil.gov.my/wp-content/uploads/practice-note-no2-2026-tax-treatment-for-unit-holders-of-reit-ptf-for-ya-2026-and-subsequent-years-of-assessement.pdf",
+                  "pinpoint": "Non-resident company: 24% final tax from YA 2016, unchanged from YA 2026",
+                  "publisher": "LHDN"
+                },
+                {
+                  "title": "Withholding Tax",
+                  "instrument": "LHDN webpage (WHT rates table), last updated 5 October 2026",
+                  "url": "https://www.hasil.gov.my/en/perundangan/cukai-pegangan/",
+                  "pinpoint": "109D: non-resident company 24%",
+                  "publisher": "LHDN"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              }
+            }
+          ]
+        },
+        {
+          "id": "my-wht-reit-other",
+          "name": "Final tax on REIT distributions to other holders (s 109D, YA 2020 to 2025)",
+          "semantic_code": "final",
+          "chargeability": "final_withheld",
+          "input_credit": "not_applicable",
+          "collection": {
+            "method": "withholding"
+          },
+          "rates": [
+            {
+              "id": "my-wht-reit-other-10",
+              "effective_from": "2020-01-01",
+              "effective_from_bound": "in_force_by",
+              "effective_to": "2025-12-31",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10"
+              },
+              "legal_citations": [
+                {
+                  "title": "Practice Note No. 2/2026: Tax Treatment for Unit Holders of REIT / PTF for YA 2026 and Subsequent Years of Assessment",
+                  "instrument": "LHDN Practice Note No. 2/2026 (18 March 2026)",
+                  "url": "https://www.hasil.gov.my/wp-content/uploads/practice-note-no2-2026-tax-treatment-for-unit-holders-of-reit-ptf-for-ya-2026-and-subsequent-years-of-assessement.pdf",
+                  "pinpoint": "10% final tax for YA 2020 to 2025; ceases to have effect from YA 2026",
+                  "publisher": "LHDN"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              },
+              "notes": "The practice note shows 10% for YA 2020 to 2025. Earlier years were not read. The LHDN rates table still printed 10% on 5 October 2026; the practice note is the later rule for YA 2026."
+            }
+          ]
         }
       ],
-      "notes": "Rates copied from the LHDN withholding-tax page, reviewed on 2026-11-13. DTA rates may be lower and are not encoded. Section 107A (contract payments to non-residents, 10% plus 3% on the same page) is not encoded yet."
+      "notes": "Rates copied from the LHDN withholding-tax page, first reviewed on 2026-11-13 and checked again on 2026-12-30. LHDN describes the tax under ss 109, 109B, 109D and 109F as final. DTA rates may be lower and are not encoded. An in_force_by start is the earliest dated official reading, not the start of the rate: an empty result before it does not mean that no tax was withheld."
     }
   ],
   "maintainer": {
