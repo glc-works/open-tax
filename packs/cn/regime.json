@@ -31,6 +31,20 @@
       }
     },
     {
+      "id": "vat-regulations-2025",
+      "instrument": "中华人民共和国增值税法实施条例（国务院令第826号）",
+      "title": "Implementation Regulations of the Value-Added Tax Law",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2026-01-01",
+      "source_url": "https://www.gov.cn/zhengce/content/202512/content_7053149.htm",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the text of the instrument."
+      }
+    },
+    {
       "id": "vat-regulations-1993",
       "instrument": "中华人民共和国增值税暂行条例（国务院令第134号，第538号修订）",
       "title": "Provisional Regulations on Value-Added Tax",
@@ -207,19 +221,19 @@
     {
       "semantic_code": "reduced",
       "treatment_id": "cn-vat-simplified-3",
-      "rule": "Use for the 3% collection rate: small-scale taxpayers on supplies outside the 1% relief, and general taxpayers that elect the simplified method for a supply on the 3% list. Do not use it for a general-method band.",
+      "rule": "Use for the 3% collection rate: small-scale taxpayers on supplies outside the 1% relief, and general taxpayers that elect the simplified method for a supply on the 3% list. Do not use it for a general-method band. Small-scale taxpayers below the sales limits in the parameters are exempt. Property: small-scale taxpayers were at 5% from 1 May 2016 to 31 December 2025 (cn-vat-simplified-5) and are here from 1 January 2026.",
       "local_name": "简易计税征收率"
     },
     {
       "semantic_code": "reduced",
       "treatment_id": "cn-vat-small-scale-1",
-      "rule": "Use for supplies of small-scale taxpayers that would be at the 3% collection rate. From 1 January 2026 not for selling or leasing immovable property or transferring land-use rights.",
+      "rule": "Use for supplies of small-scale taxpayers that would be at the 3% collection rate. From 1 January 2026 not for selling or leasing immovable property or transferring land-use rights. Small-scale taxpayers below the sales limits in the parameters are exempt.",
       "local_name": "减按1%征收率"
     },
     {
       "semantic_code": "reduced",
       "treatment_id": "cn-vat-simplified-5",
-      "rule": "Use when a general taxpayer elects the simplified method for selling or leasing immovable property, or transferring land-use rights, acquired by 30 April 2016, for old property development projects, or for tolls on roads, bridges and locks begun by that date.",
+      "rule": "Use when a general taxpayer elects the simplified method for selling or leasing immovable property, or transferring land-use rights, acquired by 30 April 2016, for old property development projects, or for tolls on roads, bridges and locks begun by that date. From 1 May 2016 to 31 December 2025 use it also for small-scale taxpayers and individuals selling or leasing immovable property, whatever the date of acquisition. From 1 January 2026 use cn-vat-simplified-3 for them. Not for housing sold by individuals, which has its own rules.",
       "local_name": "5%征收率"
     },
     {
@@ -329,7 +343,7 @@
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
               "effective_to": "2019-03-31",
               "successor_of": "cn-vat-standard-17",
@@ -354,7 +368,7 @@
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
               "effective_to": "2025-12-31",
               "successor_of": "cn-vat-standard-16",
@@ -380,7 +394,7 @@
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
               "notes": "PRC Value-Added Tax Law Art. 10(1): 13% on sales of goods, processing/repair services, tangible movable property leasing, and imported goods. Same percentage as the 2019 announcement; new instrument from 1 January 2026, when the Provisional Regulations are repealed.",
               "successor_of": "cn-vat-standard-13"
@@ -464,7 +478,7 @@
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
               "effective_to": "2019-03-31",
               "successor_of": "cn-vat-reduced-11",
@@ -489,7 +503,7 @@
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
               "effective_to": "2025-12-31",
               "successor_of": "cn-vat-reduced-10",
@@ -670,6 +684,123 @@
           "id": "cn-vat-simplified-3",
           "name": "Simplified method, 3% collection rate",
           "semantic_code": "reduced",
+          "local_name": "增值税简易计税征收率3%",
+          "chargeability": "charged",
+          "input_credit": "not_creditable",
+          "collection": {
+            "method": "invoice"
+          },
+          "notes": "Collection rate under the simplified method. The seller cannot deduct input VAT on these supplies.",
+          "parameters": [
+            {
+              "id": "cn-vat-exempt-month-2023",
+              "name": "Highest monthly sales of a small-scale taxpayer that are exempt",
+              "value": "100000",
+              "unit": "CNY per month",
+              "effective_from": "2023-01-01",
+              "effective_to": "2025-12-31",
+              "legal_citations": [
+                {
+                  "title": "关于明确增值税小规模纳税人减免增值税等政策的公告",
+                  "instrument": "财政部 税务总局公告2023年第1号",
+                  "instrument_id": "mof-sta-2023-1",
+                  "url": "https://www.gov.cn/zhengce/zhengceku/202306/content_6884837.htm",
+                  "pinpoint": "一、对月销售额10万元以下（含本数）的增值税小规模纳税人，免征增值税",
+                  "publisher": "中国政府网"
+                },
+                {
+                  "title": "关于增值税小规模纳税人减免增值税政策的公告",
+                  "instrument": "财政部 税务总局公告2023年第19号",
+                  "instrument_id": "mof-sta-2023-19",
+                  "url": "https://www.gov.cn/zhengce/zhengceku/202308/content_6896287.htm",
+                  "pinpoint": "一、对月销售额10万元以下（含本数）的增值税小规模纳税人，免征增值税",
+                  "publisher": "中国政府网"
+                }
+              ],
+              "notes": "Sales of exactly this amount are exempt."
+            },
+            {
+              "id": "cn-vat-threshold-month",
+              "name": "VAT threshold for small-scale taxpayers, monthly filing",
+              "value": "100000",
+              "unit": "CNY per month",
+              "effective_from": "2026-01-01",
+              "effective_to": "2027-12-31",
+              "legal_citations": [
+                {
+                  "title": "关于增值税法施行后增值税优惠政策衔接事项的公告",
+                  "instrument": "财政部 税务总局公告2026年第10号",
+                  "instrument_id": "mof-sta-2026-10",
+                  "url": "https://www.mof.gov.cn/jrttts/202602/t20260203_3983175.htm",
+                  "pinpoint": "一（一）：自2026年1月1日至2027年12月31日，起征点为月销售额10万元、季度销售额30万元、每次（日）销售额1000元",
+                  "publisher": "财政部"
+                },
+                {
+                  "title": "中华人民共和国增值税法",
+                  "instrument": "中华人民共和国增值税法 第二十三条",
+                  "instrument_id": "vat-law-2024",
+                  "url": "https://www.gov.cn/yaowen/liebiao/202412/content_6994557.htm",
+                  "pinpoint": "第二十三条：未达到起征点的，免征增值税；达到起征点的，全额计算缴纳增值税",
+                  "publisher": "中国政府网 gov.cn"
+                }
+              ],
+              "notes": "Sales below this are exempt. At or above it all sales are taxed, not only the excess."
+            },
+            {
+              "id": "cn-vat-threshold-quarter",
+              "name": "VAT threshold for small-scale taxpayers, quarterly filing",
+              "value": "300000",
+              "unit": "CNY per quarter",
+              "effective_from": "2026-01-01",
+              "effective_to": "2027-12-31",
+              "legal_citations": [
+                {
+                  "title": "关于增值税法施行后增值税优惠政策衔接事项的公告",
+                  "instrument": "财政部 税务总局公告2026年第10号",
+                  "instrument_id": "mof-sta-2026-10",
+                  "url": "https://www.mof.gov.cn/jrttts/202602/t20260203_3983175.htm",
+                  "pinpoint": "一（一）：自2026年1月1日至2027年12月31日，起征点为月销售额10万元、季度销售额30万元、每次（日）销售额1000元",
+                  "publisher": "财政部"
+                },
+                {
+                  "title": "中华人民共和国增值税法",
+                  "instrument": "中华人民共和国增值税法 第二十三条",
+                  "instrument_id": "vat-law-2024",
+                  "url": "https://www.gov.cn/yaowen/liebiao/202412/content_6994557.htm",
+                  "pinpoint": "第二十三条：未达到起征点的，免征增值税；达到起征点的，全额计算缴纳增值税",
+                  "publisher": "中国政府网 gov.cn"
+                }
+              ],
+              "notes": "Sales below this are exempt. At or above it all sales are taxed, not only the excess."
+            },
+            {
+              "id": "cn-vat-threshold-transaction",
+              "name": "VAT threshold for small-scale taxpayers taxed per transaction",
+              "value": "1000",
+              "unit": "CNY per transaction or day",
+              "effective_from": "2026-01-01",
+              "effective_to": "2027-12-31",
+              "legal_citations": [
+                {
+                  "title": "关于增值税法施行后增值税优惠政策衔接事项的公告",
+                  "instrument": "财政部 税务总局公告2026年第10号",
+                  "instrument_id": "mof-sta-2026-10",
+                  "url": "https://www.mof.gov.cn/jrttts/202602/t20260203_3983175.htm",
+                  "pinpoint": "一（一）：自2026年1月1日至2027年12月31日，起征点为月销售额10万元、季度销售额30万元、每次（日）销售额1000元",
+                  "publisher": "财政部"
+                },
+                {
+                  "title": "中华人民共和国增值税法",
+                  "instrument": "中华人民共和国增值税法 第二十三条",
+                  "instrument_id": "vat-law-2024",
+                  "url": "https://www.gov.cn/yaowen/liebiao/202412/content_6994557.htm",
+                  "pinpoint": "第二十三条：未达到起征点的，免征增值税；达到起征点的，全额计算缴纳增值税",
+                  "publisher": "中国政府网 gov.cn"
+                }
+              ],
+              "notes": "Sales below this are exempt. At or above it all sales are taxed, not only the excess."
+            }
+          ],
           "rates": [
             {
               "id": "cn-vat-simplified-3-2009",
@@ -702,7 +833,7 @@
                 "status": "verified",
                 "reviewed_on": "2026-12-30"
               },
-              "notes": "Rate for small-scale taxpayers since the 2008 revision. Relief at 1% or exemption applied in parts of 2020 to 2025: see cn-vat-small-scale-1."
+              "notes": "Rate for small-scale taxpayers since the 2008 revision. Relief at 1% or exemption applied in parts of 2020 to 2025: see cn-vat-small-scale-1. From 1 May 2016 small-scale taxpayers paid 5% on property: use cn-vat-simplified-5."
             },
             {
               "id": "cn-vat-simplified-3-law",
@@ -728,23 +859,23 @@
                   "url": "https://www.mof.gov.cn/jrttts/202602/t20260203_3983175.htm",
                   "pinpoint": "三（一）一般纳税人可以选择按照3%计税的项目；三（三）减按2%、1.5%、1%的项目",
                   "publisher": "财政部"
+                },
+                {
+                  "title": "12366热点问答（2026年2月）",
+                  "instrument": "国家税务总局江苏省税务局问答，2026年3月16日，第4问",
+                  "url": "https://jiangsu.chinatax.gov.cn/art/2026/3/16/art_8353_1717901.html",
+                  "pinpoint": "自2026年1月1日起，小规模纳税人出租不动产征收率为3%",
+                  "publisher": "国家税务总局江苏省税务局"
                 }
               ],
               "verification": {
                 "status": "verified",
                 "reviewed_on": "2026-12-30"
               },
-              "notes": "VAT Law Art. 11: 3% collection rate under the simplified method. From 1 January 2026 to 31 December 2027 general taxpayers may also elect it for the supplies in Announcement 2026 No. 10, item 3(1). Announcement 10 lowers 3% for some supplies: 1% for most supplies of small-scale taxpayers (cn-vat-small-scale-1), 2% for used fixed assets on which no input tax was taken and for second-hand goods, and 1.5% for individuals letting housing.",
+              "notes": "VAT Law Art. 11: 3% collection rate under the simplified method. From 1 January 2026 to 31 December 2027 general taxpayers may also elect it for the supplies in Announcement 2026 No. 10, item 3(1). Announcement 10 lowers 3% for some supplies: 1% for most supplies of small-scale taxpayers (cn-vat-small-scale-1), 2% for used fixed assets on which no input tax was taken and for second-hand goods, and 1.5% for individuals letting housing. Property of small-scale taxpayers moves here from 5% on 1 January 2026. The Jiangsu tax bureau says so for leasing; for sales it is a reading of Art. 11 and still to be confirmed. For a sale of property that the seller did not build, the purchase price may be deducted (item 4(8)).",
               "successor_of": "cn-vat-simplified-3-2009"
             }
-          ],
-          "local_name": "增值税简易计税征收率3%",
-          "chargeability": "charged",
-          "input_credit": "not_creditable",
-          "collection": {
-            "method": "invoice"
-          },
-          "notes": "Collection rate under the simplified method. The seller cannot deduct input VAT on these supplies."
+          ]
         },
         {
           "id": "cn-vat-small-scale-1",
@@ -756,6 +887,116 @@
           "collection": {
             "method": "invoice"
           },
+          "parameters": [
+            {
+              "id": "cn-vat-exempt-month-2023",
+              "name": "Highest monthly sales of a small-scale taxpayer that are exempt",
+              "value": "100000",
+              "unit": "CNY per month",
+              "effective_from": "2023-01-01",
+              "effective_to": "2025-12-31",
+              "legal_citations": [
+                {
+                  "title": "关于明确增值税小规模纳税人减免增值税等政策的公告",
+                  "instrument": "财政部 税务总局公告2023年第1号",
+                  "instrument_id": "mof-sta-2023-1",
+                  "url": "https://www.gov.cn/zhengce/zhengceku/202306/content_6884837.htm",
+                  "pinpoint": "一、对月销售额10万元以下（含本数）的增值税小规模纳税人，免征增值税",
+                  "publisher": "中国政府网"
+                },
+                {
+                  "title": "关于增值税小规模纳税人减免增值税政策的公告",
+                  "instrument": "财政部 税务总局公告2023年第19号",
+                  "instrument_id": "mof-sta-2023-19",
+                  "url": "https://www.gov.cn/zhengce/zhengceku/202308/content_6896287.htm",
+                  "pinpoint": "一、对月销售额10万元以下（含本数）的增值税小规模纳税人，免征增值税",
+                  "publisher": "中国政府网"
+                }
+              ],
+              "notes": "Sales of exactly this amount are exempt."
+            },
+            {
+              "id": "cn-vat-threshold-month",
+              "name": "VAT threshold for small-scale taxpayers, monthly filing",
+              "value": "100000",
+              "unit": "CNY per month",
+              "effective_from": "2026-01-01",
+              "effective_to": "2027-12-31",
+              "legal_citations": [
+                {
+                  "title": "关于增值税法施行后增值税优惠政策衔接事项的公告",
+                  "instrument": "财政部 税务总局公告2026年第10号",
+                  "instrument_id": "mof-sta-2026-10",
+                  "url": "https://www.mof.gov.cn/jrttts/202602/t20260203_3983175.htm",
+                  "pinpoint": "一（一）：自2026年1月1日至2027年12月31日，起征点为月销售额10万元、季度销售额30万元、每次（日）销售额1000元",
+                  "publisher": "财政部"
+                },
+                {
+                  "title": "中华人民共和国增值税法",
+                  "instrument": "中华人民共和国增值税法 第二十三条",
+                  "instrument_id": "vat-law-2024",
+                  "url": "https://www.gov.cn/yaowen/liebiao/202412/content_6994557.htm",
+                  "pinpoint": "第二十三条：未达到起征点的，免征增值税；达到起征点的，全额计算缴纳增值税",
+                  "publisher": "中国政府网 gov.cn"
+                }
+              ],
+              "notes": "Sales below this are exempt. At or above it all sales are taxed, not only the excess."
+            },
+            {
+              "id": "cn-vat-threshold-quarter",
+              "name": "VAT threshold for small-scale taxpayers, quarterly filing",
+              "value": "300000",
+              "unit": "CNY per quarter",
+              "effective_from": "2026-01-01",
+              "effective_to": "2027-12-31",
+              "legal_citations": [
+                {
+                  "title": "关于增值税法施行后增值税优惠政策衔接事项的公告",
+                  "instrument": "财政部 税务总局公告2026年第10号",
+                  "instrument_id": "mof-sta-2026-10",
+                  "url": "https://www.mof.gov.cn/jrttts/202602/t20260203_3983175.htm",
+                  "pinpoint": "一（一）：自2026年1月1日至2027年12月31日，起征点为月销售额10万元、季度销售额30万元、每次（日）销售额1000元",
+                  "publisher": "财政部"
+                },
+                {
+                  "title": "中华人民共和国增值税法",
+                  "instrument": "中华人民共和国增值税法 第二十三条",
+                  "instrument_id": "vat-law-2024",
+                  "url": "https://www.gov.cn/yaowen/liebiao/202412/content_6994557.htm",
+                  "pinpoint": "第二十三条：未达到起征点的，免征增值税；达到起征点的，全额计算缴纳增值税",
+                  "publisher": "中国政府网 gov.cn"
+                }
+              ],
+              "notes": "Sales below this are exempt. At or above it all sales are taxed, not only the excess."
+            },
+            {
+              "id": "cn-vat-threshold-transaction",
+              "name": "VAT threshold for small-scale taxpayers taxed per transaction",
+              "value": "1000",
+              "unit": "CNY per transaction or day",
+              "effective_from": "2026-01-01",
+              "effective_to": "2027-12-31",
+              "legal_citations": [
+                {
+                  "title": "关于增值税法施行后增值税优惠政策衔接事项的公告",
+                  "instrument": "财政部 税务总局公告2026年第10号",
+                  "instrument_id": "mof-sta-2026-10",
+                  "url": "https://www.mof.gov.cn/jrttts/202602/t20260203_3983175.htm",
+                  "pinpoint": "一（一）：自2026年1月1日至2027年12月31日，起征点为月销售额10万元、季度销售额30万元、每次（日）销售额1000元",
+                  "publisher": "财政部"
+                },
+                {
+                  "title": "中华人民共和国增值税法",
+                  "instrument": "中华人民共和国增值税法 第二十三条",
+                  "instrument_id": "vat-law-2024",
+                  "url": "https://www.gov.cn/yaowen/liebiao/202412/content_6994557.htm",
+                  "pinpoint": "第二十三条：未达到起征点的，免征增值税；达到起征点的，全额计算缴纳增值税",
+                  "publisher": "中国政府网 gov.cn"
+                }
+              ],
+              "notes": "Sales below this are exempt. At or above it all sales are taxed, not only the excess."
+            }
+          ],
           "rates": [
             {
               "id": "cn-vat-small-scale-1-2020",
@@ -766,7 +1007,7 @@
                 "kind": "ad_valorem",
                 "value": "0.01",
                 "statutory_value": "0.03",
-                "base_formula": "sales amount without VAT; the 3% collection rate is replaced by 1%"
+                "base_formula": "sales amount without VAT; the 3% collection rate is reduced to 1%"
               },
               "legal_citations": [
                 {
@@ -800,7 +1041,7 @@
                 "kind": "ad_valorem",
                 "value": "0.01",
                 "statutory_value": "0.03",
-                "base_formula": "sales amount without VAT; the 3% collection rate is replaced by 1%"
+                "base_formula": "sales amount without VAT; the 3% collection rate is reduced to 1%"
               },
               "legal_citations": [
                 {
@@ -836,7 +1077,7 @@
                 "kind": "ad_valorem",
                 "value": "0.01",
                 "statutory_value": "0.03",
-                "base_formula": "sales amount without VAT; the 3% collection rate is replaced by 1%"
+                "base_formula": "sales amount without VAT; the 3% collection rate is reduced to 1%"
               },
               "legal_citations": [
                 {
@@ -858,7 +1099,7 @@
         },
         {
           "id": "cn-vat-simplified-5",
-          "name": "Simplified method, 5% collection rate for property acquired by 30 April 2016",
+          "name": "Simplified method, 5% collection rate for property",
           "local_name": "简易计税征收率5%",
           "semantic_code": "reduced",
           "chargeability": "charged",
@@ -866,6 +1107,35 @@
           "collection": {
             "method": "invoice"
           },
+          "parameters": [
+            {
+              "id": "cn-vat-exempt-month-2023",
+              "name": "Highest monthly sales of a small-scale taxpayer that are exempt",
+              "value": "100000",
+              "unit": "CNY per month",
+              "effective_from": "2023-01-01",
+              "effective_to": "2025-12-31",
+              "legal_citations": [
+                {
+                  "title": "关于明确增值税小规模纳税人减免增值税等政策的公告",
+                  "instrument": "财政部 税务总局公告2023年第1号",
+                  "instrument_id": "mof-sta-2023-1",
+                  "url": "https://www.gov.cn/zhengce/zhengceku/202306/content_6884837.htm",
+                  "pinpoint": "一、对月销售额10万元以下（含本数）的增值税小规模纳税人，免征增值税",
+                  "publisher": "中国政府网"
+                },
+                {
+                  "title": "关于增值税小规模纳税人减免增值税政策的公告",
+                  "instrument": "财政部 税务总局公告2023年第19号",
+                  "instrument_id": "mof-sta-2023-19",
+                  "url": "https://www.gov.cn/zhengce/zhengceku/202308/content_6896287.htm",
+                  "pinpoint": "一、对月销售额10万元以下（含本数）的增值税小规模纳税人，免征增值税",
+                  "publisher": "中国政府网"
+                }
+              ],
+              "notes": "Sales of exactly this amount are exempt."
+            }
+          ],
           "rates": [
             {
               "id": "cn-vat-simplified-5-2016",
@@ -874,14 +1144,15 @@
               "effective_to": "2025-12-31",
               "rate": {
                 "kind": "ad_valorem",
-                "value": "0.05"
+                "value": "0.05",
+                "base_formula": "sales amount without VAT; for a sale of property that the seller did not build, the price less the original purchase price"
               },
               "legal_citations": [
                 {
                   "title": "财政部 国家税务总局关于全面推开营业税改征增值税试点的通知",
                   "instrument": "财税〔2016〕36号，附件2《营业税改征增值税试点有关事项的规定》",
                   "url": "https://zhejiang.chinatax.gov.cn/art/2016/3/23/art_8409_9406.html",
-                  "pinpoint": "一般纳税人销售、出租其2016年4月30日前取得的不动产，可以选择简易计税方法，按照5%的征收率",
+                  "pinpoint": "一般纳税人销售、出租其2016年4月30日前取得的不动产，可以选择简易计税方法，按照5%的征收率；一（八）、（九）：小规模纳税人销售、出租其取得的不动产，其他个人出租其取得的不动产（不含住房），按照5%的征收率",
                   "publisher": "国家税务总局浙江省税务局"
                 }
               ],
@@ -890,7 +1161,7 @@
                 "status": "verified",
                 "reviewed_on": "2026-12-30"
               },
-              "notes": "For a sale of property that the taxpayer did not build, the base is the price less the original purchase price. The circular has further 5% cases that are not listed here."
+              "notes": "General taxpayers may elect 5% for property acquired by 30 April 2016. Small-scale taxpayers pay 5% on selling or leasing any property. Individuals letting housing paid 1.5%. Sales of housing by individuals follow Annex 3 of the circular and are not encoded."
             },
             {
               "id": "cn-vat-simplified-5-2026",
@@ -899,7 +1170,8 @@
               "effective_to": "2027-12-31",
               "rate": {
                 "kind": "ad_valorem",
-                "value": "0.05"
+                "value": "0.05",
+                "base_formula": "sales amount without VAT; for a sale of property that the seller did not build, the price less the original purchase price"
               },
               "legal_citations": [
                 {
@@ -907,7 +1179,7 @@
                   "instrument": "财政部 税务总局公告2026年第10号",
                   "instrument_id": "mof-sta-2026-10",
                   "url": "https://www.mof.gov.cn/jrttts/202602/t20260203_3983175.htm",
-                  "pinpoint": "三（二）：自2026年1月1日至2027年12月31日，一般纳税人可以选择按照5%计算缴纳增值税的项目",
+                  "pinpoint": "三（二）：自2026年1月1日至2027年12月31日，一般纳税人可以选择按照5%计算缴纳增值税的项目；四（八）：不动产购置原价允许扣除",
                   "publisher": "财政部"
                 }
               ],
@@ -915,9 +1187,11 @@
               "verification": {
                 "status": "verified",
                 "reviewed_on": "2026-12-30"
-              }
+              },
+              "notes": "General taxpayers only. Item 3(2) of the announcement does not name small-scale taxpayers, and item 3(3)6 keeps property out of the 1% rate, so their property is at the 3% of VAT Law Art. 11: use cn-vat-simplified-3."
             }
-          ]
+          ],
+          "notes": "Two groups. General taxpayers may elect it for property acquired by 30 April 2016. Small-scale taxpayers had to use it for all property, whenever acquired, until 31 December 2025."
         },
         {
           "id": "cn-vat-export-zero",
@@ -973,13 +1247,21 @@
                   "url": "https://www.gov.cn/yaowen/liebiao/202412/content_6994557.htm",
                   "pinpoint": "第十条（一）13%（二）9%（三）6%（四）出口货物税率为零（五）跨境服务/无形资产零税率；第十一条 简易计税征收率3%；第三十八条 自2026年1月1日起施行，《增值税暂行条例》同时废止",
                   "publisher": "中国政府网 gov.cn"
+                },
+                {
+                  "title": "中华人民共和国增值税法实施条例",
+                  "instrument": "国务院令第826号，第九条、第五十四条",
+                  "instrument_id": "vat-regulations-2025",
+                  "url": "https://www.gov.cn/zhengce/content/202512/content_7053149.htm",
+                  "pinpoint": "第九条：跨境销售适用零税率的服务、无形资产；第五十四条：自2026年1月1日起施行",
+                  "publisher": "中国政府网 gov.cn"
                 }
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
-              "notes": "PRC VAT Law Art. 10(4) and (5): export of goods (unless the State Council provides otherwise) and cross-border sales of services or intangible assets within the State Council's prescribed scope, at a zero rate.",
+              "notes": "VAT Law Art. 10(4) and (5): exports of goods, unless the State Council provides otherwise, and cross-border sales of listed services and intangible assets. Art. 9 of the Implementation Regulations lists them: research and development, energy performance contracting, design, film and broadcast production and distribution, software, circuit design and testing, information systems, business process management and offshore outsourcing, sold to a unit abroad and used wholly abroad; technology transferred to a unit abroad and used wholly abroad; international transport, space transport, and repair for customers abroad.",
               "successor_of": "cn-vat-export-zero-2009"
             }
           ],
@@ -1036,13 +1318,21 @@
                   "url": "https://www.gov.cn/yaowen/liebiao/202412/content_6994557.htm",
                   "pinpoint": "第十条（一）13%（二）9%（三）6%（四）出口货物税率为零（五）跨境服务/无形资产零税率；第十一条 简易计税征收率3%；第三十八条 自2026年1月1日起施行，《增值税暂行条例》同时废止",
                   "publisher": "中国政府网 gov.cn"
+                },
+                {
+                  "title": "中华人民共和国增值税法实施条例",
+                  "instrument": "国务院令第826号，第二十六条至第三十一条",
+                  "instrument_id": "vat-regulations-2025",
+                  "url": "https://www.gov.cn/zhengce/content/202512/content_7053149.htm",
+                  "pinpoint": "第二十六条至第三十一条：农业生产者、医疗机构、古旧图书、托儿所和养老机构、学校、门票收入的范围",
+                  "publisher": "中国政府网 gov.cn"
                 }
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-13"
+                "reviewed_on": "2026-12-30"
               },
-              "notes": "PRC VAT Law Art. 24 exemption items (including self-produced agricultural products sold by agricultural producers, medical services provided by medical institutions, antique books, natural persons selling used personal articles, imported instruments for research or teaching, and materials imported as unpaid aid from foreign governments or international organisations, among other listed items). The full article list is in the Law; this pack does not reproduce every line.",
+              "notes": "PRC VAT Law Art. 24 exemption items (including self-produced agricultural products sold by agricultural producers, medical services provided by medical institutions, antique books, natural persons selling used personal articles, imported instruments for research or teaching, and materials imported as unpaid aid from foreign governments or international organisations, among other listed items). The full article list is in the Law; this pack does not reproduce every line. Arts. 26 to 31 of the Implementation Regulations define several of them: for example, for-profit cosmetic clinics are not medical institutions, and only the first entrance ticket of a museum counts.",
               "successor_of": "cn-vat-exempt-2009"
             }
           ],
@@ -1319,7 +1609,7 @@
                 "kind": "ad_valorem",
                 "value": "0.10",
                 "statutory_value": "0.20",
-                "base_formula": "gross income paid; for a transfer of property, the price less its net value",
+                "base_formula": "gross income paid (for a transfer of property, the price less its net value); the Implementation Regulations reduce the 20% rate to 10%",
                 "notes": "20% is the rate in the Law. The Implementation Regulations reduce it to 10%."
               },
               "legal_citations": [
