@@ -43,7 +43,7 @@ test("marketplace PPh 22 is silent until collection started", () => {
   assert.deepEqual(on("pph22-marketplace", "2026-09-30"), []);
   const row = on("pph22-marketplace", "2026-10-01")[0]!;
   assert.equal(row.rate.value, "0.005");
-  assert.equal(row.effectiveFromBound, "in_force_by");
+  assert.equal(row.effectiveFromBound, "exact");
   assert.match(row.notes!, /14 July 2025/);
 });
 

@@ -99,7 +99,7 @@
       },
       "migration_impact": {
         "severity": "medium",
-        "summary": "Day-rate payroll for non-permanent employees who are not paid monthly needs the two published bands. Monthly-paid non-permanent employees stay on monthly TER. Do not extrapolate 0.5% above Rp2,500,000 from this pack.",
+        "summary": "Day-rate payroll for non-permanent employees who are not paid monthly needs the two published bands. Monthly-paid non-permanent employees stay on monthly TER. Above Rp2,500,000 a day use pph21-daily-high.",
         "systems": [
           "payroll"
         ]
