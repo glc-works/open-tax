@@ -8,6 +8,8 @@ import type { PolicyDiff, Regime } from "../src/types.js";
 const root = join(dirname(fileURLToPath(import.meta.url)), "../../..");
 const regime = JSON.parse(readFileSync(join(root, "packs/id/regime.json"), "utf8")) as Regime;
 const on = (treatmentId: string, date = "2025-01-01") => resolveTaxAtDate(regime, { treatmentId, date });
+const rules = new Map(regime.semantic_mappings.map((item) => [item.treatment_id, item.rule]));
+const text = (row: { treatmentId: string; notes?: string | undefined }) => `${rules.get(row.treatmentId)} ${row.notes ?? ""}`;
 
 test("special DPP paths retain their own bases rather than implying 11% of every invoice", () => {
   for (const suffix of ["self-use", "free-supply", "film", "dissolution", "intermediary", "auction", "asset-gift", "labour-service", "public-message"]) {
@@ -17,19 +19,19 @@ test("special DPP paths retain their own bases rather than implying 11% of every
     assert.equal(row.rate.statutory_value, "0.12");
     assert.equal(row.rate.value, undefined);
     assert.match(row.rate.base_formula!, /11\/12/);
-    assert.match(row.notes!, /Article 22.*1 January 2025.*4 February 2025/);
+    assert.match(text(row), /Article 22.*1 January 2025.*4 February 2025/);
   }
-  assert.match(on("ppn-nilai-lain-labour-service")[0]!.notes!, /separately itemised/);
+  assert.match(text(on("ppn-nilai-lain-labour-service")[0]!), /separately itemised/);
   assert.match(on("ppn-nilai-lain-public-message")[0]!.rate.base_formula!, /excluding.*non-advertising/);
 });
 
 test("specific amounts preserve component bases and supplier scope", () => {
   assert.equal(on("ppn-besaran-religious-itemised")[0]?.rate.value, "0.011");
   assert.equal(on("ppn-besaran-religious-unsplit")[0]?.rate.value, "0.0055");
-  assert.match(on("ppn-besaran-religious-unsplit")[0]!.notes!, /whole package/);
-  assert.match(on("ppn-besaran-freight-forwarding")[0]!.notes!, /include freight/);
-  assert.match(on("ppn-besaran-used-vehicles")[0]!.notes!, /not disposals/);
-  assert.match(on("ppn-besaran-agri")[0]!.notes!, /not all agricultural goods/);
+  assert.match(text(on("ppn-besaran-religious-unsplit")[0]!), /whole package/);
+  assert.match(text(on("ppn-besaran-freight-forwarding")[0]!), /include freight/);
+  assert.match(text(on("ppn-besaran-used-vehicles")[0]!), /not disposals/);
+  assert.match(text(on("ppn-besaran-agri")[0]!), /not all agricultural goods/);
   assert.equal(on("ppn-tobacco-retail")[0]?.rate.value, "0.099");
 });
 
@@ -39,7 +41,7 @@ test("LPG stores the exact tax-included margin ratio without a fabricated decima
     assert.equal(row.rate.kind, "formula");
     assert.equal(row.rate.value, undefined);
     assert.match(row.rate.base_formula!, /1\.1 \/ 101\.1/);
-    assert.match(row.notes!, /VAT is already included/);
+    assert.match(text(row), /VAT is already included/);
   }
 });
 
@@ -70,10 +72,10 @@ test("PPnBM non-vehicle groups remain separate from the PPN luxury base and cond
     assert.equal(row.taxId, "ppnbm");
     assert.equal(row.rate.value, value);
     assert.equal(row.semanticCode, "luxury");
-    assert.match(row.notes!, /not automatically at every resale/);
+    assert.match(text(row), /not automatically at every resale/);
   }
-  assert.match(on("ppnbm-yachts")[0]!.notes!, /four years/);
-  assert.match(on("ppnbm-housing")[0]!.notes!, /do not classify every house/);
+  assert.match(text(on("ppnbm-yachts")[0]!), /four years/);
+  assert.match(text(on("ppnbm-housing")[0]!), /Do not classify every house/);
   assert.equal(resolveTaxAtDate(regime, { date: "2025-01-01", taxId: "ppn", semanticCode: "luxury" }).length, 2);
 });
 

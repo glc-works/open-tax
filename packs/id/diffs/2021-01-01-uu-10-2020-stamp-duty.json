@@ -1,6 +1,6 @@
 {
   "$schema": "../../../schemas/policy-diff.schema.json",
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "id": "2021-01-01-uu-10-2020-stamp-duty",
   "jurisdiction": "ID",
   "pack_id": "id",
@@ -12,7 +12,8 @@
       "instrument": "UU 10/2020",
       "url": "https://jdih.setkab.go.id/PUUdoc/176264/UU_Nomor_10_Tahun_2020.pdf",
       "pinpoint": "Pasal 3-5, 7 dan 32: tarif tetap Rp10.000, berlaku 1 Januari 2021",
-      "publisher": "Sekretariat Kabinet"
+      "publisher": "Sekretariat Kabinet",
+      "instrument_id": "uu-10-2020"
     }
   ],
   "verification": {
@@ -32,11 +33,11 @@
         ],
         "treatment_ids": [
           "meterai-document",
-          "meterai-exempt"
+          "meterai-non-objek"
         ],
         "semantic_codes": [
           "standard",
-          "exempt"
+          "out_of_scope"
         ]
       },
       "migration_impact": {

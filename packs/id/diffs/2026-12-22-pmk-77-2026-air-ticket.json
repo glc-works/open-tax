@@ -1,0 +1,51 @@
+{
+  "$schema": "../../../schemas/policy-diff.schema.json",
+  "schema_version": "1.1.0",
+  "id": "2026-12-22-pmk-77-2026-air-ticket",
+  "jurisdiction": "ID",
+  "pack_id": "id",
+  "title": "PMK 77/2026: PPN on air tickets, Christmas and New Year 2026-2027",
+  "summary": "The government bears all PPN on the base fare and fuel surcharge of domestic economy tickets for flights from 2026-12-22 to 2027-01-10. Ticket bought from 20 October 2026 to 10 January 2027.",
+  "legal_basis": [
+    {
+      "title": "PMK 77/2026",
+      "instrument": "PMK 77/2026",
+      "url": "https://jdih.kemenkeu.go.id/api/download/20673404-96b9-4c17-be64-d8069f6f4509/2026pmkeuangan077.pdf",
+      "pinpoint": "Pasal 2, 3 dan 6",
+      "publisher": "Kementerian Keuangan",
+      "instrument_id": "pmk-77-2026"
+    }
+  ],
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-30",
+    "notes": "Read in the official instrument text through a text extraction of the PDF."
+  },
+  "changes": [
+    {
+      "id": "2026-12-22-pmk-77-2026-air-ticket-coverage",
+      "effective_from": "2026-12-22",
+      "change_type": "clarification",
+      "summary": "The government bears all PPN on the base fare and fuel surcharge of domestic economy tickets for flights from 2026-12-22 to 2027-01-10. Ticket bought from 20 October 2026 to 10 January 2027.",
+      "affected": {
+        "tax_ids": [
+          "ppn"
+        ],
+        "treatment_ids": [
+          "ppn-dtp-air-ticket"
+        ],
+        "semantic_codes": [
+          "standard"
+        ]
+      },
+      "migration_impact": {
+        "severity": "medium",
+        "summary": "Check both the purchase date and the flight date. Add-ons keep ordinary PPN.",
+        "systems": [
+          "invoicing",
+          "filing"
+        ]
+      }
+    }
+  ]
+}

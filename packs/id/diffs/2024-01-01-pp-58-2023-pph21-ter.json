@@ -1,6 +1,6 @@
 {
   "$schema": "../../../schemas/policy-diff.schema.json",
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "id": "2024-01-01-pp-58-2023-pph21-ter",
   "jurisdiction": "ID",
   "pack_id": "id",
@@ -26,7 +26,8 @@
       "instrument": "PP 58/2023, Pasal 2 dan Lampiran A",
       "url": "https://www.pajak.go.id/sites/default/files/lampiran/Lampiran%20PP58TAHUN2023.pdf",
       "pinpoint": "Complete monthly category A/B/C tables",
-      "publisher": "Direktorat Jenderal Pajak"
+      "publisher": "Direktorat Jenderal Pajak",
+      "instrument_id": "pp-58-2023"
     }
   ],
   "verification": {
@@ -98,7 +99,7 @@
       },
       "migration_impact": {
         "severity": "medium",
-        "summary": "Day-rate payroll for non-permanent employees who are not paid monthly needs the two published bands. Monthly-paid non-permanent employees stay on monthly TER. Do not extrapolate 0.5% above Rp2,500,000 from this pack.",
+        "summary": "Day-rate payroll for non-permanent employees who are not paid monthly needs the two published bands. Monthly-paid non-permanent employees stay on monthly TER. Above Rp2,500,000 a day use pph21-daily-high.",
         "systems": [
           "payroll"
         ]

@@ -1,0 +1,62 @@
+{
+  "$schema": "../../../schemas/policy-diff.schema.json",
+  "schema_version": "1.1.0",
+  "id": "2020-01-01-perpu-1-2020-corporate-rate",
+  "jurisdiction": "ID",
+  "pack_id": "id",
+  "title": "Perpu 1/2020: corporate rate of 22%",
+  "summary": "The general corporate rate is 22% for tax years 2020 and 2021, 19% for qualifying listed companies and 11% on the Article 31E portion.",
+  "legal_basis": [
+    {
+      "title": "Perpu 1/2020",
+      "instrument": "Perpu 1/2020, ditetapkan menjadi undang-undang dengan UU 2/2020",
+      "url": "https://jdih.setkab.go.id/PUUdoc/176087/Perpu_Nomor_1_Tahun_2020",
+      "pinpoint": "Pasal 5 ayat (1) huruf a: 22% untuk Tahun Pajak 2020 dan 2021",
+      "publisher": "Sekretariat Kabinet",
+      "instrument_id": "uu-2-2020"
+    },
+    {
+      "title": "PP 30/2020",
+      "instrument": "PP 30/2020",
+      "url": "https://peraturan.go.id/files/pp30-2020bt.pdf",
+      "pinpoint": "Pasal 2 huruf a: 22% untuk Tahun Pajak 2020 dan 2021",
+      "publisher": "Kementerian Keuangan",
+      "instrument_id": "pp-30-2020"
+    }
+  ],
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-30",
+    "notes": "Read in the official instrument text through a text extraction of the document."
+  },
+  "changes": [
+    {
+      "id": "2020-01-01-perpu-1-2020-corporate-rate-coverage",
+      "effective_from": "2020-01-01",
+      "change_type": "treatment_added",
+      "summary": "The general corporate rate is 22% for tax years 2020 and 2021, 19% for qualifying listed companies and 11% on the Article 31E portion.",
+      "affected": {
+        "tax_ids": [
+          "corporate-income-tax"
+        ],
+        "treatment_ids": [
+          "corporate-standard",
+          "corporate-31e",
+          "corporate-listed"
+        ],
+        "semantic_codes": [
+          "standard",
+          "reduced"
+        ]
+      },
+      "migration_impact": {
+        "severity": "medium",
+        "summary": "Use the rate of the tax year, not of the filing date.",
+        "systems": [
+          "filing",
+          "reporting"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "$schema": "../../../schemas/policy-diff.schema.json",
+  "schema_version": "1.1.0",
+  "id": "2026-04-01-permendagri-11-2026-vehicle-base",
+  "jurisdiction": "ID",
+  "pack_id": "id",
+  "title": "Permendagri 11/2026: 2026 vehicle tax base and electric vehicles",
+  "summary": "The base of vehicle tax, transfer duty and heavy equipment tax for 2026 follows Permendagri 11/2026. Battery electric vehicles get an incentive of exemption or reduction, not a stated full exclusion.",
+  "legal_basis": [
+    {
+      "title": "Permendagri 11/2026",
+      "instrument": "Permendagri 11/2026",
+      "url": "https://www.peraturan.go.id/files/permendagri-no-11-tahun-2026.pdf",
+      "pinpoint": "Pasal 14-19 dan 29-30: dasar pengenaan 2026, berlaku 1 April 2026",
+      "publisher": "Kementerian Dalam Negeri",
+      "instrument_id": "permendagri-11-2026"
+    },
+    {
+      "title": "Permendagri 11/2026",
+      "instrument": "Permendagri 11/2026",
+      "url": "https://www.peraturan.go.id/files/permendagri-no-11-tahun-2026.pdf",
+      "pinpoint": "Pasal 19: insentif pembebasan atau pengurangan untuk kendaraan listrik berbasis baterai",
+      "publisher": "Kementerian Dalam Negeri",
+      "instrument_id": "permendagri-11-2026"
+    },
+    {
+      "title": "Permendagri 11/2026",
+      "instrument": "Permendagri 11/2026",
+      "url": "https://www.peraturan.go.id/files/permendagri-no-11-tahun-2026.pdf",
+      "pinpoint": "Pasal 21: dasar pengenaan Pajak Alat Berat 2026",
+      "publisher": "Kementerian Dalam Negeri",
+      "instrument_id": "permendagri-11-2026"
+    }
+  ],
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-30",
+    "notes": "Read in the official instrument text through a text extraction of the PDF."
+  },
+  "changes": [
+    {
+      "id": "2026-04-01-permendagri-11-2026-vehicle-base-coverage",
+      "effective_from": "2026-04-01",
+      "change_type": "base_change",
+      "summary": "The base of vehicle tax, transfer duty and heavy equipment tax for 2026 follows Permendagri 11/2026. Battery electric vehicles get an incentive of exemption or reduction, not a stated full exclusion.",
+      "affected": {
+        "tax_ids": [
+          "pajak-daerah"
+        ],
+        "treatment_ids": [
+          "daerah-pkb",
+          "daerah-bbnkb",
+          "daerah-heavy-equipment",
+          "daerah-pkb-renewable",
+          "daerah-bbnkb-renewable"
+        ],
+        "semantic_codes": [
+          "out_of_scope",
+          "standard"
+        ]
+      },
+      "migration_impact": {
+        "severity": "medium",
+        "summary": "Load the 2026 value tables and check the decision of the governor for electric vehicles.",
+        "systems": [
+          "invoicing",
+          "filing"
+        ]
+      }
+    }
+  ]
+}

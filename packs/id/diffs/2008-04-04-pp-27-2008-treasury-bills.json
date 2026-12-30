@@ -1,0 +1,51 @@
+{
+  "$schema": "../../../schemas/policy-diff.schema.json",
+  "schema_version": "1.1.0",
+  "id": "2008-04-04-pp-27-2008-treasury-bills",
+  "jurisdiction": "ID",
+  "pack_id": "id",
+  "title": "PP 27/2008: final tax on treasury-bill discount",
+  "summary": "A 20% final tax on the discount of Surat Perbendaharaan Negara, replacing PP 11/2006.",
+  "legal_basis": [
+    {
+      "title": "PP 27/2008",
+      "instrument": "PP 27/2008",
+      "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2008/27TAHUN2008PP.htm",
+      "pinpoint": "Pasal 1-4 dan 8: 20% final, berlaku 4 April 2008",
+      "publisher": "Kementerian Keuangan",
+      "instrument_id": "pp-27-2008"
+    }
+  ],
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-30",
+    "notes": "Read in the official instrument text through a text extraction of the document."
+  },
+  "changes": [
+    {
+      "id": "2008-04-04-pp-27-2008-treasury-bills-coverage",
+      "effective_from": "2008-04-04",
+      "change_type": "treatment_added",
+      "summary": "A 20% final tax on the discount of Surat Perbendaharaan Negara, replacing PP 11/2006.",
+      "affected": {
+        "tax_ids": [
+          "pph4-2"
+        ],
+        "treatment_ids": [
+          "pph4-2-treasury-bill-discount"
+        ],
+        "semantic_codes": [
+          "final"
+        ]
+      },
+      "migration_impact": {
+        "severity": "low",
+        "summary": "Keep treasury bills apart from bonds longer than 12 months, which take 10%.",
+        "systems": [
+          "filing",
+          "reporting"
+        ]
+      }
+    }
+  ]
+}

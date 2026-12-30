@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/glc-works/open-tax/main/schemas/regime.schema.json",
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "pack_id": "in",
   "jurisdiction": {
     "code": "IN",
@@ -14,7 +14,183 @@
     "short_name": "CBIC",
     "website": "https://cbic-gst.gov.in"
   },
-  "notes": "Starter pack for Indian GST slabs. Rate notifications are made by CBIC on the recommendations of the GST Council. Official CBIC notification PDFs timed out in the source research; encoded rates that rest on GST Council and PIB releases are verified_starter, reviewed on 2026-11-13. Not a filing position.",
+  "notes": "Starter pack for Indian GST slabs. Rate notifications are made by CBIC on the recommendations of the GST Council. Most central rate notifications did not open, so entries that rest on GST Council and PIB releases are verified_starter. First reviewed on 2026-11-13; changes checked to 2026-12-30. Not a filing position.",
+  "instruments": [
+    {
+      "id": "igst-act-2017",
+      "instrument": "Integrated Goods and Services Tax Act, 2017 (No. 13 of 2017)",
+      "title": "Integrated Goods and Services Tax Act, 2017",
+      "status": "amended",
+      "status_as_of": "2026-12-30",
+      "amended_by": [
+        {
+          "instrument": "Finance Act, 2021",
+          "effective_from": "2023-10-01",
+          "pinpoint": "s 123, on s 16"
+        },
+        {
+          "instrument": "Finance (No. 2) Act, 2024",
+          "pinpoint": "s 153, on s 16"
+        }
+      ],
+      "source_url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_IGST_Act/active/chaptervii/section16_v1.00.html",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the CBIC text of s 16 and its footnotes."
+      },
+      "notes": "Only changes to s 16 are listed."
+    },
+    {
+      "id": "in-ctr-1-2017",
+      "instrument": "Notification No. 1/2017-Central Tax (Rate)",
+      "title": "Central tax rates on goods, 2017",
+      "status": "revoked",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2017-07-01",
+      "in_force_to": "2025-09-21",
+      "revoked_by": [
+        {
+          "instrument": "Notification No. 9/2025-Central Tax (Rate)",
+          "instrument_id": "in-ctr-9-2025",
+          "effective_from": "2025-09-22",
+          "scope": "whole"
+        }
+      ],
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2168426&lang=2&reg=3",
+      "verification": {
+        "status": "verified_starter",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in a GST Council or PIB release. The notification itself was not opened."
+      }
+    },
+    {
+      "id": "in-ctr-2-2017",
+      "instrument": "Notification No. 2/2017-Central Tax (Rate)",
+      "title": "Goods exempt from central tax, 2017",
+      "status": "revoked",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2017-07-01",
+      "in_force_to": "2025-09-21",
+      "revoked_by": [
+        {
+          "instrument": "Notification No. 10/2025-Central Tax (Rate)",
+          "instrument_id": "in-ctr-10-2025",
+          "effective_from": "2025-09-22",
+          "scope": "whole"
+        }
+      ],
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2168426&lang=2&reg=3",
+      "verification": {
+        "status": "verified_starter",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in a GST Council or PIB release. The notification itself was not opened."
+      }
+    },
+    {
+      "id": "in-ctr-2-2022",
+      "instrument": "Notification No. 02/2022-Central Tax (Rate)",
+      "title": "Special rate for bricks and tiles without input tax credit",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2022-04-01",
+      "source_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/02_2022_ctr_eg_1.pdf",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the text of the notification. PIB confirmed in September 2025 that the scheme was unchanged."
+      }
+    },
+    {
+      "id": "in-ctr-9-2025",
+      "instrument": "Notification No. 9/2025-Central Tax (Rate)",
+      "title": "Central tax rates on goods, 2025",
+      "status": "amended",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2025-09-22",
+      "amended_by": [
+        {
+          "instrument": "Notification No. 19/2025-Central Tax (Rate)",
+          "instrument_id": "in-ctr-19-2025",
+          "effective_from": "2026-02-01"
+        },
+        {
+          "instrument": "Notification No. 02/2026-Central Tax (Rate)",
+          "instrument_id": "in-ctr-2-2026",
+          "effective_from": "2026-11-01"
+        }
+      ],
+      "source_url": "https://gstcouncil.gov.in/sites/default/files/2026-01/monthly_newsletter_december_2025_1.pdf",
+      "verification": {
+        "status": "verified_starter",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in a GST Council or PIB release. The notification itself was not opened."
+      },
+      "notes": "The text of 02/2026 also names a change by Notification 01/2026, which was not opened."
+    },
+    {
+      "id": "in-ctr-10-2025",
+      "instrument": "Notification No. 10/2025-Central Tax (Rate)",
+      "title": "Goods exempt from central tax, 2025",
+      "status": "amended",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2025-09-22",
+      "amended_by": [
+        {
+          "instrument": "Notification No. 03/2026-Central Tax (Rate)",
+          "effective_from": "2026-11-01"
+        }
+      ],
+      "source_url": "https://hnallp.com/a/cbic-gst-updates-october-2026",
+      "verification": {
+        "status": "verified_starter",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in a secondary summary or copy. Confirm it in the official text before relying on it."
+      }
+    },
+    {
+      "id": "in-ctr-14-2025",
+      "instrument": "Notification No. 14/2025-Central Tax (Rate)",
+      "title": "Rate for bricks and tiles, 2025",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2025-09-22",
+      "source_url": "https://gst.kar.nic.in/Documents/NOTIFICATIONS/STR1419925.pdf",
+      "verification": {
+        "status": "verified_starter",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the Karnataka State counterpart."
+      }
+    },
+    {
+      "id": "in-ctr-19-2025",
+      "instrument": "Notification No. 19/2025-Central Tax (Rate)",
+      "title": "Pan masala and tobacco goods to 40%, beedi to 18%",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2026-02-01",
+      "source_url": "https://gstcouncil.gov.in/sites/default/files/2026-01/monthly_newsletter_december_2025_1.pdf",
+      "verification": {
+        "status": "verified_starter",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in a GST Council or PIB release. The notification itself was not opened."
+      }
+    },
+    {
+      "id": "in-ctr-2-2026",
+      "instrument": "Notification No. 02/2026-Central Tax (Rate)",
+      "title": "Rate changes on goods from 1 November 2026",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2026-11-01",
+      "source_url": "https://www.caalley.com/gst26/cgst-rate-notification-02.pdf",
+      "verification": {
+        "status": "verified_starter",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in a secondary summary or copy. Confirm it in the official text before relying on it."
+      }
+    }
+  ],
   "semantic_mappings": [
     {
       "semantic_code": "standard",
@@ -25,7 +201,7 @@
     {
       "semantic_code": "reduced",
       "treatment_id": "in-gst-reduced-5",
-      "rule": "Use for supplies that take the 5% merit / lower slab. From 22 September 2025 this slab is widened; it is still reduced, not standard.",
+      "rule": "Use for supplies that take the 5% merit / lower slab. From 22 September 2025 this slab is widened; it is still reduced, not standard. Electric vehicles of any size are in this slab from 1 August 2019; before that they were at 12%.",
       "local_name": "Merit 5%"
     },
     {
@@ -35,27 +211,33 @@
       "local_name": "12% slab"
     },
     {
+      "semantic_code": "reduced",
+      "treatment_id": "in-gst-bricks-6",
+      "rule": "Use for fly ash bricks, aggregates and blocks (6815), bricks of fossil meals (6901 00 10), building bricks (6904 10 00) and earthen or roofing tiles (6905 10 00) when the seller takes no input tax credit. With credit use in-gst-reduced-12.",
+      "local_name": "Special composition scheme for bricks"
+    },
+    {
       "semantic_code": "luxury",
       "treatment_id": "in-gst-luxury-28-40",
-      "rule": "Use for de-merit goods that moved from 28% to 40% on 22 September 2025. Do not use it for pan masala, gutkha, cigarettes, chewing tobacco such as zarda, unmanufactured tobacco, or beedi on a date from 22 September 2025 through 31 January 2026: use in-gst-demerit-deferred. From 1 February 2026 the 40% version covers the notified tobacco and pan masala goods other than bidis and other than tobacco leaves. Do not use luxury for compensation cess.",
+      "rule": "Use for supplies at the 40% special rate from 22 September 2025: aerated, caffeinated and carbonated drinks, mid-size and large cars, motorcycles above 350 cc, private aircraft and yachts, betting, casinos, gambling, horse racing, lottery and online money gaming, admission to sporting events such as the IPL, and leasing of 40% goods. Before that date, use for the whole 28% slab. Not for pan masala, gutkha, cigarettes and other tobacco goods from 22 September 2025: use in-gst-tobacco-pan-masala. Not for electric vehicles of any size, which are at 5%: use in-gst-reduced-5.",
       "local_name": "De-merit 28%/40%"
     },
     {
       "semantic_code": "luxury",
-      "treatment_id": "in-gst-demerit-deferred",
-      "rule": "Use for pan masala, gutkha, cigarettes, zarda, unmanufactured tobacco other than leaves, and beedi from 22 September 2025 through 31 January 2026.",
-      "local_name": "De-merit 28%, deferred goods"
+      "treatment_id": "in-gst-tobacco-pan-masala",
+      "rule": "Use from 22 September 2025 for pan masala, gutkha, cigarettes and cigars, zarda and other manufactured tobacco, unmanufactured tobacco other than leaves, and tobacco or nicotine goods inhaled without combustion. Beedi only until 31 January 2026.",
+      "local_name": "De-merit rate, pan masala and tobacco"
     },
     {
       "semantic_code": "zero",
-      "treatment_id": "in-gst-zero",
-      "rule": "Use for the domestic nil slab (rate 0) described in the Council / PIB materials, including UHT milk from 22 September 2025. Chargeability is exempt and input tax is not creditable. Do not use this for IGST Act s 16 export or SEZ zero-rating, which is not encoded.",
-      "local_name": "Nil rate"
+      "treatment_id": "in-gst-export-zero",
+      "rule": "Use for exports of goods or services, and for supplies to a Special Economic Zone developer or unit, under IGST Act s 16. From 1 October 2023 SEZ supplies count only when they are for authorised operations.",
+      "local_name": "Zero-rated supply"
     },
     {
       "semantic_code": "exempt",
       "treatment_id": "in-gst-exempt",
-      "rule": "Use for supplies that the exemption notifications relieve from GST. The lists themselves are not copied here.",
+      "rule": "Use for supplies in India that the exemption notifications relieve from GST, goods with a nil rate included: for example UHT milk and individual life and health insurance from 22 September 2025, and psyllium seeds from 1 November 2026. No input tax credit. The lists themselves are not copied here. For exports and SEZ supplies use in-gst-export-zero.",
       "local_name": "Exempt"
     }
   ],
@@ -92,6 +274,13 @@
                   "url": "https://www.gstcouncil.gov.in/sites/default/files/2025-09/press_release_press_information_bureau.pdf",
                   "pinpoint": "2-rate structure: Standard 18%, Merit 5%, special de-merit 40%; implementation paras a-d: services & most goods wef 22 Sep 2025; tobacco/pan masala deferred",
                   "publisher": "GST Council"
+                },
+                {
+                  "title": "GST Council Monthly Newsletter, December 2025",
+                  "instrument": "GST Council newsletter summarising Notification No. 19/2025-Central Tax (Rate) and 03/2025-Compensation Cess (Rate), both dt 31.12.2025",
+                  "url": "https://gstcouncil.gov.in/sites/default/files/2026-01/monthly_newsletter_december_2025_1.pdf",
+                  "pinpoint": "Schedule II (9% central tax): new entry for biris, 1 February 2026",
+                  "publisher": "GST Council"
                 }
               ],
               "verification": {
@@ -99,7 +288,7 @@
                 "reviewed_on": "2026-11-13",
                 "notes": "CBIC official rate-notification PDFs (including 1/2017-CT(Rate), 9/2025-CT(Rate), 10/2025-CT(Rate), and 19/2025-CT(Rate)) timed out from the research box. This version is verified_starter on the official GST Council / PIB press releases named in the citations, reviewed on 2026-11-13. Open the notification PDFs before marking the rate verified."
               },
-              "notes": "Combined GST (CGST+SGST/UTGST or IGST). The 18% standard slab has been part of the rate structure from the GST appointed day (1 July 2017; Notification 1/2017-CT(Rate) dated 28 June 2017 is named in the PIB FAQ but was not opened). The 56th GST Council restated 18% as the standard rate from 22 September 2025 under Notification 9/2025-CT(Rate) (also not opened). This pack keeps one open 18% version; the 2025 restatement is recorded in the policy diff."
+              "notes": "Combined GST (CGST+SGST/UTGST or IGST). The 18% standard slab has been part of the rate structure from the GST appointed day (1 July 2017; Notification 1/2017-CT(Rate) dated 28 June 2017 is named in the PIB FAQ but was not opened). The 56th GST Council restated 18% as the standard rate from 22 September 2025 under Notification 9/2025-CT(Rate) (also not opened). This pack keeps one open 18% version; the 2025 restatement is recorded in the policy diff. Beedi (2403 19 21, 2403 19 29) joined the 18% rate on 1 February 2026. Most goods of the old 28% slab (for example cement, air conditioners, televisions, small cars) joined it on 22 September 2025."
             }
           ],
           "local_name": "GST standard rate",
@@ -170,6 +359,13 @@
                   "url": "https://www.gstcouncil.gov.in/sites/default/files/2025-09/press_release_press_information_bureau.pdf",
                   "pinpoint": "2-rate structure: Standard 18%, Merit 5%, special de-merit 40%; implementation paras a-d: services & most goods wef 22 Sep 2025; tobacco/pan masala deferred",
                   "publisher": "GST Council"
+                },
+                {
+                  "title": "36th meeting of the GST Council, 27 July 2019",
+                  "instrument": "PIB press release PRID 1580536",
+                  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1580536",
+                  "pinpoint": "Electric vehicles from 12% to 5% from 1 August 2019. That the 56th Council kept 5% rests on press reports",
+                  "publisher": "Press Information Bureau"
                 }
               ],
               "verification": {
@@ -178,7 +374,62 @@
                 "notes": "CBIC official rate-notification PDFs (including 1/2017-CT(Rate), 9/2025-CT(Rate), 10/2025-CT(Rate), and 19/2025-CT(Rate)) timed out from the research box. This version is verified_starter on the official GST Council / PIB press releases named in the citations, reviewed on 2026-11-13. Open the notification PDFs before marking the rate verified."
               },
               "notes": "5% merit rate under the 56th GST Council two-rate structure. The 5% figure is unchanged; the set of goods and services in this slab was widened on 22 September 2025 (for example butter, ghee, and condensed milk moved from 12% to 5%, as listed in the Council annexures).",
-              "successor_of": "in-gst-reduced-5-2017"
+              "successor_of": "in-gst-reduced-5-2017",
+              "effective_to": "2026-10-31",
+              "superseded_by": "in-gst-reduced-5-2026"
+            },
+            {
+              "id": "in-gst-reduced-5-2026",
+              "effective_from": "2026-11-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.05"
+              },
+              "legal_citations": [
+                {
+                  "title": "Notification No. 02/2026-Central Tax (Rate)",
+                  "instrument": "Notification No. 02/2026-Central Tax (Rate), dated 27 October 2026, amending No. 9/2025-Central Tax (Rate)",
+                  "instrument_id": "in-ctr-2-2026",
+                  "url": "https://www.caalley.com/gst26/cgst-rate-notification-02.pdf",
+                  "pinpoint": "In force 1 November 2026; Schedule I new S. No. 272A, retreaded tractor tyres (4012)",
+                  "publisher": "Copy on a trade site"
+                },
+                {
+                  "title": "Recommendations of the 57th Meeting of the GST Council (PIB press release, 08 Oct 2026)",
+                  "instrument": "GST Council / PIB press release",
+                  "url": "https://www.gstcouncil.gov.in/sites/default/files/2026-10/press_release_0.pdf",
+                  "pinpoint": "C1 goods, C2 services; no commencement dates",
+                  "publisher": "GST Council"
+                },
+                {
+                  "title": "FAQs on recommendations made in the 57th GST Council meeting",
+                  "instrument": "GST Council FAQ, October 2026",
+                  "url": "https://www.gstcouncil.gov.in/sites/default/files/2026-10/faqs_on_recommendations_made_in_57th_gst_council_meeting_0.pdf",
+                  "publisher": "GST Council"
+                },
+                {
+                  "title": "CBIC GST updates, October 2026",
+                  "instrument": "Summary of Notifications 02/2026 to 10/2026-Central Tax (Rate), dated 27 October 2026",
+                  "url": "https://hnallp.com/a/cbic-gst-updates-october-2026",
+                  "pinpoint": "All in force 1 November 2026",
+                  "publisher": "HNA (secondary)"
+                },
+                {
+                  "title": "36th meeting of the GST Council, 27 July 2019",
+                  "instrument": "PIB press release PRID 1580536",
+                  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1580536",
+                  "pinpoint": "Electric vehicles from 12% to 5% from 1 August 2019. That the 56th Council kept 5% rests on press reports",
+                  "publisher": "Press Information Bureau"
+                }
+              ],
+              "successor_of": "in-gst-reduced-5-2025",
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Notification 02/2026 was read in a copy on a trade site, 06/2026 in secondary summaries."
+              },
+              "notes": "Retreaded tractor tyres join from 18%. Delivery services through an e-commerce operator, other than post and courier, are at 5% without credit. Passenger transport and rental with an electric vehicle, battery charging included, may choose 5% with restricted credit. Hotels up to Rs 7,500 a day, restaurants, outdoor catering, and gyms and fitness centres stay at 5% and may take credit for inputs in the same line of business."
             }
           ],
           "local_name": "GST merit rate",
@@ -187,7 +438,7 @@
           "collection": {
             "method": "invoice"
           },
-          "notes": "5% combined. Input-credit entitlement can depend on the supply (for example the Council annexure describes hotel accommodation at 5% without ITC after 22 September 2025). Read the notification, not this pack, for credit. Secondary reports say Notification 06/2026-CT(Rate) allows limited credit for hotels, restaurants and catering from 1 November 2026; that text was not opened."
+          "notes": "5% combined. Input credit depends on the supply: read the notification, not this pack, for credit."
         },
         {
           "id": "in-gst-reduced-12",
@@ -239,6 +490,7 @@
                 {
                   "title": "State counterpart of Notification No. 14/2025-Central Tax (Rate)",
                   "instrument": "Karnataka Notification 14/2025 (State Tax, Rate), 6% State tax, read together with 14/2025-Central Tax (Rate) at 6% central tax",
+                  "instrument_id": "in-ctr-14-2025",
                   "url": "https://gst.kar.nic.in/Documents/NOTIFICATIONS/STR1419925.pdf",
                   "pinpoint": "6815 fly ash bricks, aggregates and blocks; 6901 00 10; 6904 10 00; 6905 10 00; in force 22 September 2025",
                   "publisher": "Government of Karnataka"
@@ -249,7 +501,7 @@
                 "reviewed_on": "2026-12-29",
                 "notes": "Read in the Karnataka State notification. The central notification was not opened."
               },
-              "notes": "Only fly ash bricks, aggregates and blocks (6815), bricks of fossil meals (6901 00 10), building bricks (6904 10 00) and earthen or roofing tiles (6905 10 00). 6% central tax plus 6% State tax.",
+              "notes": "Only fly ash bricks, aggregates and blocks (6815), bricks of fossil meals (6901 00 10), building bricks (6904 10 00) and earthen or roofing tiles (6905 10 00). 6% central tax plus 6% State tax. With input tax credit. Sellers may instead pay 6% without credit: in-gst-bricks-6.",
               "successor_of": "in-gst-reduced-12-2017"
             }
           ],
@@ -262,8 +514,52 @@
           "notes": "A general slab through 21 September 2025. From 22 September 2025 it survives only for listed bricks and tiles."
         },
         {
+          "id": "in-gst-bricks-6",
+          "name": "Bricks and tiles without input credit (6%)",
+          "local_name": "Special composition scheme for bricks",
+          "semantic_code": "reduced",
+          "chargeability": "charged",
+          "input_credit": "not_creditable",
+          "collection": {
+            "method": "invoice"
+          },
+          "rates": [
+            {
+              "id": "in-gst-bricks-6-2022",
+              "effective_from": "2022-04-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.06"
+              },
+              "legal_citations": [
+                {
+                  "title": "Notification No. 02/2022-Central Tax (Rate)",
+                  "instrument": "Notification No. 02/2022-Central Tax (Rate), dated 31 March 2022",
+                  "instrument_id": "in-ctr-2-2022",
+                  "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/02_2022_ctr_eg_1.pdf",
+                  "pinpoint": "3% central tax on 6815, 6901 00 10, 6904 10 00 and 6905 10 00 if no input tax credit is taken; in force 1 April 2022",
+                  "publisher": "GST Council"
+                },
+                {
+                  "title": "FAQs-3 on decisions of the 56th GST Council (PIB, 18 Sep 2025)",
+                  "instrument": "PIB press release PRID 2168426",
+                  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2168426&lang=2&reg=3",
+                  "pinpoint": "Q6: no change in the rate under the special composition scheme for bricks other than sand lime bricks",
+                  "publisher": "Press Information Bureau"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              },
+              "notes": "3% central tax plus the equal State tax. The 2025 rate changes left it as it was."
+            }
+          ]
+        },
+        {
           "id": "in-gst-luxury-28-40",
-          "name": "De-merit / luxury GST (28% then 40%)",
+          "name": "De-merit and luxury goods and services (28%, then 40%)",
           "semantic_code": "luxury",
           "rates": [
             {
@@ -296,7 +592,7 @@
                 "notes": "CBIC official rate-notification PDFs (including 1/2017-CT(Rate), 9/2025-CT(Rate), 10/2025-CT(Rate), and 19/2025-CT(Rate)) timed out from the research box. This version is verified_starter on the official GST Council / PIB press releases named in the citations, reviewed on 2026-11-13. Open the notification PDFs before marking the rate verified."
               },
               "effective_to": "2025-09-21",
-              "notes": "28% de-merit / luxury slab under the 2017 four-tier structure. On 22 September 2025 some goods moved to 40% and most others (for example cement, air conditioners and small cars) moved to 18%. Pan masala, gutkha and tobacco goods stayed at 28% until 31 January 2026: see in-gst-demerit-deferred.",
+              "notes": "28% de-merit / luxury slab under the 2017 four-tier structure. On 22 September 2025 some goods and services moved to 40% and most others (for example cement, air conditioners and small cars) moved to 18%. Pan masala, gutkha and tobacco goods stayed at 28% until 31 January 2026: see in-gst-tobacco-pan-masala.",
               "superseded_by": "in-gst-luxury-40"
             },
             {
@@ -321,49 +617,22 @@
                   "url": "https://www.gstcouncil.gov.in/sites/default/files/2025-09/press_release_press_information_bureau.pdf",
                   "pinpoint": "2-rate structure: Standard 18%, Merit 5%, special de-merit 40%; implementation paras a-d: services & most goods wef 22 Sep 2025; tobacco/pan masala deferred",
                   "publisher": "GST Council"
-                }
-              ],
-              "verification": {
-                "status": "verified_starter",
-                "reviewed_on": "2026-11-13",
-                "notes": "CBIC official rate-notification PDFs (including 1/2017-CT(Rate), 9/2025-CT(Rate), 10/2025-CT(Rate), and 19/2025-CT(Rate)) timed out from the research box. This version is verified_starter on the official GST Council / PIB press releases named in the citations, reviewed on 2026-11-13. Open the notification PDFs before marking the rate verified."
-              },
-              "effective_to": "2026-01-31",
-              "notes": "Special de-merit 40% rate from 22 September 2025 for goods that moved on that date. Pan masala, gutkha, cigarettes, chewing tobacco such as zarda, unmanufactured tobacco, and beedi stayed at 28% plus compensation cess through 31 January 2026: use in-gst-demerit-deferred for those goods in this window.",
-              "successor_of": "in-gst-luxury-28",
-              "superseded_by": "in-gst-luxury-40-tobacco"
-            },
-            {
-              "id": "in-gst-luxury-40-tobacco",
-              "effective_from": "2026-02-01",
-              "effective_from_bound": "exact",
-              "rate": {
-                "kind": "ad_valorem",
-                "value": "0.40"
-              },
-              "legal_citations": [
-                {
-                  "title": "GST Council Monthly Newsletter, December 2025",
-                  "instrument": "GST Council newsletter summarising Notification No. 19/2025-Central Tax (Rate) and 03/2025-Compensation Cess (Rate), both dt 31.12.2025",
-                  "url": "https://gstcouncil.gov.in/sites/default/files/2026-01/monthly_newsletter_december_2025_1.pdf",
-                  "pinpoint": "pan masala, tobacco (other than bidis), cigarettes, nicotine inhalation products to 40%; compensation cess Nil; wef 1 Feb 2026",
-                  "publisher": "GST Council"
                 },
                 {
-                  "title": "Recommendations of the 56th Meeting of the GST Council (PIB press release, 03 Sep 2025)",
-                  "instrument": "GST Council / PIB press release with Annexures",
-                  "url": "https://www.gstcouncil.gov.in/sites/default/files/2025-09/press_release_press_information_bureau.pdf",
-                  "pinpoint": "2-rate structure: Standard 18%, Merit 5%, special de-merit 40%; implementation paras a-d: services & most goods wef 22 Sep 2025; tobacco/pan masala deferred",
+                  "title": "FAQs on the decisions of the 56th GST Council",
+                  "instrument": "GST Council FAQ, September 2025",
+                  "url": "https://gstcouncil.gov.in/sites/default/files/2025-09/faq.pdf",
+                  "pinpoint": "Q27, Q33, Q35 vehicles; Q73 to Q75 betting, casinos, gambling, horse racing, lottery, online money gaming and sporting events such as the IPL",
                   "publisher": "GST Council"
                 }
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-11-13",
+                "reviewed_on": "2026-12-30",
                 "notes": "CBIC official rate-notification PDFs (including 1/2017-CT(Rate), 9/2025-CT(Rate), 10/2025-CT(Rate), and 19/2025-CT(Rate)) timed out from the research box. This version is verified_starter on the official GST Council / PIB press releases named in the citations, reviewed on 2026-11-13. Open the notification PDFs before marking the rate verified."
               },
-              "notes": "From 1 February 2026, pan masala, manufactured tobacco products other than bidis, cigarettes, and nicotine inhalation products move to 40%, and compensation cess on those goods is nil, as summarised in the GST Council December 2025 newsletter (Notifications 19/2025-CT(Rate) and 03/2025-Compensation Cess (Rate), dated 31 December 2025, not opened). Unmanufactured tobacco in that 40% scope excludes tobacco leaves: the GST Council FAQ (September 2025, Q49) states tobacco leaves were already at 5%, and that 5% leaf rate is not encoded here. Bidi is described in the 56th Council annexure as moving from 28% to 18%, not to 40%. No goods remain at 28% after this date: the 14% central-tax schedule was omitted.",
-              "successor_of": "in-gst-luxury-40"
+              "notes": "40% from 22 September 2025 for goods and services. Leasing or rental of 40% goods without an operator (9973) moved from 28% to 40% with them. Admission to recognised sporting events stays at 18%.",
+              "successor_of": "in-gst-luxury-28"
             }
           ],
           "local_name": "GST de-merit rate",
@@ -372,22 +641,22 @@
           "collection": {
             "method": "invoice"
           },
-          "notes": "28% through 21 September 2025, then 40%. Compensation cess, where it still applies, is a separate levy and is not encoded as a rate in this pack."
+          "notes": "28% through 21 September 2025, then 40%. Pan masala and tobacco goods have their own treatment, in-gst-tobacco-pan-masala, because their dates and base differ. Compensation cess is a separate levy and is not encoded."
         },
         {
-          "id": "in-gst-demerit-deferred",
-          "name": "Deferred pan masala and tobacco goods (28%)",
-          "local_name": "GST de-merit rate, deferred goods",
+          "id": "in-gst-tobacco-pan-masala",
+          "name": "Pan masala and tobacco goods (28%, then 40% of the retail price less GST)",
+          "local_name": "GST de-merit rate, pan masala and tobacco",
           "semantic_code": "luxury",
           "chargeability": "charged",
           "input_credit": "see_citation",
           "collection": {
             "method": "invoice"
           },
-          "notes": "Pan masala, gutkha, cigarettes, zarda and other chewing tobacco, unmanufactured tobacco other than leaves, and beedi. Compensation cess was charged on top in this window and is not encoded. From 1 February 2026 beedi moved to 18% and the others to 40%.",
+          "notes": "Beedi was in this group until 31 January 2026 and has been at 18% since: use in-gst-standard. Tobacco leaves are at 5%.",
           "rates": [
             {
-              "id": "in-gst-demerit-deferred-28",
+              "id": "in-gst-tobacco-pan-masala-28",
               "effective_from": "2025-09-22",
               "effective_from_bound": "exact",
               "effective_to": "2026-01-31",
@@ -413,6 +682,7 @@
                 {
                   "title": "GST Council Monthly Newsletter, December 2025",
                   "instrument": "Notification No. 19/2025-Central Tax (Rate) dated 31 December 2025, as summarised in the newsletter",
+                  "instrument_id": "in-ctr-19-2025",
                   "url": "https://gstcouncil.gov.in/sites/default/files/2026-01/monthly_newsletter_december_2025_1.pdf",
                   "pinpoint": "Schedule VII (14%) omitted with effect from 1 February 2026",
                   "publisher": "GST Council"
@@ -423,30 +693,32 @@
                 "reviewed_on": "2026-12-29",
                 "notes": "Read in the 56th Council press release and the December 2025 newsletter. The central notifications were not opened."
               },
-              "notes": "For dates before 22 September 2025 use in-gst-luxury-28-40, which carries the same 28%."
-            }
-          ]
-        },
-        {
-          "id": "in-gst-zero",
-          "name": "Nil-rated GST",
-          "semantic_code": "zero",
-          "rates": [
+              "notes": "These goods stayed at 28% plus compensation cess when others moved to 40%. For dates before 22 September 2025 use in-gst-luxury-28-40, which carries the same 28%.",
+              "superseded_by": "in-gst-tobacco-pan-masala-40"
+            },
             {
-              "id": "in-gst-zero-2017",
-              "effective_from": "2017-07-01",
+              "id": "in-gst-tobacco-pan-masala-40",
+              "effective_from": "2026-02-01",
               "effective_from_bound": "exact",
               "rate": {
                 "kind": "ad_valorem",
-                "value": "0"
+                "value": "0.40",
+                "base_formula": "retail sale price printed on the package, less the GST included in it"
               },
               "legal_citations": [
                 {
-                  "title": "FAQs-3 on decisions of the 56th GST Council (PIB, 18 Sep 2025)",
-                  "instrument": "PIB press release PRID 2168426",
-                  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2168426&lang=2&reg=3",
-                  "pinpoint": "Q1: Notification No. 9/2025-Central Tax (Rate) dt 17.9.2025 supersedes 1/2017-CT(Rate) dt 28.6.2017; Q2: 10/2025-CT(Rate) exemptions supersedes 2/2017; Q4: 2/2025-Compensation Cess (Rate)",
-                  "publisher": "Press Information Bureau"
+                  "title": "GST Council Monthly Newsletter, December 2025",
+                  "instrument": "GST Council newsletter summarising Notification No. 19/2025-Central Tax (Rate) and 03/2025-Compensation Cess (Rate), both dt 31.12.2025",
+                  "url": "https://gstcouncil.gov.in/sites/default/files/2026-01/monthly_newsletter_december_2025_1.pdf",
+                  "pinpoint": "pan masala, tobacco (other than bidis), cigarettes, nicotine inhalation products to 40%; compensation cess Nil; wef 1 Feb 2026",
+                  "publisher": "GST Council"
+                },
+                {
+                  "title": "GST Council Monthly Newsletter, December 2025",
+                  "instrument": "GST Council newsletter summarising Notifications No. 19/2025 and 20/2025-Central Tax, dated 31 December 2025 (CGST Act s 15(5) and Rule 31D)",
+                  "url": "https://gstcouncil.gov.in/sites/default/files/2026-01/monthly_newsletter_december_2025_1.pdf",
+                  "pinpoint": "Value of supply deemed to be the declared retail sale price less the tax included; in force 1 February 2026",
+                  "publisher": "GST Council"
                 },
                 {
                   "title": "Recommendations of the 56th Meeting of the GST Council (PIB press release, 03 Sep 2025)",
@@ -456,25 +728,97 @@
                   "publisher": "GST Council"
                 }
               ],
+              "successor_of": "in-gst-tobacco-pan-masala-28",
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-11-13",
-                "notes": "CBIC official rate-notification PDFs (including 1/2017-CT(Rate), 9/2025-CT(Rate), 10/2025-CT(Rate), and 19/2025-CT(Rate)) timed out from the research box. This version is verified_starter on the official GST Council / PIB press releases named in the citations, reviewed on 2026-11-13. Open the notification PDFs before marking the rate verified."
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in the GST Council newsletter. The notifications were not opened."
               },
-              "notes": "Domestic nil slab (0%), including supplies the PIB FAQ describes as exempted, such as UHT milk from 22 September 2025. Nil-rated domestic supplies do not carry input credit. Export and SEZ zero-rating under IGST Act s 16 is a different rule and is not encoded."
+              "notes": "The base is the retail price on the pack, not the invoice price; where several prices are printed, the highest. Compensation cess on these goods is nil from this date. No goods remain at 28%: the 14% central-tax schedule was omitted."
             }
-          ],
-          "local_name": "GST nil rate",
-          "chargeability": "exempt",
-          "input_credit": "not_creditable",
+          ]
+        },
+        {
+          "id": "in-gst-export-zero",
+          "name": "Exports and supplies to a Special Economic Zone (zero-rated)",
+          "local_name": "Zero-rated supply",
+          "semantic_code": "zero",
+          "chargeability": "zero_rated",
+          "input_credit": "creditable",
           "collection": {
             "method": "invoice"
           },
-          "notes": "Domestic nil slab only. Input tax is not creditable. IGST Act s 16 export and SEZ zero-rating was not opened and is not this treatment."
+          "rates": [
+            {
+              "id": "in-gst-export-zero-2017",
+              "effective_from": "2017-07-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0"
+              },
+              "legal_citations": [
+                {
+                  "title": "Integrated Goods and Services Tax Act, 2017",
+                  "instrument": "IGST Act 2017, s 16",
+                  "instrument_id": "igst-act-2017",
+                  "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_IGST_Act/active/chaptervii/section16_v1.00.html",
+                  "pinpoint": "s 16(1) as it stood before 1 October 2023: exports, and supplies to a Special Economic Zone developer or unit; s 16(2): input tax credit may be availed; s 16(3): refund",
+                  "publisher": "CBIC"
+                },
+                {
+                  "title": "Zero Rating of Supplies in GST",
+                  "instrument": "GST flyer, Directorate General of Taxpayer Services, CBEC",
+                  "url": "https://www.gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/Zero%20ratings%20of%20suplies.pdf",
+                  "pinpoint": "Zero-rated supply under s 16; ITC allowed on zero-rated supplies",
+                  "publisher": "GST Council"
+                }
+              ],
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              },
+              "notes": "The supplier keeps the input credit and may claim a refund. In this period the Act did not limit SEZ supplies to authorised operations.",
+              "effective_to": "2023-09-30",
+              "superseded_by": "in-gst-export-zero-2023"
+            },
+            {
+              "id": "in-gst-export-zero-2023",
+              "effective_from": "2023-10-01",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0"
+              },
+              "legal_citations": [
+                {
+                  "title": "Integrated Goods and Services Tax Act, 2017",
+                  "instrument": "IGST Act 2017, s 16",
+                  "instrument_id": "igst-act-2017",
+                  "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_IGST_Act/active/chaptervii/section16_v1.00.html",
+                  "pinpoint": "s 16(1): exports, and supplies to a Special Economic Zone developer or unit for authorised operations; s 16(2): input tax credit may be availed; s 16(3): refund; footnotes: changed by s 123 of the Finance Act, 2021, in force 1 October 2023 (Notification 27/2023-C.T.)",
+                  "publisher": "CBIC"
+                },
+                {
+                  "title": "Zero Rating of Supplies in GST",
+                  "instrument": "GST flyer, Directorate General of Taxpayer Services, CBEC",
+                  "url": "https://www.gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/Zero%20ratings%20of%20suplies.pdf",
+                  "pinpoint": "Zero-rated supply under s 16; ITC allowed on zero-rated supplies",
+                  "publisher": "GST Council"
+                }
+              ],
+              "successor_of": "in-gst-export-zero-2017",
+              "verification": {
+                "status": "verified",
+                "reviewed_on": "2026-12-30"
+              },
+              "notes": "The supplier keeps the input credit and may claim a refund. From this date SEZ supplies must be for authorised operations and the refund routes are narrower; the zero rate did not change."
+            }
+          ]
         },
         {
           "id": "in-gst-exempt",
-          "name": "GST exemption",
+          "name": "GST exemption, nil-rated supplies included",
           "semantic_code": "exempt",
           "rates": [
             {
@@ -497,6 +841,13 @@
                   "instrument": "GST Council / PIB press release with Annexures",
                   "url": "https://www.gstcouncil.gov.in/sites/default/files/2025-09/press_release_press_information_bureau.pdf",
                   "pinpoint": "2-rate structure: Standard 18%, Merit 5%, special de-merit 40%; implementation paras a-d: services & most goods wef 22 Sep 2025; tobacco/pan masala deferred",
+                  "publisher": "GST Council"
+                },
+                {
+                  "title": "Zero Rating of Supplies in GST",
+                  "instrument": "GST flyer, Directorate General of Taxpayer Services, CBEC",
+                  "url": "https://www.gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/Zero%20ratings%20of%20suplies.pdf",
+                  "pinpoint": "Exempt supply includes a supply that attracts a nil rate of tax; no ITC on exempted supplies",
                   "publisher": "GST Council"
                 }
               ],
@@ -532,19 +883,40 @@
                   "publisher": "GST Council"
                 },
                 {
+                  "title": "Zero Rating of Supplies in GST",
+                  "instrument": "GST flyer, Directorate General of Taxpayer Services, CBEC",
+                  "url": "https://www.gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/Zero%20ratings%20of%20suplies.pdf",
+                  "pinpoint": "Exempt supply includes a supply that attracts a nil rate of tax; no ITC on exempted supplies",
+                  "publisher": "GST Council"
+                },
+                {
+                  "title": "FAQs on the decisions of the 56th GST Council",
+                  "instrument": "GST Council FAQ, September 2025",
+                  "url": "https://gstcouncil.gov.in/sites/default/files/2025-09/faq.pdf",
+                  "pinpoint": "Q13: UHT milk has been exempted",
+                  "publisher": "GST Council"
+                },
+                {
                   "title": "Notification No. 16/2025-Central Tax (Rate)",
                   "instrument": "Notification No. 16/2025-Central Tax (Rate), dated 17 September 2025, entries 36C to 36E (Heading 9971)",
                   "url": "https://www.financialservices.gov.in/beta/en/exemption-on-gst",
                   "pinpoint": "Individual life and health insurance, and reinsurance of those policies, exempt from 22 September 2025. Group policies stay at 18%.",
                   "publisher": "Department of Financial Services, Ministry of Finance"
+                },
+                {
+                  "title": "CBIC GST updates, October 2026",
+                  "instrument": "Summary of Notifications 02/2026 to 10/2026-Central Tax (Rate), dated 27 October 2026",
+                  "url": "https://hnallp.com/a/cbic-gst-updates-october-2026",
+                  "pinpoint": "All in force 1 November 2026",
+                  "publisher": "HNA (secondary)"
                 }
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-11-13",
+                "reviewed_on": "2026-12-30",
                 "notes": "CBIC official rate-notification PDFs (including 1/2017-CT(Rate), 9/2025-CT(Rate), 10/2025-CT(Rate), and 19/2025-CT(Rate)) timed out from the research box. Individual life and health insurance is cited to Notification 16/2025-CT(Rate) via the Department of Financial Services page. Open the notification PDFs before marking the rate verified."
               },
-              "notes": "Goods exemptions are under Notification 10/2025-CT(Rate), which the PIB FAQ says supersedes 2/2017 from 22 September 2025. Individual life and health insurance (Heading 9971), and reinsurance of those policies, are exempt under Notification 16/2025-CT(Rate) dated 17 September 2025, not under 10/2025. The lists themselves were not copied here.",
+              "notes": "Goods exemptions are under Notification 10/2025-CT(Rate), which the PIB FAQ says supersedes 2/2017 from 22 September 2025. Individual life and health insurance (Heading 9971), and reinsurance of those policies, are exempt under Notification 16/2025-CT(Rate) dated 17 September 2025, not under 10/2025. The lists themselves were not copied here. UHT milk, packed paneer, Indian breads, some medicines and school stationery moved to nil on 22 September 2025. From 1 November 2026 psyllium seeds are exempt (Notification 03/2026-CT(Rate)), and so are several services under 07/2026-CT(Rate), read in secondary summaries.",
               "successor_of": "in-gst-exempt-2017"
             }
           ],
@@ -554,11 +926,11 @@
           "collection": {
             "method": "none"
           },
-          "notes": "Category only. Exemption lists in 2/2017-CT(Rate) and 10/2025-CT(Rate) were not opened."
+          "notes": "Category only. Exemption lists in 2/2017-CT(Rate) and 10/2025-CT(Rate) were not opened. A supply with a nil rate is an exempt supply in GST law, so goods shown as \"nil\" in Council papers are here. It is not the zero rate of IGST Act s 16: exports and SEZ supplies are in-gst-export-zero."
         }
       ],
       "local_name": "GST",
-      "notes": "Rates are combined GST (CGST+SGST/UTGST or IGST). CBIC official rate-notification PDFs timed out in the source research; versions that rest on GST Council / PIB releases are marked verified_starter. Special residual rates of 3%, 0.25% (rough diamonds), and 1.5% were mentioned in the 2017 structure and in a search summary of 9/2025-CT(Rate) schedules, but those notification texts were not opened and are not encoded."
+      "notes": "Rates are combined GST (CGST+SGST/UTGST or IGST). CBIC official rate-notification PDFs timed out in the source research; versions that rest on GST Council / PIB releases are marked verified_starter. Special residual rates of 3%, 0.25% (rough diamonds), and 1.5% were mentioned in the 2017 structure and in a search summary of 9/2025-CT(Rate) schedules, but those texts were not opened and are not encoded."
     }
   ],
   "maintainer": {

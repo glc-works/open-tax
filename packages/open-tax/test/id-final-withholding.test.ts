@@ -57,14 +57,17 @@ test("resident and non-resident bonds have distinct commencement dates, scope an
   assert.match(on("pph26", "2026-11-14")[0]!.rate.notes!, /estimated net income/);
 });
 
-test("no-NPWP PPh 23 rates are explicit in-force snapshots, not a fabricated commencement", () => {
+test("PPh 23 rates and their no-NPWP doubling start with UU 36/2008", () => {
   for (const [suffix, value, ordinary] of [["15", "0.30", "0.15"], ["2", "0.04", "0.02"]]) {
-    const row = on(`pph23-no-npwp-${suffix}`, "2026-11-14")[0]!;
-    assert.equal(row.rate.value, value);
-    assert.equal(row.rate.statutory_value, ordinary);
-    assert.equal(row.effectiveFromBound, "in_force_by");
-    assert.match(row.notes!, /without NPWP/);
-    assert.match(row.notes!, /not the legal commencement/);
+    assert.deepEqual(on(`pph23-no-npwp-${suffix}`, "2008-12-31"), []);
+    for (const date of ["2009-01-01", "2026-06-01"]) {
+      const row = on(`pph23-no-npwp-${suffix}`, date)[0]!;
+      assert.equal(row.rate.value, value);
+      assert.equal(row.rate.statutory_value, ordinary);
+      assert.equal(row.effectiveFromBound, "exact");
+      assert.match(row.notes!, /without NPWP/);
+      assert.equal(on(`pph23-${suffix}`, date)[0]!.rate.value, ordinary);
+    }
   }
 });
 
@@ -81,7 +84,7 @@ test("each added withholding/final family has a schema-valid policy record refer
   const names = [
     "2018-01-02-pp-34-2017-rent", "2016-09-07-pp-34-2016-transfer",
     "2022-02-21-pp-9-2022-construction", "2021-08-30-pp-91-2021-bonds",
-    "2026-11-14-pph23-scope-snapshot", "2021-08-02-pp-9-2021-nonresident-bonds",
+    "2009-01-01-uu-36-2008-withholding", "2021-08-02-pp-9-2021-nonresident-bonds",
   ];
   for (const name of names) {
     const diff = JSON.parse(readFileSync(join(root, "packs/id/diffs", `${name}.json`), "utf8")) as PolicyDiff;

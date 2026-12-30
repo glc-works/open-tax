@@ -1,12 +1,13 @@
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
-import { mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
+import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join, relative } from "node:path";
 import { test } from "node:test";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { isDirectRun, main, runCli } from "../src/cli.js";
 import type { ValidationResult } from "../src/types.js";
+import { exampleRegime } from "./fixtures.js";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const repoRoot = join(here, "../../..");
@@ -205,6 +206,204 @@ test("resolve prints the treatments in force and does not evaluate formulas", ()
   );
   assert.equal(empty.result.valid, true);
   assert.deepEqual(empty.logs, ["[]"]);
+  assert.match(empty.errs.join("\n"), /fits all the filters at once/);
+});
+
+test("resolve takes a pack id, a pack folder and a file, and a bare id is always the pack", () => {
+  const query = ["--date", "2025-06-01", "--treatment", "ppn-standard"];
+  const byFile = capture(() => runCli(["resolve", regimePath, ...query]));
+  for (const pack of ["id", join(repoRoot, "packs/id")]) {
+    const captured = capture(() => runCli(["resolve", pack, ...query]));
+    assert.equal(captured.result.valid, true, captured.errs.join("\n"));
+    assert.deepEqual(captured.logs, byFile.logs);
+  }
+
+  const previous = process.cwd();
+  const dir = mkdtempSync(join(tmpdir(), "open-tax-id-"));
+  try {
+    process.chdir(dir);
+    mkdirSync(join(dir, "id"));
+    // A byte-order mark is accepted.
+    writeFileSync(join(dir, "id/regime.json"), `\uFEFF${JSON.stringify(exampleRegime())}`);
+    for (const path of ["./id", "id/regime.json"]) {
+      const local = capture(() => runCli(["resolve", path, "--date", "2025-06-01"]));
+      assert.match(local.logs.join("\n"), /example-standard-b/);
+    }
+    assert.deepEqual(capture(() => runCli(["resolve", "id", ...query])).logs, byFile.logs);
+    mkdirSync(join(dir, "mine"));
+    const bare = capture(() => runCli(["validate", "mine"]));
+    assert.match(bare.errs.join("\n"), /"mine" is not a pack id\. For the folder, write \.\/mine/);
+  } finally {
+    process.chdir(previous);
+    rmSync(dir, { recursive: true, force: true });
+  }
+
+  const unknown = capture(() => runCli(["resolve", "xy", "--date", "2025-06-01"]));
+  assert.equal(unknown.result.valid, false);
+  assert.match(unknown.errs.join("\n"), /Packs in this version: .*\bid\b/);
+});
+
+test("resolve fails on a wrong id and explains an empty result", () => {
+  const wrong = capture(() =>
+    runCli(["resolve", "id", "--date", "2025-06-01", "--treatment", "ppn-standrd"]),
+  );
+  assert.equal(wrong.result.valid, false);
+  assert.deepEqual(wrong.logs, []);
+  assert.match(wrong.errs.join("\n"), /Did you mean ppn-standard\?/);
+
+  const early = capture(() =>
+    runCli(["resolve", "id", "--date", "2001-01-01", "--treatment", "ppn-luxury"]),
+  );
+  assert.equal(early.result.valid, true);
+  assert.deepEqual(early.logs, ["[]"]);
+  assert.match(early.errs.join("\n"), /before the first encoded version/);
+});
+
+test("resolve validates the pack first, unless told not to", () => {
+  const dir = mkdtempSync(join(tmpdir(), "open-tax-invalid-"));
+  const file = join(dir, "regime.json");
+  try {
+    const regime = exampleRegime();
+    regime.taxes[0]!.treatments[0]!.rates[0]!.rate.value = "10";
+    writeFileSync(file, JSON.stringify(regime));
+    const checked = capture(() => runCli(["resolve", file, "--date", "2022-01-01"]));
+    assert.equal(checked.result.valid, false);
+    assert.match(checked.errs.join("\n"), /Rate 10 is above 1/);
+    const skipped = capture(() => runCli(["resolve", file, "--date", "2022-01-01", "--no-validate"]));
+    assert.equal(skipped.result.valid, true);
+
+    writeFileSync(file, "{ nope");
+    const broken = capture(() => runCli(["resolve", file, "--date", "2022-01-01"]));
+    assert.equal(broken.result.valid, false);
+    assert.ok(broken.errs.join("\n").includes(file));
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test("list shows the packs, and the treatments of one pack with their rates", () => {
+  const packs = capture(() => runCli(["list"]));
+  assert.match(packs.logs.join("\n"), /^id +Indonesia +IDR$/m);
+
+  const captured = capture(() => runCli(["list", "id", "--tax", "ppn", "--date", "2025-06-01"]));
+  const shown = captured.logs.join("\n");
+  assert.equal(captured.result.valid, true, captured.errs.join("\n"));
+  assert.match(shown, /^ppn-standard +Standard PPN +standard +11% \(statutory 12%\)$/m);
+  assert.doesNotMatch(shown, /pph21/);
+
+  const json = capture(() => runCli(["list", "sg", "--date", "2024-06-01", "--json"]));
+  const listed = JSON.parse(json.logs.join("\n")) as {
+    date: string;
+    treatments: Array<{ treatmentId: string; rate?: { value?: string } }>;
+  };
+  assert.equal(listed.date, "2024-06-01");
+  assert.equal(listed.treatments.find((row) => row.treatmentId === "sg-gst-standard")?.rate?.value, "0.09");
+
+  assert.equal(capture(() => runCli(["list", "id", "--tax", "vat"])).result.valid, false);
+  const packless = capture(() => runCli(["list", "--tax", "ppn"]));
+  assert.equal(packless.result.valid, false);
+  assert.match(packless.errs.join("\n"), /--tax needs a pack/);
+});
+
+test("a date in the future gives one line on stderr", () => {
+  for (const argv of [["resolve", "sg", "--json"], ["list", "sg"]]) {
+    const future = capture(() => runCli([...argv, "--date", "2099-01-01"]));
+    assert.equal(future.result.valid, true);
+    assert.equal(future.errs.length, 1);
+    assert.match(future.errs[0] ?? "", /2099-01-01 is in the future/);
+    assert.deepEqual(capture(() => runCli([...argv, "--date", "2025-06-01"])).errs, []);
+  }
+});
+
+test("validate prints JSON, hides notes, and fails on warnings with --strict", () => {
+  const dir = mkdtempSync(join(tmpdir(), "open-tax-strict-"));
+  try {
+    const regime = exampleRegime();
+    delete regime.taxes[0]!.treatments[0]!.chargeability;
+    regime.taxes[0]!.treatments[0]!.rates[0]!.effective_from_bound = "in_force_by";
+    writeFileSync(join(dir, "regime.json"), JSON.stringify(regime));
+
+    const plain = capture(() => runCli(["validate", dir]));
+    assert.equal(plain.result.valid, true);
+    assert.match(summary(plain.logs), /0 error\(s\), 1 warning\(s\), 2 note\(s\)/);
+    assert.doesNotMatch(plain.logs.join("\n"), /in-force bound/);
+    assert.match(capture(() => runCli(["validate", dir, "--verbose"])).logs.join("\n"), /in-force bound/);
+    assert.equal(capture(() => runCli(["validate", dir, "--strict"])).result.valid, false);
+
+    const report = JSON.parse(capture(() => runCli(["validate", dir, "--json"])).logs.join("\n")) as {
+      valid: boolean;
+      warnings: number;
+      issues: Array<{ level: string; path: string; pointer: string; file: string }>;
+    };
+    assert.equal(report.valid, true);
+    assert.equal(report.warnings, 1);
+    const warning = report.issues.find((item) => item.level === "warning");
+    assert.equal(warning?.file, join(dir, "regime.json"));
+    assert.equal(warning?.pointer, "/taxes/0/treatments/0");
+    assert.ok(warning?.path.endsWith("/taxes/vat/treatments/example-standard"));
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test("a real pack needs its own text, a README, and diffs named after their id", () => {
+  const dir = mkdtempSync(join(tmpdir(), "open-tax-new-"));
+  const pack = join(dir, "packs/de");
+  try {
+    cpSync(join(repoRoot, "packs/_template"), pack, { recursive: true });
+    const file = join(pack, "regime.json");
+    const regime = readFileSync(file, "utf8")
+      .replace('"pack_id": "xx"', '"pack_id": "de"')
+      .replace('"code": "XX"', '"code": "DE"');
+    writeFileSync(file, regime);
+    assert.match(capture(() => runCli(["validate", dir])).logs.join("\n"), /README\.md\tTemplate text .*# Country pack template/);
+    rmSync(join(pack, "README.md"));
+    mkdirSync(join(pack, "diffs/2025"));
+    const captured = capture(() => runCli(["validate", dir]));
+    const shown = captured.logs.join("\n");
+    assert.equal(captured.result.valid, false);
+    assert.match(shown, /Template text is still in place/);
+    assert.match(shown, /XXX is the template's placeholder/);
+    assert.match(shown, /needs a README\.md/);
+    assert.match(shown, /must equal the file name/);
+    assert.match(shown, /diffs\/2025\tIgnored/);
+    assert.match(shown, /were not compared with it/);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test("validate accepts one diff or dictionary", () => {
+  const captured = capture(() =>
+    runCli(["validate", join(repoRoot, "packs/id/dictionaries/kap-kjs.json"), "--json"]),
+  );
+  assert.equal(captured.result.valid, true, captured.logs.join("\n"));
+  assert.ok(captured.result.issues.every((item) => item.file?.endsWith("kap-kjs.json")));
+});
+
+test("one diff is checked, and says so, when the pack has no usable regime", () => {
+  const dir = mkdtempSync(join(tmpdir(), "open-tax-diff-"));
+  const pack = join(dir, "packs/de");
+  try {
+    mkdirSync(join(dir, "packs"));
+    const empty = capture(() => runCli(["validate", dir]));
+    assert.equal(empty.result.valid, false);
+    assert.match(empty.logs.join("\n"), /There is no pack in this folder/);
+
+    cpSync(join(repoRoot, "packs/_template/diffs"), join(pack, "diffs"), { recursive: true });
+    const file = join(pack, "diffs/CHANGELOG.example.json");
+    const alone = capture(() => runCli(["validate", file]));
+    assert.equal(alone.result.valid, false);
+    assert.match(alone.logs.join("\n"), /no regime\.json/);
+    assert.match(alone.logs.join("\n"), /example\.json\/title\tTemplate text/);
+
+    writeFileSync(join(pack, "regime.json"), "{}");
+    const broken = capture(() => runCli(["validate", file]));
+    assert.match(broken.logs.join("\n"), /were not compared with it/);
+    assert.doesNotMatch(broken.logs.join("\n"), /Required property/);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
 });
 
 test("resolve reports usage errors and an invalid calendar date", () => {
@@ -222,13 +421,19 @@ test("resolve reports usage errors and an invalid calendar date", () => {
   assert.equal(badCode.result.valid, false);
   assert.match(badCode.errs.join("\n"), /Unknown semantic code "super_luxury"/);
 
+  const twice = capture(() =>
+    runCli(["resolve", regimePath, "--date", "2025-06-01", "--date", "2020-01-01"]),
+  );
+  assert.equal(twice.result.valid, false);
+  assert.match(twice.errs.join("\n"), /--date is given more than once/);
+
   const missingValue = capture(() => runCli(["resolve", regimePath, "--date"]));
   assert.equal(missingValue.result.valid, false);
   assert.match(missingValue.errs.join("\n"), /Missing value for --date/);
 
   const noFile = capture(() => runCli(["resolve", "--date", "2025-06-01"]));
   assert.equal(noFile.result.valid, false);
-  assert.match(noFile.errs.join("\n"), /requires the path to regime\.json/);
+  assert.match(noFile.errs.join("\n"), /requires one pack/);
 
   const unknown = capture(() => runCli(["nope"]));
   assert.equal(unknown.result.valid, false);

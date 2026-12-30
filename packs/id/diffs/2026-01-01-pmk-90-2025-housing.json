@@ -1,0 +1,51 @@
+{
+  "$schema": "../../../schemas/policy-diff.schema.json",
+  "schema_version": "1.1.0",
+  "id": "2026-01-01-pmk-90-2025-housing",
+  "jurisdiction": "ID",
+  "pack_id": "id",
+  "title": "PMK 90/2025: housing PPN borne by the government in 2026",
+  "summary": "The 100% housing incentive continues for handovers in 2026.",
+  "legal_basis": [
+    {
+      "title": "PMK 90/2025",
+      "instrument": "PMK 90/2025",
+      "url": "https://jdih.kemenkeu.go.id/api/download/71a2a295-3168-4ff2-a5f9-735dd0a9ecfb/2025pmkeuangan090.pdf",
+      "pinpoint": "Pasal 3, 7 dan 9",
+      "publisher": "Kementerian Keuangan",
+      "instrument_id": "pmk-90-2025"
+    }
+  ],
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-30",
+    "notes": "Read in the official instrument text through a text extraction of the PDF."
+  },
+  "changes": [
+    {
+      "id": "2026-01-01-pmk-90-2025-housing-coverage",
+      "effective_from": "2026-01-01",
+      "change_type": "clarification",
+      "summary": "The 100% housing incentive continues for handovers in 2026.",
+      "affected": {
+        "tax_ids": [
+          "ppn"
+        ],
+        "treatment_ids": [
+          "ppn-dtp-housing"
+        ],
+        "semantic_codes": [
+          "standard"
+        ]
+      },
+      "migration_impact": {
+        "severity": "medium",
+        "summary": "Ends on 31 December 2026. Check for a 2027 regulation.",
+        "systems": [
+          "invoicing",
+          "filing"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "$schema": "https://raw.githubusercontent.com/glc-works/open-tax/main/schemas/policy-diff.schema.json",
+  "schema_version": "1.1.0",
+  "id": "2017-07-01-caishui-37-vat",
+  "jurisdiction": "CN",
+  "pack_id": "cn",
+  "title": "财税〔2017〕37号: the 13% VAT band ends on 1 July 2017",
+  "summary": "The 13% band for farm products, water, gas, books, feed and other listed goods is abolished. The goods move to 11%.",
+  "legal_basis": [
+    {
+      "title": "关于简并增值税税率有关政策的通知",
+      "instrument": "财税〔2017〕37号",
+      "url": "https://www.mof.gov.cn/zcsjtsgb/gfxwj/201704/t20170428_3583520.htm",
+      "pinpoint": "一、自2017年7月1日起取消13%的增值税税率，所列货物税率为11%",
+      "publisher": "财政部"
+    }
+  ],
+  "changes": [
+    {
+      "id": "cn-vat-13-to-11",
+      "effective_from": "2017-07-01",
+      "change_type": "rate_change",
+      "summary": "Listed goods move from 13% to 11%.",
+      "affected": {
+        "semantic_codes": [
+          "reduced"
+        ],
+        "treatment_ids": [
+          "cn-vat-reduced-13-goods",
+          "cn-vat-reduced-9"
+        ],
+        "tax_ids": [
+          "vat"
+        ]
+      },
+      "migration_impact": {
+        "severity": "high",
+        "summary": "Recode the listed goods to the 11% band. Buyers of farm products deduct input tax under the rules in item 2 of the notice.",
+        "systems": [
+          "invoicing",
+          "filing",
+          "customs"
+        ]
+      },
+      "before": {
+        "statutory_rate": "0.13",
+        "effective_rate": "0.13"
+      },
+      "after": {
+        "statutory_rate": "0.11",
+        "effective_rate": "0.11"
+      }
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "reviewed_on": "2026-12-30"
+  }
+}

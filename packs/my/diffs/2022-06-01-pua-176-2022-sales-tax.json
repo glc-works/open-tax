@@ -1,0 +1,60 @@
+{
+  "$schema": "https://raw.githubusercontent.com/glc-works/open-tax/main/schemas/policy-diff.schema.json",
+  "schema_version": "1.1.0",
+  "id": "2022-06-01-pua-176-2022-sales-tax",
+  "jurisdiction": "MY",
+  "pack_id": "my",
+  "title": "P.U.(A) 176/2022: new sales-tax rate order from 1 June 2022",
+  "summary": "A new rate order replaces P.U.(A) 221/2018. The 10% and 5% rates do not change; the lists of goods are restated.",
+  "legal_basis": [
+    {
+      "title": "Sales Tax (Rates of Tax) Order 2022",
+      "instrument": "P.U. (A) 176/2022",
+      "instrument_id": "pua-176-2022",
+      "url": "https://mysst.customs.gov.my/wp-content/uploads/2025/03/Sales-Tax-Rates-Of-Tax-Order-2022_PUA176.pdf",
+      "pinpoint": "In operation 1 June 2022; para 2(1) ten per cent; para 2(2)(a) First Schedule five per cent; revokes P.U.(A) 221/2018",
+      "publisher": "Federal Government Gazette / AGC"
+    },
+    {
+      "title": "Sales Tax (Rates of Tax) Order 2018",
+      "instrument": "P.U. (A) 221/2018",
+      "instrument_id": "pua-221-2018",
+      "url": "https://mysst.customs.gov.my/wp-content/uploads/2025/03/Sales-Tax-Rates-Of-Tax-Order-2018.pdf",
+      "pinpoint": "In operation 1 September 2018; para 2(1) ten per cent; para 2(2)(a) First Schedule five per cent; para 2(2)(b) Second Schedule specific rates",
+      "publisher": "Federal Government Gazette / AGC"
+    }
+  ],
+  "changes": [
+    {
+      "id": "my-sales-tax-176-2022",
+      "effective_from": "2022-06-01",
+      "change_type": "clarification",
+      "summary": "The 10% general rate and the 5% First Schedule rate continue under P.U.(A) 176/2022.",
+      "affected": {
+        "semantic_codes": [
+          "standard",
+          "reduced"
+        ],
+        "treatment_ids": [
+          "my-sales-tax-standard",
+          "my-sales-tax-reduced"
+        ],
+        "tax_ids": [
+          "sales-tax"
+        ]
+      },
+      "migration_impact": {
+        "severity": "low",
+        "summary": "Check goods against the First Schedule of the new order. The two lists were not compared here.",
+        "systems": [
+          "invoicing",
+          "customs"
+        ]
+      }
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "reviewed_on": "2026-12-30"
+  }
+}

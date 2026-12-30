@@ -45,7 +45,8 @@ test("irregular commissioner payments use monthly TER without an inferred annual
 
 test("last-period withholding reconciles annual liability and carries separate capped deductions", () => {
   const row = on("last-period")[0]!;
-  assert.match(row.rate.base_formula!, /less PPh 21 already withheld/);
+  assert.match(row.rate.base_formula!, /^Taxable income/);
+  assert.match(row.rate.notes!, /less PPh 21 already withheld/);
   assert.match(row.rate.notes!, /rounded down.*thousands/);
   assert.match(row.rate.notes!, /subjective liability/);
   assert.match(row.notes!, /not Article 17 tax on December gross/);

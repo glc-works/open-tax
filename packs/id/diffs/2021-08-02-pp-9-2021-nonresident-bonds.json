@@ -1,6 +1,6 @@
 {
   "$schema": "../../../schemas/policy-diff.schema.json",
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "id": "2021-08-02-pp-9-2021-nonresident-bonds",
   "jurisdiction": "ID",
   "pack_id": "id",
@@ -12,7 +12,8 @@
       "instrument": "PP 9/2021",
       "url": "https://www.pajak.go.id/id/peraturan/perlakuan-perpajakan-untuk-mendukung-kemudahan-berusaha",
       "pinpoint": "Pasal 3 ayat (3)-(8), Pasal 11: tarif berlaku setelah enam bulan",
-      "publisher": "Kementerian Keuangan / Direktorat Jenderal Pajak"
+      "publisher": "Kementerian Keuangan / Direktorat Jenderal Pajak",
+      "instrument_id": "pp-9-2021"
     },
     {
       "title": "Kementerian Keuangan Warta Fiskal 2021 edisi 2",

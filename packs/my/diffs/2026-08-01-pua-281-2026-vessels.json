@@ -1,0 +1,65 @@
+{
+  "$schema": "https://raw.githubusercontent.com/glc-works/open-tax/main/schemas/policy-diff.schema.json",
+  "schema_version": "1.1.0",
+  "id": "2026-08-01-pua-281-2026-vessels",
+  "jurisdiction": "MY",
+  "pack_id": "my",
+  "title": "P.U.(A) 281/2026: vessels leave the 5% sales-tax list on 1 August 2026",
+  "summary": "Headings 89.01, 89.05, 89.06, 89.07 and 89.08 are deleted from the First Schedule. On the same day P.U.(A) 276/2026 adds vessels of these headings to the exempt goods.",
+  "legal_basis": [
+    {
+      "title": "Sales Tax (Rate of Sales Tax) (Amendment) Order 2026",
+      "instrument": "P.U. (A) 281/2026, amending P.U. (A) 170/2025",
+      "instrument_id": "pua-281-2026",
+      "url": "https://pub-359af8e1f79c472292a7e44ec60f3027.r2.dev/SST%20Orders/PUA%20281%20PERINTAH%20CUKAI%20JUALAN%20(KADAR%20CUKAI%20JUALAN)%20(PINDAAN)%202026.pdf",
+      "pinpoint": "In operation 1 August 2026; deletes headings 89.01, 89.05, 89.06, 89.07 and 89.08 from the First Schedule",
+      "publisher": "Federal Government Gazette / AGC"
+    },
+    {
+      "title": "Sales Tax (Goods Exempted from Sales Tax) (Amendment) Order 2026",
+      "instrument": "P.U. (A) 276/2026, amending P.U. (A) 171/2025",
+      "instrument_id": "pua-276-2026",
+      "url": "https://pub-359af8e1f79c472292a7e44ec60f3027.r2.dev/SST%20Orders/PUA%20276%20PERINTAH%20CUKAI%20JUALAN%20(ORANG%20YANG%20DIKECUALIKAN).pdf",
+      "pinpoint": "In operation 1 August 2026; adds vessels of headings 89.01, 89.04, 89.05, 89.06, 89.07 and 89.08 to the exempt goods and replaces heading 89.03",
+      "publisher": "Federal Government Gazette / AGC"
+    }
+  ],
+  "changes": [
+    {
+      "id": "my-sales-tax-vessels",
+      "effective_from": "2026-08-01",
+      "change_type": "scope_change",
+      "summary": "Vessels of five headings move from the 5% list to the exemption order.",
+      "affected": {
+        "semantic_codes": [
+          "reduced"
+        ],
+        "treatment_ids": [
+          "my-sales-tax-reduced"
+        ],
+        "tax_ids": [
+          "sales-tax"
+        ]
+      },
+      "migration_impact": {
+        "severity": "medium",
+        "summary": "Stop charging 5% on these vessels from 1 August 2026 after checking the exact subheading in P.U.(A) 276/2026. A vessel on neither list is at 10%.",
+        "systems": [
+          "invoicing",
+          "customs"
+        ]
+      },
+      "before": {
+        "statutory_rate": "0.05",
+        "effective_rate": "0.05"
+      },
+      "after": {
+        "description": "Exempt where the subheading is listed in P.U.(A) 171/2025 as amended."
+      }
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "reviewed_on": "2026-12-30"
+  }
+}

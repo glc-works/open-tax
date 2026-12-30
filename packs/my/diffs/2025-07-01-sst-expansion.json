@@ -5,7 +5,7 @@
   "jurisdiction": "MY",
   "pack_id": "my",
   "title": "1 July 2025 SST expansion: P.U.(A) 173/2025 and P.U.(A) 170/2025",
-  "summary": "P.U.(A) 173/2025 restates the general service-tax rate at 8%, substitutes a First Schedule of services that remain at 6% (expanded beyond F&B, telecoms, parking, and logistics to include healthcare, traditional and complementary medicine, allied health, construction, and education, among others), and sets a specific RM25 per card charge. P.U.(A) 170/2025 is the cited instrument for the 10% and 5% sales-tax bands from the same date. The general 8% service-tax figure itself does not change.",
+  "summary": "P.U.(A) 173/2025 restates the general service-tax rate at 8%, substitutes a First Schedule of services that remain at 6% (expanded beyond F&B, telecoms, parking, and logistics to include healthcare, traditional and complementary medicine, allied health, construction, and education, among others), and sets a specific RM25 per card charge. P.U.(A) 170/2025, amended from the same day by P.U.(A) 199/2025, replaces the 2022 sales-tax rate order and keeps the 10% and 5% rates. The general 8% service-tax figure itself does not change.",
   "legal_basis": [
     {
       "title": "Perintah Cukai Perkhidmatan (Kadar Cukai) (Pindaan) 2025 / Service Tax (Rate of Tax) (Amendment) Order 2025",
@@ -27,6 +27,20 @@
       "url": "https://mysst.customs.gov.my/wp-content/uploads/2025/03/Service-Tax-Rate-Of-Tax-Order-2018.pdf",
       "pinpoint": "In operation 1 September 2018; RM25.00 for each principal or supplementary credit or charge card",
       "publisher": "Federal Government Gazette / AGC"
+    },
+    {
+      "title": "Sales Tax (Rate of Sales Tax) (Amendment) Order 2025",
+      "instrument": "P.U. (A) 199/2025, amending P.U. (A) 170/2025",
+      "url": "https://mysst.customs.gov.my/wp-content/uploads/2025/07/2-PUA-199.2025.pdf",
+      "pinpoint": "In operation 1 July 2025; replaces para 3(2) and (3) and amends the First Schedule, for example removes 0804.10.00 00, 0808.10.00 00 and heading 86.09 and adds heading 70.07",
+      "publisher": "Federal Government Gazette / AGC"
+    },
+    {
+      "title": "FAQ on the expansion of service tax scope 2025",
+      "instrument": "RMCD MySST webpage",
+      "url": "https://mysst.customs.gov.my/faq-expansion-of-service-tax-scope-2025/",
+      "pinpoint": "Healthcare, education and construction: who is charged, thresholds and exclusions",
+      "publisher": "Royal Malaysian Customs Department"
     }
   ],
   "changes": [
@@ -48,7 +62,7 @@
       },
       "migration_impact": {
         "severity": "high",
-        "summary": "Newly listed First Schedule services move from the general 8% path (or from being out of scope, where the 2025 expansion first brings them in) to 6%. Maintainers must recode those services from 1 July 2025.",
+        "summary": "Newly listed First Schedule services move from the general 8% path (or from being out of scope, where the 2025 expansion first brings them in) to 6%. Maintainers must recode those services from 1 July 2025. Healthcare is charged to non-citizens only, private schools only above RM60,000 a year per student with citizens exempt, and residential construction is excluded.",
         "systems": [
           "invoicing",
           "filing",
@@ -96,8 +110,8 @@
     {
       "id": "my-sales-tax-170-2025",
       "effective_from": "2025-07-01",
-      "change_type": "clarification",
-      "summary": "P.U.(A) 170/2025 is the opened instrument for a 10% general sales-tax rate and a 5% First Schedule rate from 1 July 2025. This pack does not treat that Order as evidence of the 2018 commencement.",
+      "change_type": "scope_change",
+      "summary": "P.U.(A) 170/2025 replaces P.U.(A) 176/2022. The 10% general rate and the 5% First Schedule rate continue; the First Schedule is a new list, amended from the same day by P.U.(A) 199/2025.",
       "affected": {
         "semantic_codes": [
           "standard",
@@ -113,7 +127,7 @@
       },
       "migration_impact": {
         "severity": "medium",
-        "summary": "Use 10% and 5% from this Order from 1 July 2025. Do not back-fill 2018 from this citation.",
+        "summary": "Rates do not change. Recheck each good against the new First Schedule as amended.",
         "systems": [
           "invoicing",
           "filing",
@@ -124,11 +138,14 @@
         "statutory_rate": "0.10",
         "effective_rate": "0.10",
         "notes": "General band. First Schedule is 5%."
+      },
+      "before": {
+        "description": "10% and 5% under P.U.(A) 176/2022."
       }
     }
   ],
   "verification": {
     "status": "verified",
-    "reviewed_on": "2026-11-13"
+    "reviewed_on": "2026-12-30"
   }
 }

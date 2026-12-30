@@ -1,0 +1,51 @@
+{
+  "$schema": "../../../schemas/policy-diff.schema.json",
+  "schema_version": "1.1.0",
+  "id": "2020-07-01-pmk-48-2020-pmse",
+  "jurisdiction": "ID",
+  "pack_id": "id",
+  "title": "PMK 48/2020: PPN on foreign digital goods and services",
+  "summary": "Appointed foreign sellers and platforms collect 10% PPN on digital goods and services from abroad.",
+  "legal_basis": [
+    {
+      "title": "PMK 48/PMK.03/2020",
+      "instrument": "PMK 48/PMK.03/2020",
+      "url": "https://jdih.kemenkeu.go.id/FullText/2020/48~PMK.03~2020Per.pdf",
+      "pinpoint": "Pasal 6 dan 11: 10%, berlaku 1 Juli 2020",
+      "publisher": "Kementerian Keuangan",
+      "instrument_id": "pmk-48-03-2020"
+    }
+  ],
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-30",
+    "notes": "Read in the official instrument text through a text extraction of the PDF."
+  },
+  "changes": [
+    {
+      "id": "2020-07-01-pmk-48-2020-pmse-coverage",
+      "effective_from": "2020-07-01",
+      "change_type": "treatment_added",
+      "summary": "Appointed foreign sellers and platforms collect 10% PPN on digital goods and services from abroad.",
+      "affected": {
+        "tax_ids": [
+          "ppn"
+        ],
+        "treatment_ids": [
+          "ppn-pmse"
+        ],
+        "semantic_codes": [
+          "standard"
+        ]
+      },
+      "migration_impact": {
+        "severity": "high",
+        "summary": "A foreign platform must check whether DJP has appointed it. Its customers stop self-assessing the same tax.",
+        "systems": [
+          "invoicing",
+          "filing"
+        ]
+      }
+    }
+  ]
+}

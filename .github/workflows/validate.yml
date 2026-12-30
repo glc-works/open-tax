@@ -9,16 +9,22 @@ permissions:
   contents: read
 
 jobs:
-  validate:
+  test:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [20, 22, 24]
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: ${{ matrix.node }}
           cache: npm
 
       - name: Install dependencies
@@ -27,8 +33,22 @@ jobs:
       - name: Typecheck
         run: npm run typecheck
 
-      - name: Unit tests and package build
+      - name: Unit tests, package build and package contents
         run: npm test
 
       - name: Schema and pack integrity
-        run: npm run validate
+        run: npm run validate -- --strict
+
+  # Branch protection on main requires a check named exactly "validate".
+  # Keep this name. It passes only when every Node.js version passed.
+  validate:
+    if: always()
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - name: Require every Node.js version to pass
+        env:
+          RESULT: ${{ needs.test.result }}
+        run: |
+          echo "test: ${RESULT}"
+          [ "$RESULT" = "success" ]

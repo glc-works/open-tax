@@ -1,0 +1,58 @@
+{
+  "$schema": "../../../schemas/policy-diff.schema.json",
+  "schema_version": "1.1.0",
+  "id": "2026-09-25-pmk-49-2026-spp-tdln",
+  "jurisdiction": "ID",
+  "pack_id": "id",
+  "title": "PMK 49/2026: PPN on foreign digital purchases collected by payment issuers",
+  "summary": "Appointed card and wallet issuers collect 11/111 of the PPN-inclusive price on foreign digital purchases that no PMSE collector has taxed.",
+  "legal_basis": [
+    {
+      "title": "PMK 49/2026",
+      "instrument": "PMK 49/2026",
+      "url": "https://jdih.kemenkeu.go.id/api/download/83777437-0914-4f37-998a-bd3a9163bdc5/2026pmkeuangan049.pdf",
+      "pinpoint": "Pasal 5-7, 10 dan 24: ruang lingkup, saat terutang, 11/111",
+      "publisher": "Kementerian Keuangan",
+      "instrument_id": "pmk-49-2026"
+    },
+    {
+      "title": "SP-22/2026: Pemerintah Mulai Terapkan SPP-TDLN",
+      "instrument": "Siaran Pers DJP SP-22/2026",
+      "url": "https://www.pajak.go.id/sites/default/files/2026-10/SP-22_2026%20Pemerintah%20Mulai%20Terapkan%20SPP-TDLN.pdf",
+      "pinpoint": "Berlaku sejak 25 September 2026; enam penerbit ditunjuk",
+      "publisher": "Direktorat Jenderal Pajak"
+    }
+  ],
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-30",
+    "notes": "Read in the official instrument text through a text extraction of the PDF."
+  },
+  "changes": [
+    {
+      "id": "2026-09-25-pmk-49-2026-spp-tdln-coverage",
+      "effective_from": "2026-09-25",
+      "change_type": "collection_change",
+      "summary": "Appointed card and wallet issuers collect 11/111 of the PPN-inclusive price on foreign digital purchases that no PMSE collector has taxed.",
+      "affected": {
+        "tax_ids": [
+          "ppn"
+        ],
+        "treatment_ids": [
+          "ppn-spp-tdln"
+        ],
+        "semantic_codes": [
+          "standard"
+        ]
+      },
+      "migration_impact": {
+        "severity": "high",
+        "summary": "Do not self-assess or collect the same tax twice. Keep the issuer document as the tax invoice.",
+        "systems": [
+          "invoicing",
+          "filing"
+        ]
+      }
+    }
+  ]
+}

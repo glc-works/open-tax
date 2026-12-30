@@ -4,3 +4,5 @@ dist/
 *.tgz
 .DS_Store
 packages/open-tax/schemas/
+packages/open-tax/packs/
+packages/open-tax/CHANGELOG.md

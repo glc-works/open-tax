@@ -83,3 +83,44 @@ test("diffPolicyChanges reports a regime edit without inventing a citation", () 
   assert.equal(changes[0]?.versionId, "example-standard-b");
   assert.equal("legal_basis" in changes[0], false);
 });
+
+test("a filter rejects a date that does not exist and an unknown key, and takes treatment ids", () => {
+  assert.throws(() => diffPolicyChanges(diffs, { from: "2025-13-01" }), TypeError);
+  assert.throws(
+    () => diffPolicyChanges(diffs, { treatmentId: ["a"] } as object),
+    /Unknown filter key "treatmentId"\. Did you mean treatmentIds/,
+  );
+  assert.throws(() => diffPolicyChanges(diffs, { from: "2026-01-01", to: "2020-01-01" }), /later than filter\.to/);
+  assert.throws(() => diffPolicyChanges(diffs, { treatmentIds: "a" } as object), /treatmentIds must be a list/);
+  assert.throws(() => diffPolicyChanges(diffs, { semanticCodes: ["Standard"] } as object), /Did you mean standard/);
+  assert.notEqual(diffPolicyChanges(diffs)[0]?.changes[0], diffs[0]?.changes[0]);
+  const listed = structuredClone(diffs);
+  listed[0]!.changes[0]!.affected.treatment_ids = ["example-standard"];
+  const found = diffPolicyChanges(listed, { treatmentIds: ["example-standard"] });
+  assert.deepEqual(found[0]?.changes.map((change) => change.id), ["rate"]);
+  assert.deepEqual(diffPolicyChanges(listed, { treatmentIds: ["other"] }), []);
+});
+
+test("regime comparison names the instruments that changed", () => {
+  const instrument = (id: string, status: "in_force" | "unknown" = "in_force") => ({
+    id,
+    instrument: id,
+    title: id,
+    status,
+    status_as_of: "2025-01-01",
+    verification: { status: "unverified" as const },
+  });
+  const before = { ...exampleRegime(), instruments: [instrument("a1"), instrument("b1"), instrument("c1")] };
+  const after = { ...exampleRegime(), instruments: [instrument("a1"), instrument("b1", "unknown"), instrument("d1")] };
+  assert.deepEqual(
+    diffPolicyChanges(before, after).map((change) => [change.changeType, change.path]),
+    [["modified", "/instruments/b1"], ["removed", "/instruments/c1"], ["added", "/instruments/d1"]],
+  );
+});
+
+test("from and to select changes that start in the period, not older ones still in effect", () => {
+  assert.deepEqual(
+    diffPolicyChanges(diffs, { from: "2023-01-01" })[0]?.changes.map((change) => change.id),
+    ["rate"],
+  );
+});

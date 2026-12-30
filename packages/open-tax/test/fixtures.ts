@@ -25,7 +25,8 @@ export function exampleRegime(): Regime {
             id: "example-standard",
             name: "Standard",
             semantic_code: "standard",
-            verification: { status: "structure_only" },
+            chargeability: "charged",
+            verification: { status: "unverified" },
             rates: [
               {
                 id: "example-standard-a",

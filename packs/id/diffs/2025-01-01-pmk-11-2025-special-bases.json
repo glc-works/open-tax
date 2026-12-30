@@ -1,6 +1,6 @@
 {
   "$schema": "../../../schemas/policy-diff.schema.json",
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "id": "2025-01-01-pmk-11-2025-special-bases",
   "jurisdiction": "ID",
   "pack_id": "id",
@@ -11,8 +11,9 @@
       "title": "PMK 11/2025",
       "instrument": "PMK 11/2025",
       "url": "https://www.pajak.go.id/index.php/id/peraturan/ketentuan-nilai-lain-sebagai-dasar-pengenaan-pajak-dan-besaran-tertentu-pajak-pertambahan",
-      "pinpoint": "Pasal 4, 9, 14-17, 20, 22 dan 23; pengumpulan sejak 1 Januari 2025",
-      "publisher": "Kementerian Keuangan / Direktorat Jenderal Pajak"
+      "pinpoint": "Pasal 4, 9, 14-17, 20 dan 22; pasal untuk tiap baris ada di regime.json",
+      "publisher": "Kementerian Keuangan / Direktorat Jenderal Pajak",
+      "instrument_id": "pmk-11-2025"
     }
   ],
   "verification": {

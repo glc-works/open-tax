@@ -15,7 +15,11 @@
   ],
   "properties": {
     "$schema": { "type": "string" },
-    "schema_version": { "const": "1.0.0" },
+    "schema_version": {
+      "type": "string",
+      "enum": ["1.0.0", "1.1.0"],
+      "description": "Format version. 1.1.0 adds instruments, instrument_id, bracket_method and dated parameters. Files that use none of these may keep 1.0.0."
+    },
     "dictionary_id": {
       "type": "string",
       "minLength": 3,
@@ -66,6 +70,11 @@
       "properties": {
         "title": { "type": "string", "minLength": 1 },
         "instrument": { "type": "string", "minLength": 1 },
+        "instrument_id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9_-]{1,80}$",
+          "description": "Id of the cited law or regulation in the pack's instruments list."
+        },
         "url": { "type": "string", "format": "uri" },
         "pinpoint": { "type": "string" },
         "publisher": { "type": "string" }
@@ -78,7 +87,8 @@
       "properties": {
         "status": {
           "type": "string",
-          "enum": ["verified_starter", "verified", "structure_only", "unverified"]
+          "enum": ["verified_starter", "verified", "structure_only", "unverified"],
+          "description": "verified: rate, base and date read in the official text, or in the status record of an official legal database. verified_starter: read by one reviewer, partly through extracts or a secondary source; check the citation before filing. structure_only: no rate given, on purpose. unverified: not checked."
         },
         "reviewed_on": { "type": "string", "format": "date" },
         "notes": { "type": "string" }

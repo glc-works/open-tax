@@ -21,9 +21,9 @@
       "status": "sample",
       "maps_to": {
         "tax_id": "gst",
-        "treatment_id": "in-gst-zero",
-        "semantic_code": "zero",
-        "notes": "Destination from 22 September 2025. The GST Council FAQ (September 2025, Q13) describes UHT milk as exempted, in line with other dairy milk. This nil-slab treatment is chargeable as exempt and input tax is not creditable. It is not IGST Act s 16 export zero-rating."
+        "treatment_id": "in-gst-exempt",
+        "semantic_code": "exempt",
+        "notes": "From 22 September 2025. The GST Council FAQ (September 2025, Q13) says UHT milk has been exempted. A nil-rated supply is an exempt supply: no input tax credit."
       },
       "correlates_to": [
         {
@@ -187,7 +187,7 @@
         "tax_id": "gst",
         "treatment_id": "in-gst-reduced-5",
         "semantic_code": "reduced",
-        "notes": "Destination rate is 5% from 22 September 2025. The annexure describes this path as without ITC. Secondary reports say limited credit is allowed from 1 November 2026 (Notification 06/2026-CT(Rate), not opened). input_credit is not stored on the code."
+        "notes": "5% without credit from 22 September 2025. Secondary summaries of Notification 06/2026-CT(Rate) say credit for inputs in the same line of business is allowed from 1 November 2026. input_credit is not stored on the code."
       },
       "legal_citations": [
         {
