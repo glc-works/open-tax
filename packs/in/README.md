@@ -4,7 +4,7 @@ Starter pack for Indian GST slabs, plus a sample of HSN and SAC codes drawn from
 
 The pack authority is the Central Board of Indirect Taxes and Customs (CBIC). Rate notifications are made on the recommendations of the GST Council.
 
-First reviewed against official GST Council and Press Information Bureau releases on 13 November 2026. Changes checked to 30 December 2026: bricks and tobacco on 29 December; exports, nil-rated supplies, the 40% rate and the November 2026 changes on 30 December. Official CBIC rate-notification PDFs (including 1/2017-CT(Rate), 9/2025-CT(Rate), 10/2025-CT(Rate), and 19/2025-CT(Rate)) timed out from the research box. Encoded GST versions that rest on those press releases are marked `verified_starter`. Open the notification PDFs before marking a rate `verified`.
+First reviewed against official GST Council and Press Information Bureau releases on 13 November 2026. Changes checked to 30 December 2026: bricks and tobacco on 29 December; exports, nil-rated supplies, the 40% rate and the November 2026 changes on 30 December. Official CBIC rate-notification PDFs (including 1/2017-CT(Rate), 9/2025-CT(Rate), 10/2025-CT(Rate), and 19/2025-CT(Rate)) timed out from the research box. Encoded GST versions, and entries in `instruments`, that rest on those press releases are marked `verified_starter`. Open the notification PDFs before marking a rate `verified`.
 
 ## What is encoded
 
@@ -16,9 +16,8 @@ First reviewed against official GST Council and Press Information Bureau release
 | Bricks and tiles at 6% without input credit, from 1 April 2022 | `reduced` (`in-gst-bricks-6`) | Notification 02/2022-CT(Rate): the seller chooses between this and 12% with credit. |
 | De-merit / luxury goods and services: 28% (1 July 2017–21 September 2025), then 40% | `luxury` (`in-gst-luxury-28-40`) | Includes betting, casinos, online money gaming and events such as the IPL. `verified_starter`. |
 | Pan masala and tobacco goods: 28% (22 September 2025–31 January 2026), then 40% on the printed retail price | `luxury` (`in-gst-tobacco-pan-masala`) | `verified_starter`. Beedi went to 18% on 1 February 2026. |
-| Exports and supplies to a Special Economic Zone, rate 0, from 1 July 2017 | `zero` (`in-gst-export-zero`) | IGST Act s 16. Input tax is creditable. |
-| Nil-rated supplies in India, from 1 July 2017 | `exempt` (`in-gst-nil-rated`) | Exempt supplies by law, including UHT milk from 22 September 2025. No input credit. |
-| Exemption category, 1 July 2017 then restated from 22 September 2025 | `exempt` | Category only. Notification lists were not opened. |
+| Exports and supplies to a Special Economic Zone, rate 0, from 1 July 2017 | `zero` (`in-gst-export-zero`) | IGST Act s 16. Input tax is creditable. From 1 October 2023 supplies to a zone must be for authorised operations. |
+| Exemption category, nil-rated goods included, 1 July 2017 then restated from 22 September 2025 | `exempt` (`in-gst-exempt`) | Category only. A nil-rated supply is an exempt supply by law, for example UHT milk from 22 September 2025. No input credit. Notification lists were not opened. |
 
 The `instruments` list gives the status of the main notifications, most of it read in GST Council and PIB releases.
 
@@ -52,4 +51,4 @@ Notification No. 9/2025-Central Tax (Rate) dated 17 September 2025, Notification
 
 ## History
 
-Diffs in `diffs/` record the 22 September 2025 56th Council rationalisation (12% narrowed to bricks and tiles, 5% widened, 28% to 40% for goods and services that move on that date, 18% restated), the 1 February 2026 move of pan masala and tobacco goods to 40% on the retail price, and the 1 November 2026 changes of the 57th Council. Old rate versions stay in `regime.json` and point at their successor.
+Diffs in `diffs/` record the 1 October 2023 limit on zero-rated supplies to a Special Economic Zone, the 22 September 2025 56th Council rationalisation (12% narrowed to bricks and tiles, 5% widened, 28% to 18% for most goods and to 40% for a few goods and services, some goods and insurance exempt), the 1 February 2026 move of pan masala and tobacco goods to 40% on the retail price, and the 1 November 2026 changes of the 57th Council. Old rate versions stay in `regime.json` and point at their successor.

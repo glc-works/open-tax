@@ -1,0 +1,50 @@
+{
+  "$schema": "https://raw.githubusercontent.com/glc-works/open-tax/main/schemas/policy-diff.schema.json",
+  "schema_version": "1.1.0",
+  "id": "2023-10-01-finance-act-2021-sez",
+  "jurisdiction": "IN",
+  "pack_id": "in",
+  "title": "IGST Act s 16: SEZ supplies are zero-rated only for authorised operations from 1 October 2023",
+  "summary": "Section 123 of the Finance Act, 2021 came into force on 1 October 2023. It limits the zero rate on supplies to a Special Economic Zone to authorised operations and replaces the refund rules of s 16(3). The zero rate itself does not change.",
+  "legal_basis": [
+    {
+      "title": "Integrated Goods and Services Tax Act, 2017",
+      "instrument": "IGST Act 2017, s 16",
+      "instrument_id": "igst-act-2017",
+      "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_IGST_Act/active/chaptervii/section16_v1.00.html",
+      "pinpoint": "s 16(1): exports, and supplies to a Special Economic Zone developer or unit for authorised operations; s 16(2): input tax credit may be availed; s 16(3): refund; footnotes: changed by s 123 of the Finance Act, 2021, in force 1 October 2023 (Notification 27/2023-C.T.)",
+      "publisher": "CBIC"
+    }
+  ],
+  "changes": [
+    {
+      "id": "in-gst-sez-authorised-operations",
+      "effective_from": "2023-10-01",
+      "change_type": "scope_change",
+      "summary": "Supplies to a Special Economic Zone developer or unit are zero-rated only when they are for authorised operations.",
+      "affected": {
+        "semantic_codes": [
+          "zero"
+        ],
+        "treatment_ids": [
+          "in-gst-export-zero"
+        ],
+        "tax_ids": [
+          "gst"
+        ]
+      },
+      "migration_impact": {
+        "severity": "medium",
+        "summary": "Check that an SEZ supply is for authorised operations before using the zero rate. Review the refund route.",
+        "systems": [
+          "invoicing",
+          "filing"
+        ]
+      }
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "reviewed_on": "2026-12-30"
+  }
+}

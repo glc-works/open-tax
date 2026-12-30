@@ -5,7 +5,7 @@
   "jurisdiction": "IN",
   "pack_id": "in",
   "title": "56th GST Council: rate rationalisation from 22 September 2025",
-  "summary": "The 56th GST Council recommended a two-rate structure of a 18% standard rate, a 5% merit rate, and a special 40% de-merit rate, implemented from 22 September 2025 for services and most goods. The 12% slab is abolished except for listed bricks and tiles; the other supplies in it migrate to 5% or 18% (or another surviving treatment). The 28% de-merit slab becomes 40% for the goods and services that move on this date. Pan masala, gutkha, cigarettes, chewing tobacco, unmanufactured tobacco, and bidi stay at 28% plus compensation cess until 1 February 2026. These figures rest on official GST Council / PIB releases; the underlying CBIC notification PDFs were not opened.",
+  "summary": "The 56th GST Council recommended a two-rate structure of a 18% standard rate, a 5% merit rate, and a special 40% de-merit rate, implemented from 22 September 2025 for services and most goods. The 12% slab is abolished except for listed bricks and tiles; the other supplies in it migrate to 5% or 18% (or another surviving treatment). The 28% slab ends for all but pan masala and tobacco: most of its goods, such as cement, air conditioners, televisions, small cars and auto parts, go down to 18%, and a few goods and services go up to 40%. Some goods become nil-rated, and individual life and health insurance becomes exempt. Pan masala, gutkha, cigarettes, chewing tobacco, unmanufactured tobacco, and bidi stay at 28% plus compensation cess until 1 February 2026. These figures rest on official GST Council / PIB releases; the underlying CBIC notification PDFs were not opened.",
   "legal_basis": [
     {
       "title": "Recommendations of the 56th Meeting of the GST Council (PIB press release, 03 Sep 2025)",
@@ -108,6 +108,43 @@
       }
     },
     {
+      "id": "in-gst-28-to-18",
+      "effective_from": "2025-09-22",
+      "change_type": "scope_change",
+      "summary": "Most goods of the 28% slab move to 18%: cement, air conditioners, dishwashing machines, televisions, small cars, motorcycles up to 350 cc, three-wheelers, buses, trucks, ambulances, auto parts and new tyres.",
+      "affected": {
+        "semantic_codes": [
+          "luxury",
+          "standard"
+        ],
+        "treatment_ids": [
+          "in-gst-luxury-28-40",
+          "in-gst-standard"
+        ],
+        "tax_ids": [
+          "gst"
+        ]
+      },
+      "migration_impact": {
+        "severity": "high",
+        "summary": "Recode these goods to the 18% treatment. Only the goods and services named in in-gst-40 go to 40%.",
+        "systems": [
+          "invoicing",
+          "filing",
+          "ecommerce",
+          "reporting"
+        ]
+      },
+      "before": {
+        "statutory_rate": "0.28",
+        "effective_rate": "0.28"
+      },
+      "after": {
+        "statutory_rate": "0.18",
+        "effective_rate": "0.18"
+      }
+    },
+    {
       "id": "in-gst-40",
       "effective_from": "2025-09-22",
       "change_type": "rate_change",
@@ -152,7 +189,7 @@
       "id": "in-gst-18-restated",
       "effective_from": "2025-09-22",
       "change_type": "clarification",
-      "summary": "18% is restated as the standard rate. Some former 12% services move into 18%. The 18% figure itself does not change.",
+      "summary": "18% is restated as the standard rate. Its figure does not change. Most former 28% goods (in-gst-28-to-18) and some former 12% supplies move into it.",
       "affected": {
         "semantic_codes": [
           "standard"
@@ -175,6 +212,35 @@
       "computation": {
         "statutory_rate": "0.18",
         "effective_rate": "0.18"
+      }
+    },
+    {
+      "id": "in-gst-nil-exempt-2025",
+      "effective_from": "2025-09-22",
+      "change_type": "scope_change",
+      "summary": "UHT milk, packed paneer, Indian breads, 36 listed medicines, exercise books, pencils, maps and erasers become nil-rated. Individual life and health insurance, and reinsurance of those policies, become exempt.",
+      "affected": {
+        "semantic_codes": [
+          "exempt"
+        ],
+        "treatment_ids": [
+          "in-gst-exempt"
+        ],
+        "tax_ids": [
+          "gst"
+        ]
+      },
+      "migration_impact": {
+        "severity": "high",
+        "summary": "Stop charging GST on these supplies and take no input tax credit for them. Check each heading in the annexure.",
+        "systems": [
+          "invoicing",
+          "filing",
+          "ecommerce"
+        ]
+      },
+      "after": {
+        "description": "Exempt supply, without input tax credit. The rate before was 5%, 12% or 18% by heading."
       }
     }
   ],

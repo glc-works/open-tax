@@ -134,7 +134,7 @@
       "id": "in-gst-ev-hotels-credit",
       "effective_from": "2026-11-01",
       "change_type": "scope_change",
-      "summary": "Passenger transport and rental with electric vehicles may choose 5% with restricted credit. Hotels up to Rs 7,500 a day, restaurants and outdoor catering at 5% may take credit for inputs in the same line of business.",
+      "summary": "Passenger transport and rental with electric vehicles may choose 5% with restricted credit. Hotels up to Rs 7,500 a day, restaurants, outdoor catering, and gyms and fitness centres at 5% may take credit for inputs in the same line of business.",
       "affected": {
         "semantic_codes": [
           "reduced"
@@ -148,7 +148,7 @@
       },
       "migration_impact": {
         "severity": "medium",
-        "summary": "Review credit rules for 5% services. The rate for hotels and restaurants does not change.",
+        "summary": "Review credit rules for 5% services. The rate for hotels, restaurants and gyms does not change.",
         "systems": [
           "filing",
           "invoicing"
