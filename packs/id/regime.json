@@ -67,7 +67,9 @@
       "in_force_from": "2009-01-01",
       "amended_by": [
         {
-          "instrument": "PMK 90/PMK.03/2015"
+          "instrument": "PMK 90/PMK.03/2015",
+          "effective_from": "2015-05-30",
+          "notes": "30 days after promulgation on 30 April 2015 (Pasal II)."
         },
         {
           "instrument": "PMK 92/PMK.03/2019",
@@ -140,29 +142,36 @@
       "revoked_by": [
         {
           "instrument": "PMK 177/PMK.03/2022",
-          "scope": "part"
+          "scope": "part",
+          "notes": "The articles and the start date were not read."
         },
         {
           "instrument": "PMK 81/2024",
           "instrument_id": "pmk-81-2024",
-          "scope": "part"
+          "effective_from": "2025-01-01",
+          "scope": "part",
+          "notes": "Pasal 7-13, 37-41, 62-78, 83-102, 106, 109 and 111, as listed in the official abstract of PMK 81/2024."
         },
         {
           "instrument": "PMK 15/2025",
-          "scope": "part"
+          "effective_from": "2025-02-14",
+          "scope": "part",
+          "pinpoint": "Pasal 31 huruf c",
+          "notes": "Pasal 105."
         },
         {
           "instrument": "PMK 17/2025",
-          "scope": "part"
+          "effective_from": "2025-02-25",
+          "scope": "part",
+          "notes": "Pasal 108, as stated in the official abstract of PMK 17/2025."
         }
       ],
       "source_url": "https://jdih.kemenkeu.go.id/dok/18-pmk-03-2021",
       "verification": {
         "status": "verified",
         "reviewed_on": "2026-12-30",
-        "notes": "Read in the status record of an official legal database."
-      },
-      "notes": "Which articles each regulation revoked was not read."
+        "notes": "Read in the status record of an official legal database, in the text of PMK 15/2025 and in the official abstracts of PMK 81/2024 and PMK 17/2025."
+      }
     },
     {
       "id": "pmk-6-2026",
@@ -295,6 +304,36 @@
         "reviewed_on": "2026-12-29",
         "notes": "Read in the status record of an official legal database, with a search for later changes."
       }
+    },
+    {
+      "id": "uu-2-2020",
+      "instrument": "UU 2/2020 (Perpu 1/2020)",
+      "title": "Penetapan Perpu 1/2020 tentang Kebijakan Keuangan Negara dan Stabilitas Sistem Keuangan untuk Penanganan Pandemi COVID-19 menjadi Undang-Undang",
+      "status": "partly_revoked",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2020-03-31",
+      "amended_by": [
+        {
+          "instrument": "UU 4/2023",
+          "notes": "Named in the status record without a usable date."
+        }
+      ],
+      "revoked_by": [
+        {
+          "instrument": "UU 7/2021",
+          "instrument_id": "uu-7-2021",
+          "effective_from": "2021-10-29",
+          "scope": "part",
+          "notes": "The status record does not name the articles."
+        }
+      ],
+      "source_url": "https://jdih.kemenkeu.go.id/dok/perpu-1-tahun-2020",
+      "verification": {
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the status records of Perpu 1/2020 and UU 2/2020 in an official legal database."
+      },
+      "notes": "Perpu 1/2020 took effect on 31 March 2020. UU 2/2020 made it law on 16 May 2020."
     },
     {
       "id": "uu-7-2021",
@@ -505,7 +544,7 @@
       "instrument": "PP 79/2010",
       "title": "Biaya Operasi yang Dapat Dikembalikan dan Perlakuan Pajak Penghasilan di Bidang Usaha Hulu Minyak dan Gas Bumi",
       "status": "partly_revoked",
-      "status_as_of": "2026-12-29",
+      "status_as_of": "2026-12-30",
       "in_force_from": "2010-12-20",
       "amended_by": [
         {
@@ -523,11 +562,11 @@
           "notes": "Pasal 1 angka 14, Pasal 27 ayat (2), (2a) and (3), Pasal 28."
         }
       ],
-      "source_url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/peraturan-pemerintah-93-tahun-2021",
+      "source_url": "https://peraturan.go.id/files/pp79-2010bt.pdf",
       "verification": {
-        "status": "verified_starter",
-        "reviewed_on": "2026-12-29",
-        "notes": "Rests on a secondary legal database. Confirm it in the official text before relying on it."
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the official text, and in that of PP 93/2021 and the status record of PP 27/2017."
       }
     },
     {
@@ -736,13 +775,13 @@
       "instrument": "PP 93/2021",
       "title": "Perlakuan PPh atas Pengalihan Partisipasi Interes pada Kegiatan Usaha Hulu Minyak dan Gas Bumi",
       "status": "in_force",
-      "status_as_of": "2026-12-29",
+      "status_as_of": "2026-12-30",
       "in_force_from": "2021-08-31",
-      "source_url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/peraturan-pemerintah-93-tahun-2021",
+      "source_url": "https://peraturan.bpk.go.id/Download/169525/PP%20Nomor%2093%20Tahun%202021.pdf",
       "verification": {
-        "status": "verified_starter",
-        "reviewed_on": "2026-12-29",
-        "notes": "Rests on a secondary legal database. Confirm it in the official text before relying on it."
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the official text. No later change was found in a search of official databases."
       }
     },
     {
@@ -836,14 +875,14 @@
           "instrument_id": "pmk-81-2024",
           "effective_from": "2025-01-01",
           "scope": "whole",
-          "pinpoint": "Pasal 483"
+          "pinpoint": "Official abstract of PMK 81/2024, list of revoked regulations"
         }
       ],
       "source_url": "https://jdih.kemenkeu.go.id/api/download/372ac3d7-b7ee-404e-8ffd-096ec5e19304/81%20Tahun%202024.pdf",
       "verification": {
         "status": "verified",
         "reviewed_on": "2026-12-29",
-        "notes": "Read in the text of the instrument, or of the one that changes it."
+        "notes": "The revocation was read in the official abstract of PMK 81/2024, which lists the revoked regulations. The closing article itself was not read."
       }
     },
     {
@@ -879,13 +918,13 @@
       "instrument": "KMK 417/KMK.04/1996",
       "title": "Norma Penghitungan Khusus Penghasilan Neto bagi Wajib Pajak Perusahaan Pelayaran dan/atau Penerbangan Luar Negeri",
       "status": "in_force",
-      "status_as_of": "2026-12-29",
+      "status_as_of": "2026-12-30",
       "in_force_from": "1996-06-14",
-      "source_url": "https://perpajakan.ddtc.co.id/sumber-hukum/peraturan-pusat/keputusan-menteri-keuangan-417kmk-041996",
+      "source_url": "https://jdih.kemenkeu.go.id/api/download/fulltext/1996/417~kmk.04~1996Kep.htm",
       "verification": {
-        "status": "verified_starter",
-        "reviewed_on": "2026-12-29",
-        "notes": "Rests on a secondary legal database. Confirm it in the official text before relying on it."
+        "status": "verified",
+        "reviewed_on": "2026-12-30",
+        "notes": "Read in the official text. No later change was found in a search of official databases."
       }
     },
     {
@@ -916,14 +955,14 @@
           "instrument_id": "pmk-81-2024",
           "effective_from": "2025-01-01",
           "scope": "whole",
-          "pinpoint": "Pasal 483"
+          "pinpoint": "Official abstract of PMK 81/2024, list of revoked regulations"
         }
       ],
       "source_url": "https://jdih.kemenkeu.go.id/api/download/372ac3d7-b7ee-404e-8ffd-096ec5e19304/81%20Tahun%202024.pdf",
       "verification": {
         "status": "verified",
         "reviewed_on": "2026-12-29",
-        "notes": "Read in the text of the instrument, or of the one that changes it."
+        "notes": "The revocation was read in the official abstract of PMK 81/2024, which lists the revoked regulations. The closing article itself was not read."
       }
     },
     {
@@ -1050,14 +1089,14 @@
           "instrument_id": "pmk-81-2024",
           "effective_from": "2025-01-01",
           "scope": "whole",
-          "pinpoint": "Pasal 483"
+          "pinpoint": "Official abstract of PMK 81/2024, list of revoked regulations"
         }
       ],
       "source_url": "https://jdih.kemenkeu.go.id/api/download/372ac3d7-b7ee-404e-8ffd-096ec5e19304/81%20Tahun%202024.pdf",
       "verification": {
         "status": "verified",
         "reviewed_on": "2026-12-29",
-        "notes": "Read in the text of the instrument, or of the one that changes it."
+        "notes": "The revocation was read in the official abstract of PMK 81/2024, which lists the revoked regulations. The closing article itself was not read."
       }
     },
     {
@@ -1133,14 +1172,14 @@
           "instrument_id": "pmk-81-2024",
           "effective_from": "2025-01-01",
           "scope": "whole",
-          "pinpoint": "Pasal 483"
+          "pinpoint": "Official abstract of PMK 81/2024, list of revoked regulations"
         }
       ],
       "source_url": "https://jdih.kemenkeu.go.id/api/download/372ac3d7-b7ee-404e-8ffd-096ec5e19304/81%20Tahun%202024.pdf",
       "verification": {
         "status": "verified",
         "reviewed_on": "2026-12-29",
-        "notes": "Read in the text of the instrument, or of the one that changes it."
+        "notes": "The revocation was read in the official abstract of PMK 81/2024, which lists the revoked regulations. The closing article itself was not read."
       }
     },
     {
@@ -1157,14 +1196,14 @@
           "instrument_id": "pmk-81-2024",
           "effective_from": "2025-01-01",
           "scope": "whole",
-          "pinpoint": "Pasal 483"
+          "pinpoint": "Official abstract of PMK 81/2024, list of revoked regulations"
         }
       ],
       "source_url": "https://jdih.kemenkeu.go.id/api/download/372ac3d7-b7ee-404e-8ffd-096ec5e19304/81%20Tahun%202024.pdf",
       "verification": {
         "status": "verified",
         "reviewed_on": "2026-12-29",
-        "notes": "Read in the text of the instrument, or of the one that changes it."
+        "notes": "The revocation was read in the official abstract of PMK 81/2024, which lists the revoked regulations. The closing article itself was not read."
       },
       "notes": "The Ministry database still lists it as in force. The revocation is item 42 of the list in PMK 81/2024."
     },
@@ -1367,7 +1406,7 @@
         "reviewed_on": "2026-12-29",
         "notes": "Read in the status record of an official legal database, with a search for later changes."
       },
-      "notes": "In force since July 2025. Marketplaces started collecting on 1 October 2026, according to news reports."
+      "notes": "In force since July 2025. Marketplaces started collecting on 1 October 2026 (DJP press release SP-23/2026)."
     },
     {
       "id": "pmk-50-2025",
@@ -1488,6 +1527,20 @@
         "notes": "Read in the text of the instrument, or of the one that changes it."
       },
       "notes": "The incentive covers 2026 only. No successor was found on the review date."
+    },
+    {
+      "id": "per-1-2023",
+      "instrument": "PER-1/PJ/2023",
+      "title": "Pemotongan PPh Pasal 23 atas royalti orang pribadi dalam negeri yang menerapkan penghitungan PPh menggunakan Norma Penghitungan Penghasilan Neto",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2023-03-16",
+      "source_url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/peraturan-direktur-jenderal-pajak-per-1pj2023",
+      "verification": {
+        "status": "verified_starter",
+        "reviewed_on": "2026-12-30",
+        "notes": "Rests on a secondary legal database. Confirm it in the official text before relying on it."
+      }
     },
     {
       "id": "per-10-2024",
@@ -1912,49 +1965,49 @@
       "treatment_id": "pph21-ter-monthly",
       "local_code": "ter_bulanan",
       "local_name": "PPh 21 tarif efektif bulanan",
-      "rule": "Monthly TER for a permanent employee or pensioner in a tax period that is not the last period. PTKP status selects kategori A, B, or C under PP 58/2023 Pasal 2. Their last period uses pph21-annual. Select the corresponding pph21-ter-monthly-a, -b, or -c schedule for the PTKP category."
+      "rule": "Monthly TER for a permanent employee or pensioner in a tax period that is not the last period. PTKP status selects kategori A, B, or C under PP 58/2023 Pasal 2. Their last period uses pph21-last-period. Select the corresponding pph21-ter-monthly-a, -b, or -c schedule for the PTKP category."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "pph21-ter-monthly-tidak-tetap",
       "local_code": "ter_bulanan_tidak_tetap",
       "local_name": "PPh 21 TER bulanan pegawai tidak tetap",
-      "rule": "Monthly TER for a non-permanent employee who is paid monthly, including the last month of the year. Do not move this case to pph21-annual in December, and do not use the daily bands."
+      "rule": "Monthly TER for a non-permanent employee who is paid monthly, including the last month of the year. Do not move this case to pph21-last-period in December, and do not use the daily bands."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "pph21-ter-daily",
       "local_code": "ter_harian",
       "local_name": "PPh 21 tarif efektif harian",
-      "rule": "Daily TER for a non-permanent employee who is not paid monthly, within the two bands published for PP 58/2023: 0% up to Rp450,000 a day, and 0.5% above that up to Rp2,500,000 a day. A monthly-paid non-permanent employee stays on ter_bulanan_tidak_tetap even when average daily income falls in these bands. Amounts above Rp2,500,000 a day are not encoded."
+      "rule": "Daily TER for a non-permanent employee who is not paid monthly, within the two bands published for PP 58/2023: 0% up to Rp450,000 a day, and 0.5% above that up to Rp2,500,000 a day. A monthly-paid non-permanent employee stays on ter_bulanan_tidak_tetap even when average daily income falls in these bands. Above Rp2,500,000 a day use pph21-daily-high."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "pph21-ter-monthly-a",
       "local_code": "ter_bulanan_a",
       "local_name": "TER bulanan kategori A",
-      "rule": "Monthly TER category A for PTKP TK/0; TK/1; K/0. Apply one bracket percentage to the entire monthly gross income, not marginal slices. For permanent employees and pensioners use only outside the last tax period; their last period uses pph21-annual. Monthly-paid non-permanent employees continue monthly TER including December."
+      "rule": "Monthly TER category A for PTKP TK/0; TK/1; K/0. Apply one bracket percentage to the entire monthly gross income, not marginal slices. For permanent employees and pensioners use only outside the last tax period; their last period uses pph21-last-period. Monthly-paid non-permanent employees continue monthly TER including December."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "pph21-ter-monthly-b",
       "local_code": "ter_bulanan_b",
       "local_name": "TER bulanan kategori B",
-      "rule": "Monthly TER category B for PTKP TK/2; TK/3; K/1; K/2. Apply one bracket percentage to the entire monthly gross income, not marginal slices. For permanent employees and pensioners use only outside the last tax period; their last period uses pph21-annual. Monthly-paid non-permanent employees continue monthly TER including December."
+      "rule": "Monthly TER category B for PTKP TK/2; TK/3; K/1; K/2. Apply one bracket percentage to the entire monthly gross income, not marginal slices. For permanent employees and pensioners use only outside the last tax period; their last period uses pph21-last-period. Monthly-paid non-permanent employees continue monthly TER including December."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "pph21-ter-monthly-c",
       "local_code": "ter_bulanan_c",
       "local_name": "TER bulanan kategori C",
-      "rule": "Monthly TER category C for PTKP K/3. Apply one bracket percentage to the entire monthly gross income, not marginal slices. For permanent employees and pensioners use only outside the last tax period; their last period uses pph21-annual. Monthly-paid non-permanent employees continue monthly TER including December."
+      "rule": "Monthly TER category C for PTKP K/3. Apply one bracket percentage to the entire monthly gross income, not marginal slices. For permanent employees and pensioners use only outside the last tax period; their last period uses pph21-last-period. Monthly-paid non-permanent employees continue monthly TER including December."
     },
     {
       "semantic_code": "withholding",
       "treatment_id": "pph21-annual",
       "local_code": "pasal_17",
       "local_name": "PPh 21 tarif Pasal 17",
-      "rule": "Pasal 17 layers for the annual tax and for the last-period withholding of a permanent employee or pensioner. Layers are progressive on taxable income. A monthly-paid non-permanent employee is not moved onto this treatment for December."
+      "rule": "Pasal 17 layers for the annual tax return of an individual. Layers are progressive on taxable income. Withholding in the last period of a permanent employee or pensioner is pph21-last-period, which applies the same layers and subtracts the tax already withheld. A monthly-paid non-permanent employee uses neither in December."
     },
     {
       "semantic_code": "withholding",
@@ -1968,7 +2021,14 @@
       "treatment_id": "pph23-15",
       "local_code": "pph_23_15",
       "local_name": "PPh 23 sebesar 15%",
-      "rule": "Interest, royalties and prizes paid to a resident taxpayer or permanent establishment, 15% of the gross amount. Use it for a dividend only when no dividend exemption or final tax applies."
+      "rule": "Interest, royalties and prizes paid to a resident taxpayer or permanent establishment, 15% of the gross amount. Use it for a dividend only when no dividend exemption or final tax applies. For royalties of an individual who uses the net-income norm use pph23-royalty-nppn."
+    },
+    {
+      "semantic_code": "withholding",
+      "treatment_id": "pph23-royalty-nppn",
+      "local_code": "pph23-royalty-nppn",
+      "local_name": "PPh 23 atas royalti orang pribadi pengguna NPPN",
+      "rule": "Royalties paid to a resident individual who uses the net-income norm (NPPN) and hands the payer proof of the NPPN notice before the tax is withheld. For every other royalty use pph23-15."
     },
     {
       "semantic_code": "exempt",
@@ -3062,7 +3122,7 @@
       "treatment_id": "ppn-gold-jewellery-10",
       "local_code": "ppn-gold-jewellery-10",
       "local_name": "PPN Emas Perhiasan",
-      "rule": "Gold jewellery sold by a manufacturer to another manufacturer or trader; by a trader who holds the tax invoice for the purchase; services on gold; jewellery not wholly of gold and gemstones."
+      "rule": "Gold jewellery sold by a manufacturer to another manufacturer or trader; by a trader who holds the tax invoice for the purchase; services on gold; jewellery that contains no gold at all, and gemstones, sold by a gold jewellery manufacturer or trader (Pasal 15). Jewellery that is partly gold counts as gold jewellery."
     },
     {
       "semantic_code": "standard",
@@ -3104,7 +3164,7 @@
       "treatment_id": "ppn-dtp-housing",
       "local_code": "ppn-dtp-housing",
       "local_name": "PPN DTP Rumah (PMK 60/2025, PMK 90/2025)",
-      "rule": "New landed house or apartment unit, first transfer, priced at most IDR 5 billion, one unit per individual. The government bears PPN on the part of the price up to IDR 2 billion. Use when the first payment was made from 1 July 2025 for handover in 2025, or from 1 January 2026 for handover in 2026."
+      "rule": "New landed house or apartment unit, first transfer, priced at most IDR 5 billion, one unit per individual. The government bears PPN on the part of the price up to IDR 2 billion. Use when the first payment was made from 1 July 2025 for handover in 2025, or from 1 January 2026 for handover in 2026. Dates are the handover date."
     },
     {
       "semantic_code": "standard",
@@ -3132,7 +3192,7 @@
       "treatment_id": "pph21-dtp",
       "local_code": "pph21-dtp",
       "local_name": "PPh 21 Ditanggung Pemerintah",
-      "rule": "Employees of employers whose main KBLI is on the annex list (footwear, textiles and clothing, furniture, leather, and tourism), with fixed monthly gross pay of at most IDR 10 million, or for non-permanent workers an average of at most IDR 500,000 a day. Tourism joined on 1 October 2025."
+      "rule": "Employees of employers whose main KBLI is on the annex list (footwear, textiles and clothing, furniture, leather, and tourism), with fixed monthly gross pay of at most IDR 10 million, or for non-permanent workers an average of at most IDR 500,000 a day when paid daily, weekly or by piece, or at most IDR 10 million a month when paid monthly. Tourism joined on 1 October 2025."
     },
     {
       "semantic_code": "withholding",
@@ -7122,7 +7182,7 @@
         },
         {
           "id": "ppn-dtp-housing",
-          "name": "PPN borne by the government: homes first paid from July 2025",
+          "name": "PPN borne by the government: homes handed over from July 2025 (first payment in the same period)",
           "local_name": "PPN DTP Rumah (PMK 60/2025, PMK 90/2025)",
           "local_code": "ppn-dtp-housing",
           "semantic_code": "standard",
@@ -7171,7 +7231,8 @@
                 "reviewed_on": "2026-12-29",
                 "notes": "Read in the official instrument text through a text extraction of the PDF."
               },
-              "superseded_by": "ppn-dtp-housing-2026"
+              "superseded_by": "ppn-dtp-housing-2026",
+              "notes": "Handover from 1 July to 31 December 2025. First payment not before 1 July 2025."
             },
             {
               "id": "ppn-dtp-housing-2026",
@@ -7197,7 +7258,7 @@
                 "reviewed_on": "2026-12-29",
                 "notes": "Read in the official instrument text through a text extraction of the PDF."
               },
-              "notes": "No regulation for 2027 had been found on 29 December 2026.",
+              "notes": "Handover from 1 January to 31 December 2026. First payment not before 1 January 2026. No regulation for 2027 had been found on 29 December 2026.",
               "successor_of": "ppn-dtp-housing-2025-h2"
             }
           ],
@@ -7265,7 +7326,6 @@
               "effective_from_bound": "exact",
               "rate": {
                 "kind": "formula",
-                "statutory_value": "0.12",
                 "base_formula": "Government bears 100% of 12% x 11/12 x (base fare + fuel surcharge); the passenger pays no PPN on them"
               },
               "legal_citations": [
@@ -7292,7 +7352,6 @@
               "effective_from_bound": "exact",
               "rate": {
                 "kind": "formula",
-                "statutory_value": "0.12",
                 "base_formula": "Government bears 100% of 12% x 11/12 x (base fare + fuel surcharge); the passenger pays no PPN on them"
               },
               "legal_citations": [
@@ -7485,7 +7544,7 @@
               "effective_from_bound": "exact",
               "rate": {
                 "kind": "schedule",
-                "notes": "The monthly TER grid is Lampiran huruf A, B, and C of PP 58/2023, applied to monthly gross income. For a permanent employee or pensioner this version is the periods other than the last period, and that last period uses pph21-annual. Select the pph21-ter-monthly-a, -b, or -c schedule for the PTKP category."
+                "notes": "The monthly TER grid is Lampiran huruf A, B, and C of PP 58/2023, applied to monthly gross income. For a permanent employee or pensioner this version is the periods other than the last period, and that last period uses pph21-last-period. Select the pph21-ter-monthly-a, -b, or -c schedule for the PTKP category."
               },
               "legal_citations": [
                 {
@@ -7528,7 +7587,7 @@
             "reviewed_on": "2026-11-13",
             "notes": "Scope selector. Use the corresponding pph21-ter-monthly-a, -b, or -c percentage table. PMK 168/2023 keeps monthly-paid pegawai tidak tetap on the monthly TER in the last month."
           },
-          "notes": "Use this instead of pph21-ter-daily when the non-permanent employee is paid monthly, and instead of pph21-annual for that employee's December withholding.",
+          "notes": "Use this instead of pph21-ter-daily when the non-permanent employee is paid monthly, and instead of pph21-last-period for that employee's December withholding.",
           "rates": [
             {
               "id": "pph21-ter-monthly-tidak-tetap-2024",
@@ -7598,7 +7657,7 @@
                     "over": "450000",
                     "up_to": "2500000",
                     "rate": "0.005",
-                    "notes": "0.5% of daily gross income. Daily gross above Rp2,500,000 is outside this encoded table."
+                    "notes": "0.5% of daily gross income. Above Rp2,500,000 a day use pph21-daily-high."
                   }
                 ],
                 "notes": "Bands as stated by DJP and the PMK 168/2023 explainer for TER harian. Currency is IDR. These bands are for a non-permanent employee who is not paid monthly."
@@ -7643,11 +7702,11 @@
               "value": "TK/0; TK/1; K/0"
             }
           ],
-          "notes": "Monthly TER category A for PTKP TK/0; TK/1; K/0. Apply one bracket percentage to the entire monthly gross income, not marginal slices. For permanent employees and pensioners use only outside the last tax period; their last period uses pph21-annual. Monthly-paid non-permanent employees continue monthly TER including December.",
+          "notes": "Monthly TER category A for PTKP TK/0; TK/1; K/0. Apply one bracket percentage to the entire monthly gross income, not marginal slices. For permanent employees and pensioners use only outside the last tax period; their last period uses pph21-last-period. Monthly-paid non-permanent employees continue monthly TER including December.",
           "verification": {
             "status": "verified",
-            "reviewed_on": "2026-11-14",
-            "notes": "Full schedule transcribed from PP 58/2023 annex A."
+            "reviewed_on": "2026-12-30",
+            "notes": "All 44 bands compared again with annex A of PP 58/2023."
           },
           "rates": [
             {
@@ -7892,8 +7951,8 @@
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-14",
-                "notes": "Full schedule transcribed from PP 58/2023 annex A."
+                "reviewed_on": "2026-12-30",
+                "notes": "All 44 bands compared again with annex A of PP 58/2023."
               }
             }
           ]
@@ -7918,11 +7977,11 @@
               "value": "TK/2; TK/3; K/1; K/2"
             }
           ],
-          "notes": "Monthly TER category B for PTKP TK/2; TK/3; K/1; K/2. Apply one bracket percentage to the entire monthly gross income, not marginal slices. For permanent employees and pensioners use only outside the last tax period; their last period uses pph21-annual. Monthly-paid non-permanent employees continue monthly TER including December.",
+          "notes": "Monthly TER category B for PTKP TK/2; TK/3; K/1; K/2. Apply one bracket percentage to the entire monthly gross income, not marginal slices. For permanent employees and pensioners use only outside the last tax period; their last period uses pph21-last-period. Monthly-paid non-permanent employees continue monthly TER including December.",
           "verification": {
             "status": "verified",
-            "reviewed_on": "2026-11-14",
-            "notes": "Full schedule transcribed from PP 58/2023 annex B."
+            "reviewed_on": "2026-12-30",
+            "notes": "All 40 bands compared again with annex B of PP 58/2023."
           },
           "rates": [
             {
@@ -8147,8 +8206,8 @@
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-14",
-                "notes": "Full schedule transcribed from PP 58/2023 annex B."
+                "reviewed_on": "2026-12-30",
+                "notes": "All 40 bands compared again with annex B of PP 58/2023."
               }
             }
           ]
@@ -8173,11 +8232,11 @@
               "value": "K/3"
             }
           ],
-          "notes": "Monthly TER category C for PTKP K/3. Apply one bracket percentage to the entire monthly gross income, not marginal slices. For permanent employees and pensioners use only outside the last tax period; their last period uses pph21-annual. Monthly-paid non-permanent employees continue monthly TER including December.",
+          "notes": "Monthly TER category C for PTKP K/3. Apply one bracket percentage to the entire monthly gross income, not marginal slices. For permanent employees and pensioners use only outside the last tax period; their last period uses pph21-last-period. Monthly-paid non-permanent employees continue monthly TER including December.",
           "verification": {
             "status": "verified",
-            "reviewed_on": "2026-11-14",
-            "notes": "Full schedule transcribed from PP 58/2023 annex C."
+            "reviewed_on": "2026-12-30",
+            "notes": "All 41 bands compared again with annex C of PP 58/2023."
           },
           "rates": [
             {
@@ -8407,8 +8466,8 @@
               ],
               "verification": {
                 "status": "verified",
-                "reviewed_on": "2026-11-14",
-                "notes": "Full schedule transcribed from PP 58/2023 annex C."
+                "reviewed_on": "2026-12-30",
+                "notes": "All 41 bands compared again with annex C of PP 58/2023."
               }
             }
           ]
@@ -9273,14 +9332,14 @@
           "parameters": [
             {
               "id": "monthly-pay-limit",
-              "name": "Highest fixed monthly gross pay",
+              "name": "Highest monthly gross pay (permanent, and non-permanent paid monthly)",
               "value": "10000000",
               "unit": "IDR",
-              "notes": "Tested once, on January pay or the first month of work."
+              "notes": "For permanent employees: fixed and regular pay, tested once, on January pay or the first month of work."
             },
             {
               "id": "daily-pay-limit",
-              "name": "Highest average daily pay, non-permanent workers",
+              "name": "Highest average daily pay, non-permanent workers paid daily, weekly or by piece",
               "value": "500000",
               "unit": "IDR"
             }
@@ -11009,7 +11068,7 @@
             "interim": true,
             "reconciled_annually": true
           },
-          "notes": "This window starts when collection started. The regulation is in force from 14 July 2025, but no marketplace collected before it was appointed. Collection on 1 to 5 August 2026 was stopped and returned, and it started again on 1 October 2026 with Shopee, Tokopedia, Lazada and Blibli, according to news reports. Creditable; for sellers under a final regime such as UMKM it counts towards that final tax.",
+          "notes": "This window starts when collection started. The regulation is in force from 14 July 2025, but no marketplace collected before it was appointed. Collection on 1 to 5 August 2026 was stopped and returned, according to news reports. It started on 1 October 2026 with Shopee, Tokopedia, Lazada and Blibli (DJP press release SP-23/2026). Creditable; for sellers under a final regime such as UMKM it counts towards that final tax.",
           "parameters": [
             {
               "id": "individual-turnover-statement",
@@ -11023,7 +11082,7 @@
             {
               "id": "pph22-marketplace-20261001",
               "effective_from": "2026-10-01",
-              "effective_from_bound": "in_force_by",
+              "effective_from_bound": "exact",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.005",
@@ -11039,24 +11098,24 @@
                   "instrument_id": "pmk-37-2025"
                 },
                 {
-                  "title": "PMK 37/2025, mulai dipungut 1 Oktober 2026",
-                  "instrument": "PMK 37/2025, mulai dipungut 1 Oktober 2026",
-                  "url": "https://news.ddtc.co.id/berita/nasional/1822926/sah-pemungutan-pph-22-marketplace-ternyata-sudah-berlaku-hari-ini",
-                  "pinpoint": "Pemungutan dimulai 1 Oktober 2026",
-                  "publisher": "DDTC News (secondary)"
+                  "title": "SP-23/2026",
+                  "instrument": "Siaran pers DJP SP-23/2026 tentang pelaksanaan PMK 37/2025",
+                  "url": "https://www.pajak.go.id/sites/default/files/2026-10/SP-23_2026%20Pemungutan%20PPh%20Pasal%2022%20melalui%20marketplace%20mulai%20dilaksanakan%201%20Oktober%202026.pdf",
+                  "pinpoint": "mulai dilaksanakan pada 1 Oktober 2026",
+                  "publisher": "Direktorat Jenderal Pajak"
                 }
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-12-29",
-                "notes": "Rate, base and exclusions were read in the official text. The start of collection rests on news reports of the DJP announcement."
+                "reviewed_on": "2026-12-30",
+                "notes": "Rate, base and exclusions were read in the official text. The start of collection was read in the DJP press release SP-23/2026."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
-            "reviewed_on": "2026-12-29",
-            "notes": "Rate, base and exclusions were read in the official text. The start of collection rests on news reports of the DJP announcement."
+            "reviewed_on": "2026-12-30",
+            "notes": "Rate, base and exclusions were read in the official text. The start of collection was read in the DJP press release SP-23/2026."
           }
         },
         {
@@ -11275,7 +11334,7 @@
       "name": "Article 23 withholding",
       "local_name": "Pajak Penghasilan Pasal 23",
       "kind": "withholding",
-      "notes": "Two rates, each doubled for a recipient without NPWP. A date-only query does not classify income: check the exclusions in the notes and rules first.",
+      "notes": "Two rates, each doubled for a recipient without NPWP, and a reduced base for royalties of individuals who use the net-income norm. A date-only query does not classify income: check the exclusions in the notes and rules first.",
       "treatments": [
         {
           "id": "pph23-15",
@@ -11303,7 +11362,7 @@
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.15",
-                "notes": "15% of the gross amount. A recipient without NPWP takes pph23-no-npwp-15."
+                "notes": "15% of the gross amount. A recipient without NPWP takes pph23-no-npwp-15. Royalties of an individual who uses the net-income norm take pph23-royalty-nppn."
               },
               "legal_citations": [
                 {
@@ -11326,6 +11385,69 @@
             }
           ],
           "notes": "Ordinary NPWP case only. Exclude bank payments, finance leases with purchase option, non-object/final individual dividends, non-object profit shares, cooperative member distributions and the specified financial-intermediary services. Government payers must also apply the listed final-tax, Article 15/21 and other specific exclusions. Land/building rent and qualifying final construction are not the ordinary 2% class. Dividends to resident companies are pph23-dividend-domestic-company and dividends to resident individuals are pph4-2-dividend-individual. Since 2 November 2020 the 15% is left for the few dividends outside both, such as those of a permanent establishment."
+        },
+        {
+          "id": "pph23-royalty-nppn",
+          "name": "Royalties of individuals who use the net-income norm (6% of the royalty)",
+          "local_name": "PPh 23 atas royalti orang pribadi pengguna NPPN",
+          "local_code": "pph23-royalty-nppn",
+          "semantic_code": "withholding",
+          "authority_codes": [
+            "411124"
+          ],
+          "chargeability": "withheld",
+          "collection": {
+            "method": "withholding"
+          },
+          "notes": "The recipient credits the tax in the annual return. Without the proof of notice before the withholding, the payer takes 15% of the full royalty (pph23-15).",
+          "parameters": [
+            {
+              "id": "nppn-turnover-limit",
+              "name": "Yearly turnover below which an individual may use the net-income norm",
+              "value": "4800000000",
+              "unit": "IDR"
+            }
+          ],
+          "rates": [
+            {
+              "id": "pph23-royalty-nppn-20230316",
+              "effective_from": "2023-03-16",
+              "effective_from_bound": "exact",
+              "rate": {
+                "kind": "formula",
+                "statutory_value": "0.15",
+                "value": "0.06",
+                "base_formula": "15% x 40% x royalty, excluding PPN"
+              },
+              "legal_citations": [
+                {
+                  "title": "PER-1/PJ/2023",
+                  "instrument": "PER-1/PJ/2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/peraturan-direktur-jenderal-pajak-per-1pj2023",
+                  "pinpoint": "Pasal 2 ayat (2)-(3), Pasal 3 ayat (2)-(3) dan Pasal 6: berlaku 16 Maret 2023",
+                  "publisher": "DDTC (secondary)",
+                  "instrument_id": "per-1-2023"
+                },
+                {
+                  "title": "SP-11/2023",
+                  "instrument": "Siaran pers DJP SP-11/2023 tentang PER-1/PJ/2023",
+                  "url": "https://www.pajak.go.id/sites/default/files/2023-03/SP-11%202023%20DJP%20PERMUDAH%20ADMINISTRASI%20PENERIMA%20ROYALTI.pdf",
+                  "pinpoint": "15% dari 40% royalti, tarif efektif 6%",
+                  "publisher": "Direktorat Jenderal Pajak"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Rate and base read in a DJP press release. The articles and the start date were read in a secondary legal database. A news article of 25 December 2026 describes the rule as current."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Rate and base read in a DJP press release; the regulation text in a secondary legal database."
+          }
         },
         {
           "id": "pph23-dividend-domestic-company",
@@ -11394,7 +11516,7 @@
                   "title": "PMK 18/PMK.03/2021",
                   "instrument": "PMK 18/PMK.03/2021",
                   "url": "https://www.pajak.go.id/sites/default/files/2021-04/Peraturan%20Pelaksanaan%20UU%20Ciptaker%20%28PP%209%20Tahun%202021%20%26%20PMK%2018%202021%29.pdf",
-                  "pinpoint": "Pasal 15-16, 37-40 dan 117: pengembalian pajak yang telah dipotong sejak UU 11/2020 berlaku",
+                  "pinpoint": "Pasal 15-16, 37-40 dan 117: pengembalian pajak yang telah dipotong sejak UU 11/2020 berlaku; Pasal 37-40 dicabut mulai 1 Januari 2025 oleh PMK 81/2024",
                   "publisher": "Direktorat Jenderal Pajak",
                   "instrument_id": "pmk-18-03-2021"
                 },
@@ -11753,23 +11875,23 @@
                 {
                   "title": "PP 34/2017",
                   "instrument": "PP 34/2017",
-                  "url": "https://www.pajak.go.id/id/peraturan/pajak-penghasilan-atas-penghasilan-dari-persewaan-tanah-danatau-bangunan",
+                  "url": "https://peraturan.bpk.go.id/Download/54909/PP%20Nomor%2034%20Tahun%202017.pdf",
                   "pinpoint": "Pasal 2-5 dan Pasal 7: berlaku 2 Januari 2018",
-                  "publisher": "Kementerian Keuangan / Direktorat Jenderal Pajak",
+                  "publisher": "BPK",
                   "instrument_id": "pp-34-2017"
                 }
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-11-14",
-                "notes": "Official instrument text checked; treatment selection remains conditional on the cited scope and exclusions."
+                "reviewed_on": "2026-12-30",
+                "notes": "Rate, base and scope read again in the official text."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
-            "reviewed_on": "2026-11-14",
-            "notes": "Official instrument text checked; treatment selection remains conditional on the cited scope and exclusions."
+            "reviewed_on": "2026-12-30",
+            "notes": "Rate, base and scope read again in the official text."
           }
         },
         {
@@ -11781,7 +11903,7 @@
           "collection": {
             "method": "self_assessment"
           },
-          "notes": "Transfers other than the qualified developer simple-housing class and the public-interest acquisition class. Apply Article 6 exceptions first, including qualifying inheritance, gifts, approved book-value reorganisations and the conditional low-income/unsplit low-value transfer exception. PPJB and its changes require their separate Article 5 analysis; this treatment does not assert one PPJB rate. Earlier regimes are not reconstructed. The seller pays before the deed is signed; when the buyer is the government, its treasurer collects instead (Pasal 3-4).",
+          "notes": "Transfers other than the qualified developer simple-housing class and the public-interest acquisition class. Apply Article 6 exceptions first, including qualifying inheritance, gifts, approved book-value reorganisations and the conditional low-income/unsplit low-value transfer exception. PPJB and its changes require their separate Article 5 analysis; this treatment does not assert one PPJB rate. Earlier regimes are not reconstructed. A seller whose main business is property transfers owes the tax on each payment received. Any other seller pays before the deed is signed. When the buyer is the government, its treasurer collects instead (Pasal 3-4).",
           "rates": [
             {
               "id": "pph4-2-transfer-ordinary-20160907",
@@ -11796,9 +11918,9 @@
                 {
                   "title": "PP 34/2016",
                   "instrument": "PP 34/2016",
-                  "url": "https://www.pajak.go.id/id/peraturan/pajak-penghasilan-atas-penghasilan-dari-pengalihan-hak-atas-tanah-danatau-bangunan-dan",
-                  "pinpoint": "Pasal 2, Pasal 6 dan Pasal 12",
-                  "publisher": "Kementerian Keuangan / Direktorat Jenderal Pajak",
+                  "url": "https://peraturan.go.id/files/pp34-2016bt.pdf",
+                  "pinpoint": "Pasal 2-4, Pasal 6 dan Pasal 12: berlaku 30 hari setelah pengundangan 8 Agustus 2016",
+                  "publisher": "Kementerian Hukum",
                   "instrument_id": "pp-34-2016"
                 },
                 {
@@ -11812,15 +11934,15 @@
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-11-14",
-                "notes": "Official instrument text checked; treatment selection remains conditional on the cited scope and exclusions."
+                "reviewed_on": "2026-12-30",
+                "notes": "Rate, base and scope read again in the official text."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
-            "reviewed_on": "2026-11-14",
-            "notes": "Official instrument text checked; treatment selection remains conditional on the cited scope and exclusions."
+            "reviewed_on": "2026-12-30",
+            "notes": "Rate, base and scope read again in the official text."
           }
         },
         {
@@ -11832,7 +11954,7 @@
           "collection": {
             "method": "self_assessment"
           },
-          "notes": "Only qualifying Rumah Sederhana/Rumah Susun Sederhana transferred by taxpayers whose main business is land/building transfers. Detailed housing criteria require the applicable implementing instrument; not all low-price housing qualifies. Apply Article 6 exceptions first, including qualifying inheritance, gifts, approved book-value reorganisations and the conditional low-income/unsplit low-value transfer exception. PPJB and its changes require their separate Article 5 analysis; this treatment does not assert one PPJB rate. Earlier regimes are not reconstructed. The seller pays before the deed is signed; when the buyer is the government, its treasurer collects instead (Pasal 3-4).",
+          "notes": "Only qualifying Rumah Sederhana/Rumah Susun Sederhana transferred by taxpayers whose main business is land/building transfers. Detailed housing criteria require the applicable implementing instrument; not all low-price housing qualifies. Apply Article 6 exceptions first, including qualifying inheritance, gifts, approved book-value reorganisations and the conditional low-income/unsplit low-value transfer exception. PPJB and its changes require their separate Article 5 analysis; this treatment does not assert one PPJB rate. Earlier regimes are not reconstructed. A seller whose main business is property transfers owes the tax on each payment received. Any other seller pays before the deed is signed. When the buyer is the government, its treasurer collects instead (Pasal 3-4).",
           "rates": [
             {
               "id": "pph4-2-transfer-simple-housing-20160907",
@@ -11847,9 +11969,9 @@
                 {
                   "title": "PP 34/2016",
                   "instrument": "PP 34/2016",
-                  "url": "https://www.pajak.go.id/id/peraturan/pajak-penghasilan-atas-penghasilan-dari-pengalihan-hak-atas-tanah-danatau-bangunan-dan",
-                  "pinpoint": "Pasal 2, Pasal 6 dan Pasal 12",
-                  "publisher": "Kementerian Keuangan / Direktorat Jenderal Pajak",
+                  "url": "https://peraturan.go.id/files/pp34-2016bt.pdf",
+                  "pinpoint": "Pasal 2-4, Pasal 6 dan Pasal 12: berlaku 30 hari setelah pengundangan 8 Agustus 2016",
+                  "publisher": "Kementerian Hukum",
                   "instrument_id": "pp-34-2016"
                 },
                 {
@@ -11863,15 +11985,15 @@
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-11-14",
-                "notes": "Official instrument text checked; treatment selection remains conditional on the cited scope and exclusions."
+                "reviewed_on": "2026-12-30",
+                "notes": "Rate, base and scope read again in the official text."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
-            "reviewed_on": "2026-11-14",
-            "notes": "Official instrument text checked; treatment selection remains conditional on the cited scope and exclusions."
+            "reviewed_on": "2026-12-30",
+            "notes": "Rate, base and scope read again in the official text."
           }
         },
         {
@@ -11883,7 +12005,7 @@
           "collection": {
             "method": "withholding"
           },
-          "notes": "Only transfers to government or specially tasked BUMN/BUMD under the public-interest land-acquisition law. This is an explicit statutory 0% final-income-tax rate, not a VAT export zero-rate or a universal government-sale exemption. Apply Article 6 exceptions first, including qualifying inheritance, gifts, approved book-value reorganisations and the conditional low-income/unsplit low-value transfer exception. PPJB and its changes require their separate Article 5 analysis; this treatment does not assert one PPJB rate. Earlier regimes are not reconstructed. The seller pays before the deed is signed; when the buyer is the government, its treasurer collects instead (Pasal 3-4).",
+          "notes": "Only transfers to government or specially tasked BUMN/BUMD under the public-interest land-acquisition law. This is an explicit statutory 0% final-income-tax rate, not a VAT export zero-rate or a universal government-sale exemption. Apply Article 6 exceptions first, including qualifying inheritance, gifts, approved book-value reorganisations and the conditional low-income/unsplit low-value transfer exception. PPJB and its changes require their separate Article 5 analysis; this treatment does not assert one PPJB rate. Earlier regimes are not reconstructed. A seller whose main business is property transfers owes the tax on each payment received. Any other seller pays before the deed is signed. When the buyer is the government, its treasurer collects instead (Pasal 3-4).",
           "rates": [
             {
               "id": "pph4-2-transfer-public-interest-20160907",
@@ -11898,9 +12020,9 @@
                 {
                   "title": "PP 34/2016",
                   "instrument": "PP 34/2016",
-                  "url": "https://www.pajak.go.id/id/peraturan/pajak-penghasilan-atas-penghasilan-dari-pengalihan-hak-atas-tanah-danatau-bangunan-dan",
-                  "pinpoint": "Pasal 2, Pasal 6 dan Pasal 12",
-                  "publisher": "Kementerian Keuangan / Direktorat Jenderal Pajak",
+                  "url": "https://peraturan.go.id/files/pp34-2016bt.pdf",
+                  "pinpoint": "Pasal 2-4, Pasal 6 dan Pasal 12: berlaku 30 hari setelah pengundangan 8 Agustus 2016",
+                  "publisher": "Kementerian Hukum",
                   "instrument_id": "pp-34-2016"
                 },
                 {
@@ -11914,15 +12036,15 @@
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-11-14",
-                "notes": "Official instrument text checked; treatment selection remains conditional on the cited scope and exclusions."
+                "reviewed_on": "2026-12-30",
+                "notes": "Rate, base and scope read again in the official text."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
-            "reviewed_on": "2026-11-14",
-            "notes": "Official instrument text checked; treatment selection remains conditional on the cited scope and exclusions."
+            "reviewed_on": "2026-12-30",
+            "notes": "Rate, base and scope read again in the official text."
           }
         },
         {
@@ -11965,15 +12087,15 @@
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-11-14",
-                "notes": "Official instrument text checked; treatment selection remains conditional on the cited scope and exclusions."
+                "reviewed_on": "2026-12-30",
+                "notes": "Rate, provider class and payment transition read again in the official text of PP 9/2022."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
-            "reviewed_on": "2026-11-14",
-            "notes": "Official instrument text checked; treatment selection remains conditional on the cited scope and exclusions."
+            "reviewed_on": "2026-12-30",
+            "notes": "Rate, provider class and payment transition read again in the official text of PP 9/2022."
           }
         },
         {
@@ -12016,15 +12138,15 @@
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-11-14",
-                "notes": "Official instrument text checked; treatment selection remains conditional on the cited scope and exclusions."
+                "reviewed_on": "2026-12-30",
+                "notes": "Rate, provider class and payment transition read again in the official text of PP 9/2022."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
-            "reviewed_on": "2026-11-14",
-            "notes": "Official instrument text checked; treatment selection remains conditional on the cited scope and exclusions."
+            "reviewed_on": "2026-12-30",
+            "notes": "Rate, provider class and payment transition read again in the official text of PP 9/2022."
           }
         },
         {
@@ -12067,15 +12189,15 @@
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-11-14",
-                "notes": "Official instrument text checked; treatment selection remains conditional on the cited scope and exclusions."
+                "reviewed_on": "2026-12-30",
+                "notes": "Rate, provider class and payment transition read again in the official text of PP 9/2022."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
-            "reviewed_on": "2026-11-14",
-            "notes": "Official instrument text checked; treatment selection remains conditional on the cited scope and exclusions."
+            "reviewed_on": "2026-12-30",
+            "notes": "Rate, provider class and payment transition read again in the official text of PP 9/2022."
           }
         },
         {
@@ -12118,15 +12240,15 @@
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-11-14",
-                "notes": "Official instrument text checked; treatment selection remains conditional on the cited scope and exclusions."
+                "reviewed_on": "2026-12-30",
+                "notes": "Rate, provider class and payment transition read again in the official text of PP 9/2022."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
-            "reviewed_on": "2026-11-14",
-            "notes": "Official instrument text checked; treatment selection remains conditional on the cited scope and exclusions."
+            "reviewed_on": "2026-12-30",
+            "notes": "Rate, provider class and payment transition read again in the official text of PP 9/2022."
           }
         },
         {
@@ -12169,15 +12291,15 @@
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-11-14",
-                "notes": "Official instrument text checked; treatment selection remains conditional on the cited scope and exclusions."
+                "reviewed_on": "2026-12-30",
+                "notes": "Rate, provider class and payment transition read again in the official text of PP 9/2022."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
-            "reviewed_on": "2026-11-14",
-            "notes": "Official instrument text checked; treatment selection remains conditional on the cited scope and exclusions."
+            "reviewed_on": "2026-12-30",
+            "notes": "Rate, provider class and payment transition read again in the official text of PP 9/2022."
           }
         },
         {
@@ -12220,15 +12342,15 @@
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-11-14",
-                "notes": "Official instrument text checked; treatment selection remains conditional on the cited scope and exclusions."
+                "reviewed_on": "2026-12-30",
+                "notes": "Rate, provider class and payment transition read again in the official text of PP 9/2022."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
-            "reviewed_on": "2026-11-14",
-            "notes": "Official instrument text checked; treatment selection remains conditional on the cited scope and exclusions."
+            "reviewed_on": "2026-12-30",
+            "notes": "Rate, provider class and payment transition read again in the official text of PP 9/2022."
           }
         },
         {
@@ -12271,15 +12393,15 @@
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-11-14",
-                "notes": "Official instrument text checked; treatment selection remains conditional on the cited scope and exclusions."
+                "reviewed_on": "2026-12-30",
+                "notes": "Rate, provider class and payment transition read again in the official text of PP 9/2022."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
-            "reviewed_on": "2026-11-14",
-            "notes": "Official instrument text checked; treatment selection remains conditional on the cited scope and exclusions."
+            "reviewed_on": "2026-12-30",
+            "notes": "Rate, provider class and payment transition read again in the official text of PP 9/2022."
           }
         },
         {
@@ -12360,7 +12482,7 @@
                   "title": "PP 131/2000",
                   "instrument": "PP 131/2000",
                   "url": "https://jdih.kemenkeu.go.id/fullText/2000/131TAHUN2000PP.pdf",
-                  "pinpoint": "Pasal 2 huruf a, 3, 4 dan 7: 20% dari jumlah bruto, berlaku 1 Januari 2001",
+                  "pinpoint": "Pasal 1 ayat (5), 2, 3, 4 dan 7: 20% dari jumlah bruto, berlaku 1 Januari 2001",
                   "publisher": "Kementerian Keuangan",
                   "instrument_id": "pp-131-2000"
                 },
@@ -12375,15 +12497,15 @@
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-12-29",
-                "notes": "Read in the official instrument text through a text extraction of the PDF."
+                "reviewed_on": "2026-12-30",
+                "notes": "Rate, base and scope read again in the official text."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
-            "reviewed_on": "2026-12-29",
-            "notes": "Read in the official instrument text through a text extraction of the PDF."
+            "reviewed_on": "2026-12-30",
+            "notes": "Rate, base and scope read again in the official text."
           }
         },
         {
@@ -12594,7 +12716,7 @@
                   "title": "PMK 18/PMK.03/2021",
                   "instrument": "PMK 18/PMK.03/2021",
                   "url": "https://www.pajak.go.id/sites/default/files/2021-04/Peraturan%20Pelaksanaan%20UU%20Ciptaker%20%28PP%209%20Tahun%202021%20%26%20PMK%2018%202021%29.pdf",
-                  "pinpoint": "Pasal 15-16, 37-40 dan 117: pengembalian pajak yang telah dipotong sejak UU 11/2020 berlaku",
+                  "pinpoint": "Pasal 15-16, 37-40 dan 117: pengembalian pajak yang telah dipotong sejak UU 11/2020 berlaku; Pasal 37-40 dicabut mulai 1 Januari 2025 oleh PMK 81/2024",
                   "publisher": "Direktorat Jenderal Pajak",
                   "instrument_id": "pmk-18-03-2021"
                 },
@@ -12714,15 +12836,15 @@
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-12-29",
-                "notes": "Read in the official instrument text through a text extraction of the PDF."
+                "reviewed_on": "2026-12-30",
+                "notes": "Rate, base and scope read again in the official text."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
-            "reviewed_on": "2026-12-29",
-            "notes": "Read in the official instrument text through a text extraction of the PDF."
+            "reviewed_on": "2026-12-30",
+            "notes": "Rate, base and scope read again in the official text."
           }
         },
         {
@@ -12868,15 +12990,15 @@
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-12-29",
-                "notes": "Read in the official instrument text through a text extraction of the PDF."
+                "reviewed_on": "2026-12-30",
+                "notes": "Rate, base and scope read again in the official text."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
-            "reviewed_on": "2026-12-29",
-            "notes": "Read in the official instrument text through a text extraction of the PDF."
+            "reviewed_on": "2026-12-30",
+            "notes": "Rate, base and scope read again in the official text."
           }
         },
         {
@@ -12942,15 +13064,15 @@
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-12-29",
-                "notes": "Read in the official instrument text through a text extraction of the PDF."
+                "reviewed_on": "2026-12-30",
+                "notes": "Rate, base and scope read again in the official text."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
-            "reviewed_on": "2026-12-29",
-            "notes": "Read in the official instrument text through a text extraction of the PDF."
+            "reviewed_on": "2026-12-30",
+            "notes": "Rate, base and scope read again in the official text."
           }
         },
         {
@@ -13006,15 +13128,15 @@
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-12-29",
-                "notes": "Read in the official instrument text through a text extraction of the PDF."
+                "reviewed_on": "2026-12-30",
+                "notes": "Rate, base and scope read again in the official text."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
-            "reviewed_on": "2026-12-29",
-            "notes": "Read in the official instrument text through a text extraction of the PDF."
+            "reviewed_on": "2026-12-30",
+            "notes": "Rate, base and scope read again in the official text."
           }
         },
         {
@@ -13209,15 +13331,15 @@
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-12-29",
-                "notes": "Read in the official instrument text through a text extraction of the PDF."
+                "reviewed_on": "2026-12-30",
+                "notes": "Rate, base and scope read again in the official text."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
-            "reviewed_on": "2026-12-29",
-            "notes": "Read in the official instrument text through a text extraction of the PDF."
+            "reviewed_on": "2026-12-30",
+            "notes": "Rate, base and scope read again in the official text."
           }
         },
         {
@@ -13348,20 +13470,28 @@
           },
           "verification": {
             "status": "verified_starter",
-            "reviewed_on": "2026-11-13",
-            "notes": "Statutory 20%. Not a treaty rate."
+            "reviewed_on": "2026-12-30",
+            "notes": "Rate, base and income types read in the official text of UU 36/2008. Not a treaty rate."
           },
           "rates": [
             {
               "id": "pph26-20",
-              "effective_from": "2022-01-01",
+              "effective_from": "2009-01-01",
               "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.20",
-                "notes": "20% of the gross amount where no treaty rate applies. DJP's Pasal 26 table states 20% x penghasilan bruto, or the treaty rate. Non-resident bond interest is separately scoped in pph26-bond; do not apply this general rate to that class. Asset sales and insurance premiums under Article 26(2) use estimated net income, not this gross base: see pph26-unlisted-shares, pph26-conduit-shares and pph26-insurance-premium-*. Other asset sales are not encoded. Apply a treaty rate only from the treaty."
+                "notes": "20% of the gross amount where no treaty rate applies. DJP's Pasal 26 table states 20% x penghasilan bruto, or the treaty rate. Non-resident bond interest is separately scoped in pph26-bond; do not apply this general rate to that class. Bond interest before 2 August 2021 had its own rule, which is not encoded. Asset sales and insurance premiums under Article 26(2) use estimated net income, not this gross base: see pph26-unlisted-shares, pph26-conduit-shares and pph26-insurance-premium-*. Other asset sales are not encoded. Apply a treaty rate only from the treaty."
               },
               "legal_citations": [
+                {
+                  "title": "UU 36/2008",
+                  "instrument": "UU 36/2008, Pasal 26 ayat (1) UU PPh",
+                  "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2008/36TAHUN2008UU.htm",
+                  "pinpoint": "20% dari jumlah bruto; Pasal II: berlaku 1 Januari 2009",
+                  "publisher": "Kementerian Keuangan",
+                  "instrument_id": "uu-36-2008"
+                },
                 {
                   "title": "Pemotongan Pajak Penghasilan Pasal 26",
                   "instrument": "UU PPh Pasal 26 ayat (1), tabel tarif DJP",
@@ -13593,15 +13723,15 @@
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-12-29",
-                "notes": "Read in the official instrument text through a text extraction of the PDF."
+                "reviewed_on": "2026-12-30",
+                "notes": "Rate, base and scope read again in the official text."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
-            "reviewed_on": "2026-12-29",
-            "notes": "Read in the official instrument text through a text extraction of the PDF."
+            "reviewed_on": "2026-12-30",
+            "notes": "Rate, base and scope read again in the official text."
           }
         },
         {
@@ -13866,7 +13996,8 @@
                   "instrument": "Perpu 1/2020, ditetapkan menjadi undang-undang dengan UU 2/2020",
                   "url": "https://jdih.setkab.go.id/PUUdoc/176087/Perpu_Nomor_1_Tahun_2020",
                   "pinpoint": "Pasal 5 ayat (1) huruf a: 22% untuk Tahun Pajak 2020 dan 2021",
-                  "publisher": "Sekretariat Kabinet"
+                  "publisher": "Sekretariat Kabinet",
+                  "instrument_id": "uu-2-2020"
                 },
                 {
                   "title": "PP 30/2020",
@@ -13955,7 +14086,8 @@
                   "instrument": "Perpu 1/2020, ditetapkan menjadi undang-undang dengan UU 2/2020",
                   "url": "https://jdih.setkab.go.id/PUUdoc/176087/Perpu_Nomor_1_Tahun_2020",
                   "pinpoint": "Pasal 5 ayat (1) huruf a: 22% untuk Tahun Pajak 2020 dan 2021",
-                  "publisher": "Sekretariat Kabinet"
+                  "publisher": "Sekretariat Kabinet",
+                  "instrument_id": "uu-2-2020"
                 },
                 {
                   "title": "PP 30/2020",
@@ -14114,18 +14246,18 @@
               "name": "Selling price from which a home is a luxury good (this amount or more)",
               "value": "30000000000",
               "unit": "IDR",
-              "effective_from": "2023-03-01",
+              "effective_from": "2022-04-01",
               "legal_citations": [
                 {
                   "title": "PMK 15/PMK.03/2023",
                   "instrument": "PMK 15/PMK.03/2023",
                   "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
-                  "pinpoint": "Lampiran I nomor 1 dan Pasal II",
+                  "pinpoint": "Lampiran I nomor 1; Pasal II ayat (1) huruf a: diterapkan mulai Masa Pajak April 2022",
                   "publisher": "Kementerian Keuangan",
                   "instrument_id": "pmk-15-03-2023"
                 }
               ],
-              "notes": "The date is that of the current annex. The annex of PMK 96/PMK.03/2021 before the change could not be read, so no earlier figure is stated. The same line decides whether PPN is due on the full 12% base (ppn-luxury)."
+              "notes": "The regulation was promulgated on 1 March 2023, but its annex applies from tax period April 2022. The earlier annex of PMK 96/PMK.03/2021 could not be read, so no earlier figure is stated. The same line decides whether PPN is due on the full 12% base (ppn-luxury)."
             }
           ],
           "rates": [
@@ -15968,7 +16100,7 @@
           "collection": {
             "method": "invoice"
           },
-          "notes": "The rate is 15%; the programme lowers the base.",
+          "notes": "The rate is 15%; the programme lowers the base. The programme bases apply for 10 years from 16 October 2021 (PP 73/2019 Pasal 44, as amended).",
           "rates": [
             {
               "id": "ppnbm-programme-kbh2-20211016",
@@ -15993,16 +16125,16 @@
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-12-29",
-                "notes": "Read in the official instrument text through a text extraction of the PDF."
+                "reviewed_on": "2026-12-30",
+                "notes": "Rate, base and scope read again in the official text."
               },
               "notes": "The reduced base lasts ten years from commencement (PP 73/2019 Pasal 44)."
             }
           ],
           "verification": {
             "status": "verified_starter",
-            "reviewed_on": "2026-12-29",
-            "notes": "Read in the official instrument text through a text extraction of the PDF."
+            "reviewed_on": "2026-12-30",
+            "notes": "Rate, base and scope read again in the official text."
           }
         },
         {
@@ -16016,7 +16148,7 @@
           "collection": {
             "method": "invoice"
           },
-          "notes": "The rate is 15%; the programme lowers the base.",
+          "notes": "The rate is 15%; the programme lowers the base. The programme bases apply for 10 years from 16 October 2021 (PP 73/2019 Pasal 44, as amended).",
           "rates": [
             {
               "id": "ppnbm-programme-full-hybrid-low-20211016",
@@ -16041,16 +16173,16 @@
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-12-29",
-                "notes": "Read in the official instrument text through a text extraction of the PDF."
+                "reviewed_on": "2026-12-30",
+                "notes": "Rate, base and scope read again in the official text."
               },
               "notes": "The reduced base lasts ten years from commencement (PP 73/2019 Pasal 44). The share rises to 66 2/3% if the minister decides that the battery-vehicle investment trigger of PP 74/2021 Pasal 36B is met. No such decision was found."
             }
           ],
           "verification": {
             "status": "verified_starter",
-            "reviewed_on": "2026-12-29",
-            "notes": "Read in the official instrument text through a text extraction of the PDF."
+            "reviewed_on": "2026-12-30",
+            "notes": "Rate, base and scope read again in the official text."
           }
         },
         {
@@ -16064,7 +16196,7 @@
           "collection": {
             "method": "invoice"
           },
-          "notes": "The rate is 15%; the programme lowers the base.",
+          "notes": "The rate is 15%; the programme lowers the base. The programme bases apply for 10 years from 16 October 2021 (PP 73/2019 Pasal 44, as amended).",
           "rates": [
             {
               "id": "ppnbm-programme-full-hybrid-mid-20211016",
@@ -16089,16 +16221,16 @@
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-12-29",
-                "notes": "Read in the official instrument text through a text extraction of the PDF."
+                "reviewed_on": "2026-12-30",
+                "notes": "Rate, base and scope read again in the official text."
               },
               "notes": "The reduced base lasts ten years from commencement (PP 73/2019 Pasal 44). The share rises to 73 1/3% if the minister decides that the battery-vehicle investment trigger of PP 74/2021 Pasal 36B is met. No such decision was found."
             }
           ],
           "verification": {
             "status": "verified_starter",
-            "reviewed_on": "2026-12-29",
-            "notes": "Read in the official instrument text through a text extraction of the PDF."
+            "reviewed_on": "2026-12-30",
+            "notes": "Rate, base and scope read again in the official text."
           }
         },
         {
@@ -16112,7 +16244,7 @@
           "collection": {
             "method": "invoice"
           },
-          "notes": "The rate is 15%; the programme lowers the base.",
+          "notes": "The rate is 15%; the programme lowers the base. The programme bases apply for 10 years from 16 October 2021 (PP 73/2019 Pasal 44, as amended).",
           "rates": [
             {
               "id": "ppnbm-programme-full-hybrid-high-20211016",
@@ -16137,16 +16269,16 @@
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-12-29",
-                "notes": "Read in the official instrument text through a text extraction of the PDF."
+                "reviewed_on": "2026-12-30",
+                "notes": "Rate, base and scope read again in the official text."
               },
               "notes": "The reduced base lasts ten years from commencement (PP 73/2019 Pasal 44). The share rises to 80% if the minister decides that the battery-vehicle investment trigger of PP 74/2021 Pasal 36B is met. No such decision was found."
             }
           ],
           "verification": {
             "status": "verified_starter",
-            "reviewed_on": "2026-12-29",
-            "notes": "Read in the official instrument text through a text extraction of the PDF."
+            "reviewed_on": "2026-12-30",
+            "notes": "Rate, base and scope read again in the official text."
           }
         },
         {
@@ -16160,7 +16292,7 @@
           "collection": {
             "method": "invoice"
           },
-          "notes": "The rate is 15%; the programme lowers the base.",
+          "notes": "The rate is 15%; the programme lowers the base. The programme bases apply for 10 years from 16 October 2021 (PP 73/2019 Pasal 44, as amended).",
           "rates": [
             {
               "id": "ppnbm-programme-mild-hybrid-low-20211016",
@@ -16185,16 +16317,16 @@
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-12-29",
-                "notes": "Read in the official instrument text through a text extraction of the PDF."
+                "reviewed_on": "2026-12-30",
+                "notes": "Rate, base and scope read again in the official text."
               },
               "notes": "The reduced base lasts ten years from commencement (PP 73/2019 Pasal 44). The share rises to 80% if the minister decides that the battery-vehicle investment trigger of PP 74/2021 Pasal 36B is met. No such decision was found."
             }
           ],
           "verification": {
             "status": "verified_starter",
-            "reviewed_on": "2026-12-29",
-            "notes": "Read in the official instrument text through a text extraction of the PDF."
+            "reviewed_on": "2026-12-30",
+            "notes": "Rate, base and scope read again in the official text."
           }
         },
         {
@@ -16208,7 +16340,7 @@
           "collection": {
             "method": "invoice"
           },
-          "notes": "The rate is 15%; the programme lowers the base.",
+          "notes": "The rate is 15%; the programme lowers the base. The programme bases apply for 10 years from 16 October 2021 (PP 73/2019 Pasal 44, as amended).",
           "rates": [
             {
               "id": "ppnbm-programme-mild-hybrid-mid-20211016",
@@ -16233,16 +16365,16 @@
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-12-29",
-                "notes": "Read in the official instrument text through a text extraction of the PDF."
+                "reviewed_on": "2026-12-30",
+                "notes": "Rate, base and scope read again in the official text."
               },
               "notes": "The reduced base lasts ten years from commencement (PP 73/2019 Pasal 44). The share rises to 86 2/3% if the minister decides that the battery-vehicle investment trigger of PP 74/2021 Pasal 36B is met. No such decision was found."
             }
           ],
           "verification": {
             "status": "verified_starter",
-            "reviewed_on": "2026-12-29",
-            "notes": "Read in the official instrument text through a text extraction of the PDF."
+            "reviewed_on": "2026-12-30",
+            "notes": "Rate, base and scope read again in the official text."
           }
         },
         {
@@ -16256,7 +16388,7 @@
           "collection": {
             "method": "invoice"
           },
-          "notes": "The rate is 15%; the programme lowers the base.",
+          "notes": "The rate is 15%; the programme lowers the base. The programme bases apply for 10 years from 16 October 2021 (PP 73/2019 Pasal 44, as amended).",
           "rates": [
             {
               "id": "ppnbm-programme-mild-hybrid-high-20211016",
@@ -16281,16 +16413,16 @@
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-12-29",
-                "notes": "Read in the official instrument text through a text extraction of the PDF."
+                "reviewed_on": "2026-12-30",
+                "notes": "Rate, base and scope read again in the official text."
               },
               "notes": "The reduced base lasts ten years from commencement (PP 73/2019 Pasal 44). The share rises to 93 1/3% if the minister decides that the battery-vehicle investment trigger of PP 74/2021 Pasal 36B is met. No such decision was found."
             }
           ],
           "verification": {
             "status": "verified_starter",
-            "reviewed_on": "2026-12-29",
-            "notes": "Read in the official instrument text through a text extraction of the PDF."
+            "reviewed_on": "2026-12-30",
+            "notes": "Rate, base and scope read again in the official text."
           }
         },
         {
@@ -16304,7 +16436,7 @@
           "collection": {
             "method": "invoice"
           },
-          "notes": "No official statement that the fuel condition is met was found on 30 December 2026. Check it before using this row.",
+          "notes": "No official statement that the fuel condition is met was found on 30 December 2026. Check it before using this row. The programme bases apply for 10 years from 16 October 2021 (PP 73/2019 Pasal 44, as amended).",
           "rates": [
             {
               "id": "ppnbm-programme-flexy-engine-20211016",
@@ -16330,7 +16462,7 @@
               "verification": {
                 "status": "verified_starter",
                 "reviewed_on": "2026-12-30",
-                "notes": "Read in the official instrument text through a text extraction of the PDF."
+                "notes": "Rate, base and scope read again in the official text."
               },
               "notes": "The reduced base lasts ten years from commencement (PP 73/2019 Pasal 44). PP 74/2021 left Pasal 35 unchanged."
             }
@@ -16338,7 +16470,7 @@
           "verification": {
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
-            "notes": "Read in the official instrument text through a text extraction of the PDF."
+            "notes": "Rate, base and scope read again in the official text."
           }
         },
         {
@@ -16352,7 +16484,7 @@
           "collection": {
             "method": "invoice"
           },
-          "notes": "The rate is 15%; the programme lowers the base.",
+          "notes": "The rate is 15%; the programme lowers the base. The programme bases apply for 10 years from 16 October 2021 (PP 73/2019 Pasal 44, as amended).",
           "rates": [
             {
               "id": "ppnbm-programme-plug-in-hybrid-20211016",
@@ -16377,16 +16509,16 @@
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-12-29",
-                "notes": "Read in the official instrument text through a text extraction of the PDF."
+                "reviewed_on": "2026-12-30",
+                "notes": "Rate, base and scope read again in the official text."
               },
               "notes": "The reduced base lasts ten years from commencement (PP 73/2019 Pasal 44). The share rises to 53 1/3% if the minister decides that the battery-vehicle investment trigger of PP 74/2021 Pasal 36B is met. No such decision was found."
             }
           ],
           "verification": {
             "status": "verified_starter",
-            "reviewed_on": "2026-12-29",
-            "notes": "Read in the official instrument text through a text extraction of the PDF."
+            "reviewed_on": "2026-12-30",
+            "notes": "Rate, base and scope read again in the official text."
           }
         },
         {
@@ -16400,7 +16532,7 @@
           "collection": {
             "method": "invoice"
           },
-          "notes": "The rate is 15%; the programme lowers the base. Battery electric vehicles in the programme have a 0% base, which is not an exemption.",
+          "notes": "The rate is 15%; the programme lowers the base. Battery electric vehicles in the programme have a 0% base, which is not an exemption. The programme bases apply for 10 years from 16 October 2021 (PP 73/2019 Pasal 44, as amended).",
           "rates": [
             {
               "id": "ppnbm-programme-battery-electric-20211016",
@@ -16425,16 +16557,16 @@
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-12-29",
-                "notes": "Read in the official instrument text through a text extraction of the PDF."
+                "reviewed_on": "2026-12-30",
+                "notes": "Rate, base and scope read again in the official text."
               },
               "notes": "The reduced base lasts ten years from commencement (PP 73/2019 Pasal 44)."
             }
           ],
           "verification": {
             "status": "verified_starter",
-            "reviewed_on": "2026-12-29",
-            "notes": "Read in the official instrument text through a text extraction of the PDF."
+            "reviewed_on": "2026-12-30",
+            "notes": "Rate, base and scope read again in the official text."
           }
         },
         {
@@ -16570,7 +16702,7 @@
           "collection": {
             "method": "self_assessment"
           },
-          "notes": "Deemed profit of 6%. Whether inbound carriage is covered depends on the wording of Pasal 1, on which the sources read differ. The printed percentage embeds the 30% corporate rate of its time. No source read says it was recomputed for later corporate rates, so it is encoded as printed.",
+          "notes": "Deemed profit of 6%. Covers carriage loaded in Indonesia, between Indonesian ports or from Indonesia abroad. Carriage from abroad to Indonesia is not in the base (Pasal 1). The printed percentage embeds the 30% corporate rate of its time. No source read says it was recomputed for later corporate rates, so it is encoded as printed.",
           "rates": [
             {
               "id": "pph15-foreign-shipping-airline-1996",
@@ -16579,29 +16711,29 @@
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.0264",
-                "base_formula": "Gross turnover from carriage"
+                "base_formula": "Gross turnover from carriage loaded in Indonesia"
               },
               "legal_citations": [
                 {
                   "title": "KMK 417/KMK.04/1996",
                   "instrument": "KMK 417/KMK.04/1996",
                   "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/1996/417~kmk.04~1996Kep.htm",
-                  "pinpoint": "Pasal 2 dan 5: 2,64% dari peredaran bruto",
+                  "pinpoint": "Pasal 1, 2 dan 5: 2,64% dari peredaran bruto",
                   "publisher": "Kementerian Keuangan",
                   "instrument_id": "kmk-417-04-1996"
                 }
               ],
               "verification": {
                 "status": "verified_starter",
-                "reviewed_on": "2026-12-29",
-                "notes": "Read in the official instrument text through a text extraction of the PDF."
+                "reviewed_on": "2026-12-30",
+                "notes": "Rate, base and scope read again in the official text."
               }
             }
           ],
           "verification": {
             "status": "verified_starter",
-            "reviewed_on": "2026-12-29",
-            "notes": "Read in the official instrument text through a text extraction of the PDF."
+            "reviewed_on": "2026-12-30",
+            "notes": "Rate, base and scope read again in the official text."
           }
         },
         {
@@ -18074,7 +18206,7 @@
           "semantic_code": "standard",
           "chargeability": "charged",
           "input_credit": "not_applicable",
-          "notes": "Set and collected by the region, not by DJP.",
+          "notes": "Set and collected by the region, not by DJP. Fuel for public transport vehicles may be set at no more than 50% of the rate for private vehicles (Pasal 26 ayat (2)).",
           "parameters": [
             {
               "id": "ceiling-rate",

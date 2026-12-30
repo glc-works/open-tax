@@ -1,17 +1,17 @@
 {
   "$schema": "../../../schemas/policy-diff.schema.json",
   "schema_version": "1.1.0",
-  "id": "2023-03-01-pmk-15-2023-luxury-housing",
+  "id": "2022-04-01-pmk-15-2023-luxury-housing",
   "jurisdiction": "ID",
   "pack_id": "id",
   "title": "PMK 15/2023: price from which a home is a luxury good",
-  "summary": "The current annex sets the luxury line for homes at a selling price of IDR 30 billion or more.",
+  "summary": "The annex sets the luxury line for homes at a selling price of IDR 30 billion or more. It was promulgated on 1 March 2023 and applies from tax period April 2022.",
   "legal_basis": [
     {
       "title": "PMK 15/PMK.03/2023",
       "instrument": "PMK 15/PMK.03/2023",
       "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
-      "pinpoint": "Lampiran I nomor 1 dan Pasal II",
+      "pinpoint": "Lampiran I nomor 1; Pasal II ayat (1) huruf a: diterapkan mulai Masa Pajak April 2022",
       "publisher": "Kementerian Keuangan",
       "instrument_id": "pmk-15-03-2023"
     }
@@ -23,10 +23,10 @@
   },
   "changes": [
     {
-      "id": "2023-03-01-pmk-15-2023-luxury-housing-coverage",
-      "effective_from": "2023-03-01",
+      "id": "2022-04-01-pmk-15-2023-luxury-housing-coverage",
+      "effective_from": "2022-04-01",
       "change_type": "clarification",
-      "summary": "The current annex sets the luxury line for homes at a selling price of IDR 30 billion or more.",
+      "summary": "The annex sets the luxury line for homes at a selling price of IDR 30 billion or more. It was promulgated on 1 March 2023 and applies from tax period April 2022.",
       "affected": {
         "tax_ids": [
           "ppnbm"

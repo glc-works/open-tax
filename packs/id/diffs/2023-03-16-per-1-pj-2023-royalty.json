@@ -1,0 +1,58 @@
+{
+  "$schema": "../../../schemas/policy-diff.schema.json",
+  "schema_version": "1.1.0",
+  "id": "2023-03-16-per-1-pj-2023-royalty",
+  "jurisdiction": "ID",
+  "pack_id": "id",
+  "title": "PER-1/PJ/2023: lower Article 23 base for royalties of individuals on the net-income norm",
+  "summary": "From 16 March 2023 the 15% Article 23 tax on royalties of an individual who uses the net-income norm is taken on 40% of the royalty, which is 6%.",
+  "legal_basis": [
+    {
+      "title": "PER-1/PJ/2023",
+      "instrument": "PER-1/PJ/2023",
+      "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/peraturan-direktur-jenderal-pajak-per-1pj2023",
+      "pinpoint": "Pasal 2 ayat (2)-(3), Pasal 3 ayat (2)-(3) dan Pasal 6: berlaku 16 Maret 2023",
+      "publisher": "DDTC (secondary)",
+      "instrument_id": "per-1-2023"
+    },
+    {
+      "title": "SP-11/2023",
+      "instrument": "Siaran pers DJP SP-11/2023 tentang PER-1/PJ/2023",
+      "url": "https://www.pajak.go.id/sites/default/files/2023-03/SP-11%202023%20DJP%20PERMUDAH%20ADMINISTRASI%20PENERIMA%20ROYALTI.pdf",
+      "pinpoint": "15% dari 40% royalti, tarif efektif 6%",
+      "publisher": "Direktorat Jenderal Pajak"
+    }
+  ],
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-30",
+    "notes": "Rate and base read in a DJP press release. The articles and the start date were read in a secondary legal database. A news article of 25 December 2026 describes the rule as current."
+  },
+  "changes": [
+    {
+      "id": "2023-03-16-per-1-pj-2023-royalty-coverage",
+      "effective_from": "2023-03-16",
+      "change_type": "treatment_added",
+      "summary": "From 16 March 2023 the 15% Article 23 tax on royalties of an individual who uses the net-income norm is taken on 40% of the royalty, which is 6%.",
+      "affected": {
+        "tax_ids": [
+          "pph23"
+        ],
+        "treatment_ids": [
+          "pph23-royalty-nppn"
+        ],
+        "semantic_codes": [
+          "withholding"
+        ]
+      },
+      "migration_impact": {
+        "severity": "medium",
+        "summary": "Store the proof of the NPPN notice before the payment. Without it, withhold 15% of the full royalty.",
+        "systems": [
+          "filing",
+          "reporting"
+        ]
+      }
+    }
+  ]
+}
