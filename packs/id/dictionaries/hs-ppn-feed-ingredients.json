@@ -1,0 +1,572 @@
+{
+  "$schema": "../../../schemas/dictionary-entry.schema.json",
+  "schema_version": "1.1.0",
+  "dictionary_id": "id-hs-ppn-feed-ingredients",
+  "jurisdiction": "ID",
+  "pack_id": "id",
+  "kind": "commodity",
+  "name": "HS codes of animal feed ingredients exempt from PPN",
+  "authority": "Kementerian Keuangan",
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-30",
+    "notes": "All rows, extracted twice and checked against page images."
+  },
+  "notes": "Codes are written without dots. The annex does not name the edition of the tariff book (BTKI). The list dates from 2017, before the tariff book of 2022, so a code may have moved. The exemption has conditions.",
+  "entries": [
+    {
+      "code": "05059090",
+      "name": "Hydrolyzed feather meal, feather meal",
+      "description": "Also: Chicken feather meal. Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Bahan pakan yang dibebaskan dari PPN",
+          "instrument": "PMK 142/PMK.010/2017, perubahan PMK 267/PMK.010/2015",
+          "instrument_id": "pmk-142-010-2017",
+          "url": "https://jdih.kemenkeu.go.id/download/95760052-8422-4fff-a079-3a3e29ca0575/142~PMK.010~2017Per.pdf",
+          "pinpoint": "Lampiran I nomor 1, hlm. 8; Lampiran II nomor 1, hlm. 10",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2017-11-23"
+    },
+    {
+      "code": "05119120",
+      "name": "Telur Artemia",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Bahan pakan yang dibebaskan dari PPN",
+          "instrument": "PMK 142/PMK.010/2017, perubahan PMK 267/PMK.010/2015",
+          "instrument_id": "pmk-142-010-2017",
+          "url": "https://jdih.kemenkeu.go.id/download/95760052-8422-4fff-a079-3a3e29ca0575/142~PMK.010~2017Per.pdf",
+          "pinpoint": "Lampiran II nomor 2, hlm. 10",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2017-11-23"
+    },
+    {
+      "code": "05119990",
+      "name": "Blood meal dari ruminansia",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Bahan pakan yang dibebaskan dari PPN",
+          "instrument": "PMK 142/PMK.010/2017, perubahan PMK 267/PMK.010/2015",
+          "instrument_id": "pmk-142-010-2017",
+          "url": "https://jdih.kemenkeu.go.id/download/95760052-8422-4fff-a079-3a3e29ca0575/142~PMK.010~2017Per.pdf",
+          "pinpoint": "Lampiran I nomor 2, hlm. 8; Lampiran II nomor 3, hlm. 10",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2017-11-23"
+    },
+    {
+      "code": "10059090",
+      "name": "Jagung",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Bahan pakan yang dibebaskan dari PPN",
+          "instrument": "PMK 142/PMK.010/2017, perubahan PMK 267/PMK.010/2015",
+          "instrument_id": "pmk-142-010-2017",
+          "url": "https://jdih.kemenkeu.go.id/download/95760052-8422-4fff-a079-3a3e29ca0575/142~PMK.010~2017Per.pdf",
+          "pinpoint": "Lampiran I nomor 3, hlm. 8; Lampiran II nomor 4, hlm. 10",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2017-11-23"
+    },
+    {
+      "code": "12019000",
+      "name": "Kacang Kedelai, pecah maupun tidak",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Bahan pakan yang dibebaskan dari PPN",
+          "instrument": "PMK 142/PMK.010/2017, perubahan PMK 267/PMK.010/2015",
+          "instrument_id": "pmk-142-010-2017",
+          "url": "https://jdih.kemenkeu.go.id/download/95760052-8422-4fff-a079-3a3e29ca0575/142~PMK.010~2017Per.pdf",
+          "pinpoint": "Lampiran I nomor 4, hlm. 8; Lampiran II nomor 5, hlm. 10",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2017-11-23"
+    },
+    {
+      "code": "12122920",
+      "name": "Rumput laut dan ganggang dari jenis yang digunakan untuk industri pakan, segar, didinginkan atau dikeringkan",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Bahan pakan yang dibebaskan dari PPN",
+          "instrument": "PMK 142/PMK.010/2017, perubahan PMK 267/PMK.010/2015",
+          "instrument_id": "pmk-142-010-2017",
+          "url": "https://jdih.kemenkeu.go.id/download/95760052-8422-4fff-a079-3a3e29ca0575/142~PMK.010~2017Per.pdf",
+          "pinpoint": "Lampiran II nomor 6, hlm. 10",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2017-11-23"
+    },
+    {
+      "code": "15041090",
+      "name": "Minyak hati cumi (squid liver oil) dimurnikan maupun tidak, tetapi tidak dimodifikasi secara kimia",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Bahan pakan yang dibebaskan dari PPN",
+          "instrument": "PMK 142/PMK.010/2017, perubahan PMK 267/PMK.010/2015",
+          "instrument_id": "pmk-142-010-2017",
+          "url": "https://jdih.kemenkeu.go.id/download/95760052-8422-4fff-a079-3a3e29ca0575/142~PMK.010~2017Per.pdf",
+          "pinpoint": "Lampiran II nomor 7, hlm. 10",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2017-11-23"
+    },
+    {
+      "code": "15042090",
+      "name": "Squid Oil dimurnikan maupun tidak, tetapi tidak dimodifikasi secara kimia",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Bahan pakan yang dibebaskan dari PPN",
+          "instrument": "PMK 142/PMK.010/2017, perubahan PMK 267/PMK.010/2015",
+          "instrument_id": "pmk-142-010-2017",
+          "url": "https://jdih.kemenkeu.go.id/download/95760052-8422-4fff-a079-3a3e29ca0575/142~PMK.010~2017Per.pdf",
+          "pinpoint": "Lampiran II nomor 8, hlm. 10",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2017-11-23"
+    },
+    {
+      "code": "21022010",
+      "name": "Ragi tidak aktif, mikro-organisme bersel tunggal lainnya, mati",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Bahan pakan yang dibebaskan dari PPN",
+          "instrument": "PMK 142/PMK.010/2017, perubahan PMK 267/PMK.010/2015",
+          "instrument_id": "pmk-142-010-2017",
+          "url": "https://jdih.kemenkeu.go.id/download/95760052-8422-4fff-a079-3a3e29ca0575/142~PMK.010~2017Per.pdf",
+          "pinpoint": "Lampiran II nomor 9, hlm. 10",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2017-11-23"
+    },
+    {
+      "code": "23011000",
+      "name": "Tepung, tepung kasar dan pellet dari ruminansia dan unggas",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Bahan pakan yang dibebaskan dari PPN",
+          "instrument": "PMK 142/PMK.010/2017, perubahan PMK 267/PMK.010/2015",
+          "instrument_id": "pmk-142-010-2017",
+          "url": "https://jdih.kemenkeu.go.id/download/95760052-8422-4fff-a079-3a3e29ca0575/142~PMK.010~2017Per.pdf",
+          "pinpoint": "Lampiran I nomor 5, hlm. 8; Lampiran II nomor 10, hlm. 10",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2017-11-23"
+    },
+    {
+      "code": "23012010",
+      "name": "Tepung, tepung kasar dan pelet dari ikan",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Bahan pakan yang dibebaskan dari PPN",
+          "instrument": "PMK 142/PMK.010/2017, perubahan PMK 267/PMK.010/2015",
+          "instrument_id": "pmk-142-010-2017",
+          "url": "https://jdih.kemenkeu.go.id/download/95760052-8422-4fff-a079-3a3e29ca0575/142~PMK.010~2017Per.pdf",
+          "pinpoint": "Lampiran II nomor 11, hlm. 10",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2017-11-23"
+    },
+    {
+      "code": "23012020",
+      "name": "Tepung, tepung kasar dan pelet dari ikan",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Bahan pakan yang dibebaskan dari PPN",
+          "instrument": "PMK 142/PMK.010/2017, perubahan PMK 267/PMK.010/2015",
+          "instrument_id": "pmk-142-010-2017",
+          "url": "https://jdih.kemenkeu.go.id/download/95760052-8422-4fff-a079-3a3e29ca0575/142~PMK.010~2017Per.pdf",
+          "pinpoint": "Lampiran II nomor 11, hlm. 10",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2017-11-23"
+    },
+    {
+      "code": "23012090",
+      "name": "Tepung, tepung kasar dan pelet, dari krustasea, moluska atau invertebrata air lainnya",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Bahan pakan yang dibebaskan dari PPN",
+          "instrument": "PMK 142/PMK.010/2017, perubahan PMK 267/PMK.010/2015",
+          "instrument_id": "pmk-142-010-2017",
+          "url": "https://jdih.kemenkeu.go.id/download/95760052-8422-4fff-a079-3a3e29ca0575/142~PMK.010~2017Per.pdf",
+          "pinpoint": "Lampiran II nomor 12, hlm. 11",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2017-11-23"
+    },
+    {
+      "code": "23023010",
+      "name": "Sekam, dedak dan residu lainnya, berbentuk pelet maupun tidak, berasal dari pengayakan, penggilingan atau pengerjaan lainnya dari gandum",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Bahan pakan yang dibebaskan dari PPN",
+          "instrument": "PMK 142/PMK.010/2017, perubahan PMK 267/PMK.010/2015",
+          "instrument_id": "pmk-142-010-2017",
+          "url": "https://jdih.kemenkeu.go.id/download/95760052-8422-4fff-a079-3a3e29ca0575/142~PMK.010~2017Per.pdf",
+          "pinpoint": "Lampiran I nomor 6, hlm. 8; Lampiran II nomor 13, hlm. 11",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2017-11-23"
+    },
+    {
+      "code": "23023090",
+      "name": "Sekam, dedak dan residu lainnya, berbentuk pelet maupun tidak, berasal dari pengayakan, penggilingan atau pengerjaan lainnya dari gandum",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Bahan pakan yang dibebaskan dari PPN",
+          "instrument": "PMK 142/PMK.010/2017, perubahan PMK 267/PMK.010/2015",
+          "instrument_id": "pmk-142-010-2017",
+          "url": "https://jdih.kemenkeu.go.id/download/95760052-8422-4fff-a079-3a3e29ca0575/142~PMK.010~2017Per.pdf",
+          "pinpoint": "Lampiran I nomor 6, hlm. 8; Lampiran II nomor 13, hlm. 11",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2017-11-23"
+    },
+    {
+      "code": "23024010",
+      "name": "Sekam, dedak dan residu lainnya, berbentuk pelet maupun tidak, berasal dari pengayakan, penggilingan atau pengerjaan lainnya dari beras",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Bahan pakan yang dibebaskan dari PPN",
+          "instrument": "PMK 142/PMK.010/2017, perubahan PMK 267/PMK.010/2015",
+          "instrument_id": "pmk-142-010-2017",
+          "url": "https://jdih.kemenkeu.go.id/download/95760052-8422-4fff-a079-3a3e29ca0575/142~PMK.010~2017Per.pdf",
+          "pinpoint": "Lampiran II nomor 14, hlm. 11",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2017-11-23"
+    },
+    {
+      "code": "23024090",
+      "name": "Sekam, dedak dan residu lainnya, berbentuk pelet maupun tidak, berasal dari pengayakan, penggilingan atau pengerjaan lainnya dari canary grass",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Bahan pakan yang dibebaskan dari PPN",
+          "instrument": "PMK 142/PMK.010/2017, perubahan PMK 267/PMK.010/2015",
+          "instrument_id": "pmk-142-010-2017",
+          "url": "https://jdih.kemenkeu.go.id/download/95760052-8422-4fff-a079-3a3e29ca0575/142~PMK.010~2017Per.pdf",
+          "pinpoint": "Lampiran I nomor 7, hlm. 8",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2017-11-23"
+    },
+    {
+      "code": "23025000",
+      "name": "Sekam, dedak dan residu lainnya, berbentuk pelet maupun tidak, berasal dari pengayakan, penggilingan atau pengerjaan lainnya dari tanaman polongan",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Bahan pakan yang dibebaskan dari PPN",
+          "instrument": "PMK 142/PMK.010/2017, perubahan PMK 267/PMK.010/2015",
+          "instrument_id": "pmk-142-010-2017",
+          "url": "https://jdih.kemenkeu.go.id/download/95760052-8422-4fff-a079-3a3e29ca0575/142~PMK.010~2017Per.pdf",
+          "pinpoint": "Lampiran I nomor 8, hlm. 8",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2017-11-23"
+    },
+    {
+      "code": "23031090",
+      "name": "Residu dari pembuatan pati dan residu semacam itu dari gluten jagung",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Bahan pakan yang dibebaskan dari PPN",
+          "instrument": "PMK 142/PMK.010/2017, perubahan PMK 267/PMK.010/2015",
+          "instrument_id": "pmk-142-010-2017",
+          "url": "https://jdih.kemenkeu.go.id/download/95760052-8422-4fff-a079-3a3e29ca0575/142~PMK.010~2017Per.pdf",
+          "pinpoint": "Lampiran I nomor 9, hlm. 8; Lampiran II nomor 15, hlm. 11",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2017-11-23"
+    },
+    {
+      "code": "23033000",
+      "name": "Endapan dan sisa dari pembuatan bir atau penyulingan",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Bahan pakan yang dibebaskan dari PPN",
+          "instrument": "PMK 142/PMK.010/2017, perubahan PMK 267/PMK.010/2015",
+          "instrument_id": "pmk-142-010-2017",
+          "url": "https://jdih.kemenkeu.go.id/download/95760052-8422-4fff-a079-3a3e29ca0575/142~PMK.010~2017Per.pdf",
+          "pinpoint": "Lampiran I nomor 10, hlm. 9; Lampiran II nomor 16, hlm. 11",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2017-11-23"
+    },
+    {
+      "code": "23040090",
+      "name": "Bungkil dan residu padat lainnya, dihancurkan maupun tidak atau berbentuk pelet, hasil dari ekstrasi minyak kacang kedelai, selain tepung kedelai yang dihilangkan lemaknya yang tidak layak untuk dikonsumsi manusia",
+      "description": "Also: Bungkil dan residu padat lainnya, dihancurkan maupun tidak atau berbentuk pelet, hasil dari ekstraksi minyak kacang kedelai, selain tepung kedelai yang dihilangkan lemaknya, yang layak untuk dikonsumsi manusia.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Bahan pakan yang dibebaskan dari PPN",
+          "instrument": "PMK 142/PMK.010/2017, perubahan PMK 267/PMK.010/2015",
+          "instrument_id": "pmk-142-010-2017",
+          "url": "https://jdih.kemenkeu.go.id/download/95760052-8422-4fff-a079-3a3e29ca0575/142~PMK.010~2017Per.pdf",
+          "pinpoint": "Lampiran I nomor 11, hlm. 9; Lampiran II nomor 17, hlm. 11",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2017-11-23"
+    },
+    {
+      "code": "23063000",
+      "name": "Bungkil dan residu padat lainnya, dihancurkan maupun tidak atau berbentuk pelet, hasil dari ekstraksi lemak atau minyak nabati dari biji bunga matahari",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Bahan pakan yang dibebaskan dari PPN",
+          "instrument": "PMK 142/PMK.010/2017, perubahan PMK 267/PMK.010/2015",
+          "instrument_id": "pmk-142-010-2017",
+          "url": "https://jdih.kemenkeu.go.id/download/95760052-8422-4fff-a079-3a3e29ca0575/142~PMK.010~2017Per.pdf",
+          "pinpoint": "Lampiran I nomor 12, hlm. 9",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2017-11-23"
+    },
+    {
+      "code": "23064110",
+      "name": "Bungkil dan residu padat lainnya, dihancurkan maupun tidak atau berbentuk pelet, hasil dari ekstraksi lemak atau minyak nabati dari biji lobak yang mengandung asam erusat rendah",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Bahan pakan yang dibebaskan dari PPN",
+          "instrument": "PMK 142/PMK.010/2017, perubahan PMK 267/PMK.010/2015",
+          "instrument_id": "pmk-142-010-2017",
+          "url": "https://jdih.kemenkeu.go.id/download/95760052-8422-4fff-a079-3a3e29ca0575/142~PMK.010~2017Per.pdf",
+          "pinpoint": "Lampiran I nomor 13, hlm. 9; Lampiran II nomor 18, hlm. 11",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2017-11-23"
+    },
+    {
+      "code": "23064910",
+      "name": "Bungkil dan residu padat lainnya, dihancurkan maupun tidak atau berbentuk pelet, hasil dari ekstraksi lemak atau minyak nabati dari biji lobak lainnya",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Bahan pakan yang dibebaskan dari PPN",
+          "instrument": "PMK 142/PMK.010/2017, perubahan PMK 267/PMK.010/2015",
+          "instrument_id": "pmk-142-010-2017",
+          "url": "https://jdih.kemenkeu.go.id/download/95760052-8422-4fff-a079-3a3e29ca0575/142~PMK.010~2017Per.pdf",
+          "pinpoint": "Lampiran II nomor 19, hlm. 11",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2017-11-23"
+    },
+    {
+      "code": "23080000",
+      "name": "Bahan nabati dan sisa nabati, residu nabati dan hasil sampingannya, dalam bentuk pelet maupun tidak, dari jenis yang digunakan untuk makanan hewan, tidak dirinci atau termasuk dalam pos lainnya",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Bahan pakan yang dibebaskan dari PPN",
+          "instrument": "PMK 142/PMK.010/2017, perubahan PMK 267/PMK.010/2015",
+          "instrument_id": "pmk-142-010-2017",
+          "url": "https://jdih.kemenkeu.go.id/download/95760052-8422-4fff-a079-3a3e29ca0575/142~PMK.010~2017Per.pdf",
+          "pinpoint": "Lampiran I nomor 14, hlm. 9",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2017-11-23"
+    },
+    {
+      "code": "29232010",
+      "name": "Soya lecithin",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppn",
+        "treatment_id": "ppn-dibebaskan",
+        "semantic_code": "exempt"
+      },
+      "legal_citations": [
+        {
+          "title": "Bahan pakan yang dibebaskan dari PPN",
+          "instrument": "PMK 142/PMK.010/2017, perubahan PMK 267/PMK.010/2015",
+          "instrument_id": "pmk-142-010-2017",
+          "url": "https://jdih.kemenkeu.go.id/download/95760052-8422-4fff-a079-3a3e29ca0575/142~PMK.010~2017Per.pdf",
+          "pinpoint": "Lampiran I nomor 15, hlm. 9",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2017-11-23"
+    }
+  ]
+}

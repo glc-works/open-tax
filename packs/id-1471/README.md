@@ -1,0 +1,12 @@
+# Kota Pekanbaru
+
+Regional taxes of this Indonesian city: 20 treatments. The national limits and the central taxes are in [`packs/id`](../id/README.md).
+
+## Regulation
+
+- [Perda Kota Pekanbaru 1/2024](https://peraturan.bpk.go.id/Download/336529/PERDA-NOMOR%201-TAHUN-2024-TENTANG-PDRD-Salinan.pdf): in force, from 2024-01-04
+
+## Limits
+
+- Reviewed on 2026-12-30. All rates were read in the official file of the Perda. Check the cited article before you charge a tax with it.
+- Temporary reductions and amnesties by the head of the region are not encoded.

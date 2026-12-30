@@ -1,6 +1,6 @@
 # Indonesia (`id`)
 
-National pack for PPN, PPnBM, PPh, stamp duty and the ceilings of regional taxes. It is a software reference. It is not a filing position and not a complete Indonesian tax engine.
+National pack for PPN, PPnBM, PPh, stamp duty and the ceilings of regional taxes. The actual rates of 35 provinces and 48 cities and regencies are in [packs of their own](#regional-packs). It is a software reference. It is not a filing position and not a complete Indonesian tax engine.
 
 Reviewed against the cited instruments between 2026-11-13 and 2026-12-30. Each row carries its own date in `reviewed_on`. Coverage remains partial as itemised below.
 
@@ -44,13 +44,13 @@ Central taxes and duties that the pack does not cover at all:
 
 PPN, PPnBM and regional taxes:
 
-- The goods and services that PP 49/2022 exempts or leaves uncollected, item by item. That includes basic goods, medical services and education
-- The HS lists for PPnBM goods (PMK 96/PMK.03/2021 and PMK 15/PMK.03/2023), and BTKI or HS lines in general
+- The goods and services that PP 49/2022 exempts or leaves uncollected, item by item, such as medical services and education. Basic goods, feed ingredients and defence goods have HS lists
+- The tariff book (BTKI) itself: all HS lines with their import duty
 - Whether the government has switched on the higher PPnBM rates that PP 74/2021 ties to electric-vehicle investment. The rates encoded are those that apply before that decision
 - PPN borne by the government on garments donated for the Sumatra disaster, tax periods December 2025 to February 2026 (PMK 5/2026)
 - The 2025 air-ticket rounds, which covered part of the PPN (PMK 18/2025, PMK 36/2025, PMK 71/2025)
 - PPN rates before PMK 11/2025 for the special bases and specific amounts, and standard PPN before 2021
-- Actual regional rates. Each province, city and regency sets them in its own Perda; the pack holds the national limits only
+- The rates of the regions without a pack of their own: 3 provinces and more than 460 cities and regencies
 
 Income tax:
 
@@ -59,7 +59,7 @@ Income tax:
 - PPh 26 on bond interest before 2 August 2021, and any PPh 26 before 2009
 - The 0% final tax on share grants and restructuring in the Danantara group, 19 October 2026 to 31 December 2029 (PP 41/2026). Only secondary sources were read
 - Benefits in kind (PMK 66/2023), monthly PPh 25 instalments, and the incentives for the new capital IKN (PMK 28/2024)
-- PPh 22 history before PMK 51/2025, and full HS annex membership. For gold and crypto the history is encoded
+- PPh 22 history before PMK 51/2025. For gold and crypto the history is encoded
 - Income tax on crypto miners between August and December 2025
 - Venture-capital share sales, and PP 23/2018 for UMKM
 - A KBLI-to-tax map. The only KBLI list is the closed annex of the PPh 21 DTP incentive
@@ -67,6 +67,42 @@ Income tax:
 UU 6/2026 on the Indonesian international financial centre (PFII) brings its own tax incentives. They are not encoded either; see "What to check next".
 
 If a field is missing, the pack is silent. Do not infer zero.
+
+## Code lists
+
+| File in `dictionaries/` | Codes | Source |
+| --- | --- | --- |
+| `kap-kjs.json` | 209 payment codes (KAP-KJS) | PER-8/PJ/2026 |
+| `kode-objek-pajak.json` | 288 tax object codes for withholding slips | PER-11/PJ/2025, with 7 later codes named from press reports |
+| `kode-transaksi-faktur.json` | 10 transaction codes of the tax invoice | PER-11/PJ/2025 |
+| `hs-pph22-import.json` | 1,912 HS codes with their own PPh 22 import rate | PMK 51/2025 |
+| `hs-pph22-export-minerals.json` | 70 HS codes, PPh 22 on exports | PMK 51/2025 |
+| `hs-ppnbm-goods.json`, `hs-ppnbm-vehicles.json` | 41 and 264 HS codes | PMK 15/PMK.03/2023, PMK 42/PMK.010/2022 |
+| `hs-ppn-basic-goods.json`, `hs-ppn-feed-ingredients.json`, `hs-ppn-defence-goods.json` | 156, 26 and 57 HS codes exempt from PPN | PP 49/2022, PMK 142/PMK.010/2017, PMK 157/2023 with PMK 45/2025 |
+| `pph23-services.json`, `ptkp-status.json`, `kbli-pph21-dtp.json` | PPh 23 services, PTKP statuses, sectors of the PPh 21 incentive | see each file |
+
+Missing: the unit, goods and services codes and the facility codes (TD) of e-Faktur, the
+code for book royalties that PER-12/PJ/2026 added, and withdrawn tax object codes.
+
+A HS code rarely decides alone. A code marked `ex` covers only the goods described, and
+for many vehicles the rate depends on engine size, fuel use or CO2.
+
+## Regional packs
+
+A pack `id-` plus the region code of the Ministry of Home Affairs holds the rates of one region:
+`id-31` is DKI Jakarta, `id-32` Jawa Barat, `id-3273` Kota Bandung, `id-3578` Kota Surabaya.
+Provinces levy the vehicle, fuel, heavy equipment and surface water taxes. Cities and
+regencies levy PBB-P2, BPHTB and PBJT, which includes the restaurant tax once called PB1. DKI Jakarta
+levies both. The treatment ids are those of this pack, such as `daerah-pbjt-food`, with an
+addition where a region has more than one rate.
+
+```bash
+open-tax resolve id-3578 --date 2026-12-30 --treatment daerah-pbjt-food
+```
+
+Most Perda were read once, about a third in the copy of a legal database. Each pack names its
+Perda, its amendments and what is missing. Maluku Utara, Papua Pegunungan, Papua Barat Daya and
+Kabupaten Badung have no pack, because the text of their Perda could not be read.
 
 ## Sources used for the numbers
 
@@ -222,7 +258,7 @@ the PPN luxury base. A home is a luxury good from a selling price of
 IDR 30 billion (PMK 15/2023), stored as `luxury-housing-threshold` on
 `ppnbm-housing`. That regulation was promulgated on 1 March 2023 and applies from tax
 period April 2022. The same line decides whether PPN is due on the full 12% base.
-The HS lists are not encoded. Vehicle classes are below. The tourism-yacht exception has a four-year
+The HS codes of the goods are in `dictionaries/hs-ppnbm-goods.json` and `hs-ppnbm-vehicles.json`. Vehicle classes are below. The tourism-yacht exception has a four-year
 recapture condition; no unverified zero-rate exemption is asserted.
 
 Sources: [PMK 11](https://www.pajak.go.id/index.php/id/peraturan/ketentuan-nilai-lain-sebagai-dasar-pengenaan-pajak-dan-besaran-tertentu-pajak-pertambahan),
@@ -362,13 +398,13 @@ text still names them. Which rate a spa pays is a question for the Perda.
 
 ## Status of laws and regulations
 
-`instruments` lists the 97 laws and regulations the pack relies on, checked on
+`instruments` lists the 103 laws and regulations the pack relies on, checked on
 2026-12-29 or 2026-12-30. Citations on rates point there with `instrument_id`.
 
 | Status | Count | Meaning |
 | --- | --- | --- |
-| `in_force` | 50 | No later change found |
-| `amended` | 22 | In force, as changed by `amended_by` |
+| `in_force` | 53 | No later change found |
+| `amended` | 25 | In force, as changed by `amended_by` |
 | `partly_revoked` | 11 | Some provisions revoked, the rest in force |
 | `revoked` | 8 | Replaced as a whole. Kept because older rates cite it |
 | `lapsed` | 6 | Incentives whose period ended without a revocation |
@@ -385,8 +421,10 @@ Read the status together with its date:
 - The Ministry database labels some expired or revoked regulations as in force,
   PMK 68/PMK.03/2022 among them. Where the closing article of a later regulation
   says otherwise, the pack follows the article.
-- Four entries rest on a secondary legal database and are marked
-  `verified_starter`: UU 10/2020, PER-10/PJ/2024, PER-12/PJ/2025 and PER-1/PJ/2023.
+- Ten entries rest on a secondary legal database or a stored copy and are marked
+  `verified_starter`: UU 10/2020, PER-10/PJ/2024, PER-12/PJ/2025, PER-1/PJ/2023,
+  PER-11/PJ/2025, PER-12/PJ/2026, PMK 267/PMK.010/2015, PMK 142/PMK.010/2017,
+  PMK 157/2023 and PMK 45/2025.
 - Explanations, press releases, court rulings and news items have no
   `instrument_id`. A few citations in diffs and dictionaries are not linked.
 

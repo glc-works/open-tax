@@ -46,15 +46,23 @@ export function findPackDir(id: string): string | undefined {
   return packIds(root).includes(id) ? join(root, id) : undefined;
 }
 
+/** Country packs by name, regional packs as a count: there are too many to list in a message. */
+function knownPacks(known: readonly string[]): string {
+  const countries = known.filter((pack) => !pack.includes("-"));
+  const regions = known.length - countries.length;
+  const rest = regions > 0 ? `, and ${regions} regional packs such as ${known.find((pack) => pack.includes("-"))}` : "";
+  return `Packs in this version: ${countries.join(", ")}${rest}.`;
+}
+
 /** " Did you mean ...? Packs in this version: ..." for messages. */
 export function packHint(id: string): string {
   const known = packIds(resolvePacksRoot());
-  return `${didYouMean(id, known)} Packs in this version: ${known.join(", ")}.`;
+  return `${didYouMean(id, known)} ${knownPacks(known)}`;
 }
 
 function requirePackDir(id: string): string {
   if (typeof id !== "string") {
-    throw new TypeError(`Expected a pack id, for example "id". Packs in this version: ${packIds(resolvePacksRoot()).join(", ")}.`);
+    throw new TypeError(`Expected a pack id, for example "id". ${knownPacks(packIds(resolvePacksRoot()))}`);
   }
   const dir = findPackDir(id);
   if (dir === undefined) throw new RangeError(`Unknown pack "${id}".${packHint(id)}`);

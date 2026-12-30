@@ -1,0 +1,14 @@
+# Kota Balikpapan
+
+Regional taxes of this Indonesian city: 17 treatments. The national limits and the central taxes are in [`packs/id`](../id/README.md).
+
+## Regulation
+
+- [Perda Kota Balikpapan 8/2023](https://perpajakan.ddtc.co.id/sumber-hukum/peraturan-daerah/perda-kota-balikpapan-8-tahun-2023): amended, from 2024-01-02
+- [Perda Kota Balikpapan 4/2025](https://pasal.id/peraturan/perda/perda-kota-balikpapan-4-2025): in force, from 2025-06-13
+
+## Limits
+
+- Reviewed on 2026-12-30. All rates were read in a legal-database copy of the Perda. Check the cited article before you charge a tax with it.
+- Not found or not levied: Swallow nest tax.
+- Temporary reductions and amnesties by the head of the region are not encoded.

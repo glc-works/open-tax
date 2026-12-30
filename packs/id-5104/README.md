@@ -1,0 +1,13 @@
+# Kabupaten Gianyar
+
+Regional taxes of this Indonesian regency: 17 treatments. The national limits and the central taxes are in [`packs/id`](../id/README.md).
+
+## Regulation
+
+- [Perda Kabupaten Gianyar 7/2023](https://pasal.id/peraturan/perda/perda-kab-gianyar-7-2023): in force, start date not read
+
+## Limits
+
+- Reviewed on 2026-12-30. All rates were read in a legal-database copy of the Perda. Check the cited article before you charge a tax with it.
+- Not found or not levied: Swallow nest tax; Non-metal minerals and rock tax.
+- Temporary reductions and amnesties by the head of the region are not encoded.

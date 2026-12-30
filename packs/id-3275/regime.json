@@ -1,0 +1,1478 @@
+{
+  "$schema": "../../schemas/regime.schema.json",
+  "schema_version": "1.1.0",
+  "pack_id": "id-3275",
+  "jurisdiction": {
+    "code": "ID",
+    "name": "Kota Bekasi, Indonesia",
+    "official_name": "Kota Bekasi",
+    "subdivision": "32.75"
+  },
+  "currency": "IDR",
+  "authority": {
+    "id": "id-3275-gov",
+    "name": "Pemerintah Kota Bekasi"
+  },
+  "maintainer": {
+    "name": "Open-Tax contributors",
+    "github": "glc-works/open-tax",
+    "url": "https://github.com/glc-works/open-tax"
+  },
+  "instruments": [
+    {
+      "id": "perda-1-2024",
+      "instrument": "Perda Kota Bekasi 1/2024",
+      "title": "Pajak Daerah dan Retribusi Daerah",
+      "status": "amended",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2024-01-04",
+      "amended_by": [
+        {
+          "instrument": "Perda Kota Bekasi 9/2025",
+          "instrument_id": "perda-9-2025",
+          "effective_from": "2025-07-07"
+        }
+      ],
+      "source_url": "https://peraturan.bpk.go.id/Download/354539/2024pd32231.pdf",
+      "verification": {
+        "status": "verified_starter",
+        "reviewed_on": "2026-12-30",
+        "notes": "Amendments were looked for in web searches and on the regional legal site. A late one may be missing."
+      }
+    },
+    {
+      "id": "perda-9-2025",
+      "instrument": "Perda Kota Bekasi 9/2025",
+      "title": "Pajak Daerah dan Retribusi Daerah, perubahan",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2025-07-07",
+      "source_url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+      "verification": {
+        "status": "verified_starter",
+        "reviewed_on": "2026-12-30",
+        "notes": "Amendments were looked for in web searches and on the regional legal site. A late one may be missing."
+      }
+    }
+  ],
+  "semantic_mappings": [
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbb-p2",
+      "local_name": "PBB-P2",
+      "rule": "Rural and urban land and building tax (PBB-P2)."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbb-p2-land-for-food-production-and-livestock",
+      "local_name": "PBB-P2",
+      "rule": "Rural and urban land and building tax (PBB-P2). For: land for food production and livestock."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-bphtb",
+      "local_name": "BPHTB",
+      "rule": "Acquisition of land and building rights (BPHTB). For: general; first acquisition by the taxpayer in the region."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line",
+      "local_name": "BPHTB",
+      "rule": "Acquisition of land and building rights (BPHTB). For: inheritance or bequest within the family line set by the Perda, incl. spouse."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-food",
+      "local_name": "PBJT Makanan dan/atau Minuman",
+      "rule": "Food and drink served by restaurants and caterers. This replaces PPN on the same supply; do not charge both. For: turnover above the limit, per month."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-hotel",
+      "local_name": "PBJT Jasa Perhotelan",
+      "rule": "Accommodation and supporting hotel services. This replaces PPN on the same supply."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-parking",
+      "local_name": "PBJT Jasa Parkir",
+      "rule": "Provision of parking places and valet services outside the exclusions of Pasal 54."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-entertainment-film-shows-exhibitions-sports-recreation",
+      "local_name": "PBJT Jasa Kesenian dan Hiburan",
+      "rule": "Arts and entertainment other than discotheques, karaoke, night clubs, bars and steam baths or spas. For: film, shows, exhibitions, sports, recreation, massage and reflexology (11 kinds)."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-entertainment-local-or-traditional-art-music-dance-fashion",
+      "local_name": "PBJT Jasa Kesenian dan Hiburan",
+      "rule": "Arts and entertainment other than discotheques, karaoke, night clubs, bars and steam baths or spas. For: local or traditional art, music, dance, fashion, beauty and bodybuilding shows."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-nightlife",
+      "local_name": "PBJT Hiburan Tertentu",
+      "rule": "Discotheques, karaoke, night clubs and bars. Do not use it for steam baths or spas: see the notes on the ruling of 3 January 2025. For: diskotek, karaoke, kelab malam, bar, mandi uap/spa."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity-household-450-va",
+      "local_name": "PBJT Tenaga Listrik",
+      "rule": "Electricity from PLN or another source, other than use by industry and oil and gas mining, and other than own generation. For: household 450 VA."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity-household-900-va",
+      "local_name": "PBJT Tenaga Listrik",
+      "rule": "Electricity from PLN or another source, other than use by industry and oil and gas mining, and other than own generation. For: household 900 VA."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity-household-1300-va",
+      "local_name": "PBJT Tenaga Listrik",
+      "rule": "Electricity from PLN or another source, other than use by industry and oil and gas mining, and other than own generation. For: household 1,300 VA."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity-household-2200-va",
+      "local_name": "PBJT Tenaga Listrik",
+      "rule": "Electricity from PLN or another source, other than use by industry and oil and gas mining, and other than own generation. For: household 2,200 VA."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity-household-3500-va",
+      "local_name": "PBJT Tenaga Listrik",
+      "rule": "Electricity from PLN or another source, other than use by industry and oil and gas mining, and other than own generation. For: household 3,500 VA."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity-household-4400-va-and-above",
+      "local_name": "PBJT Tenaga Listrik",
+      "rule": "Electricity from PLN or another source, other than use by industry and oil and gas mining, and other than own generation. For: household 4,400 VA and above."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity-business-450-va",
+      "local_name": "PBJT Tenaga Listrik",
+      "rule": "Electricity from PLN or another source, other than use by industry and oil and gas mining, and other than own generation. For: business 450 VA."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity-business-900-va",
+      "local_name": "PBJT Tenaga Listrik",
+      "rule": "Electricity from PLN or another source, other than use by industry and oil and gas mining, and other than own generation. For: business 900 VA."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity-business-1300-va",
+      "local_name": "PBJT Tenaga Listrik",
+      "rule": "Electricity from PLN or another source, other than use by industry and oil and gas mining, and other than own generation. For: business 1,300 VA."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity-business-2200-va",
+      "local_name": "PBJT Tenaga Listrik",
+      "rule": "Electricity from PLN or another source, other than use by industry and oil and gas mining, and other than own generation. For: business 2,200 VA."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity-business-3500-va",
+      "local_name": "PBJT Tenaga Listrik",
+      "rule": "Electricity from PLN or another source, other than use by industry and oil and gas mining, and other than own generation. For: business 3,500 VA."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity-business-4400-va-and-above",
+      "local_name": "PBJT Tenaga Listrik",
+      "rule": "Electricity from PLN or another source, other than use by industry and oil and gas mining, and other than own generation. For: business 4,400 VA and above."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity-commercial-social",
+      "local_name": "PBJT Tenaga Listrik",
+      "rule": "Electricity from PLN or another source, other than use by industry and oil and gas mining, and other than own generation. For: commercial social."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity-traction",
+      "local_name": "PBJT Tenaga Listrik",
+      "rule": "Electricity from PLN or another source, other than use by industry and oil and gas mining, and other than own generation. For: traction."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity-bulk",
+      "local_name": "PBJT Tenaga Listrik",
+      "rule": "Electricity from PLN or another source, other than use by industry and oil and gas mining, and other than own generation. For: bulk (curah)."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity-special-service",
+      "local_name": "PBJT Tenaga Listrik",
+      "rule": "Electricity from PLN or another source, other than use by industry and oil and gas mining, and other than own generation. For: special service (layanan khusus)."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity-industry",
+      "local_name": "PBJT Tenaga Listrik, industri",
+      "rule": "Electricity used by industry and oil and gas mining (PBJT). For: industry, oil and gas mining, electricity from another source."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity-own",
+      "local_name": "PBJT Tenaga Listrik, dihasilkan sendiri",
+      "rule": "Self-generated electricity (PBJT). For: self-generated."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-reklame",
+      "local_name": "Pajak Reklame",
+      "rule": "Advertising tax."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-groundwater",
+      "local_name": "Pajak Air Tanah",
+      "rule": "Groundwater tax."
+    }
+  ],
+  "taxes": [
+    {
+      "id": "pajak-daerah",
+      "name": "Regional taxes",
+      "local_name": "Pajak Daerah",
+      "kind": "other",
+      "treatments": [
+        {
+          "id": "daerah-pbb-p2",
+          "name": "Rural and urban land and building tax (PBB-P2)",
+          "local_name": "PBB-P2",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "parameters": [
+            {
+              "id": "njoptkp",
+              "name": "Non-taxable value (NJOPTKP)",
+              "value": "10000000",
+              "unit": "IDR"
+            }
+          ],
+          "rates": [
+            {
+              "id": "daerah-pbb-p2-20240104",
+              "effective_from": "2024-01-04",
+              "rate": {
+                "kind": "schedule",
+                "currency": "IDR",
+                "bracket_method": "whole_amount",
+                "base_formula": "share of NJOP less NJOPTKP that the head of the region sets (20% to 100%)",
+                "brackets": [
+                  {
+                    "up_to": "500000000",
+                    "rate": "0.001"
+                  },
+                  {
+                    "over": "500000000",
+                    "up_to": "1000000000",
+                    "rate": "0.0015"
+                  },
+                  {
+                    "over": "1000000000",
+                    "rate": "0.0025"
+                  }
+                ]
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Bekasi 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354539/2024pd32231.pdf",
+                  "pinpoint": "Pasal 9 ayat (1); Pasal 8 ayat (3)",
+                  "publisher": "Pemerintah Kota Bekasi"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          },
+          "notes": "Take the band of the NJOP, then apply its rate to the base."
+        },
+        {
+          "id": "daerah-pbb-p2-land-for-food-production-and-livestock",
+          "name": "Rural and urban land and building tax (PBB-P2): land for food production and livestock",
+          "local_name": "PBB-P2",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "parameters": [
+            {
+              "id": "njoptkp",
+              "name": "Non-taxable value (NJOPTKP)",
+              "value": "10000000",
+              "unit": "IDR"
+            }
+          ],
+          "rates": [
+            {
+              "id": "daerah-pbb-p2-land-for-food-production-and-livestock-20240104",
+              "effective_from": "2024-01-04",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.00075",
+                "base_formula": "share of NJOP less NJOPTKP that the head of the region sets (20% to 100%)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Bekasi 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354539/2024pd32231.pdf",
+                  "pinpoint": "Pasal 9 ayat (2)",
+                  "publisher": "Pemerintah Kota Bekasi"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-bphtb",
+          "name": "Acquisition of land and building rights (BPHTB)",
+          "local_name": "BPHTB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "parameters": [
+            {
+              "id": "npoptkp",
+              "name": "Non-taxable value (NPOPTKP)",
+              "value": "80000000",
+              "unit": "IDR"
+            }
+          ],
+          "rates": [
+            {
+              "id": "daerah-bphtb-20240104",
+              "effective_from": "2024-01-04",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.05",
+                "base_formula": "acquisition value (NPOP) less NPOPTKP"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Bekasi 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354539/2024pd32231.pdf",
+                  "pinpoint": "Pasal 17; Pasal 16 ayat (4)-(5)",
+                  "publisher": "Pemerintah Kota Bekasi"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line",
+          "name": "Acquisition of land and building rights (BPHTB): inheritance or bequest within the family line set by the Perda, incl. spouse",
+          "local_name": "BPHTB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "parameters": [
+            {
+              "id": "npoptkp",
+              "name": "Non-taxable value (NPOPTKP)",
+              "value": "300000000",
+              "unit": "IDR"
+            }
+          ],
+          "rates": [
+            {
+              "id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line-20240104",
+              "effective_from": "2024-01-04",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.05",
+                "base_formula": "acquisition value (NPOP) less NPOPTKP"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Bekasi 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354539/2024pd32231.pdf",
+                  "pinpoint": "Pasal 17; Pasal 16 ayat (4)-(5)",
+                  "publisher": "Pemerintah Kota Bekasi"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-food",
+          "name": "Restaurant food and drink (PBJT)",
+          "local_name": "PBJT Makanan dan/atau Minuman",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "parameters": [
+            {
+              "id": "turnover-limit",
+              "name": "Sellers with a turnover up to this amount are outside the tax",
+              "value": "10000000",
+              "unit": "IDR per month"
+            }
+          ],
+          "rates": [
+            {
+              "id": "daerah-pbjt-food-20250707",
+              "effective_from": "2025-07-07",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Bekasi 9/2025",
+                  "instrument_id": "perda-9-2025",
+                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "pinpoint": "Pasal 33 as amended; Pasal 25 ayat (2) huruf a of Perda 1/2024",
+                  "publisher": "Pemerintah Kota Bekasi"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-hotel",
+          "name": "Hotel services (PBJT)",
+          "local_name": "PBJT Jasa Perhotelan",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-hotel-20250707",
+              "effective_from": "2025-07-07",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Bekasi 9/2025",
+                  "instrument_id": "perda-9-2025",
+                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "pinpoint": "Pasal 33 as amended",
+                  "publisher": "Pemerintah Kota Bekasi"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-parking",
+          "name": "Parking services (PBJT)",
+          "local_name": "PBJT Jasa Parkir",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-parking-20250707",
+              "effective_from": "2025-07-07",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Bekasi 9/2025",
+                  "instrument_id": "perda-9-2025",
+                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "pinpoint": "Pasal 33 as amended",
+                  "publisher": "Pemerintah Kota Bekasi"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-entertainment-film-shows-exhibitions-sports-recreation",
+          "name": "Arts and entertainment (PBJT): film, shows, exhibitions, sports, recreation, massage and reflexology (11 kinds)",
+          "local_name": "PBJT Jasa Kesenian dan Hiburan",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-entertainment-film-shows-exhibitions-sports-recreation-20250707",
+              "effective_from": "2025-07-07",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Bekasi 9/2025",
+                  "instrument_id": "perda-9-2025",
+                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "pinpoint": "Pasal 33 as amended",
+                  "publisher": "Pemerintah Kota Bekasi"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-entertainment-local-or-traditional-art-music-dance-fashion",
+          "name": "Arts and entertainment (PBJT): local or traditional art, music, dance, fashion, beauty and bodybuilding shows",
+          "local_name": "PBJT Jasa Kesenian dan Hiburan",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-entertainment-local-or-traditional-art-music-dance-fashion-20250707",
+              "effective_from": "2025-07-07",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.05",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Bekasi 9/2025",
+                  "instrument_id": "perda-9-2025",
+                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "pinpoint": "Pasal 33 ayat (5) huruf b",
+                  "publisher": "Pemerintah Kota Bekasi"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-nightlife",
+          "name": "Discotheques, karaoke, night clubs and bars (PBJT): diskotek, karaoke, kelab malam, bar, mandi uap/spa",
+          "local_name": "PBJT Hiburan Tertentu",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-nightlife-20250707",
+              "effective_from": "2025-07-07",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.40",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Bekasi 9/2025",
+                  "instrument_id": "perda-9-2025",
+                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "pinpoint": "Pasal 33 ayat (5) huruf c",
+                  "publisher": "Pemerintah Kota Bekasi"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity-household-450-va",
+          "name": "Electricity used by households and businesses (PBJT): household 450 VA",
+          "local_name": "PBJT Tenaga Listrik",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-household-450-va-20250707",
+              "effective_from": "2025-07-07",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.03",
+                "base_formula": "amount paid for electricity"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Bekasi 9/2025",
+                  "instrument_id": "perda-9-2025",
+                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "pinpoint": "Pasal 33 ayat (2)",
+                  "publisher": "Pemerintah Kota Bekasi"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity-household-900-va",
+          "name": "Electricity used by households and businesses (PBJT): household 900 VA",
+          "local_name": "PBJT Tenaga Listrik",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-household-900-va-20250707",
+              "effective_from": "2025-07-07",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.05",
+                "base_formula": "amount paid for electricity"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Bekasi 9/2025",
+                  "instrument_id": "perda-9-2025",
+                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "pinpoint": "Pasal 33 ayat (2)",
+                  "publisher": "Pemerintah Kota Bekasi"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity-household-1300-va",
+          "name": "Electricity used by households and businesses (PBJT): household 1,300 VA",
+          "local_name": "PBJT Tenaga Listrik",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-household-1300-va-20250707",
+              "effective_from": "2025-07-07",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.07",
+                "base_formula": "amount paid for electricity"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Bekasi 9/2025",
+                  "instrument_id": "perda-9-2025",
+                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "pinpoint": "Pasal 33 ayat (2)",
+                  "publisher": "Pemerintah Kota Bekasi"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity-household-2200-va",
+          "name": "Electricity used by households and businesses (PBJT): household 2,200 VA",
+          "local_name": "PBJT Tenaga Listrik",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-household-2200-va-20250707",
+              "effective_from": "2025-07-07",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.08",
+                "base_formula": "amount paid for electricity"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Bekasi 9/2025",
+                  "instrument_id": "perda-9-2025",
+                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "pinpoint": "Pasal 33 ayat (2)",
+                  "publisher": "Pemerintah Kota Bekasi"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity-household-3500-va",
+          "name": "Electricity used by households and businesses (PBJT): household 3,500 VA",
+          "local_name": "PBJT Tenaga Listrik",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-household-3500-va-20250707",
+              "effective_from": "2025-07-07",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.085",
+                "base_formula": "amount paid for electricity"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Bekasi 9/2025",
+                  "instrument_id": "perda-9-2025",
+                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "pinpoint": "Pasal 33 ayat (2)",
+                  "publisher": "Pemerintah Kota Bekasi"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity-household-4400-va-and-above",
+          "name": "Electricity used by households and businesses (PBJT): household 4,400 VA and above",
+          "local_name": "PBJT Tenaga Listrik",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-household-4400-va-and-above-20250707",
+              "effective_from": "2025-07-07",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.09",
+                "base_formula": "amount paid for electricity"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Bekasi 9/2025",
+                  "instrument_id": "perda-9-2025",
+                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "pinpoint": "Pasal 33 ayat (2)",
+                  "publisher": "Pemerintah Kota Bekasi"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity-business-450-va",
+          "name": "Electricity used by households and businesses (PBJT): business 450 VA",
+          "local_name": "PBJT Tenaga Listrik",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-business-450-va-20250707",
+              "effective_from": "2025-07-07",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.04",
+                "base_formula": "amount paid for electricity"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Bekasi 9/2025",
+                  "instrument_id": "perda-9-2025",
+                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "pinpoint": "Pasal 33 ayat (2)",
+                  "publisher": "Pemerintah Kota Bekasi"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity-business-900-va",
+          "name": "Electricity used by households and businesses (PBJT): business 900 VA",
+          "local_name": "PBJT Tenaga Listrik",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-business-900-va-20250707",
+              "effective_from": "2025-07-07",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.06",
+                "base_formula": "amount paid for electricity"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Bekasi 9/2025",
+                  "instrument_id": "perda-9-2025",
+                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "pinpoint": "Pasal 33 ayat (2)",
+                  "publisher": "Pemerintah Kota Bekasi"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity-business-1300-va",
+          "name": "Electricity used by households and businesses (PBJT): business 1,300 VA",
+          "local_name": "PBJT Tenaga Listrik",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-business-1300-va-20250707",
+              "effective_from": "2025-07-07",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.075",
+                "base_formula": "amount paid for electricity"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Bekasi 9/2025",
+                  "instrument_id": "perda-9-2025",
+                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "pinpoint": "Pasal 33 ayat (2)",
+                  "publisher": "Pemerintah Kota Bekasi"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity-business-2200-va",
+          "name": "Electricity used by households and businesses (PBJT): business 2,200 VA",
+          "local_name": "PBJT Tenaga Listrik",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-business-2200-va-20250707",
+              "effective_from": "2025-07-07",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.085",
+                "base_formula": "amount paid for electricity"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Bekasi 9/2025",
+                  "instrument_id": "perda-9-2025",
+                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "pinpoint": "Pasal 33 ayat (2)",
+                  "publisher": "Pemerintah Kota Bekasi"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity-business-3500-va",
+          "name": "Electricity used by households and businesses (PBJT): business 3,500 VA",
+          "local_name": "PBJT Tenaga Listrik",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-business-3500-va-20250707",
+              "effective_from": "2025-07-07",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.09",
+                "base_formula": "amount paid for electricity"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Bekasi 9/2025",
+                  "instrument_id": "perda-9-2025",
+                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "pinpoint": "Pasal 33 ayat (2)",
+                  "publisher": "Pemerintah Kota Bekasi"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity-business-4400-va-and-above",
+          "name": "Electricity used by households and businesses (PBJT): business 4,400 VA and above",
+          "local_name": "PBJT Tenaga Listrik",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-business-4400-va-and-above-20250707",
+              "effective_from": "2025-07-07",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.095",
+                "base_formula": "amount paid for electricity"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Bekasi 9/2025",
+                  "instrument_id": "perda-9-2025",
+                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "pinpoint": "Pasal 33 ayat (2)",
+                  "publisher": "Pemerintah Kota Bekasi"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity-commercial-social",
+          "name": "Electricity used by households and businesses (PBJT): commercial social",
+          "local_name": "PBJT Tenaga Listrik",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-commercial-social-20250707",
+              "effective_from": "2025-07-07",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.03",
+                "base_formula": "amount paid for electricity"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Bekasi 9/2025",
+                  "instrument_id": "perda-9-2025",
+                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "pinpoint": "Pasal 33 ayat (2)",
+                  "publisher": "Pemerintah Kota Bekasi"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity-traction",
+          "name": "Electricity used by households and businesses (PBJT): traction",
+          "local_name": "PBJT Tenaga Listrik",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-traction-20250707",
+              "effective_from": "2025-07-07",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.06",
+                "base_formula": "amount paid for electricity"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Bekasi 9/2025",
+                  "instrument_id": "perda-9-2025",
+                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "pinpoint": "Pasal 33 ayat (2)",
+                  "publisher": "Pemerintah Kota Bekasi"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity-bulk",
+          "name": "Electricity used by households and businesses (PBJT): bulk (curah)",
+          "local_name": "PBJT Tenaga Listrik",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-bulk-20250707",
+              "effective_from": "2025-07-07",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.08",
+                "base_formula": "amount paid for electricity"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Bekasi 9/2025",
+                  "instrument_id": "perda-9-2025",
+                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "pinpoint": "Pasal 33 ayat (2)",
+                  "publisher": "Pemerintah Kota Bekasi"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity-special-service",
+          "name": "Electricity used by households and businesses (PBJT): special service (layanan khusus)",
+          "local_name": "PBJT Tenaga Listrik",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-special-service-20250707",
+              "effective_from": "2025-07-07",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.08",
+                "base_formula": "amount paid for electricity"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Bekasi 9/2025",
+                  "instrument_id": "perda-9-2025",
+                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "pinpoint": "Pasal 33 ayat (2)",
+                  "publisher": "Pemerintah Kota Bekasi"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity-industry",
+          "name": "Electricity used by industry and oil and gas mining (PBJT): industry, oil and gas mining, electricity from another source",
+          "local_name": "PBJT Tenaga Listrik, industri",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-industry-20250707",
+              "effective_from": "2025-07-07",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.03",
+                "base_formula": "amount paid for electricity"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Bekasi 9/2025",
+                  "instrument_id": "perda-9-2025",
+                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "pinpoint": "Pasal 33 ayat (2) huruf d-e",
+                  "publisher": "Pemerintah Kota Bekasi"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity-own",
+          "name": "Self-generated electricity (PBJT)",
+          "local_name": "PBJT Tenaga Listrik, dihasilkan sendiri",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-own-20250707",
+              "effective_from": "2025-07-07",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.015",
+                "base_formula": "value of the electricity generated"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Bekasi 9/2025",
+                  "instrument_id": "perda-9-2025",
+                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "pinpoint": "Pasal 33 ayat (2) huruf d-e",
+                  "publisher": "Pemerintah Kota Bekasi"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-reklame",
+          "name": "Advertising tax",
+          "local_name": "Pajak Reklame",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-reklame-20240104",
+              "effective_from": "2024-01-04",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.25",
+                "base_formula": "rental value of the advertisement (NSR)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Bekasi 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354539/2024pd32231.pdf",
+                  "pinpoint": "Pasal 42",
+                  "publisher": "Pemerintah Kota Bekasi"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-groundwater",
+          "name": "Groundwater tax",
+          "local_name": "Pajak Air Tanah",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-groundwater-20240104",
+              "effective_from": "2024-01-04",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.20",
+                "base_formula": "acquisition value of the groundwater (NPA)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Bekasi 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354539/2024pd32231.pdf",
+                  "pinpoint": "Pasal 51",
+                  "publisher": "Pemerintah Kota Bekasi"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        }
+      ]
+    }
+  ],
+  "notes": "Regional taxes of Kota Bekasi, from its own regulation (Perda). National taxes are in the pack id. Silence means not encoded, not zero. Temporary reductions and amnesties by the head of the region are not encoded."
+}

@@ -1,0 +1,919 @@
+{
+  "$schema": "../../../schemas/dictionary-entry.schema.json",
+  "schema_version": "1.1.0",
+  "dictionary_id": "id-hs-ppnbm-goods",
+  "jurisdiction": "ID",
+  "pack_id": "id",
+  "kind": "commodity",
+  "name": "HS codes of luxury goods other than vehicles (PPnBM)",
+  "authority": "Kementerian Keuangan",
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-30",
+    "notes": "All rows of the annex, extracted twice and checked against page images. Names are shortened."
+  },
+  "notes": "Codes are written without dots. The annex does not name the edition of the tariff book (BTKI). Luxury homes have no HS code.",
+  "entries": [
+    {
+      "code": "88010000",
+      "name": "Balon udara dan balon udara yang dapat dikemudikan, pesawat udara lainnya tanpa tenaga penggerak",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-unpowered-aircraft",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 2.a, hlm. 11",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "88021100",
+      "name": "Kelompok pesawat udara selain yang dikenakan tarif 40%, kecuali untuk keperluan negara atau angkutan udara niaga: helikopter; pesawat udara dan kendaraan udara lainnya, selain helikopter",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-aircraft",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 3.a, hlm. 11",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "88021200",
+      "name": "Kelompok pesawat udara selain yang dikenakan tarif 40%, kecuali untuk keperluan negara atau angkutan udara niaga: helikopter; pesawat udara dan kendaraan udara lainnya, selain helikopter",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-aircraft",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 3.a, hlm. 11",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "88022010",
+      "name": "Kelompok pesawat udara selain yang dikenakan tarif 40%, kecuali untuk keperluan negara atau angkutan udara niaga: helikopter; pesawat udara dan kendaraan udara lainnya, selain helikopter",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-aircraft",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 3.a, hlm. 11",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "88022090",
+      "name": "Kelompok pesawat udara selain yang dikenakan tarif 40%, kecuali untuk keperluan negara atau angkutan udara niaga: helikopter; pesawat udara dan kendaraan udara lainnya, selain helikopter",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-aircraft",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 3.a, hlm. 11",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "88023010",
+      "name": "Kelompok pesawat udara selain yang dikenakan tarif 40%, kecuali untuk keperluan negara atau angkutan udara niaga: helikopter; pesawat udara dan kendaraan udara lainnya, selain helikopter",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-aircraft",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 3.a, hlm. 11",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "88023090",
+      "name": "Kelompok pesawat udara selain yang dikenakan tarif 40%, kecuali untuk keperluan negara atau angkutan udara niaga: helikopter; pesawat udara dan kendaraan udara lainnya, selain helikopter",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-aircraft",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 3.a, hlm. 11",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "88024010",
+      "name": "Kelompok pesawat udara selain yang dikenakan tarif 40%, kecuali untuk keperluan negara atau angkutan udara niaga: helikopter; pesawat udara dan kendaraan udara lainnya, selain helikopter",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-aircraft",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 3.a, hlm. 11",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "88024090",
+      "name": "Kelompok pesawat udara selain yang dikenakan tarif 40%, kecuali untuk keperluan negara atau angkutan udara niaga: helikopter; pesawat udara dan kendaraan udara lainnya, selain helikopter",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-aircraft",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 3.a, hlm. 11",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "88061000",
+      "name": "Kelompok pesawat udara selain yang dikenakan tarif 40%, kecuali untuk keperluan negara atau angkutan udara niaga: helikopter; pesawat udara dan kendaraan udara lainnya, selain helikopter",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-aircraft",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 3.a, hlm. 11",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "89011010",
+      "name": "Kapal pesiar, kapal ekskursi, dan kendaraan air semacam itu terutama dirancang untuk pengangkutan orang, kapal feri dari semua jenis, kecuali untuk kepentingan negara atau angkutan umum",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-ships",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 4.a, hlm. 12",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "89011020",
+      "name": "Kapal pesiar, kapal ekskursi, dan kendaraan air semacam itu terutama dirancang untuk pengangkutan orang, kapal feri dari semua jenis, kecuali untuk kepentingan negara atau angkutan umum",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-ships",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 4.a, hlm. 12",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "89011060",
+      "name": "Kapal pesiar, kapal ekskursi, dan kendaraan air semacam itu terutama dirancang untuk pengangkutan orang, kapal feri dari semua jenis, kecuali untuk kepentingan negara atau angkutan umum",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-ships",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 4.a, hlm. 12",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "89011070",
+      "name": "Kapal pesiar, kapal ekskursi, dan kendaraan air semacam itu terutama dirancang untuk pengangkutan orang, kapal feri dari semua jenis, kecuali untuk kepentingan negara atau angkutan umum",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-ships",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 4.a, hlm. 12",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "89011080",
+      "name": "Kapal pesiar, kapal ekskursi, dan kendaraan air semacam itu terutama dirancang untuk pengangkutan orang, kapal feri dari semua jenis, kecuali untuk kepentingan negara atau angkutan umum",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-ships",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 4.a, hlm. 12",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "89011090",
+      "name": "Kapal pesiar, kapal ekskursi, dan kendaraan air semacam itu terutama dirancang untuk pengangkutan orang, kapal feri dari semua jenis, kecuali untuk kepentingan negara atau angkutan umum",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-ships",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 4.a, hlm. 12",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "89032100",
+      "name": "Yacht, kecuali untuk kepentingan negara atau angkutan umum atau usaha pariwisata",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-yachts",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 4.b, hlm. 12",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "89032200",
+      "name": "Yacht, kecuali untuk kepentingan negara atau angkutan umum atau usaha pariwisata",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-yachts",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 4.b, hlm. 12",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "89032300",
+      "name": "Yacht, kecuali untuk kepentingan negara atau angkutan umum atau usaha pariwisata",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-yachts",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 4.b, hlm. 12",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "89033100",
+      "name": "Yacht, kecuali untuk kepentingan negara atau angkutan umum atau usaha pariwisata",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-yachts",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 4.b, hlm. 12",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "89033200",
+      "name": "Yacht, kecuali untuk kepentingan negara atau angkutan umum atau usaha pariwisata",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-yachts",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 4.b, hlm. 12",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "89033300",
+      "name": "Yacht, kecuali untuk kepentingan negara atau angkutan umum atau usaha pariwisata",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-yachts",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 4.b, hlm. 12",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "89039300",
+      "name": "Yacht, kecuali untuk kepentingan negara atau angkutan umum atau usaha pariwisata",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-yachts",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 4.b, hlm. 12",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "89039900",
+      "name": "Yacht, kecuali untuk kepentingan negara atau angkutan umum atau usaha pariwisata",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-yachts",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 4.b, hlm. 12",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "93011000",
+      "name": "Kelompok senjata api dan senjata api lainnya, kecuali untuk keperluan negara: senjata artileri; revolver dan pistol; senjata api lainnya dan peralatan semacam itu yang dioperasikan dengan penembakan bahan peledak",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-firearms",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 3.b, hlm. 11",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "93020000",
+      "name": "Kelompok senjata api dan senjata api lainnya, kecuali untuk keperluan negara: senjata artileri; revolver dan pistol; senjata api lainnya dan peralatan semacam itu yang dioperasikan dengan penembakan bahan peledak",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-firearms",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 3.b, hlm. 11",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "93031000",
+      "name": "Kelompok senjata api dan senjata api lainnya, kecuali untuk keperluan negara: senjata artileri; revolver dan pistol; senjata api lainnya dan peralatan semacam itu yang dioperasikan dengan penembakan bahan peledak",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-firearms",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 3.b, hlm. 11",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "93032010",
+      "name": "Kelompok senjata api dan senjata api lainnya, kecuali untuk keperluan negara: senjata artileri; revolver dan pistol; senjata api lainnya dan peralatan semacam itu yang dioperasikan dengan penembakan bahan peledak",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-firearms",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 3.b, hlm. 11",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "93032090",
+      "name": "Kelompok senjata api dan senjata api lainnya, kecuali untuk keperluan negara: senjata artileri; revolver dan pistol; senjata api lainnya dan peralatan semacam itu yang dioperasikan dengan penembakan bahan peledak",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-firearms",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 3.b, hlm. 11",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "93033010",
+      "name": "Kelompok senjata api dan senjata api lainnya, kecuali untuk keperluan negara: senjata artileri; revolver dan pistol; senjata api lainnya dan peralatan semacam itu yang dioperasikan dengan penembakan bahan peledak",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-firearms",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 3.b, hlm. 11",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "93033090",
+      "name": "Kelompok senjata api dan senjata api lainnya, kecuali untuk keperluan negara: senjata artileri; revolver dan pistol; senjata api lainnya dan peralatan semacam itu yang dioperasikan dengan penembakan bahan peledak",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-firearms",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 3.b, hlm. 12",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "93039010",
+      "name": "Kelompok senjata api dan senjata api lainnya, kecuali untuk keperluan negara: senjata artileri; revolver dan pistol; senjata api lainnya dan peralatan semacam itu yang dioperasikan dengan penembakan bahan peledak",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-firearms",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 3.b, hlm. 12",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "93039090",
+      "name": "Kelompok senjata api dan senjata api lainnya, kecuali untuk keperluan negara: senjata artileri; revolver dan pistol; senjata api lainnya dan peralatan semacam itu yang dioperasikan dengan penembakan bahan peledak",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-firearms",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 3.b, hlm. 12",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "93062100",
+      "name": "Kelompok peluru senjata api dan senjata api lainnya, kecuali untuk keperluan negara: peluru dan bagiannya, tidak termasuk peluru senapan angin",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-ammunition",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 2.b, hlm. 11",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "93062900",
+      "name": "Kelompok peluru senjata api dan senjata api lainnya, kecuali untuk keperluan negara: peluru dan bagiannya, tidak termasuk peluru senapan angin",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-ammunition",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 2.b, hlm. 11",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "93063011",
+      "name": "Kelompok peluru senjata api dan senjata api lainnya, kecuali untuk keperluan negara: peluru dan bagiannya, tidak termasuk peluru senapan angin",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-ammunition",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 2.b, hlm. 11",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "93063019",
+      "name": "Kelompok peluru senjata api dan senjata api lainnya, kecuali untuk keperluan negara: peluru dan bagiannya, tidak termasuk peluru senapan angin",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-ammunition",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 2.b, hlm. 11",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "93063020",
+      "name": "Kelompok peluru senjata api dan senjata api lainnya, kecuali untuk keperluan negara: peluru dan bagiannya, tidak termasuk peluru senapan angin",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-ammunition",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 2.b, hlm. 11",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "93063030",
+      "name": "Kelompok peluru senjata api dan senjata api lainnya, kecuali untuk keperluan negara: peluru dan bagiannya, tidak termasuk peluru senapan angin",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-ammunition",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 2.b, hlm. 11",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "93063091",
+      "name": "Kelompok peluru senjata api dan senjata api lainnya, kecuali untuk keperluan negara: peluru dan bagiannya, tidak termasuk peluru senapan angin",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-ammunition",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 2.b, hlm. 11",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    },
+    {
+      "code": "93063099",
+      "name": "Kelompok peluru senjata api dan senjata api lainnya, kecuali untuk keperluan negara: peluru dan bagiannya, tidak termasuk peluru senapan angin",
+      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "ppnbm",
+        "treatment_id": "ppnbm-ammunition",
+        "semantic_code": "luxury"
+      },
+      "legal_citations": [
+        {
+          "title": "Daftar barang mewah selain kendaraan bermotor",
+          "instrument": "PMK 15/PMK.03/2023, perubahan PMK 96/PMK.03/2021",
+          "instrument_id": "pmk-15-03-2023",
+          "url": "https://jdih.kemenkeu.go.id/download/9174236f-1330-4e69-a5f8-0f89d5d5cda1/15~PMK.03~2023Per.pdf",
+          "pinpoint": "Lampiran I nomor 2.b, hlm. 11",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2022-04-01"
+    }
+  ]
+}

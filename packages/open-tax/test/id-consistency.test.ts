@@ -162,6 +162,9 @@ test("instruments read in the official text are marked and linked that way", () 
     assert.ok(cited.some((item) => item.url === instrument(id)?.source_url), id);
   }
   const secondary = regime.instruments!.filter((item) => item.verification.status !== "verified");
-  assert.deepEqual(secondary.map((item) => item.id).sort(), ["per-1-2023", "per-10-2024", "per-12-2025", "uu-10-2020"]);
+  assert.deepEqual(secondary.map((item) => item.id).sort(), [
+    "per-1-2023", "per-10-2024", "per-11-2025", "per-12-2025", "per-12-2026",
+    "pmk-142-010-2017", "pmk-157-2023", "pmk-267-010-2015", "pmk-45-2025", "uu-10-2020",
+  ]);
   assert.equal(instrument("uu-2-2020")?.status, "partly_revoked");
 });

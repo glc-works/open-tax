@@ -1,0 +1,1488 @@
+{
+  "$schema": "../../../schemas/dictionary-entry.schema.json",
+  "schema_version": "1.1.0",
+  "dictionary_id": "id-hs-pph22-export-minerals",
+  "jurisdiction": "ID",
+  "pack_id": "id",
+  "kind": "commodity",
+  "name": "HS codes of exported minerals and coal under PPh 22",
+  "authority": "Kementerian Keuangan",
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-30",
+    "notes": "List E of PMK 51/2025, read once from page images."
+  },
+  "notes": "Codes are written without dots. The annex does not name the edition of the tariff book (BTKI).",
+  "entries": [
+    {
+      "code": "25020000",
+      "name": "Pirit besi tidak digongseng",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 1",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25030000",
+      "name": "Belerang dari segala jenis, selain belerang sublimasi, belerang hasil endapan dan belerang koloidal",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 2",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25041000",
+      "name": "Dalam bentuk bubuk atau serpih",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 3",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25049000",
+      "name": "Lain-lain",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 4",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25051000",
+      "name": "Pasir silika dan pasir kuarsa",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 5",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25061000",
+      "name": "Kuarsa",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 6",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25062000",
+      "name": "Kuarsit",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 7",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25070000",
+      "name": "Kaolin dan tanah liat kaolin lainnya, dikalsinasi maupun tidak",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 8",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25081000",
+      "name": "Bentonit",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 9",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25083000",
+      "name": "Tanah liat tahan api",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 10",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25084010",
+      "name": "Fuller's earth",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 11",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25084090",
+      "name": "Lain-lain",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 12",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25085000",
+      "name": "Andalusite, kyanite dan sillimanite",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 13",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25086000",
+      "name": "Mullite",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 14",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25087000",
+      "name": "Tanah chamotte atau tanah dinas",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 15",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25101010",
+      "name": "Apatite",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 16",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25101090",
+      "name": "Lain-lain",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 17",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25102010",
+      "name": "Apatite",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 18",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25102090",
+      "name": "Lain-lain",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 19",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25111000",
+      "name": "Barium sulfat alam (barit)",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 20",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25112000",
+      "name": "Barium karbonat alam (witherite)",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 21",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25191000",
+      "name": "Magnesium karbonat alam (magnesit)",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 22",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25199010",
+      "name": "Magnesia leburan; magnesia sinter",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 23",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25199090",
+      "name": "Lain-lain",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 24",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25201000",
+      "name": "Gips; anhidrit",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 25",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25241000",
+      "name": "Crocidolite",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 26",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25249000",
+      "name": "Lain-lain",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 27",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25251000",
+      "name": "Mika tidak dikerjakan dan mika dibelah menjadi dalam lembaran atau belahan",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 28",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25252000",
+      "name": "Bubuk mika",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 29",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25261000",
+      "name": "Bukan hancuran, bukan bubuk",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 30",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25280000",
+      "name": "Borat alam dan konsentratnya (dikalsinasi maupun tidak), tetapi tidak termasuk borat yang dipisahkan dari air garam alam; asam borat alam mengandung H3BO3 tidak lebih dari 85 % dihitung dari berat kering",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 31",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25291010",
+      "name": "Kalium felspar; natrium felspar",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 32",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25291090",
+      "name": "Lain-lain",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 33",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25292100",
+      "name": "Mengandung kalsium fluorida 97 % atau kurang menurut beratnya",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 34",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25292200",
+      "name": "Mengandung kalsium fluorida lebih dari 97 % menurut beratnya",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 35",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25301000",
+      "name": "Vermikulit, perlit dan klorit, tidak dikembangkan",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 36",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25302010",
+      "name": "Kiserit",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 37",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25302020",
+      "name": "Epsomit (magnesium sulfat alam)",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 38",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25309010",
+      "name": "Pasir micronized zirkon (zirkonium silikat) dari jenis yang dipakai sebagai opasitas",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 39",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "25309090",
+      "name": "Lain-lain",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 40",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "26011110",
+      "name": "Hematit dan konsentratnya",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 41",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "26011190",
+      "name": "Lain-lain",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 42",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "26011210",
+      "name": "Hematit dan konsentratnya",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 43",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "26011290",
+      "name": "Lain-lain",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 44",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "26020000",
+      "name": "Bijih mangan dan konsentratnya, termasuk bijih mangan mengandung besi dan konsentratnya dengan kandungan mangan 20 % atau lebih, dihitung dari berat kering",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 45",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "26030000",
+      "name": "Bijih tembaga dan konsentratnya",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 46",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "26040000",
+      "name": "Bijih nikel dan konsentratnya",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 47",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "26050000",
+      "name": "Bijih kobalt dan konsentratnya",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 48",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "26060000",
+      "name": "Bijih aluminium dan konsentratnya",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 49",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "26070000",
+      "name": "Bijih timbal dan konsentratnya",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 50",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "26080000",
+      "name": "Bijih seng dan konsentratnya",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 51",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "26090000",
+      "name": "Bijih timah dan konsentratnya",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 52",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "26100000",
+      "name": "Bijih kromium dan konsentratnya",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 53",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "26110000",
+      "name": "Bijih tungsten dan konsentratnya",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 54",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "26131000",
+      "name": "Digongseng",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 55",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "26139000",
+      "name": "Lain-lain",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 56",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "26140010",
+      "name": "Bijih ilmenit dan konsentratnya",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 57",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "26140090",
+      "name": "Lain-lain",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 58",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "26151000",
+      "name": "Bijih zirkonium dan konsentratnya",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 59",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "26159000",
+      "name": "Lain-lain",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 60",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "26161000",
+      "name": "Bijih perak dan konsentratnya",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 61",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "26169000",
+      "name": "Lain-lain",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 62",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "26171000",
+      "name": "Bijih antimoni dan konsentratnya",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 63",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "26179000",
+      "name": "Lain-lain",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 64",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "27011100",
+      "name": "Antrasit",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 65",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "27011210",
+      "name": "Batu bara bahan bakar",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 66",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "27011290",
+      "name": "Lain-lain",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 67",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "27011900",
+      "name": "Batu bara lainnya",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 68",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "27021000",
+      "name": "Lignit, dihancurkan maupun tidak, tetapi tidak diaglomerasi",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 69",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    },
+    {
+      "code": "27022000",
+      "name": "Lignit diaglomerasi",
+      "status": "active",
+      "maps_to": {
+        "tax_id": "pph22",
+        "treatment_id": "pph22-mineral-export",
+        "semantic_code": "withholding"
+      },
+      "legal_citations": [
+        {
+          "title": "PPh Pasal 22 ekspor mineral dan batubara",
+          "instrument": "PMK 51/2025",
+          "instrument_id": "pmk-51-2025",
+          "url": "https://jdih.kemenkeu.go.id/api/download/2b4a88f1-0b7e-430c-aba7-b44dd401765d/2025pmkeuangan051.pdf",
+          "pinpoint": "Lampiran huruf E, nomor 70",
+          "publisher": "Kementerian Keuangan"
+        }
+      ],
+      "effective_from": "2025-08-01"
+    }
+  ]
+}

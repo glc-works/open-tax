@@ -19,7 +19,7 @@
     "github": "glc-works/open-tax",
     "url": "https://github.com/glc-works/open-tax"
   },
-  "notes": "Cited Indonesian tax rates and rules for software. Regional taxes carry only the national limits. This is not a filing position and not a complete rate engine. PPh 4(2) percentages are encoded only for the separately named families; the general pph4-2 treatment carries none. Silence means not encoded, not zero. Windows marked in_force_by are verified on that date; the legal start may be earlier.",
+  "notes": "Cited Indonesian tax rates and rules for software. Regional taxes carry only the national limits here; the rates of 83 regions are in packs of their own, such as id-31. This is not a filing position and not a complete rate engine. PPh 4(2) percentages are encoded only for the separately named families; the general pph4-2 treatment carries none. Silence means not encoded, not zero. Windows marked in_force_by are verified on that date; the legal start may be earlier.",
   "instruments": [
     {
       "id": "uu-11-2020",
@@ -1901,6 +1901,115 @@
         "notes": "Read in the text of the instrument, or of the one that changes it."
       },
       "notes": "The end date is the last eligible flight."
+    },
+    {
+      "id": "per-11-2025",
+      "instrument": "PER-11/PJ/2025",
+      "title": "Pelaporan PPh, PPN, PPnBM, dan Bea Meterai dalam Sistem Inti Administrasi Perpajakan",
+      "status": "amended",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2025-05-22",
+      "amended_by": [
+        {
+          "instrument": "PER-12/PJ/2026",
+          "instrument_id": "per-12-2026",
+          "effective_from": "2026-10-01"
+        }
+      ],
+      "source_url": "https://jdih.kemenkeu.go.id/api/download/a94edee5-e585-4eeb-b9e7-a76f616c92fb/PER-11_PJ_2025.pdf",
+      "verification": {
+        "status": "verified_starter",
+        "reviewed_on": "2026-12-30",
+        "notes": "Status seen in a stored copy of the JDIH record or on a legal database; a late amendment may be missing."
+      },
+      "notes": "Its annex lists the tax object codes for withholding slips and the transaction codes of the tax invoice."
+    },
+    {
+      "id": "per-12-2026",
+      "instrument": "PER-12/PJ/2026",
+      "title": "Perubahan PER-11/PJ/2025",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2026-10-01",
+      "source_url": "https://jdih.kemenkeu.go.id/dok/per-12pj2026",
+      "verification": {
+        "status": "verified_starter",
+        "reviewed_on": "2026-12-30",
+        "notes": "Status seen in a stored copy of the JDIH record or on a legal database; a late amendment may be missing."
+      },
+      "notes": "The start date was read on Ortax. The official text could not be opened, so the names of its new codes come from the press."
+    },
+    {
+      "id": "pmk-267-010-2015",
+      "instrument": "PMK 267/PMK.010/2015",
+      "title": "Ternak, bahan pakan, dan pakan yang dibebaskan dari PPN",
+      "status": "amended",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2015-12-31",
+      "amended_by": [
+        {
+          "instrument": "PMK 142/PMK.010/2017",
+          "instrument_id": "pmk-142-010-2017",
+          "effective_from": "2017-11-23"
+        }
+      ],
+      "source_url": "https://jdih.kemenkeu.go.id/download/95760052-8422-4fff-a079-3a3e29ca0575/142~PMK.010~2017Per.pdf",
+      "verification": {
+        "status": "verified_starter",
+        "reviewed_on": "2026-12-30",
+        "notes": "Status seen in a stored copy of the JDIH record or on a legal database; a late amendment may be missing."
+      },
+      "notes": "Its parent PP 81/2015 was revoked. PP 49/2022 Article 36 keeps the implementing rules that do not conflict."
+    },
+    {
+      "id": "pmk-142-010-2017",
+      "instrument": "PMK 142/PMK.010/2017",
+      "title": "Perubahan kedua PMK 267/PMK.010/2015",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2017-11-23",
+      "source_url": "https://jdih.kemenkeu.go.id/download/95760052-8422-4fff-a079-3a3e29ca0575/142~PMK.010~2017Per.pdf",
+      "verification": {
+        "status": "verified_starter",
+        "reviewed_on": "2026-12-30",
+        "notes": "Status seen in a stored copy of the JDIH record or on a legal database; a late amendment may be missing."
+      },
+      "notes": "The start date is computed: 30 days after promulgation on 24 October 2017."
+    },
+    {
+      "id": "pmk-157-2023",
+      "instrument": "PMK 157/2023",
+      "title": "PPN dibebaskan untuk senjata, amunisi, dan perlengkapan pertahanan",
+      "status": "amended",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2024-01-01",
+      "amended_by": [
+        {
+          "instrument": "PMK 45/2025",
+          "instrument_id": "pmk-45-2025",
+          "effective_from": "2025-07-24"
+        }
+      ],
+      "source_url": "https://jdih.kemenkeu.go.id/api/download/4957f474-f4df-416f-9208-ecddc6685b2a/2023pmkeuangan157.pdf",
+      "verification": {
+        "status": "verified_starter",
+        "reviewed_on": "2026-12-30",
+        "notes": "Status seen in a stored copy of the JDIH record or on a legal database; a late amendment may be missing."
+      }
+    },
+    {
+      "id": "pmk-45-2025",
+      "instrument": "PMK 45/2025",
+      "title": "Perubahan PMK 157/2023",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2025-07-24",
+      "source_url": "https://jdih.kemenkeu.go.id/api/download/40240b63-2b79-468e-ae8b-a49aed57ab85/2025pmkeuangan045.pdf",
+      "verification": {
+        "status": "verified_starter",
+        "reviewed_on": "2026-12-30",
+        "notes": "Status seen in a stored copy of the JDIH record or on a legal database; a late amendment may be missing."
+      }
     }
   ],
   "semantic_mappings": [
@@ -14265,7 +14374,7 @@
           "collection": {
             "method": "invoice"
           },
-          "notes": "Charged once, at import or when the producer supplies the goods, not automatically at every resale. The goods list with HS codes is in PMK 96/PMK.03/2021 as amended by PMK 15/PMK.03/2023 and is not copied here.",
+          "notes": "Charged once, at import or when the producer supplies the goods, not automatically at every resale. The goods list with HS codes is in PMK 96/PMK.03/2021 as amended by PMK 15/PMK.03/2023. Homes have no HS code.",
           "parameters": [
             {
               "id": "luxury-housing-threshold",
@@ -14346,7 +14455,7 @@
           "collection": {
             "method": "invoice"
           },
-          "notes": "Charged once, at import or when the producer supplies the goods, not automatically at every resale. The goods list with HS codes is in PMK 96/PMK.03/2021 as amended by PMK 15/PMK.03/2023 and is not copied here.",
+          "notes": "Charged once, at import or when the producer supplies the goods, not automatically at every resale. The goods list with HS codes is in PMK 96/PMK.03/2021 as amended by PMK 15/PMK.03/2023. The codes are in dictionaries/hs-ppnbm-goods.json.",
           "rates": [
             {
               "id": "ppnbm-unpowered-aircraft-20201215",
@@ -14399,7 +14508,7 @@
           "collection": {
             "method": "invoice"
           },
-          "notes": "Charged once, at import or when the producer supplies the goods, not automatically at every resale. The goods list with HS codes is in PMK 96/PMK.03/2021 as amended by PMK 15/PMK.03/2023 and is not copied here.",
+          "notes": "Charged once, at import or when the producer supplies the goods, not automatically at every resale. The goods list with HS codes is in PMK 96/PMK.03/2021 as amended by PMK 15/PMK.03/2023. The codes are in dictionaries/hs-ppnbm-goods.json.",
           "rates": [
             {
               "id": "ppnbm-ammunition-20201215",
@@ -14452,7 +14561,7 @@
           "collection": {
             "method": "invoice"
           },
-          "notes": "Charged once, at import or when the producer supplies the goods, not automatically at every resale. The goods list with HS codes is in PMK 96/PMK.03/2021 as amended by PMK 15/PMK.03/2023 and is not copied here.",
+          "notes": "Charged once, at import or when the producer supplies the goods, not automatically at every resale. The goods list with HS codes is in PMK 96/PMK.03/2021 as amended by PMK 15/PMK.03/2023. The codes are in dictionaries/hs-ppnbm-goods.json.",
           "rates": [
             {
               "id": "ppnbm-aircraft-20201215",
@@ -14505,7 +14614,7 @@
           "collection": {
             "method": "invoice"
           },
-          "notes": "Charged once, at import or when the producer supplies the goods, not automatically at every resale. The goods list with HS codes is in PMK 96/PMK.03/2021 as amended by PMK 15/PMK.03/2023 and is not copied here.",
+          "notes": "Charged once, at import or when the producer supplies the goods, not automatically at every resale. The goods list with HS codes is in PMK 96/PMK.03/2021 as amended by PMK 15/PMK.03/2023. The codes are in dictionaries/hs-ppnbm-goods.json.",
           "rates": [
             {
               "id": "ppnbm-firearms-20201215",
@@ -14558,7 +14667,7 @@
           "collection": {
             "method": "invoice"
           },
-          "notes": "Charged once, at import or when the producer supplies the goods, not automatically at every resale. The goods list with HS codes is in PMK 96/PMK.03/2021 as amended by PMK 15/PMK.03/2023 and is not copied here.",
+          "notes": "Charged once, at import or when the producer supplies the goods, not automatically at every resale. The goods list with HS codes is in PMK 96/PMK.03/2021 as amended by PMK 15/PMK.03/2023. The codes are in dictionaries/hs-ppnbm-goods.json.",
           "rates": [
             {
               "id": "ppnbm-ships-20201215",
@@ -14611,7 +14720,7 @@
           "collection": {
             "method": "invoice"
           },
-          "notes": "Charged once, at import or when the producer supplies the goods, not automatically at every resale. The goods list with HS codes is in PMK 96/PMK.03/2021 as amended by PMK 15/PMK.03/2023 and is not copied here. The tourism exception is not a 0% rate: the tax becomes payable if use or ownership changes within four years (PP 61/2020 Article 2).",
+          "notes": "Charged once, at import or when the producer supplies the goods, not automatically at every resale. The goods list with HS codes is in PMK 96/PMK.03/2021 as amended by PMK 15/PMK.03/2023. The codes are in dictionaries/hs-ppnbm-goods.json. The tourism exception is not a 0% rate: the tax becomes payable if use or ownership changes within four years (PP 61/2020 Article 2).",
           "rates": [
             {
               "id": "ppnbm-yachts-20201215",
@@ -18431,7 +18540,7 @@
           }
         }
       ],
-      "notes": "Limits and fixed percentages of UU 1/2022. The rate that applies is in the Perda of each province, regency or city. No Perda is encoded."
+      "notes": "Limits and fixed percentages of UU 1/2022. The rate that applies is in the regulation (Perda) of each province, regency or city. 83 of them have their own pack: id- and the region code, such as id-31 for DKI Jakarta and id-3578 for Kota Surabaya."
     }
   ]
 }

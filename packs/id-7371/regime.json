@@ -1,0 +1,889 @@
+{
+  "$schema": "../../schemas/regime.schema.json",
+  "schema_version": "1.1.0",
+  "pack_id": "id-7371",
+  "jurisdiction": {
+    "code": "ID",
+    "name": "Kota Makassar, Indonesia",
+    "official_name": "Kota Makassar",
+    "subdivision": "73.71"
+  },
+  "currency": "IDR",
+  "authority": {
+    "id": "id-7371-gov",
+    "name": "Pemerintah Kota Makassar"
+  },
+  "maintainer": {
+    "name": "Open-Tax contributors",
+    "github": "glc-works/open-tax",
+    "url": "https://github.com/glc-works/open-tax"
+  },
+  "instruments": [
+    {
+      "id": "perda-1-2024",
+      "instrument": "Perda Kota Makassar 1/2024",
+      "title": "Pajak Daerah dan Retribusi Daerah",
+      "status": "in_force",
+      "status_as_of": "2026-12-30",
+      "in_force_from": "2024-01-05",
+      "source_url": "https://bapenda.makassarkota.go.id/wp-content/uploads/2024/08/PERDA-NOMOR-1-TAHUN-2024-TENTANG-PDRD.pdf",
+      "verification": {
+        "status": "verified_starter",
+        "reviewed_on": "2026-12-30",
+        "notes": "Amendments were looked for in web searches and on the regional legal site. A late one may be missing."
+      }
+    }
+  ],
+  "semantic_mappings": [
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbb-p2",
+      "local_name": "PBB-P2",
+      "rule": "Rural and urban land and building tax (PBB-P2)."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbb-p2-land-for-food-production-and-livestock-njop",
+      "local_name": "PBB-P2",
+      "rule": "Rural and urban land and building tax (PBB-P2). For: land for food production and livestock, NJOP tier."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-bphtb",
+      "local_name": "BPHTB",
+      "rule": "Acquisition of land and building rights (BPHTB). For: general; first acquisition by the taxpayer in the region."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line",
+      "local_name": "BPHTB",
+      "rule": "Acquisition of land and building rights (BPHTB). For: inheritance or bequest within the family line set by the Perda, incl. spouse."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-food",
+      "local_name": "PBJT Makanan dan/atau Minuman",
+      "rule": "Food and drink served by restaurants and caterers. This replaces PPN on the same supply; do not charge both. For: turnover above the limit, per month."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-hotel",
+      "local_name": "PBJT Jasa Perhotelan",
+      "rule": "Accommodation and supporting hotel services. This replaces PPN on the same supply."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-parking",
+      "local_name": "PBJT Jasa Parkir",
+      "rule": "Provision of parking places and valet services outside the exclusions of Pasal 54."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-entertainment",
+      "local_name": "PBJT Jasa Kesenian dan Hiburan",
+      "rule": "Arts and entertainment other than discotheques, karaoke, night clubs, bars and steam baths or spas. For: arts and entertainment not listed at another rate."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity",
+      "local_name": "PBJT Tenaga Listrik",
+      "rule": "Electricity from PLN or another source, other than use by industry and oil and gas mining, and other than own generation. For: electricity not listed at another rate."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-entertainment-traditional-art-music-and-dance-shows",
+      "local_name": "PBJT Jasa Kesenian dan Hiburan",
+      "rule": "Arts and entertainment other than discotheques, karaoke, night clubs, bars and steam baths or spas. For: traditional art, music and dance shows."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-nightlife-kelab-malam-bar-pub-rumah-minum-diskotik",
+      "local_name": "PBJT Hiburan Tertentu",
+      "rule": "Discotheques, karaoke, night clubs and bars. Do not use it for steam baths or spas: see the notes on the ruling of 3 January 2025. For: kelab malam, bar, pub/rumah minum, diskotik."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-nightlife-karaoke-eksekutif-karaoke-keluarga-panti-pijat",
+      "local_name": "PBJT Hiburan Tertentu",
+      "rule": "Discotheques, karaoke, night clubs and bars. Do not use it for steam baths or spas: see the notes on the ruling of 3 January 2025. For: karaoke eksekutif, karaoke keluarga, panti pijat, mandi uap/spa."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity-industry",
+      "local_name": "PBJT Tenaga Listrik, industri",
+      "rule": "Electricity used by industry and oil and gas mining (PBJT). For: industry, oil and gas mining, electricity from another source."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-pbjt-electricity-own",
+      "local_name": "PBJT Tenaga Listrik, dihasilkan sendiri",
+      "rule": "Self-generated electricity (PBJT). For: self-generated."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-reklame",
+      "local_name": "Pajak Reklame",
+      "rule": "Advertising tax."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-groundwater",
+      "local_name": "Pajak Air Tanah",
+      "rule": "Groundwater tax."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-swallow-nest",
+      "local_name": "Pajak Sarang Burung Walet",
+      "rule": "Swallow nest tax."
+    }
+  ],
+  "taxes": [
+    {
+      "id": "pajak-daerah",
+      "name": "Regional taxes",
+      "local_name": "Pajak Daerah",
+      "kind": "other",
+      "treatments": [
+        {
+          "id": "daerah-pbb-p2",
+          "name": "Rural and urban land and building tax (PBB-P2)",
+          "local_name": "PBB-P2",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "parameters": [
+            {
+              "id": "njoptkp",
+              "name": "Non-taxable value (NJOPTKP)",
+              "value": "10000000",
+              "unit": "IDR"
+            }
+          ],
+          "rates": [
+            {
+              "id": "daerah-pbb-p2-20240105",
+              "effective_from": "2024-01-05",
+              "rate": {
+                "kind": "schedule",
+                "currency": "IDR",
+                "bracket_method": "marginal",
+                "base_formula": "share of NJOP less NJOPTKP that the head of the region sets (20% to 100%)",
+                "brackets": [
+                  {
+                    "up_to": "250000000",
+                    "rate": "0.001"
+                  },
+                  {
+                    "over": "250000000",
+                    "up_to": "1000000000",
+                    "rate": "0.002"
+                  },
+                  {
+                    "over": "1000000000",
+                    "up_to": "10000000000",
+                    "rate": "0.003"
+                  },
+                  {
+                    "over": "10000000000",
+                    "rate": "0.004"
+                  }
+                ]
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Makassar 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://bapenda.makassarkota.go.id/wp-content/uploads/2024/08/PERDA-NOMOR-1-TAHUN-2024-TENTANG-PDRD.pdf",
+                  "pinpoint": "Pasal 9 ayat (1); Pasal 7 ayat (3)",
+                  "publisher": "Pemerintah Kota Makassar"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          },
+          "notes": "Each rate applies to the part of NJOP inside its band."
+        },
+        {
+          "id": "daerah-pbb-p2-land-for-food-production-and-livestock-njop",
+          "name": "Rural and urban land and building tax (PBB-P2): land for food production and livestock, NJOP tier",
+          "local_name": "PBB-P2",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "parameters": [
+            {
+              "id": "njoptkp",
+              "name": "Non-taxable value (NJOPTKP)",
+              "value": "10000000",
+              "unit": "IDR"
+            }
+          ],
+          "rates": [
+            {
+              "id": "daerah-pbb-p2-land-for-food-production-and-livestock-njop-20240105",
+              "effective_from": "2024-01-05",
+              "rate": {
+                "kind": "schedule",
+                "currency": "IDR",
+                "bracket_method": "marginal",
+                "base_formula": "share of NJOP less NJOPTKP that the head of the region sets (20% to 100%)",
+                "brackets": [
+                  {
+                    "up_to": "250000000",
+                    "rate": "0.0008"
+                  },
+                  {
+                    "over": "250000000",
+                    "rate": "0.0003"
+                  }
+                ]
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Makassar 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://bapenda.makassarkota.go.id/wp-content/uploads/2024/08/PERDA-NOMOR-1-TAHUN-2024-TENTANG-PDRD.pdf",
+                  "pinpoint": "Pasal 9 ayat (2)-(3)",
+                  "publisher": "Pemerintah Kota Makassar"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          },
+          "notes": "Each rate applies to the part of NJOP inside its band."
+        },
+        {
+          "id": "daerah-bphtb",
+          "name": "Acquisition of land and building rights (BPHTB)",
+          "local_name": "BPHTB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "parameters": [
+            {
+              "id": "npoptkp",
+              "name": "Non-taxable value (NPOPTKP)",
+              "value": "80000000",
+              "unit": "IDR"
+            }
+          ],
+          "rates": [
+            {
+              "id": "daerah-bphtb-20240105",
+              "effective_from": "2024-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.05",
+                "base_formula": "acquisition value (NPOP) less NPOPTKP"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Makassar 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://bapenda.makassarkota.go.id/wp-content/uploads/2024/08/PERDA-NOMOR-1-TAHUN-2024-TENTANG-PDRD.pdf",
+                  "pinpoint": "Pasal 44; Pasal 43 ayat (5)-(6)",
+                  "publisher": "Pemerintah Kota Makassar"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line",
+          "name": "Acquisition of land and building rights (BPHTB): inheritance or bequest within the family line set by the Perda, incl. spouse",
+          "local_name": "BPHTB",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "parameters": [
+            {
+              "id": "npoptkp",
+              "name": "Non-taxable value (NPOPTKP)",
+              "value": "300000000",
+              "unit": "IDR"
+            }
+          ],
+          "rates": [
+            {
+              "id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line-20240105",
+              "effective_from": "2024-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.05",
+                "base_formula": "acquisition value (NPOP) less NPOPTKP"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Makassar 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://bapenda.makassarkota.go.id/wp-content/uploads/2024/08/PERDA-NOMOR-1-TAHUN-2024-TENTANG-PDRD.pdf",
+                  "pinpoint": "Pasal 44; Pasal 43 ayat (5)-(6)",
+                  "publisher": "Pemerintah Kota Makassar"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-food",
+          "name": "Restaurant food and drink (PBJT)",
+          "local_name": "PBJT Makanan dan/atau Minuman",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "parameters": [
+            {
+              "id": "turnover-limit",
+              "name": "Sellers with a turnover up to this amount are outside the tax",
+              "value": "5000000",
+              "unit": "IDR per month"
+            }
+          ],
+          "rates": [
+            {
+              "id": "daerah-pbjt-food-20240105",
+              "effective_from": "2024-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Makassar 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://bapenda.makassarkota.go.id/wp-content/uploads/2024/08/PERDA-NOMOR-1-TAHUN-2024-TENTANG-PDRD.pdf",
+                  "pinpoint": "Pasal 60 ayat (1)-(2); Pasal 52 ayat (2) huruf a",
+                  "publisher": "Pemerintah Kota Makassar"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-hotel",
+          "name": "Hotel services (PBJT)",
+          "local_name": "PBJT Jasa Perhotelan",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-hotel-20240105",
+              "effective_from": "2024-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Makassar 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://bapenda.makassarkota.go.id/wp-content/uploads/2024/08/PERDA-NOMOR-1-TAHUN-2024-TENTANG-PDRD.pdf",
+                  "pinpoint": "Pasal 60 ayat (1)-(2)",
+                  "publisher": "Pemerintah Kota Makassar"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-parking",
+          "name": "Parking services (PBJT)",
+          "local_name": "PBJT Jasa Parkir",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-parking-20240105",
+              "effective_from": "2024-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Makassar 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://bapenda.makassarkota.go.id/wp-content/uploads/2024/08/PERDA-NOMOR-1-TAHUN-2024-TENTANG-PDRD.pdf",
+                  "pinpoint": "Pasal 60 ayat (1)-(2)",
+                  "publisher": "Pemerintah Kota Makassar"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-entertainment",
+          "name": "Arts and entertainment (PBJT)",
+          "local_name": "PBJT Jasa Kesenian dan Hiburan",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-entertainment-20240105",
+              "effective_from": "2024-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Makassar 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://bapenda.makassarkota.go.id/wp-content/uploads/2024/08/PERDA-NOMOR-1-TAHUN-2024-TENTANG-PDRD.pdf",
+                  "pinpoint": "Pasal 60 ayat (1)-(2)",
+                  "publisher": "Pemerintah Kota Makassar"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity",
+          "name": "Electricity used by households and businesses (PBJT)",
+          "local_name": "PBJT Tenaga Listrik",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-20240105",
+              "effective_from": "2024-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "amount paid for electricity"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Makassar 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://bapenda.makassarkota.go.id/wp-content/uploads/2024/08/PERDA-NOMOR-1-TAHUN-2024-TENTANG-PDRD.pdf",
+                  "pinpoint": "Pasal 60 ayat (1)-(2)",
+                  "publisher": "Pemerintah Kota Makassar"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-entertainment-traditional-art-music-and-dance-shows",
+          "name": "Arts and entertainment (PBJT): traditional art, music and dance shows",
+          "local_name": "PBJT Jasa Kesenian dan Hiburan",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-entertainment-traditional-art-music-and-dance-shows-20240105",
+              "effective_from": "2024-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.05",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Makassar 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://bapenda.makassarkota.go.id/wp-content/uploads/2024/08/PERDA-NOMOR-1-TAHUN-2024-TENTANG-PDRD.pdf",
+                  "pinpoint": "Pasal 60 ayat (2)",
+                  "publisher": "Pemerintah Kota Makassar"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-nightlife-kelab-malam-bar-pub-rumah-minum-diskotik",
+          "name": "Discotheques, karaoke, night clubs and bars (PBJT): kelab malam, bar, pub/rumah minum, diskotik",
+          "local_name": "PBJT Hiburan Tertentu",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-nightlife-kelab-malam-bar-pub-rumah-minum-diskotik-20240105",
+              "effective_from": "2024-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.75",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Makassar 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://bapenda.makassarkota.go.id/wp-content/uploads/2024/08/PERDA-NOMOR-1-TAHUN-2024-TENTANG-PDRD.pdf",
+                  "pinpoint": "Pasal 60 ayat (3)",
+                  "publisher": "Pemerintah Kota Makassar"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-nightlife-karaoke-eksekutif-karaoke-keluarga-panti-pijat",
+          "name": "Discotheques, karaoke, night clubs and bars (PBJT): karaoke eksekutif, karaoke keluarga, panti pijat, mandi uap/spa",
+          "local_name": "PBJT Hiburan Tertentu",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-nightlife-karaoke-eksekutif-karaoke-keluarga-panti-pijat-20240105",
+              "effective_from": "2024-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.40",
+                "base_formula": "amount paid by the consumer"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Makassar 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://bapenda.makassarkota.go.id/wp-content/uploads/2024/08/PERDA-NOMOR-1-TAHUN-2024-TENTANG-PDRD.pdf",
+                  "pinpoint": "Pasal 60 ayat (3)",
+                  "publisher": "Pemerintah Kota Makassar"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity-industry",
+          "name": "Electricity used by industry and oil and gas mining (PBJT): industry, oil and gas mining, electricity from another source",
+          "local_name": "PBJT Tenaga Listrik, industri",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-industry-20240105",
+              "effective_from": "2024-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.03",
+                "base_formula": "amount paid for electricity"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Makassar 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://bapenda.makassarkota.go.id/wp-content/uploads/2024/08/PERDA-NOMOR-1-TAHUN-2024-TENTANG-PDRD.pdf",
+                  "pinpoint": "Pasal 60 ayat (4)",
+                  "publisher": "Pemerintah Kota Makassar"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-pbjt-electricity-own",
+          "name": "Self-generated electricity (PBJT)",
+          "local_name": "PBJT Tenaga Listrik, dihasilkan sendiri",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-pbjt-electricity-own-20240105",
+              "effective_from": "2024-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.015",
+                "base_formula": "value of the electricity generated"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Makassar 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://bapenda.makassarkota.go.id/wp-content/uploads/2024/08/PERDA-NOMOR-1-TAHUN-2024-TENTANG-PDRD.pdf",
+                  "pinpoint": "Pasal 60 ayat (4)",
+                  "publisher": "Pemerintah Kota Makassar"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-reklame",
+          "name": "Advertising tax",
+          "local_name": "Pajak Reklame",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-reklame-20240105",
+              "effective_from": "2024-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.25",
+                "base_formula": "rental value of the advertisement (NSR)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Makassar 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://bapenda.makassarkota.go.id/wp-content/uploads/2024/08/PERDA-NOMOR-1-TAHUN-2024-TENTANG-PDRD.pdf",
+                  "pinpoint": "Pasal 16",
+                  "publisher": "Pemerintah Kota Makassar"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-groundwater",
+          "name": "Groundwater tax",
+          "local_name": "Pajak Air Tanah",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-groundwater-20240105",
+              "effective_from": "2024-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.20",
+                "base_formula": "acquisition value of the groundwater (NPA)"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Makassar 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://bapenda.makassarkota.go.id/wp-content/uploads/2024/08/PERDA-NOMOR-1-TAHUN-2024-TENTANG-PDRD.pdf",
+                  "pinpoint": "Pasal 23",
+                  "publisher": "Pemerintah Kota Makassar"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        },
+        {
+          "id": "daerah-swallow-nest",
+          "name": "Swallow nest tax",
+          "local_name": "Pajak Sarang Burung Walet",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-swallow-nest-20240105",
+              "effective_from": "2024-01-05",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.10",
+                "base_formula": "sale value of the nests"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Makassar 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://bapenda.makassarkota.go.id/wp-content/uploads/2024/08/PERDA-NOMOR-1-TAHUN-2024-TENTANG-PDRD.pdf",
+                  "pinpoint": "Pasal 67",
+                  "publisher": "Pemerintah Kota Makassar"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read once by one reviewer in the official file of the Perda."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read once by one reviewer in the official file of the Perda."
+          }
+        }
+      ]
+    }
+  ],
+  "notes": "Regional taxes of Kota Makassar, from its own regulation (Perda). National taxes are in the pack id. Silence means not encoded, not zero. Temporary reductions and amnesties by the head of the region are not encoded."
+}
