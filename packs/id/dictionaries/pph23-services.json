@@ -1,6 +1,6 @@
 {
   "$schema": "../../../schemas/dictionary-entry.schema.json",
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "dictionary_id": "id-pph23-services",
   "jurisdiction": "ID",
   "pack_id": "id",
@@ -30,7 +30,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf a",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -50,7 +51,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf b",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -70,7 +72,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf c",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -90,7 +93,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf d",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -110,7 +114,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf e",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -130,7 +135,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf f",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -150,7 +156,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf g",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -170,7 +177,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf h",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -190,7 +198,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf i",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -210,7 +219,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf j",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -230,7 +240,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf k",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -250,7 +261,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf l",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -270,7 +282,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf m",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -290,7 +303,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf n",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -310,7 +324,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf o",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -330,7 +345,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf p",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -350,7 +366,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf q",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -370,7 +387,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf r",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -390,7 +408,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf s",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -410,7 +429,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf t",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -430,7 +450,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf u",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -450,7 +471,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf v",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -470,7 +492,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf w",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -490,7 +513,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf x",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -510,7 +534,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf y",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -530,7 +555,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf z",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -550,7 +576,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf aa",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -570,7 +597,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf ab",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -590,7 +618,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf ac",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -610,7 +639,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf ad",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -630,7 +660,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf ae",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -650,7 +681,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf af",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -670,7 +702,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf ag",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -690,7 +723,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf ah",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -710,7 +744,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf ai",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -730,7 +765,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf aj",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -750,7 +786,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf ak",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -770,7 +807,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf al",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -790,7 +828,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf am",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -810,7 +849,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf an",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -830,7 +870,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf ao",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -850,7 +891,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf ap",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -870,7 +912,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf aq",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -890,7 +933,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf ar",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -910,7 +954,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf as",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -930,7 +975,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf at",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -950,7 +996,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf au",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -970,7 +1017,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf av",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -990,7 +1038,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf aw",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -1010,7 +1059,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf ax",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -1030,7 +1080,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf ay",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -1050,7 +1101,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf az",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -1070,7 +1122,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf ba",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -1090,7 +1143,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf bb",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -1110,7 +1164,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf bc",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -1130,7 +1185,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf bd",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -1150,7 +1206,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf be",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -1170,7 +1227,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf bf",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -1190,7 +1248,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf bg",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -1210,7 +1269,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf bh",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -1230,7 +1290,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf bi",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     },
@@ -1250,7 +1311,8 @@
           "instrument": "PMK 141/PMK.03/2015",
           "url": "https://jdih.kemenkeu.go.id/FullText/2015/141~PMK.03~2015Per.pdf",
           "pinpoint": "Pasal 1 ayat (6) huruf bj",
-          "publisher": "Kementerian Keuangan"
+          "publisher": "Kementerian Keuangan",
+          "instrument_id": "pmk-141-03-2015"
         }
       ]
     }

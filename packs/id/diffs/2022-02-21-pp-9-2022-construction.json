@@ -1,6 +1,6 @@
 {
   "$schema": "../../../schemas/policy-diff.schema.json",
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "id": "2022-02-21-pp-9-2022-construction",
   "jurisdiction": "ID",
   "pack_id": "id",
@@ -12,7 +12,8 @@
       "instrument": "PP 9/2022",
       "url": "https://peraturan.bpk.go.id/Download/193622/PP%20Nomor%209%20Tahun%202022.pdf",
       "pinpoint": "Pasal I perubahan Pasal 2-3, Pasal 10D; Pasal II",
-      "publisher": "Kementerian Keuangan / Direktorat Jenderal Pajak"
+      "publisher": "Kementerian Keuangan / Direktorat Jenderal Pajak",
+      "instrument_id": "pp-9-2022"
     },
     {
       "title": "PP 51/2008 konsolidasi PP 9/2022",

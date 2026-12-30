@@ -81,9 +81,9 @@ test("TER schedules retain employment scope selectors and the authored 2024 poli
   for (const category of ["a", "b", "c"]) assert.ok(affected.includes(`pph21-ter-monthly-${category}`));
 });
 
-test("HPP corporate treatments begin at the encoded tax-year boundary and retain relief scope", () => {
+test("Corporate treatments begin at tax year 2020 and retain relief scope", () => {
   for (const [treatmentId, value] of [["corporate-standard", "0.22"], ["corporate-31e", "0.11"]]) {
-    assert.deepEqual(resolveTaxAtDate(regime, { date: "2021-12-31", treatmentId }), []);
+    assert.deepEqual(resolveTaxAtDate(regime, { date: "2019-12-31", treatmentId }), []);
     const rows = resolveTaxAtDate(regime, { date: "2022-01-01", treatmentId });
     assert.equal(rows.length, 1);
     assert.equal(rows[0]!.taxId, "corporate-income-tax");

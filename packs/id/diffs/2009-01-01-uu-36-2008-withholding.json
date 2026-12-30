@@ -1,0 +1,70 @@
+{
+  "$schema": "../../../schemas/policy-diff.schema.json",
+  "schema_version": "1.1.0",
+  "id": "2009-01-01-uu-36-2008-withholding",
+  "jurisdiction": "ID",
+  "pack_id": "id",
+  "title": "UU 36/2008: withholding rates and higher rates without NPWP",
+  "summary": "From 1 January 2009 Article 23 takes 15% or 2% of the gross amount, doubled without NPWP; PPh 21 is 20% higher without NPWP; dividends of resident individuals take a 10% final tax.",
+  "legal_basis": [
+    {
+      "title": "UU 36/2008",
+      "instrument": "UU 36/2008, Pasal 17, 21 dan 23 UU PPh",
+      "url": "https://jdih.kemenkeu.go.id/fulltext/2008/36tahun2008uu.htm",
+      "pinpoint": "Pasal 17 ayat (2c), 21 ayat (5a), 23 ayat (1) dan (1a); Pasal II: berlaku 1 Januari 2009",
+      "publisher": "Kementerian Keuangan",
+      "instrument_id": "uu-36-2008"
+    },
+    {
+      "title": "PP 19/2009",
+      "instrument": "PP 19/2009",
+      "url": "https://jdih.kemenkeu.go.id/fulltext/2009/19TAHUN2009PP.htm",
+      "pinpoint": "Pasal 1, 2 dan 4: 10% final, dipotong pihak yang membayar, berlaku 1 Januari 2009",
+      "publisher": "Kementerian Keuangan",
+      "instrument_id": "pp-19-2009"
+    }
+  ],
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-30",
+    "notes": "Read in the official instrument text through a text extraction of the document."
+  },
+  "changes": [
+    {
+      "id": "2009-01-01-uu-36-2008-withholding-coverage",
+      "effective_from": "2009-01-01",
+      "change_type": "treatment_added",
+      "summary": "From 1 January 2009 Article 23 takes 15% or 2% of the gross amount, doubled without NPWP; PPh 21 is 20% higher without NPWP; dividends of resident individuals take a 10% final tax.",
+      "affected": {
+        "tax_ids": [
+          "pph21",
+          "pph23",
+          "pph4-2"
+        ],
+        "treatment_ids": [
+          "pph23-15",
+          "pph23-2",
+          "pph23-no-npwp-15",
+          "pph23-no-npwp-2",
+          "pph21-no-npwp",
+          "pph4-2-dividend-individual-withheld",
+          "pph23-dividend-domestic-company"
+        ],
+        "semantic_codes": [
+          "withholding",
+          "final",
+          "exempt"
+        ]
+      },
+      "migration_impact": {
+        "severity": "medium",
+        "summary": "Store whether the recipient had a tax number on the payment date. Later rate versions, not this record, give the current dividend rules.",
+        "systems": [
+          "payroll",
+          "filing",
+          "reporting"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "../../../schemas/policy-diff.schema.json",
+  "schema_version": "1.1.0",
+  "id": "2021-02-01-pmk-6-2021-phone-credit",
+  "jurisdiction": "ID",
+  "pack_id": "id",
+  "title": "PMK 6/2021: PPh 22 on phone credit",
+  "summary": "Second-level distributors collect 0.5% on phone credit and starter packs.",
+  "legal_basis": [
+    {
+      "title": "PMK 6/PMK.03/2021",
+      "instrument": "PMK 6/PMK.03/2021",
+      "url": "https://jdih.kemenkeu.go.id/api/download/9ac38d51-3b80-4dfd-a5e3-75a444bc49cc/6~PMK.03~2021Per.pdf",
+      "pinpoint": "Pasal 18 dan 21: 0,5%, berlaku 1 Februari 2021",
+      "publisher": "Kementerian Keuangan",
+      "instrument_id": "pmk-6-03-2021"
+    }
+  ],
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-30",
+    "notes": "Read in the official instrument text through a text extraction of the document."
+  },
+  "changes": [
+    {
+      "id": "2021-02-01-pmk-6-2021-phone-credit-coverage",
+      "effective_from": "2021-02-01",
+      "change_type": "treatment_added",
+      "summary": "Second-level distributors collect 0.5% on phone credit and starter packs.",
+      "affected": {
+        "tax_ids": [
+          "pph22"
+        ],
+        "treatment_ids": [
+          "pph22-phone-credit"
+        ],
+        "semantic_codes": [
+          "withholding"
+        ]
+      },
+      "migration_impact": {
+        "severity": "low",
+        "summary": "Skip payments of at most IDR 2,000,000 excluding PPN.",
+        "systems": [
+          "invoicing",
+          "filing"
+        ]
+      }
+    }
+  ]
+}
