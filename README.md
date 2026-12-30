@@ -40,19 +40,20 @@ The packs are `cn`, `id`, `in`, `my` and `sg`. Rates change with new versions of
 ## Reading a result
 
 - **Rates are decimal strings.** `"0.11"` means 11%. Use a decimal library for money.
-- **With both `value` and `statutory_value`, use one or the other.** `value` is the effective rate on the full price. `statutory_value` is the rate printed in the law, for the reduced base in `base_formula`. For PPN on 1,200,000, 11% of the price and 12% of 11/12 of the price are both 132,000. 12% of the full price is wrong.
-- **`value` can be missing.** `ppn-nilai-lain-film` has only `statutory_value` 0.12 and a base that depends on the facts: work out the base from `base_formula` and multiply. The library never evaluates `base_formula`.
+- **With `value`, the tax is `value` times the full price**, or for `ad_valorem` times the base that `base_formula` names, if any. `statutory_value` is then only the rate printed in the law, and `base_formula` shows how the law gets from it to `value`. For PPN on 1,200,000, 11% of the price and 12% of 11/12 of the price are both 132,000. 12% of the full price is wrong.
+- **Without `value`, the tax is `statutory_value` times the base in `base_formula`.** `ppn-nilai-lain-film` has only `statutory_value` 0.12 and a base that depends on the facts: work out the base and multiply. The library never evaluates `base_formula`.
 - **An empty list is not a zero rate.** It means that nothing is encoded for that date. `explainNoMatch` gives the reason, and the command prints it on stderr. A wrong id is an error.
 - **`effectiveFromBound: "in_force_by"`** means that the rate was in force on `effectiveFrom` and may have started earlier.
+- **A future date is an assumption.** A row without `effectiveTo` had no known end on `verification.reviewed_on`. The command says so on stderr when the date is later than today.
 
 `rate.kind` says which fields to read:
 
 | Kind | Read |
 | --- | --- |
-| `ad_valorem` | `value`, a share of the price, or of the base that `base_formula` names |
-| `formula` | the rate or rates as above. With neither, `base_formula` describes the whole calculation |
+| `ad_valorem` | `value`, a share of the full price, or of the base that `base_formula` names |
+| `formula` | `value` or `statutory_value`, as above. With neither, `base_formula` describes the whole calculation |
 | `specific` | `value`, an amount in `currency` per `unit` |
-| `schedule` | `brackets`, applied as `bracket_method` says |
+| `schedule` | `brackets`, applied as `bracket_method` says. When they are absent, `notes` says what to use instead |
 | `none` | no rate, for example an exempt supply. `notes` says why |
 
 `over` is exclusive and `up_to` is inclusive. `bracket_method` is one of:
@@ -61,7 +62,16 @@ The packs are `cn`, `id`, `in`, `my` and `sg`. Rates change with new versions of
 - `whole_amount`: one band gives the rate for the whole base. In `pph21-ter-monthly-a`, a monthly wage of 5,500,000 falls in the band over 5,400,000 up to 5,650,000, so the tax is 0.25% of 5,500,000 = 13,750.
 - `category`: the bands are classes named by `label`, not amounts.
 
-`parameters` holds the thresholds and caps in force on the date, and `verification` says how far the entry was checked.
+`parameters` holds the thresholds and caps in force on the date. `verification.status` says how far the entry was checked:
+
+| Status | Meaning |
+| --- | --- |
+| `verified` | Rate, base and date were read in the official text, or in the status record of an official legal database |
+| `verified_starter` | Read by one reviewer, partly through extracts or a secondary source. Check the citation before filing |
+| `structure_only` | No rate is given, on purpose |
+| `unverified` | Not checked |
+
+Most Indonesian entries are `verified_starter`.
 
 `instruments` gives the legal status of the cited laws: `in_force`, `amended`, `partly_revoked`, `revoked`, `lapsed` or `unknown`. A status was true on its `status_as_of`, so show that date next to it. A past rate often cites a law that has since been revoked. Indonesia lists every law it relies on. The starter packs list only those whose status was established, so a missing entry means not checked. `getInstrument(regime, id)` looks one up by the `instrument_id` of a citation.
 
@@ -75,7 +85,7 @@ open-tax resolve <pack> --date YYYY-MM-DD [--tax <id>] [--treatment <id>] [--sem
 open-tax validate [path] [--strict] [--json] [--verbose]
 ```
 
-`<pack>` is a pack id, a pack folder or a `regime.json` file. A path that exists wins over an id. `list` uses today's date unless you give one. `resolve` checks the pack first and prints the JSON of `resolveTaxAtDate`.
+`<pack>` is a pack id, a pack folder or a `regime.json` file. A bare name is always a pack id, so write a folder as `./id`. `list` uses today's date unless you give one. `resolve` checks the pack first and prints the JSON of `resolveTaxAtDate`.
 
 `validate` checks a checkout, a pack, one diff or one dictionary. With no path it searches upward for a checkout. `--strict` also fails on warnings, and `--verbose` prints notes, such as start dates that are only bounds.
 

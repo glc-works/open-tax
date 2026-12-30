@@ -205,7 +205,8 @@
       "properties": {
         "status": {
           "type": "string",
-          "enum": ["verified_starter", "verified", "structure_only", "unverified"]
+          "enum": ["verified_starter", "verified", "structure_only", "unverified"],
+          "description": "verified: rate, base and date read in the official text, or in the status record of an official legal database. verified_starter: read by one reviewer, partly through extracts or a secondary source; check the citation before filing. structure_only: no rate given, on purpose. unverified: not checked."
         },
         "reviewed_on": { "type": "string", "format": "date" },
         "notes": { "type": "string" }
@@ -259,17 +260,17 @@
         },
         "value": {
           "$ref": "#/$defs/decimal",
-          "description": "Stated rate or stated effective equivalent. Not computed by the library."
+          "description": "When present, the tax is value times the full price, or times the base that base_formula names for ad_valorem. For kind specific, an amount in currency per unit. Not computed by the library."
         },
         "statutory_value": {
           "$ref": "#/$defs/decimal",
-          "description": "Rate printed in the law, to be applied to the base in base_formula. Not a rate on the full price when base_formula reduces the base."
+          "description": "Rate printed in the law. With value, it is only for information. Without value, the tax is statutory_value times the base in base_formula."
         },
         "base_formula": {
           "type": "string",
-          "description": "Human-readable base. Never evaluated."
+          "description": "Human-readable text, never evaluated. With value: how the law gets from statutory_value to value, or the base of an ad_valorem rate. With statutory_value alone: the base only, without the rate. With neither: the whole calculation."
         },
-        "unit": { "type": "string" },
+        "unit": { "type": "string", "description": "What one amount is charged on. Needed for kind specific." },
         "currency": { "type": "string", "pattern": "^[A-Z]{3}$" },
         "brackets": {
           "type": "array",

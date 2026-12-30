@@ -2,12 +2,12 @@
 
 Copy this folder to `packs/<iso>/`, using the lowercase ISO 3166-1 alpha-2 code (`sg`, `id`, `de`). Then replace every `REPLACE` marker and the `xx` / `XX` identifiers.
 
-`XX` is not a country. The `none` rates in `regime.json` are placeholders so the file validates before you have a citation. Do not publish them as law.
+`XX` is not a country. The `none` rates in `regime.json` are placeholders so the file validates before you have a citation. Do not publish them as law: in a real pack the validator warns about a taxable treatment without a rate.
 
 ## Minimum contents
 
 1. `regime.json` with the authority, maintainer, one semantic mapping per treatment, and at least one cited rate version.
-2. `README.md` stating what the pack covers and what it deliberately leaves out. The validator requires it, and rejects template text such as `REPLACE` outside this folder.
+2. `README.md` stating what the pack covers and what it deliberately leaves out. The validator requires it, and rejects this text and markers such as `REPLACE` outside this folder.
 3. `diffs/` when you encode a change over time. An initial snapshot with no transition does not need a fake diff; delete `CHANGELOG.example.json` in that case.
 4. `dictionaries/` when you map filing codes or commodity codes. A markdown note is enough until the first verified code exists.
 

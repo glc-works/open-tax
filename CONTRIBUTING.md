@@ -27,7 +27,7 @@ and official source publications retain their own licenses and rights.
    - one tax object per tax you actually encode
    - one treatment per local rule, with `semantic_code` and a `rule` that says when to pick it
    - at least one rate version per treatment, with `legal_citations`
-5. Cite the law on every version you mark `verified` or `verified_starter`. The citation needs an `instrument` (statute, regulation, or gazette, with the article) and a `url`. A blog summary is not enough for a verified rate. If you know the rate is in force on a date but have not cited the original commencement, set `effective_from_bound` to `in_force_by` and say so in `notes`.
+5. Cite the law on every version you mark `verified` or `verified_starter`. The citation needs an `instrument` (statute, regulation, or gazette, with the article) and a `url`. Use `verified` only when you read the rate, the base and the date in the official text, or in the status record of an official legal database. Use `verified_starter` when you read it partly through extracts or a secondary source, and say so in its `notes`. Use `structure_only` for an entry without a rate. If you know the rate is in force on a date but have not cited the original commencement, set `effective_from_bound` to `in_force_by` and say so in `notes`.
 6. Keep history. When a rate changes, add a new version. Set `effective_to` on the old one to the inclusive last day. Link them with `superseded_by` and `successor_of`. Do not overwrite the old number. A threshold or cap is a parameter: give it `effective_from` and `effective_to`, and repeat its `id` for another period. If you can establish the legal status of a cited instrument, add it to `instruments` with `status_as_of`, `source_url`, and `amended_by` or `revoked_by`, and point the citation at it with `instrument_id`. Use `unknown` rather than a guess.
 7. Add `packs/<iso>/diffs/<date>-<instrument>.json` when the first version includes a transition. Its `id` is the file name without `.json`. An initial snapshot with no transition does not need a fake diff. Delete `diffs/CHANGELOG.example.json` if you are not using it.
 8. Add `packs/<iso>/dictionaries/` when you have filing codes or commodity codes. A code without a cited tax consequence stays out of the file. A markdown note is enough until the first real code exists. Indonesia's KBLI file is an empty structure on purpose.
@@ -39,10 +39,12 @@ and official source publications retain their own licenses and rights.
     - date ranges inside one treatment do not overlap
     - versions that follow each other are linked, without a gap between linked ones
     - a rate is a share, so 11% is `0.11`, and nothing is above 1
-    - brackets are in order and carry `bracket_method`
+    - a taxable treatment has a rate, and an amount has a `unit`
+    - with `statutory_value` alone, `base_formula` describes the base without the rate
+    - brackets are in order, carry `bracket_method`, and start at 0 and end open unless the `notes` of the band say why
     - `chargeability` is set and agrees with `semantic_code`
     - a diff agrees with the rates it describes
-    - no template text is left, and the pack has a README
+    - no template text is left, also not in the README
 11. Test locally:
 
     ```bash
@@ -52,7 +54,7 @@ and official source publications retain their own licenses and rights.
     npm run validate
     ```
 
-    Node.js 20 or newer. `npm run validate` walks every directory under `packs/`. `npm run validate -- <iso> --strict` checks one pack and fails on warnings too.
+    Node.js 20 or newer. `npm run validate` walks every directory under `packs/`. `npm run validate -- <iso> --strict` checks one pack and fails on warnings too. Paths are relative to the repository root, as in `packs/<iso>/diffs/<file>.json`.
 12. Open a pull request. The template requires the legal citation, the effective dates, a green validation run, and a policy diff or an explanation of why there is no diff.
 13. After the pack is accepted, a project maintainer adds you to [MAINTAINERS.md](MAINTAINERS.md) and uncomments a CODEOWNERS line:
 

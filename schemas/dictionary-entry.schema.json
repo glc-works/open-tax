@@ -87,7 +87,8 @@
       "properties": {
         "status": {
           "type": "string",
-          "enum": ["verified_starter", "verified", "structure_only", "unverified"]
+          "enum": ["verified_starter", "verified", "structure_only", "unverified"],
+          "description": "verified: rate, base and date read in the official text, or in the status record of an official legal database. verified_starter: read by one reviewer, partly through extracts or a secondary source; check the citation before filing. structure_only: no rate given, on purpose. unverified: not checked."
         },
         "reviewed_on": { "type": "string", "format": "date" },
         "notes": { "type": "string" }

@@ -24,6 +24,11 @@ export type SchemaVersion = (typeof SCHEMA_VERSIONS)[number];
 
 export type SemanticCode = (typeof SEMANTIC_CODES)[number];
 
+/**
+ * verified: rate, base and date read in the official text or in an official
+ * status record. verified_starter: read by one reviewer, partly through extracts
+ * or a secondary source. structure_only: no rate given on purpose.
+ */
 export type VerificationStatus =
   | "verified_starter"
   | "verified"
@@ -100,10 +105,11 @@ export type RateKind = "ad_valorem" | "specific" | "formula" | "none" | "schedul
 
 export interface Rate {
   kind: RateKind;
-  /** Stated rate or stated effective equivalent. The library does not compute this from base_formula. */
+  /** When present, the tax is value times the full price, or the base that base_formula names for ad_valorem. */
   value?: string;
+  /** Rate printed in the law. Without value, the tax is statutory_value times the base in base_formula. */
   statutory_value?: string;
-  /** Human-readable base. Never evaluated. */
+  /** Human-readable text. Never evaluated. */
   base_formula?: string;
   unit?: string;
   currency?: string;
