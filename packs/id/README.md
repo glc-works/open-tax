@@ -2,7 +2,7 @@
 
 National pack for PPN, PPnBM, PPh, stamp duty and the ceilings of regional taxes. It is a software reference. It is not a filing position and not a complete Indonesian tax engine.
 
-Reviewed against the cited instruments on 2026-12-29. Coverage remains partial as itemised below.
+Reviewed against the cited instruments on 2026-12-29 and 2026-12-30. Coverage remains partial as itemised below.
 
 ## What is encoded
 
@@ -10,8 +10,8 @@ Reviewed against the cited instruments on 2026-12-29. Coverage remains partial a
 | --- | --- | --- |
 | PPN 10% through 2022-03-31, 11% from 2022-04-01, then 12% × DPP Nilai Lain 11/12 from 2025-01-01 | `standard` | Cited rates. The 11/12 path is not `reduced`. |
 | Ekspor, tarif 0% | `zero` | Input VAT stays creditable. Not `exempt`. |
-| PPN dibebaskan | `exempt` | Category only. Input VAT is not creditable (Pasal 16B ayat (3)). The goods list is in the granting PP. |
-| PPN tidak dipungut | `not_collected` | Category only. The tax is still due. Input VAT can be credited (Pasal 16B ayat (2)). |
+| PPN dibebaskan | `exempt` | Category only. Input VAT is not creditable (Pasal 16B ayat (3)). PP 49/2022 holds the lists. |
+| PPN tidak dipungut | `not_collected` | Category only. The tax is still due. Input VAT can be credited (Pasal 16B ayat (2)). PP 49/2022 holds the lists. |
 | Pasal 4A | `out_of_scope` | The groups in the UU HPP text of Pasal 4A. Later amendments are not certified. |
 | Pemanfaatan BKP tidak berwujud / JKP dari luar Daerah Pabean | `reverse_charge` | Same rate path as standard. The recipient accounts for it. |
 | BKP mewah yang dikenai PPnBM, from 2025-01-01 | `luxury` | 12% on the full base. Final consumers use 11/12 only during January 2025. |
@@ -19,31 +19,50 @@ Reviewed against the cited instruments on 2026-12-29. Coverage remains partial a
 | PPh 21 TER bulanan, monthly-paid pegawai tidak tetap, including December | `withholding` | Same A/B/C tables. Not the daily bands and not the December Pasal 17 switch. |
 | PPh 21 TER harian | `withholding` | Non-monthly non-permanent employees. 0% up to Rp450,000; 0.5% above that up to Rp2,500,000. Above that band, a separate PMK 168 treatment applies Pasal 17 to 50% of gross. |
 | PPh 21 Pasal 17 | `withholding` | Layer schedule from the DJP UU HPP comparison, from tax year 2022. Last-period withholding for permanent employees and pensioners. |
-| PPh 22 | `withholding` / `final` | 28 PMK 51/2025 base-rate classes, including separate fuel/gas finality, plus crypto, gold sales and marketplace collection. |
-| PPh 23 | `withholding` | Ordinary 15%/2% plus separately scoped no-NPWP snapshots and exclusion notes; detailed service-list eligibility remains external. |
-| PPh 4 ayat (2) | `final` | Separately scoped UMKM, property, construction, bond, deposit, dividend, share, prize, cooperative, severance, retirement, honorarium, revaluation and participating-interest classes; no universal final-tax percentage. |
+| PPh 22 | `withholding` / `final` | 28 PMK 51/2025 base-rate classes, including separate fuel/gas finality, plus crypto, gold sales, marketplace collection, phone credit and very luxurious goods. |
+| PPh 23 | `withholding` | Ordinary 15%/2%, the doubled rates for a recipient without NPWP, and domestic dividends that are not taxed. The 62 services are in a dictionary. |
+| PPh 4 ayat (2) | `final` | Separately scoped UMKM, property, construction, bond, treasury-bill, deposit, dividend, share, prize, cooperative, severance, retirement, honorarium, revaluation and participating-interest classes; no universal final-tax percentage. |
 | PPh 15 | `final` / `withholding` | Domestic shipping, foreign shipping and airlines, domestic charter flights, foreign trade representative offices. |
-| PPh Badan and Pasal 31E | `standard` / `reduced` | HPP 22% on taxable income; 19% for qualifying listed companies; conditional 50% rate reduction on the eligible Article 31E taxable-income portion. |
-| PPN special bases/amounts, PMK 11/53 | `standard` | 43 separately scoped formulas, plus gold, crypto services and offshore digital supplies (PMSE). |
-| Government-borne tax (DTP) | see each row | Housing PPN, electric-vehicle PPN and PPh 21 for listed industries, each with its end date. |
-| PPnBM | `luxury` on tax ID `ppnbm` | Seven PP 61 non-vehicle groups and 39 vehicle classes: passenger, bus, double cabin, electric, hybrid and the low-carbon programme. Classification remains conditional. |
+| PPh Badan and Pasal 31E | `standard` / `reduced` | 22% on taxable income since tax year 2020; 19% for qualifying listed companies; conditional 50% rate reduction on the eligible Article 31E taxable-income portion. |
+| PPN special bases/amounts, PMK 11/53 | `standard` | 43 separately scoped formulas, plus gold, crypto services and foreign digital purchases, collected by the seller (PMSE) or by the card or wallet issuer (SPP-TDLN). |
+| Government-borne tax (DTP) | see each row | Housing PPN, electric-vehicle PPN, air-ticket PPN in the two 2026 holiday windows, PPnBM on hybrids in 2025, and PPh 21 for listed industries and the graduate internship programme. Each has its end date. |
+| PPnBM | `luxury` on tax ID `ppnbm` | Seven PP 61 non-vehicle groups and 40 vehicle classes: passenger, bus, double cabin, electric, hybrid and the low-carbon programme, flexy engines included. Homes count as luxury from IDR 30 billion. Classification remains conditional. |
 | PPh 26 | `withholding` | General statutory 20% plus separately scoped bond interest, branch profit, unlisted and conduit shares, and insurance premiums; treaty rates remain external. |
-| Bea Meterai | `standard` / `exempt` | IDR 10,000 per document from 2021-01-01 and the exempt documents. |
-| Pajak daerah | `standard` | 23 regional taxes under UU 1/2022. The law sets ceilings, so most rows state the limit and **no rate**. |
+| Bea Meterai | `standard` / `out_of_scope` / `exempt` | IDR 10,000 per document from 2021-01-01, the documents of Pasal 7 that are outside the tax, and the exemptions of PP 3/2022 with their value limits. |
+| Pajak daerah | `standard` / `out_of_scope` | 23 regional tax rows under UU 1/2022, and two rows for vehicles based on renewable energy. The law sets ceilings, so most rows state the limit and **no rate**. |
 
 The PTKP amounts are parameters of `pph21-last-period`, and the IDR 4.8 billion PKP threshold is a parameter of `ppn-standard`.
 
 ## What is not encoded
 
-- Actual regional rates. Each province, city and regency sets them in its own Perda; the pack holds the national ceilings only
-- Tax-treaty withholding tables
-- Ministerial PPnBM goods and HS classification, and the housing thresholds
+Central taxes and duties that the pack does not cover at all:
+
+- Excise (cukai), and import duty, including import duty on consignments
+- Carbon tax (UU 7/2021)
+- Central land and building tax on plantation, forestry and mining land (PBB-P5L). Its payment codes are in the dictionary, its rates are not
+- Global minimum tax (PMK 136/2024)
+
+PPN, PPnBM and regional taxes:
+
+- The goods and services that PP 49/2022 exempts or leaves uncollected, item by item. That includes basic goods, medical services and education
+- The HS lists for PPnBM goods (PMK 96/PMK.03/2021 and PMK 15/PMK.03/2023), and BTKI or HS lines in general
 - Whether the government has switched on the higher PPnBM rates that PP 74/2021 ties to electric-vehicle investment. The rates encoded are those that apply before that decision
-- PPh 22 history before PMK 51/2025 and full HS annex membership. For gold and crypto the history is encoded
+- PPN borne by the government on garments donated for the Sumatra disaster, tax periods December 2025 to February 2026 (PMK 5/2026)
+- The 2025 air-ticket rounds, which covered part of the PPN (PMK 18/2025, PMK 36/2025, PMK 71/2025)
+- PPN rates before PMK 11/2025 for the special bases and specific amounts, and standard PPN before 2021
+- Actual regional rates. Each province, city and regency sets them in its own Perda; the pack holds the national limits only
+
+Income tax:
+
+- Tax-treaty withholding tables
+- The 0% final tax on share grants and restructuring in the Danantara group, 19 October 2026 to 31 December 2029 (PP 41/2026). Only secondary sources were read
+- Benefits in kind (PMK 66/2023), monthly PPh 25 instalments, and the incentives for the new capital IKN (PMK 28/2024)
+- PPh 22 history before PMK 51/2025, and full HS annex membership. For gold and crypto the history is encoded
 - Income tax on crypto miners between August and December 2025
-- Global minimum tax (PMK 136/2024), venture-capital share sales, and import duty on consignments
+- Venture-capital share sales, and PP 23/2018 for UMKM
 - A KBLI-to-tax map. The only KBLI list is the closed annex of the PPh 21 DTP incentive
-- BTKI or HS lines
+
+UU 6/2026 on the Indonesian international financial centre (PFII) brings its own tax incentives. They are not encoded either; see "What to check next".
 
 If a field is missing, the pack is silent. Do not infer zero.
 
@@ -62,7 +81,10 @@ If a field is missing, the pack is silent. Do not infer zero.
 
 ## History
 
-Diffs in `diffs/` record each law change the pack encodes, from PP 34/2016 to the marketplace collection of 1 October 2026. Old rate versions stay in `regime.json` and point at their successor.
+Old rate versions stay in `regime.json` and point at their successor. Records in
+`diffs/` describe selected law changes. For PPN, PPnBM, stamp duty and regional
+taxes there is a record for every encoded version with a known start date from
+2020 on, and a test checks this. Older income-tax rules do not all have one.
 
 ## Monthly TER schedules
 
@@ -79,17 +101,17 @@ calculate tax.
 
 ## Corporate income tax
 
-`corporate-standard` records the UU HPP general rate of 22% from tax year 2022
-on taxable income. `corporate-31e` records a 50% reduction of that rate only on
+`corporate-standard` records the general rate of 22% on taxable income, from tax
+year 2020 and confirmed by UU HPP from tax year 2022. `corporate-31e` records a 50% reduction of that rate only on
 the qualifying taxable-income portion for domestic corporate taxpayers whose
 annual turnover does not exceed IDR 50 billion. The qualifying turnover portion
 is capped at IDR 4.8 billion. The stated 11% is not a tax on turnover and does
 not apply to all profits when turnover exceeds the qualifying portion.
 See [UU HPP](https://pajak.go.id/id/peraturan/harmonisasi-peraturan-perpajakan)
 and [DJP's Article 31E explanation](https://www.pajak.go.id/index.php/en/node/94054).
-Earlier corporate regimes, listed-company relief, global minimum tax and other
-special regimes are not reconstructed. The date-only resolver returns candidate
-treatments; the caller must determine eligibility and the taxable-income allocation.
+`corporate-listed` holds the lower rate for qualifying listed companies: 19%
+since tax year 2020. Rates before 2020, the global minimum tax and other special
+regimes are not encoded. The date-only resolver returns candidate treatments; the caller must determine eligibility and the taxable-income allocation.
 
 ## UMKM final turnover tax
 
@@ -112,7 +134,7 @@ commencement, not retrospective eligibility or an as-known-at legal state.
 The notes and citations must accompany the rate; a date and turnover amount
 alone cannot establish eligibility. PP 23/2018 history is not reconstructed.
 
-The KAP/KJS sample adds 411128-420 for self-payment. Code 411128-423, once
+For payment, `kap-kjs.json` lists 411128-420 for self-payment. Code 411128-423, once
 used for withholding/collection, was withdrawn on 1 January 2025 and has meant
 book royalties since 28 July 2026 (PER-8/PJ/2026). Older use is described in the
 [Ministry of Finance billing explanation](https://mediakeuangan.kemenkeu.go.id/article/show/kewajiban-bendahara-memotong-pph-final-umkm).
@@ -136,8 +158,11 @@ from a larger transaction. The raw-material IDR 20 million exception is a
 tax-period aggregate. Annex goods/HS membership must be checked against the
 original annex; no unverified tariff lines are vendored. Fuel/gas collection
 is final only for distributors/agents; lubricants remain non-final. These
-are ordinary taxpayer-identification base rates; no-NPWP uplifts and special
-Article 22 regimes outside PMK 51/2025 remain unencoded.
+are the rates for a payer with a tax number; the surcharge without one is not
+encoded.
+
+Outside PMK 51/2025 the pack also has crypto, gold sales, marketplace
+collection, phone credit (PMK 6/2021) and very luxurious goods (PMK 92/2019).
 
 ## Other final income tax and withholding scope
 
@@ -152,13 +177,11 @@ Construction follows payment dates even for earlier contracts; the three-year
 evaluation clause is not an automatic expiry. Prior numeric histories, PPJB
 special computation, and venture-capital share sales remain absent.
 
-PPh 23 has separate no-NPWP 100%-higher snapshots and scope notes for bank,
-lease-option, dividend, profit-share, cooperative and specified financial
-service exclusions. These snapshots are verified in force on 14 November
-2026; that date does not assert the law first commenced then. The ordinary
-headline treatments assume the ordinary NPWP case; no exemption is inferred
-from missing rates. Full service-list/detailed documentary qualification is
-not encoded.
+PPh 23 has separate rows for a recipient without NPWP, at double the rate, and
+notes on the bank, lease-option, dividend, profit-share, cooperative and
+financial-service exclusions. The ordinary rows assume a recipient with NPWP.
+The 62 services of PMK 141/2015 are in `pph23-services.json`; the documents
+needed to leave costs out of the base are not encoded.
 
 PPh 26 separately records the PP 9/2021 non-resident bond-interest rate from
 2 August 2021, after the regulation's six-month delay, with its bond-specific
@@ -169,20 +192,28 @@ the gross-income percentage to them. Treaty eligibility remains unencoded.
 
 ## Specific PPN bases and non-vehicle PPnBM
 
-22 scoped PMK 11/2025 treatments preserve nine expressly stated special DPP
+The base file for PMK 11/2025 has 22 treatments: nine special DPP
 paths, specified agricultural/used-vehicle regimes, selected PMK 71 services,
 insurance commissions, self-building, tobacco and LPG margins. Article 22
 applies the calculations to collections since 1 January 2025; promulgation
 was 4 February 2025. PMK 53/2025 restates insurance/self-building from
 1 August 2025; those treatments have linked versions with an inclusive
 31 July end date. Gold and crypto are separate treatments, described below.
-All formulas remain text; a missing decimal value is not zero. Special input
-credit rules and supplier/invoice/classification conditions remain external.
+All formulas remain text; a missing decimal value is not zero. Each citation
+names the one article for its row and the regulation it amends.
+
+`input_credit` speaks about the seller. It is `not_creditable` where the
+regulation bars it: farm products, used vehicles, the PMK 71/2022 services,
+insurance commissions, repossessed collateral and the LPG margins. A buyer who is
+a PKP may still credit the tax charged. `see_citation` means that the answer was
+not read in an official text or depends on facts.
 
 PP 61/2020 contributes seven **non-vehicle PPnBM** groups from 15 December
 2020, after its 60-day delay. PPnBM has its own tax ID and is separate from
-the PPN luxury base. Its housing/HS ministerial classification remains unencoded.
-Vehicle classes are below. The tourism-yacht exception has a four-year
+the PPN luxury base. A home is a luxury good from a selling price of
+IDR 30 billion (PMK 15/2023), stored as `luxury-housing-threshold` on
+`ppnbm-housing`. The same line decides whether PPN is due on the full 12% base.
+The HS lists are not encoded. Vehicle classes are below. The tourism-yacht exception has a four-year
 recapture condition; no unverified zero-rate exemption is asserted.
 
 Sources: [PMK 11](https://www.pajak.go.id/index.php/id/peraturan/ketentuan-nilai-lain-sebagai-dasar-pengenaan-pajak-dan-besaran-tertentu-pajak-pertambahan),
@@ -208,7 +239,7 @@ All begin on 1 January 2024 under [PMK 168](https://pajak.go.id/id/peraturan/pet
 
 ## Additional PMK 11 base paths
 
-21 further scoped treatments encode imported-film copy bases, telecom
+The other 21 PMK 11/2025 treatments encode imported-film copy bases, telecom
 distribution levels, token/voucher fees or margins, the no-fee/no-margin voucher
 path, LPG retail DPP, both fertiliser price portions, member-to-KSO contributions,
 creditor disposals of repossessed collateral and six KPBPB movement/classification
@@ -243,6 +274,8 @@ from 1 April 2022, the amended-annex date: eight CO2-based classes for fewer tha
 ten persons including the driver, and six other vehicle classes. Buses for 10 to
 15 persons, double cabins, electric vehicles, hybrids and the low-carbon
 programme follow PP 73/2019 as amended by PP 74/2021, from 16 October 2021.
+Flexy-engine vehicles pay 15% on 53 1/3% of the price, but only once Bio Fuel 100
+is available nationwide. No statement that this has happened was found.
 
 Check the programme rows first. They need a ministerial programme decision and
 multiply the 15% rate by a reduced base, so a vehicle that misses the decision
@@ -250,6 +283,18 @@ falls back to its ordinary class. The CO2 rows are one of two alternative tests;
 the fuel-economy test stays in the instrument. Missing test evidence triggers the
 highest rate of the group, never a favourable assumed class. The HS `Ex.`
 descriptions are not a universal vehicle-code map.
+
+## Foreign digital purchases
+
+Three rows cover the same kind of purchase, so use one of them:
+
+1. `ppn-pmse` when the foreign seller or platform is an appointed collector.
+2. `ppn-spp-tdln` when it is not and an appointed card or wallet issuer collects
+   11/111 of the price, PPN included. DJP states that
+   [SPP-TDLN](https://www.pajak.go.id/sites/default/files/2026-10/SP-22_2026%20Pemerintah%20Mulai%20Terapkan%20SPP-TDLN.pdf)
+   has applied since 25 September 2026 with six issuers; news reports put the first
+   collection on 1 October 2026.
+3. `ppn-inbound` when nobody collects and the user in Indonesia accounts for the tax.
 
 ## Marketplace collection
 
@@ -262,10 +307,22 @@ decision itself.
 
 ## Government-borne incentives
 
-DTP rows end when the instrument ends. PPh 21 DTP and housing PPN DTP both stop
-on 31 December 2026, and no successor was found on the review date. The
-electric-vehicle PPN incentive ended on 31 December 2025. After those dates
-`resolveTaxAtDate` returns nothing for them, and the ordinary rule applies.
+DTP rows end when the instrument ends. After that `resolveTaxAtDate` returns
+nothing for them, and the ordinary rule applies.
+
+| Incentive | Ends |
+| --- | --- |
+| PPN on economy air tickets, Lebaran 2026 | flights to 29 March 2026 |
+| PPN on electric cars and buses | 31 December 2025 |
+| PPnBM on hybrids in the low-carbon programme | 31 December 2025 |
+| PPN on homes | 31 December 2026 |
+| PPh 21 for listed industries, and for graduate interns | 31 December 2026 |
+| PPN on economy air tickets, Christmas and New Year 2026-2027 | flights to 10 January 2027 |
+
+Air tickets also need the right purchase date, which is a parameter of the row.
+No successor to the housing, industry or electric-vehicle rules was found on the
+review date. News reports of December 2026 say a new electric-vehicle rule was
+still being prepared.
 
 ## Regional taxes
 
@@ -276,32 +333,46 @@ Vehicle tax, transfer duty, minerals and their opsen start on 5 January 2025; th
 rest on 5 January 2024. Provinces without regencies, such as DKI Jakarta, have
 higher vehicle ceilings and no opsen.
 
+Electric vehicles need care. UU 1/2022 takes vehicles based on renewable energy
+out of PKB and BBNKB, and the two `-renewable` rows record that. Permendagri
+11/2026, in force since 1 April 2026, speaks of an exemption or a reduction for
+battery electric vehicles instead. The amount then depends on the province, so
+check the governor's decision.
+
+Spas are not in the 40-75% nightlife row. On 3 January 2025 the Constitutional
+Court (19/PUU-XXII/2024) read steam baths and spas in Pasal 55 as traditional
+health services. It rejected the challenge to the 40-75% band in Pasal 58, whose
+text still names them. Which rate a spa pays is a question for the Perda.
+
 ## Status of laws and regulations
 
-`instruments` lists the 71 laws and regulations the pack relies on, checked on
-2026-12-29. Citations on rates point there with `instrument_id`.
+`instruments` lists the 88 laws and regulations the pack relies on, checked on
+2026-12-29 or 2026-12-30. Citations on rates point there with `instrument_id`.
 
 | Status | Count | Meaning |
 | --- | --- | --- |
-| `in_force` | 38 | No later change found |
-| `amended` | 15 | In force, as changed by `amended_by` |
-| `partly_revoked` | 6 | Some provisions revoked, the rest in force |
+| `in_force` | 46 | No later change found |
+| `amended` | 21 | In force, as changed by `amended_by` |
+| `partly_revoked` | 8 | Some provisions revoked, the rest in force |
 | `revoked` | 7 | Replaced as a whole. Kept because older rates cite it |
-| `lapsed` | 5 | Incentives for 2025 that ended without a revocation |
+| `lapsed` | 6 | Incentives whose period ended without a revocation |
 
 Read the status together with its date:
 
-- `in_force_from` is the day the regulation itself took effect. A rate can start
-  earlier when the regulation applies backwards, as PMK 11/2025 does.
-- PMK 90/2025 and PMK 105/2025 are in force until 31 December 2026. They need
-  a new status in January.
+- `in_force_from` follows the regulation's own commencement clause. That day can
+  be before the regulation was issued: PP 51/2008 was issued in July 2008 and says
+  it applies from 1 January 2008. PMK 16/PMK.03/2010 does the same.
+- A rate can also start before `in_force_from` when a transitional article applies
+  it backwards, as PMK 11/2025 does.
+- PMK 90/2025 and PMK 105/2025 are in force until 31 December 2026, PMK 77/2026
+  until 10 January 2027. They need a new status in January.
 - The Ministry database labels some expired or revoked regulations as in force,
   PMK 68/PMK.03/2022 among them. Where the closing article of a later regulation
   says otherwise, the pack follows the article.
 - Six entries rest on a secondary legal database and are marked
   `verified_starter`.
-- Explanations, press releases and news items have no `instrument_id`. Citations
-  in the diffs and dictionaries are not linked yet.
+- Explanations, press releases, court rulings and news items have no
+  `instrument_id`. A few citations in diffs and dictionaries are not linked.
 
 ## Dictionaries
 
@@ -315,7 +386,11 @@ Read the status together with its date:
 
 ### What to check next
 
-- Early January 2027: successors to the two DTP incentives, and any PMK that raises PTKP.
+- Early January 2027: successors to the DTP incentives, and any PMK that raises PTKP.
+- UU 6/2026 (PFII): final tax of 0% for financial experts and lower corporate tax,
+  to take effect by February 2027 at the latest according to secondary sources.
+- PP 41/2026 (Danantara) in the official text.
+- The 2027 Permendagri with the vehicle tax base, and further SPP-TDLN issuers.
 - UMKM: some individuals and single-person companies leave the 0.5% rate on 1 January 2027.
 - Regional rates, one Perda at a time, starting with DKI Jakarta.
 - Treaty tables, one treaty at a time.
