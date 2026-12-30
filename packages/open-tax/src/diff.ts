@@ -3,8 +3,15 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this
 // file, You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import { rangesOverlap } from "./dates.js";
-import type { PolicyDiff, PolicyDiffFilter, Regime, RegimeChange } from "./types.js";
+import { assertIsoDate, rangesOverlap } from "./dates.js";
+import { didYouMean } from "./suggest.js";
+import type {
+  Instrument,
+  PolicyDiff,
+  PolicyDiffFilter,
+  Regime,
+  RegimeChange,
+} from "./types.js";
 
 function isPolicyDiffList(value: readonly PolicyDiff[] | Regime): value is readonly PolicyDiff[] {
   return Array.isArray(value);
@@ -17,7 +24,22 @@ function intersects(left: readonly string[] | undefined, right: readonly string[
   return left.some((item) => wanted.has(item));
 }
 
+const FILTER_KEYS = ["from", "to", "semanticCodes", "authorityCodes", "taxIds", "treatmentIds"];
+
+function checkFilter(filter: PolicyDiffFilter): void {
+  for (const key of Object.keys(filter)) {
+    if (!FILTER_KEYS.includes(key)) {
+      throw new TypeError(
+        `Unknown filter key "${key}".${didYouMean(key, FILTER_KEYS)} Allowed keys: ${FILTER_KEYS.join(", ")}.`,
+      );
+    }
+  }
+  if (filter.from !== undefined) assertIsoDate(filter.from, "filter.from");
+  if (filter.to !== undefined) assertIsoDate(filter.to, "filter.to");
+}
+
 function filterDiffs(diffs: readonly PolicyDiff[], filter: PolicyDiffFilter): PolicyDiff[] {
+  checkFilter(filter);
   const selected: PolicyDiff[] = [];
   for (const diff of diffs) {
     const changes = diff.changes.filter((change) => {
@@ -34,6 +56,7 @@ function filterDiffs(diffs: readonly PolicyDiff[], filter: PolicyDiffFilter): Po
       if (!intersects(change.affected.semantic_codes, filter.semanticCodes)) return false;
       if (!intersects(change.affected.authority_codes, filter.authorityCodes)) return false;
       if (!intersects(change.affected.tax_ids, filter.taxIds)) return false;
+      if (!intersects(change.affected.treatment_ids, filter.treatmentIds)) return false;
       return true;
     });
     if (changes.length === 0) continue;
@@ -60,8 +83,27 @@ function sortValue(value: unknown): unknown {
 }
 
 function regimeManifest(regime: Regime): Record<string, unknown> {
-  const { taxes: _taxes, semantic_mappings: _mappings, ...rest } = regime;
+  const { taxes: _taxes, semantic_mappings: _mappings, instruments: _instruments, ...rest } = regime;
   return rest;
+}
+
+function diffInstruments(before: Regime, after: Regime): RegimeChange[] {
+  const byId = (regime: Regime): Map<string, Instrument> =>
+    new Map((regime.instruments ?? []).map((instrument) => [instrument.id, instrument]));
+  const left = byId(before);
+  const right = byId(after);
+  const changes: RegimeChange[] = [];
+  for (const id of new Set([...left.keys(), ...right.keys()])) {
+    const old = left.get(id);
+    const current = right.get(id);
+    if (old && current && canonical(old) === canonical(current)) continue;
+    changes.push({
+      instrumentId: id,
+      changeType: !old ? "added" : !current ? "removed" : "modified",
+      path: `/instruments/${id}`,
+    });
+  }
+  return changes;
 }
 
 function diffRegimes(before: Regime, after: Regime): RegimeChange[] {
@@ -72,6 +114,7 @@ function diffRegimes(before: Regime, after: Regime): RegimeChange[] {
   if (canonical(before.semantic_mappings) !== canonical(after.semantic_mappings)) {
     changes.push({ changeType: "modified", path: "/semantic_mappings" });
   }
+  changes.push(...diffInstruments(before, after));
   const beforeTaxes = new Map(before.taxes.map((tax) => [tax.id, tax]));
   const afterTaxes = new Map(after.taxes.map((tax) => [tax.id, tax]));
   const taxIds = new Set([...beforeTaxes.keys(), ...afterTaxes.keys()]);

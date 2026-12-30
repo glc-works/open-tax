@@ -58,5 +58,5 @@ test("vehicle policy record covers the 14 explicit classes without inventing dou
     assert.equal(rows.length, 1, id);
     assert.ok(rows[0]!.legalCitations.some((c) => c.instrument === "PMK 42/PMK.010/2022"));
   }
-  assert.deepEqual(on("vehicle-double-cab"), []);
+  assert.throws(() => on("vehicle-double-cab"), /Unknown treatment/);
 });

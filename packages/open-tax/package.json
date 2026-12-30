@@ -1,7 +1,7 @@
 {
   "name": "open-tax",
-  "version": "0.1.1",
-  "description": "Loader and validator for Open-Tax jurisdiction packs: effective-dated tax treatments, policy diffs, and filing dictionaries.",
+  "version": "0.2.0",
+  "description": "Open-Tax jurisdiction packs with a loader, a date lookup and a validator: effective-dated tax treatments, policy diffs, and filing dictionaries.",
   "license": "MPL-2.0",
   "private": false,
   "type": "module",
@@ -23,6 +23,17 @@
         "default": "./dist/index.cjs"
       }
     },
+    "./resolve": {
+      "import": {
+        "types": "./dist/resolve.d.ts",
+        "default": "./dist/resolve.js"
+      },
+      "require": {
+        "types": "./dist/resolve.d.cts",
+        "default": "./dist/resolve.cjs"
+      }
+    },
+    "./packs/*": "./packs/*",
     "./schemas/regime.schema.json": "./schemas/regime.schema.json",
     "./schemas/policy-diff.schema.json": "./schemas/policy-diff.schema.json",
     "./schemas/dictionary-entry.schema.json": "./schemas/dictionary-entry.schema.json"
@@ -32,7 +43,9 @@
   },
   "files": [
     "dist",
+    "packs",
     "schemas",
+    "CHANGELOG.md",
     "LICENSE",
     "NOTICE",
     "README.md"
@@ -56,10 +69,10 @@
     "open-tax"
   ],
   "scripts": {
-    "build": "node scripts/clean-dist.mjs && tsup && node scripts/copy-schemas.mjs && node scripts/prepare-cli.mjs",
+    "build": "node scripts/clean-dist.mjs && tsup && node scripts/copy-data.mjs && node scripts/prepare-cli.mjs",
     "typecheck": "tsc --noEmit",
     "test": "node --import tsx --test test/*.test.ts",
-    "validate": "node --import tsx src/cli.ts",
+    "validate": "node --import tsx src/cli.ts validate",
     "prepack": "npm run build"
   },
   "dependencies": {

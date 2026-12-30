@@ -17,6 +17,11 @@ export const SEMANTIC_CODES = [
   "final",
 ] as const;
 
+/** Format versions this release reads. A newer one needs a newer open-tax. */
+export const SCHEMA_VERSIONS = ["1.0.0", "1.1.0"] as const;
+
+export type SchemaVersion = (typeof SCHEMA_VERSIONS)[number];
+
 export type SemanticCode = (typeof SEMANTIC_CODES)[number];
 
 export type VerificationStatus =
@@ -126,7 +131,29 @@ export interface TreatmentParameter {
   name: string;
   value?: string;
   unit?: string;
+  effective_from?: string;
+  /** Inclusive last day. */
+  effective_to?: string;
+  legal_citations?: Citation[];
   notes?: string;
+}
+
+export type Chargeability =
+  | "charged"
+  | "zero_rated"
+  | "exempt"
+  | "out_of_scope"
+  | "not_collected"
+  | "withheld"
+  | "final_withheld"
+  | "reverse_charged";
+
+export type InputCredit = "creditable" | "not_creditable" | "not_applicable" | "see_citation";
+
+export interface Collection {
+  method?: "invoice" | "withholding" | "import" | "self_assessment" | "not_collected" | "none";
+  interim?: boolean;
+  reconciled_annually?: boolean;
 }
 
 export interface Treatment {
@@ -136,45 +163,36 @@ export interface Treatment {
   local_code?: string;
   semantic_code: SemanticCode;
   authority_codes?: string[];
-  chargeability?:
-    | "charged"
-    | "zero_rated"
-    | "exempt"
-    | "out_of_scope"
-    | "not_collected"
-    | "withheld"
-    | "final_withheld"
-    | "reverse_charged";
-  input_credit?: "creditable" | "not_creditable" | "not_applicable" | "see_citation";
-  collection?: {
-    method?:
-      | "invoice"
-      | "withholding"
-      | "import"
-      | "self_assessment"
-      | "not_collected"
-      | "none";
-    interim?: boolean;
-    reconciled_annually?: boolean;
-  };
+  chargeability?: Chargeability;
+  input_credit?: InputCredit;
+  collection?: Collection;
   parameters?: TreatmentParameter[];
   rates: RateVersion[];
   verification?: Verification;
   notes?: string;
 }
 
+export type TaxKind =
+  | "vat"
+  | "sales"
+  | "excise"
+  | "income"
+  | "withholding"
+  | "customs"
+  | "other";
+
 export interface Tax {
   id: string;
   name: string;
   local_name?: string;
-  kind: "vat" | "sales" | "excise" | "income" | "withholding" | "customs" | "other";
+  kind: TaxKind;
   treatments: Treatment[];
   notes?: string;
 }
 
 export interface Regime {
   $schema?: string;
-  schema_version: "1.0.0" | "1.1.0";
+  schema_version: SchemaVersion;
   pack_id: string;
   jurisdiction: {
     code: string;
@@ -248,7 +266,7 @@ export interface PolicyChange {
 
 export interface PolicyDiff {
   $schema?: string;
-  schema_version: "1.0.0" | "1.1.0";
+  schema_version: SchemaVersion;
   id: string;
   jurisdiction: string;
   pack_id?: string;
@@ -286,7 +304,7 @@ export interface DictionaryEntry {
 
 export interface Dictionary {
   $schema?: string;
-  schema_version: "1.0.0" | "1.1.0";
+  schema_version: SchemaVersion;
   dictionary_id: string;
   jurisdiction: string;
   pack_id?: string;
@@ -298,9 +316,17 @@ export interface Dictionary {
   entries: DictionaryEntry[];
 }
 
+export type IssueLevel = "error" | "warning" | "info";
+
 export interface ValidationIssue {
-  level: "error" | "warning";
+  /** Only an error makes the file invalid. info reports something declared on purpose. */
+  level: IssueLevel;
+  /** Where the problem is, with ids in place of array positions. */
   path: string;
+  /** The same place as a JSON Pointer, when it differs from path. */
+  pointer?: string;
+  /** Set by the command-line tool: the file that holds the problem. */
+  file?: string;
   message: string;
 }
 
@@ -327,20 +353,82 @@ export interface ResolveQuery {
 export interface ResolvedRate {
   taxId: string;
   taxName: string;
+  taxKind: TaxKind;
   treatmentId: string;
   treatmentName: string;
   localName?: string;
   localCode?: string;
   semanticCode: SemanticCode;
+  /** When to choose this treatment, from semantic_mappings. */
+  rule?: string;
   versionId: string;
   effectiveFrom: string;
   effectiveTo?: string;
+  /** in_force_by: the rate was in force on effectiveFrom and may have started earlier. */
   effectiveFromBound: "exact" | "in_force_by";
   rate: Rate;
+  /** Currency of the regime. rate.currency is set when the rate itself is an amount. */
+  currency: string;
+  /** Thresholds, caps and allowances in force on the date. */
+  parameters?: TreatmentParameter[];
   legalCitations: Citation[];
-  chargeability?: Treatment["chargeability"];
-  inputCredit?: Treatment["input_credit"];
+  /** Legal status of the cited laws. Absent when the pack does not record it. */
+  instruments?: Instrument[];
+  /** Verification of the version, or of the treatment when the version has none. */
+  verification?: Verification;
+  chargeability?: Chargeability;
+  inputCredit?: InputCredit;
+  collection?: Collection;
+  authorityCodes?: string[];
   notes?: string;
+}
+
+export type NoMatchReason = "before_first_version" | "between_versions" | "after_last_version";
+
+export interface UnmatchedTreatment {
+  taxId: string;
+  treatmentId: string;
+  reason: NoMatchReason;
+  versions: Array<{
+    versionId: string;
+    effectiveFrom: string;
+    effectiveTo?: string;
+    effectiveFromBound: "exact" | "in_force_by";
+  }>;
+}
+
+export interface NoMatchExplanation {
+  message: string;
+  /** Empty when no treatment fits all filters at once, whatever the date. */
+  treatments: UnmatchedTreatment[];
+}
+
+export interface TreatmentListQuery {
+  /** Adds the versions in force on this date. */
+  date?: string;
+  taxId?: string;
+  semanticCode?: SemanticCode;
+}
+
+export interface TreatmentSummary {
+  taxId: string;
+  taxName: string;
+  treatmentId: string;
+  treatmentName: string;
+  localName?: string;
+  semanticCode: SemanticCode;
+  rule?: string;
+  /** With a date: the version in force, absent when there is none. */
+  versionId?: string;
+  rate?: Rate;
+}
+
+export interface PackSummary {
+  id: string;
+  name: string;
+  currency: string;
+  /** Folder that holds regime.json, diffs/ and dictionaries/. */
+  path: string;
 }
 
 export interface PolicyDiffFilter {
@@ -351,6 +439,7 @@ export interface PolicyDiffFilter {
   semanticCodes?: readonly SemanticCode[];
   authorityCodes?: readonly string[];
   taxIds?: readonly string[];
+  treatmentIds?: readonly string[];
 }
 
 export interface RegimeChange {
@@ -359,6 +448,7 @@ export interface RegimeChange {
   treatmentId?: string;
   semanticCode?: SemanticCode;
   versionId?: string;
+  instrumentId?: string;
   changeType: "added" | "removed" | "modified";
   path: string;
 }

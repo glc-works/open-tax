@@ -4,11 +4,20 @@
 // file, You can obtain one at https://mozilla.org/MPL/2.0/.
 
 import { Ajv2020, type ErrorObject, type ValidateFunction } from "ajv/dist/2020.js";
-import { parseIsoDate } from "./dates.js";
+import { parseIsoDate, rangesOverlap } from "./dates.js";
+import {
+  checkInstruments,
+  checkPlaceholders,
+  checkTreatment,
+  checkTreatmentNames,
+} from "./integrity.js";
+import { issue, nameIssues } from "./issues.js";
 import { readSchemaDocument, type SchemaName } from "./schema-path.js";
+import { didYouMean } from "./suggest.js";
+import { SCHEMA_VERSIONS } from "./types.js";
 import type {
   Dictionary,
-  Instrument,
+  DictionaryEntry,
   PolicyDiff,
   Regime,
   Treatment,
@@ -18,12 +27,14 @@ import type {
   Verification,
 } from "./types.js";
 
+export { checkDictionaryAgainstPack, checkPolicyDiffAgainstPack } from "./pack-files.js";
+
 const validators = new Map<SchemaName, ValidateFunction>();
 
 function compile(name: SchemaName): ValidateFunction {
   const cached = validators.get(name);
   if (cached) return cached;
-  const ajv = new Ajv2020({ allErrors: true, strict: true });
+  const ajv = new Ajv2020({ allErrors: true, strict: true, verbose: true });
   ajv.addFormat("date", {
     type: "string",
     validate: (value: string) => parseIsoDate(value) !== undefined,
@@ -44,33 +55,94 @@ function compile(name: SchemaName): ValidateFunction {
   return validate;
 }
 
-function issue(level: ValidationIssue["level"], path: string, message: string): ValidationIssue {
-  return { level, path, message };
-}
-
 function formatAjvPath(error: ErrorObject): string {
   const base = error.instancePath || "";
   const missing =
-    error.keyword === "required" &&
-    error.params &&
-    typeof error.params === "object" &&
-    "missingProperty" in error.params
+    error.keyword === "required" && "missingProperty" in error.params
       ? String(error.params.missingProperty)
       : "";
   const joined = missing ? `${base}/${missing}` : base;
   return joined.length > 0 ? joined : "/";
 }
 
+function shown(value: unknown): string {
+  const text = JSON.stringify(value) ?? String(value);
+  return text.length > 80 ? `${text.slice(0, 77)}...` : text;
+}
+
+/** Ajv's own text leaves out the offending property, the allowed values and the value found. */
+function schemaMessage(error: ErrorObject): string {
+  const params = error.params as Record<string, unknown>;
+  const got = ` Got ${shown(error.data)}.`;
+  switch (error.keyword) {
+    case "additionalProperties": {
+      const name = String(params.additionalProperty);
+      const known = Object.keys(
+        (error.parentSchema as { properties?: object } | undefined)?.properties ?? {},
+      );
+      return `Unknown property "${name}".${didYouMean(name, known)}`;
+    }
+    case "required":
+      return `Required property "${String(params.missingProperty)}" is missing.`;
+    case "enum":
+      return `Must be one of: ${(params.allowedValues as unknown[]).join(", ")}.${got}`;
+    case "format":
+      return params.format === "date"
+        ? `Must be a real calendar date, YYYY-MM-DD.${got}`
+        : `Must be an http or https URL.${got}`;
+    case "pattern":
+      return `Must match ${String(params.pattern)}.${got}`;
+    case "type":
+      return `Must be ${String(params.type)}.${got}`;
+    default:
+      return `${error.message ?? "Schema validation failed"}.`;
+  }
+}
+
+/** A file from a later format fails on many fields. Say the one thing that helps instead. */
+function newerVersionIssue(data: unknown): ValidationIssue | undefined {
+  const version = (data as { schema_version?: unknown } | null)?.schema_version;
+  const parts = typeof version === "string" ? /^(\d+)\.(\d+)\.(\d+)$/.exec(version) : null;
+  const latest = SCHEMA_VERSIONS[SCHEMA_VERSIONS.length - 1]?.split(".").map(Number) ?? [];
+  if (!parts) return undefined;
+  for (let index = 0; index < 3; index += 1) {
+    const step = Number(parts[index + 1]) - (latest[index] ?? 0);
+    if (step < 0) return undefined;
+    if (step > 0) {
+      return issue(
+        "error",
+        "/schema_version",
+        `This file uses format ${version}. This open-tax reads ${SCHEMA_VERSIONS.join(" and ")}. Install a newer open-tax.`,
+      );
+    }
+  }
+  return undefined;
+}
+
 function schemaIssues(name: SchemaName, data: unknown): ValidationIssue[] {
+  const newer = newerVersionIssue(data);
+  if (newer) return [newer];
   const validate = compile(name);
   if (validate(data)) return [];
   return (validate.errors ?? []).map((error) =>
-    issue("error", formatAjvPath(error), error.message ?? "schema validation failed"),
+    issue("error", formatAjvPath(error), schemaMessage(error)),
   );
 }
 
-function result(issues: ValidationIssue[]): ValidationResult {
-  return { valid: issues.every((item) => item.level !== "error"), issues };
+const NEW_FIELDS = /"(instruments|instrument_id|bracket_method)":/;
+
+function result(data: unknown, found: ValidationIssue[]): ValidationResult {
+  const issues = [...found];
+  if ((data as { schema_version?: unknown } | null)?.schema_version === "1.0.0") {
+    const field = NEW_FIELDS.exec(JSON.stringify(data))?.[1];
+    if (field) {
+      issues.push(issue("warning", "/schema_version", `${field} came with format 1.1.0. Set schema_version to 1.1.0.`));
+    }
+  }
+  return {
+    valid: issues.every((item) => item.level !== "error"),
+    issues: nameIssues(data, issues),
+  };
 }
 
 function verificationOf(versionStatus: Verification | undefined, treatment?: Treatment): Verification | undefined {
@@ -100,102 +172,6 @@ function requireVerifiedCitation(
   }
 }
 
-function checkInstruments(regime: Regime): ValidationIssue[] {
-  const issues: ValidationIssue[] = [];
-  const byId = new Map<string, Instrument>();
-  const instruments = regime.instruments ?? [];
-  instruments.forEach((instrument, index) => {
-    if (byId.has(instrument.id)) {
-      issues.push(issue("error", `/instruments/${index}/id`, `Duplicate instrument id ${instrument.id}.`));
-    }
-    byId.set(instrument.id, instrument);
-  });
-
-  instruments.forEach((instrument, index) => {
-    const path = `/instruments/${index}`;
-    const fail = (message: string): void => {
-      issues.push(issue("error", path, `${instrument.id}: ${message}`));
-    };
-    const revocations = instrument.revoked_by ?? [];
-    for (const change of [...(instrument.amended_by ?? []), ...revocations]) {
-      if (change.instrument_id === undefined) continue;
-      if (change.instrument_id === instrument.id) fail("an instrument cannot amend or revoke itself.");
-      else if (!byId.has(change.instrument_id)) fail(`unknown instrument ${change.instrument_id}.`);
-    }
-
-    const whole = revocations.some((change) => change.scope === "whole");
-    const ended = instrument.in_force_to !== undefined && instrument.in_force_to < instrument.status_as_of;
-    if (whole !== (instrument.status === "revoked")) {
-      fail("status revoked and a revoked_by entry with scope whole go together.");
-    }
-    if (instrument.status === "partly_revoked" && revocations.length === 0) {
-      fail("status partly_revoked needs a revoked_by entry with scope part.");
-    }
-    if (instrument.status === "amended" && !instrument.amended_by) {
-      fail("status amended needs amended_by.");
-    }
-    if (instrument.status === "in_force" && (instrument.amended_by || revocations.length > 0)) {
-      fail("status in_force cannot carry amended_by or revoked_by.");
-    }
-    if ((instrument.status === "revoked" || instrument.status === "lapsed") !== ended) {
-      fail("status revoked or lapsed needs an in_force_to before status_as_of, and no other status may have one.");
-    }
-    if (
-      instrument.in_force_from !== undefined &&
-      instrument.in_force_to !== undefined &&
-      instrument.in_force_to < instrument.in_force_from
-    ) {
-      fail("in_force_to is earlier than in_force_from.");
-    }
-    if (
-      (instrument.verification.status === "verified" ||
-        instrument.verification.status === "verified_starter") &&
-      !instrument.source_url
-    ) {
-      fail("a verified status needs source_url.");
-    }
-  });
-
-  regime.taxes.forEach((tax, taxIndex) => {
-    tax.treatments.forEach((treatment, treatmentIndex) => {
-      treatment.rates.forEach((version, versionIndex) => {
-        const path = `/taxes/${taxIndex}/treatments/${treatmentIndex}/rates/${versionIndex}`;
-        const cited: Instrument[] = [];
-        version.legal_citations.forEach((citation, citationIndex) => {
-          if (citation.instrument_id === undefined) return;
-          const instrument = byId.get(citation.instrument_id);
-          if (instrument) {
-            cited.push(instrument);
-          } else {
-            issues.push(
-              issue(
-                "error",
-                `${path}/legal_citations/${citationIndex}/instrument_id`,
-                `Unknown instrument ${citation.instrument_id}.`,
-              ),
-            );
-          }
-        });
-        const outlived = cited.every(
-          (instrument) =>
-            instrument.in_force_to !== undefined &&
-            (version.effective_to === undefined || version.effective_to > instrument.in_force_to),
-        );
-        if (cited.length > 0 && outlived) {
-          issues.push(
-            issue(
-              "warning",
-              path,
-              `Rate version ${version.id} runs past the last day of every instrument it cites. Close it or cite the successor.`,
-            ),
-          );
-        }
-      });
-    });
-  });
-  return issues;
-}
-
 export function checkPackIntegrity(regime: Regime, options: ValidateOptions = {}): ValidationIssue[] {
   const issues: ValidationIssue[] = [];
   if (options.expectedPackId && regime.pack_id !== options.expectedPackId) {
@@ -218,6 +194,13 @@ export function checkPackIntegrity(regime: Regime, options: ValidateOptions = {}
     );
   }
 
+  if (regime.pack_id !== "xx") {
+    if (regime.currency === "XXX") {
+      issues.push(issue("error", "/currency", "XXX is the template's placeholder, not a currency."));
+    }
+    issues.push(...checkPlaceholders(regime));
+  }
+
   const taxIds = new Set<string>();
   const treatmentById = new Map<string, { taxId: string; treatment: Treatment; path: string }>();
   const versionIds = new Set<string>();
@@ -228,6 +211,7 @@ export function checkPackIntegrity(regime: Regime, options: ValidateOptions = {}
       issues.push(issue("error", `${taxPath}/id`, `Duplicate tax id ${tax.id}.`));
     }
     taxIds.add(tax.id);
+    issues.push(...checkTreatmentNames(tax, taxPath));
 
     tax.treatments.forEach((treatment, treatmentIndex) => {
       const treatmentPath = `${taxPath}/treatments/${treatmentIndex}`;
@@ -235,6 +219,8 @@ export function checkPackIntegrity(regime: Regime, options: ValidateOptions = {}
         issues.push(issue("error", `${treatmentPath}/id`, `Duplicate treatment id ${treatment.id}.`));
       }
       treatmentById.set(treatment.id, { taxId: tax.id, treatment, path: treatmentPath });
+
+      issues.push(...checkTreatment(treatment, treatmentPath, regime.schema_version));
 
       const versionsById = new Map(treatment.rates.map((version) => [version.id, version]));
       const openEnded = treatment.rates.filter((version) => version.effective_to === undefined);
@@ -278,7 +264,7 @@ export function checkPackIntegrity(regime: Regime, options: ValidateOptions = {}
         if (version.effective_from_bound === "in_force_by") {
           issues.push(
             issue(
-              "warning",
+              "info",
               `${versionPath}/effective_from_bound`,
               "effective_from is an in-force bound. The legal commencement may be earlier than this date.",
             ),
@@ -369,11 +355,6 @@ export function checkPackIntegrity(regime: Regime, options: ValidateOptions = {}
             issue("error", `${versionPath}/rate`, "A specific rate needs value and currency."),
           );
         }
-        if (version.rate.kind === "none" && version.rate.value !== undefined && version.rate.value !== "0") {
-          issues.push(
-            issue("error", `${versionPath}/rate/value`, "A none rate cannot carry a positive value."),
-          );
-        }
       });
 
       ranges.sort((left, right) => left.from - right.from);
@@ -434,23 +415,38 @@ export function checkPackIntegrity(regime: Regime, options: ValidateOptions = {}
   }
 
   issues.push(...checkInstruments(regime));
-  return issues;
+  return nameIssues(regime, issues);
 }
 
 export function validatePack(data: unknown, options: ValidateOptions = {}): ValidationResult {
   const schema = schemaIssues("regime", data);
   if (schema.some((item) => item.level === "error") || options.integrity === false) {
-    return result(schema);
+    return result(data, schema);
   }
   const integrity = checkPackIntegrity(data as Regime, options);
-  return result([...schema, ...integrity]);
+  return result(data, [...schema, ...integrity]);
+}
+
+/** Validate and return the data typed as a regime. Throws with every error in the message. */
+export function parsePack(data: unknown, options: ValidateOptions = {}): Regime {
+  const checked = validatePack(data, options);
+  if (!checked.valid) {
+    const errors = checked.issues.filter((item) => item.level === "error");
+    throw new Error(errors.map((item) => `${item.path}: ${item.message}`).join("\n"));
+  }
+  return data as Regime;
 }
 
 export function validatePolicyDiff(data: unknown): ValidationResult {
   const issues = schemaIssues("policyDiff", data);
-  if (issues.some((item) => item.level === "error")) return result(issues);
+  if (issues.some((item) => item.level === "error")) return result(data, issues);
   const diff = data as PolicyDiff;
+  const changeIds = new Set<string>();
   diff.changes.forEach((change, index) => {
+    if (changeIds.has(change.id)) {
+      issues.push(issue("error", `/changes/${index}/id`, `Duplicate change id ${change.id}.`));
+    }
+    changeIds.add(change.id);
     if (!change.effective_to) return;
     const from = parseIsoDate(change.effective_from);
     const to = parseIsoDate(change.effective_to);
@@ -464,12 +460,12 @@ export function validatePolicyDiff(data: unknown): ValidationResult {
       );
     }
   });
-  return result(issues);
+  return result(data, issues);
 }
 
 export function validateDictionary(data: unknown): ValidationResult {
   const issues = schemaIssues("dictionaryEntry", data);
-  if (issues.some((item) => item.level === "error")) return result(issues);
+  if (issues.some((item) => item.level === "error")) return result(data, issues);
   const dictionary = data as Dictionary;
   if (
     (dictionary.verification?.status === "verified" ||
@@ -478,7 +474,23 @@ export function validateDictionary(data: unknown): ValidationResult {
   ) {
     issues.push(issue("error", "/entries", "A verified dictionary needs at least one entry."));
   }
+  const byCode = new Map<string, DictionaryEntry[]>();
   dictionary.entries.forEach((entry, index) => {
+    const same = byCode.get(entry.code) ?? [];
+    const overlaps = same.some((other) =>
+      rangesOverlap(
+        other.effective_from ?? "0001-01-01",
+        other.effective_to,
+        entry.effective_from ?? "0001-01-01",
+        entry.effective_to,
+      ),
+    );
+    if (overlaps) {
+      issues.push(
+        issue("error", `/entries/${index}/code`, `Code ${entry.code} appears twice for the same dates.`),
+      );
+    }
+    byCode.set(entry.code, [...same, entry]);
     const status = entry.verification ?? dictionary.verification;
     requireVerifiedCitation(issues, `/entries/${index}/legal_citations`, status, entry.legal_citations);
     if (entry.effective_from && entry.effective_to) {
@@ -489,116 +501,5 @@ export function validateDictionary(data: unknown): ValidationResult {
       }
     }
   });
-  return result(issues);
-}
-
-export function checkPolicyDiffAgainstPack(diff: PolicyDiff, regime: Regime): ValidationIssue[] {
-  const issues: ValidationIssue[] = [];
-  if (diff.jurisdiction !== regime.jurisdiction.code) {
-    issues.push(
-      issue(
-        "error",
-        "/jurisdiction",
-        `Diff jurisdiction ${diff.jurisdiction} does not match pack ${regime.jurisdiction.code}.`,
-      ),
-    );
-  }
-  if (diff.pack_id && diff.pack_id !== regime.pack_id) {
-    issues.push(
-      issue("error", "/pack_id", `Diff pack_id ${diff.pack_id} does not match ${regime.pack_id}.`),
-    );
-  }
-  const taxIds = new Set(regime.taxes.map((tax) => tax.id));
-  const treatmentIds = new Set(
-    regime.taxes.flatMap((tax) => tax.treatments.map((treatment) => treatment.id)),
-  );
-  diff.changes.forEach((change, index) => {
-    for (const taxId of change.affected.tax_ids ?? []) {
-      if (!taxIds.has(taxId)) {
-        issues.push(
-          issue("error", `/changes/${index}/affected/tax_ids`, `Unknown tax ${taxId}.`),
-        );
-      }
-    }
-    for (const treatmentId of change.affected.treatment_ids ?? []) {
-      if (!treatmentIds.has(treatmentId)) {
-        issues.push(
-          issue(
-            "error",
-            `/changes/${index}/affected/treatment_ids`,
-            `Unknown treatment ${treatmentId}.`,
-          ),
-        );
-      }
-    }
-  });
-  return issues;
-}
-
-export function checkDictionaryAgainstPack(dictionary: Dictionary, regime: Regime): ValidationIssue[] {
-  const issues: ValidationIssue[] = [];
-  if (dictionary.jurisdiction !== regime.jurisdiction.code) {
-    issues.push(
-      issue(
-        "error",
-        "/jurisdiction",
-        `Dictionary jurisdiction ${dictionary.jurisdiction} does not match pack ${regime.jurisdiction.code}.`,
-      ),
-    );
-  }
-  if (dictionary.pack_id && dictionary.pack_id !== regime.pack_id) {
-    issues.push(
-      issue(
-        "error",
-        "/pack_id",
-        `Dictionary pack_id ${dictionary.pack_id} does not match ${regime.pack_id}.`,
-      ),
-    );
-  }
-  const treatments = new Map(
-    regime.taxes.flatMap((tax) =>
-      tax.treatments.map((treatment) => [treatment.id, { taxId: tax.id, treatment }] as const),
-    ),
-  );
-  const taxIds = new Set(regime.taxes.map((tax) => tax.id));
-  dictionary.entries.forEach((entry, index) => {
-    const target = entry.maps_to;
-    if (!target) return;
-    if (target.tax_id && !taxIds.has(target.tax_id)) {
-      issues.push(
-        issue("error", `/entries/${index}/maps_to/tax_id`, `Unknown tax ${target.tax_id}.`),
-      );
-    }
-    if (!target.treatment_id) return;
-    const found = treatments.get(target.treatment_id);
-    if (!found) {
-      issues.push(
-        issue(
-          "error",
-          `/entries/${index}/maps_to/treatment_id`,
-          `Unknown treatment ${target.treatment_id}.`,
-        ),
-      );
-      return;
-    }
-    if (target.tax_id && found.taxId !== target.tax_id) {
-      issues.push(
-        issue(
-          "error",
-          `/entries/${index}/maps_to/treatment_id`,
-          `Treatment ${target.treatment_id} belongs to tax ${found.taxId}, not ${target.tax_id}.`,
-        ),
-      );
-    }
-    if (target.semantic_code && found.treatment.semantic_code !== target.semantic_code) {
-      issues.push(
-        issue(
-          "error",
-          `/entries/${index}/maps_to/semantic_code`,
-          `Treatment ${target.treatment_id} is ${found.treatment.semantic_code}, not ${target.semantic_code}.`,
-        ),
-      );
-    }
-  });
-  return issues;
+  return result(data, issues);
 }

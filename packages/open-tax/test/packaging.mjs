@@ -1,89 +1,140 @@
+// Checks the package as users get it: run `npm run build` first. Packs the
+// tarball, unpacks it into an empty project, and uses it from there.
 import { spawnSync } from "node:child_process";
-import { mkdtempSync, readFileSync, rmSync, statSync, symlinkSync } from "node:fs";
+import {
+  existsSync,
+  mkdirSync,
+  mkdtempSync,
+  readdirSync,
+  readFileSync,
+  realpathSync,
+  rmSync,
+  statSync,
+  symlinkSync,
+  writeFileSync,
+} from "node:fs";
 import { createRequire } from "node:module";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { diffPolicyChanges, getSchemas, resolveTaxAtDate, validatePack } from "../dist/index.js";
 
-const require = createRequire(import.meta.url);
-const cjs = require("../dist/index.cjs");
-
-for (const name of ["validatePack", "resolveTaxAtDate", "diffPolicyChanges", "getSchemas"]) {
-  if (typeof cjs[name] !== "function") {
-    throw new Error(`CJS build is missing ${name}.`);
-  }
-}
-
-const schemas = getSchemas();
-for (const name of ["regime", "policyDiff", "dictionaryEntry"]) {
-  if (!schemas[name] || typeof schemas[name] !== "object") {
-    throw new Error(`Schema bundle is missing ${name}.`);
-  }
-}
-
-if (validatePack === cjs.validatePack) {
-  throw new Error("ESM and CJS exports should be separate module instances.");
-}
-
-void resolveTaxAtDate;
-void diffPolicyChanges;
-
-const here = dirname(fileURLToPath(import.meta.url));
-const packageRoot = join(here, "..");
-const repoRoot = join(here, "../../..");
+const packageRoot = join(dirname(fileURLToPath(import.meta.url)), "..");
+const repoRoot = join(packageRoot, "../..");
 const packageJson = JSON.parse(readFileSync(join(packageRoot, "package.json"), "utf8"));
-if (packageJson.bin?.["open-tax"] !== "dist/cli.js") {
-  throw new Error(`bin.open-tax should be dist/cli.js, got ${packageJson.bin?.["open-tax"]}.`);
+
+function check(condition, message) {
+  if (!condition) throw new Error(message);
 }
 
-const cli = join(packageRoot, "dist/cli.js");
-function firstLine(name) {
-  return readFileSync(join(packageRoot, "dist", name), "utf8").split("\n", 1)[0];
-}
-if (firstLine("cli.js") !== "#!/usr/bin/env node") {
-  throw new Error(`dist/cli.js is missing the node shebang (got ${JSON.stringify(firstLine("cli.js"))}).`);
-}
-for (const name of ["index.js", "index.cjs", "index.d.ts", "index.d.cts"]) {
-  if (firstLine(name).startsWith("#!")) {
-    throw new Error(`dist/${name} should not start with a shebang.`);
-  }
-}
-if ((statSync(cli).mode & 0o111) === 0) {
-  throw new Error("dist/cli.js is not executable.");
+function run(command, args, cwd) {
+  const done = spawnSync(command, args, { cwd, encoding: "utf8", maxBuffer: 64 * 1024 * 1024 });
+  check(done.status === 0, `${command} ${args.join(" ")} failed.\n${done.stdout}\n${done.stderr}`);
+  return done.stdout;
 }
 
-const help = spawnSync(process.execPath, [cli, "--help"], { encoding: "utf8" });
-if (help.status !== 0 || !help.stdout.includes("open-tax validate [path]")) {
-  throw new Error(`node dist/cli.js --help failed.\n${help.stdout}\n${help.stderr}`);
-}
+check(packageJson.bin?.["open-tax"] === "dist/cli.js", "bin.open-tax should be dist/cli.js.");
 
-const validated = spawnSync(process.execPath, [cli, "validate", "."], {
-  encoding: "utf8",
-  cwd: repoRoot,
-});
-if (validated.status !== 0 || !validated.stdout.includes("0 error(s)")) {
-  throw new Error(`node dist/cli.js validate . failed.\n${validated.stdout}\n${validated.stderr}`);
-}
-
-const linkDir = mkdtempSync(join(tmpdir(), "open-tax-dist-"));
-const link = join(linkDir, "open-tax");
-symlinkSync(cli, link);
+const project = realpathSync(mkdtempSync(join(tmpdir(), "open-tax-package-")));
 try {
-  const direct = spawnSync(link, ["--version"], { encoding: "utf8" });
-  if (direct.status !== 0 || direct.stdout.trim() !== packageJson.version) {
-    throw new Error(
-      `symlink open-tax --version failed.\nstatus ${direct.status}\n${direct.stdout}\n${direct.stderr}`,
-    );
+  // The build has already run, so prepack is skipped.
+  run("npm", ["pack", "--ignore-scripts", "--pack-destination", project], packageRoot);
+  const tarball = `open-tax-${packageJson.version}.tgz`;
+  check(existsSync(join(project, tarball)), `npm pack did not write ${tarball}.`);
+  run("tar", ["-xzf", tarball], project);
+
+  const modules = join(project, "node_modules");
+  const installed = join(modules, "open-tax");
+  mkdirSync(modules);
+  run("mv", ["package", installed], project);
+  // The one runtime dependency comes from this checkout, so the test needs no network.
+  const ajv = dirname(createRequire(join(packageRoot, "package.json")).resolve("ajv/package.json"));
+  symlinkSync(ajv, join(modules, "ajv"));
+
+  for (const file of ["README.md", "CHANGELOG.md", "LICENSE", "NOTICE"]) {
+    check(existsSync(join(installed, file)), `The package has no ${file}.`);
   }
-  const viaNode = spawnSync(process.execPath, [link, "--version"], { encoding: "utf8" });
-  if (viaNode.status !== 0 || viaNode.stdout.trim() !== packageJson.version) {
-    throw new Error(
-      `node <symlink> --version failed.\nstatus ${viaNode.status}\n${viaNode.stdout}\n${viaNode.stderr}`,
-    );
+
+  // Every pack of the repository is in the package, file for file, except the template.
+  const files = (dir) =>
+    readdirSync(dir, { recursive: true }).map(String).filter((name) => statSync(join(dir, name)).isFile()).sort();
+  const packs = readdirSync(join(repoRoot, "packs")).filter((id) => !id.startsWith("_")).sort();
+  check(!existsSync(join(installed, "packs/_template")), "The package should not hold packs/_template.");
+  for (const id of packs) {
+    const wanted = files(join(repoRoot, "packs", id));
+    const found = existsSync(join(installed, "packs", id)) ? files(join(installed, "packs", id)) : [];
+    const missing = wanted.filter((name) => !found.includes(name));
+    check(missing.length === 0, `The package lacks packs/${id}: ${missing.join(", ")}`);
   }
+
+  const firstLine = (name) => readFileSync(join(installed, "dist", name), "utf8").split("\n", 1)[0];
+  check(firstLine("cli.js") === "#!/usr/bin/env node", "dist/cli.js is missing the node shebang.");
+  for (const name of ["index.js", "index.cjs", "index.d.ts", "index.d.cts", "resolve.js", "resolve.cjs"]) {
+    check(!firstLine(name).startsWith("#!"), `dist/${name} should not start with a shebang.`);
+  }
+  for (const name of ["resolve.js", "resolve.cjs"]) {
+    const source = readFileSync(join(installed, "dist", name), "utf8");
+    check(!/["'](node:)?(fs|path|url)["']/.test(source), `dist/${name} should not need file access.`);
+  }
+
+  // The same calls through import and require.
+  const body = `
+    const same = (left, right, what) => {
+      if (JSON.stringify(left) !== JSON.stringify(right)) throw new Error(what + ": " + JSON.stringify(left));
+    };
+    same(tax.listPacks().map((pack) => pack.id), ${JSON.stringify(packs)}, "listPacks");
+    for (const { id } of tax.listPacks()) {
+      const checked = tax.validatePack(tax.loadPack(id), { expectedPackId: id });
+      same(checked.issues.filter((issue) => issue.level === "error"), [], "validatePack " + id);
+    }
+    const query = { date: "2025-06-01", treatmentId: "ppn-standard" };
+    const [row] = tax.resolveTaxAtDate(tax.loadPack("id"), query);
+    same(row.rate.value, "0.11", "resolveTaxAtDate");
+    same(pure.resolveTaxAtDate(data, query)[0].versionId, row.versionId, "open-tax/resolve");
+    same(Object.keys(tax.getSchemas()), ["regime", "policyDiff", "dictionaryEntry"], "getSchemas");
+    if (tax.loadPolicyDiffs("id").length === 0) throw new Error("loadPolicyDiffs");
+    if (tax.loadDictionaries("id").length === 0) throw new Error("loadDictionaries");
+  `;
+  writeFileSync(
+    join(project, "use.mjs"),
+    `import * as tax from "open-tax";
+    import * as pure from "open-tax/resolve";
+    import { createRequire } from "node:module";
+    const data = createRequire(import.meta.url)("open-tax/packs/id/regime.json");
+    ${body}`,
+  );
+  writeFileSync(
+    join(project, "use.cjs"),
+    `const tax = require("open-tax");
+    const pure = require("open-tax/resolve");
+    const data = require("open-tax/packs/id/regime.json");
+    require("open-tax/schemas/regime.schema.json");
+    ${body}`,
+  );
+  run(process.execPath, ["use.mjs"], project);
+  run(process.execPath, ["use.cjs"], project);
+
+  // The command, through a symlink as npm installs it, outside any checkout.
+  const cli = join(installed, "dist/cli.js");
+  const bin = join(modules, ".bin");
+  mkdirSync(bin);
+  symlinkSync(cli, join(bin, "open-tax"));
+  check((statSync(cli).mode & 0o111) !== 0, "dist/cli.js is not executable.");
+  const command = join(bin, "open-tax");
+  check(run(command, ["--version"], project).trim() === packageJson.version, "open-tax --version is wrong.");
+  check(run(command, ["--help"], project).includes("open-tax validate [path]"), "open-tax --help is wrong.");
+  const rows = JSON.parse(
+    run(command, ["resolve", "id", "--date", "2025-06-01", "--treatment", "ppn-standard"], project),
+  );
+  check(rows[0]?.rate.value === "0.11", "open-tax resolve id is wrong.");
+  check(run(command, ["list", "sg"], project).includes("sg-gst-standard"), "open-tax list sg is wrong.");
+  check(run(command, ["validate", "id"], project).includes("0 error(s)"), "open-tax validate id failed.");
+  check(run(command, ["validate", repoRoot], project).includes("0 error(s)"), "open-tax validate failed.");
+
+  // From the package folder, validate must reach the checkout and not the copies made by the build.
+  const report = JSON.parse(run(process.execPath, ["dist/cli.js", "validate", "--json"], packageRoot));
+  check(report.packs > packs.length, "validate read the built copy of the packs instead of the checkout.");
 } finally {
-  rmSync(linkDir, { recursive: true, force: true });
+  rmSync(project, { recursive: true, force: true });
 }
 
 console.log("packaging ok");

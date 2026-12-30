@@ -4,7 +4,7 @@ import { defineConfig } from "tsup";
 // tsup starts, because these two configs run at the same time.
 export default defineConfig([
   {
-    entry: ["src/index.ts"],
+    entry: ["src/index.ts", "src/resolve.ts"],
     format: ["esm", "cjs"],
     dts: true,
     sourcemap: true,

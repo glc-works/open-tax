@@ -143,7 +143,7 @@
         "status": {
           "type": "string",
           "enum": ["in_force", "amended", "partly_revoked", "revoked", "lapsed", "unknown"],
-          "description": "in_force: no change found. amended: in force as changed by amended_by. partly_revoked: some provisions revoked, the rest in force. revoked: wholly revoked. lapsed: not revoked, but the period it covers has ended. unknown: not established."
+          "description": "in_force: no change found. amended: in force as changed by amended_by. partly_revoked: some provisions revoked, the rest in force; also when it was amended as well. revoked: wholly revoked. lapsed: not revoked, but the period it covers has ended. unknown: not established."
         },
         "status_as_of": {
           "type": "string",

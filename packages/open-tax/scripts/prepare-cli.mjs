@@ -15,7 +15,7 @@ if (cliLine !== "#!/usr/bin/env node") {
   );
 }
 
-for (const name of ["index.js", "index.cjs", "index.d.ts", "index.d.cts"]) {
+for (const name of ["index", "resolve"].flatMap((entry) => [".js", ".cjs", ".d.ts", ".d.cts"].map((end) => entry + end))) {
   const line = firstLine(name);
   if (line.startsWith("#!")) {
     throw new Error(`dist/${name} must not start with a shebang.`);

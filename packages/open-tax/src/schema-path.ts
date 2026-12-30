@@ -7,7 +7,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { dirname, join, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const SCHEMA_FILES = {
+export const SCHEMA_FILES = {
   regime: "regime.schema.json",
   policyDiff: "policy-diff.schema.json",
   dictionaryEntry: "dictionary-entry.schema.json",
