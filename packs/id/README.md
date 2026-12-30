@@ -102,8 +102,8 @@ calculate tax.
 ## Corporate income tax
 
 `corporate-standard` records the general rate of 22% on taxable income, from tax
-year 2020 and confirmed by UU HPP from tax year 2022. `corporate-31e` records a 50% reduction of that rate only on
-the qualifying taxable-income portion for domestic corporate taxpayers whose
+year 2020 and confirmed by UU HPP from tax year 2022. `corporate-31e` records a
+50% reduction of that rate only on the qualifying taxable-income portion for domestic corporate taxpayers whose
 annual turnover does not exceed IDR 50 billion. The qualifying turnover portion
 is capped at IDR 4.8 billion. The stated 11% is not a tax on turnover and does
 not apply to all profits when turnover exceeds the qualifying portion.
@@ -111,7 +111,9 @@ See [UU HPP](https://pajak.go.id/id/peraturan/harmonisasi-peraturan-perpajakan)
 and [DJP's Article 31E explanation](https://www.pajak.go.id/index.php/en/node/94054).
 `corporate-listed` holds the lower rate for qualifying listed companies: 19%
 since tax year 2020. Rates before 2020, the global minimum tax and other special
-regimes are not encoded. The date-only resolver returns candidate treatments; the caller must determine eligibility and the taxable-income allocation.
+regimes are not encoded. The date-only resolver returns candidate
+treatments; the caller must determine eligibility and the taxable-income
+allocation.
 
 ## UMKM final turnover tax
 
