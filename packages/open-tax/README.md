@@ -1,61 +1,101 @@
 # open-tax
 
-Reference loader and command-line tool for [Open-Tax](https://github.com/glc-works/open-tax) jurisdiction packs.
+Tax rules of [Open-Tax](https://github.com/glc-works/open-tax) as data: jurisdiction packs with dated rates and legal citations, a lookup by date, and a validator.
 
-Licensed under the [Mozilla Public License 2.0 (MPL-2.0)](LICENSE). See [NOTICE](NOTICE) for attribution and source availability information. Source Code Form is available in the [Open-Tax repository](https://github.com/glc-works/open-tax).
+**Not legal advice.** A pack is a coded reference. It is not a filing position or a complete statement of the law. Where a number is missing, the pack is silent. Do not read silence as zero.
 
-## Install
+## Quick start
 
-Requires Node.js 20 or newer.
-
-```bash
-npx open-tax --help
-pnpm dlx open-tax --help
-npm install -g open-tax
-pnpm add -g open-tax
-```
-
-Homebrew:
+Requires Node.js 20 or newer. The packs are inside the npm package.
 
 ```bash
-brew tap glc-works/tap
-brew install open-tax
+npx open-tax list
+npx open-tax list id --tax ppn --date 2025-06-01
+npx open-tax resolve id --date 2025-06-01 --treatment ppn-standard
 ```
 
-`brew install glc-works/tap/open-tax` is the same command. The tap formula is maintained from [`packaging/homebrew`](https://github.com/glc-works/open-tax/blob/main/packaging/homebrew/README.md).
+The last command prints Indonesia's standard VAT on that day: `"value": "0.11"`, which is 11%.
 
-Use the library from another project with `npm install open-tax` or `pnpm add open-tax`.
+The same in code, after `npm install open-tax`:
+
+```js
+import { loadPack, resolveTaxAtDate } from "open-tax";
+
+const [row] = resolveTaxAtDate(loadPack("id"), {
+  date: "2025-06-01",
+  treatmentId: "ppn-standard",
+});
+
+row.rate.value; // "0.11": 11% of the full price
+row.rate.statutory_value; // "0.12": the 12% printed in the law
+row.rate.base_formula; // "11/12 * (nilai impor | harga jual | penggantian)"
+row.rule; // when to use this treatment
+row.instruments[0].status; // "in_force", as of row.instruments[0].status_as_of
+```
+
+The packs are `cn`, `id`, `in`, `my` and `sg`. Rates change with new versions of the package, so keep it up to date and see the [changelog](https://github.com/glc-works/open-tax/blob/main/CHANGELOG.md).
+
+## Reading a result
+
+- **Rates are decimal strings.** `"0.11"` means 11%. Use a decimal library for money.
+- **With both `value` and `statutory_value`, use one or the other.** `value` is the effective rate on the full price. `statutory_value` is the rate printed in the law, for the reduced base in `base_formula`. For PPN on 1,200,000, 11% of the price and 12% of 11/12 of the price are both 132,000. 12% of the full price is wrong.
+- **`value` can be missing.** `ppn-nilai-lain-film` has only `statutory_value` 0.12 and a base that depends on the facts: work out the base from `base_formula` and multiply. The library never evaluates `base_formula`.
+- **An empty list is not a zero rate.** It means that nothing is encoded for that date. `explainNoMatch` gives the reason, and the command prints it on stderr. A wrong id is an error.
+- **`effectiveFromBound: "in_force_by"`** means that the rate was in force on `effectiveFrom` and may have started earlier.
+
+`rate.kind` says which fields to read:
+
+| Kind | Read |
+| --- | --- |
+| `ad_valorem` | `value`, a share of the price, or of the base that `base_formula` names |
+| `formula` | the rate or rates as above. With neither, `base_formula` describes the whole calculation |
+| `specific` | `value`, an amount in `currency` per `unit` |
+| `schedule` | `brackets`, applied as `bracket_method` says |
+| `none` | no rate, for example an exempt supply. `notes` says why |
+
+`over` is exclusive and `up_to` is inclusive. `bracket_method` is one of:
+
+- `marginal`: each rate applies to the part of the base inside its band, as in an income tax scale.
+- `whole_amount`: one band gives the rate for the whole base. In `pph21-ter-monthly-a`, a monthly wage of 5,500,000 falls in the band over 5,400,000 up to 5,650,000, so the tax is 0.25% of 5,500,000 = 13,750.
+- `category`: the bands are classes named by `label`, not amounts.
+
+`parameters` holds the thresholds and caps in force on the date, and `verification` says how far the entry was checked.
+
+`instruments` gives the legal status of the cited laws: `in_force`, `amended`, `partly_revoked`, `revoked`, `lapsed` or `unknown`. A status was true on its `status_as_of`, so show that date next to it. A past rate often cites a law that has since been revoked. A pack without this list has no `instruments` in its rows; Indonesia has the list. `getInstrument(regime, id)` looks one up by the `instrument_id` of a citation.
 
 ## Command line
 
 ```bash
-open-tax --help
-open-tax --version
-open-tax validate
-open-tax validate packs/id
-open-tax validate packs/id/regime.json
-open-tax resolve packs/id/regime.json --date 2025-06-01 [--semantic <code>] [--tax <id>] [--treatment <id>]
+open-tax list [<pack>] [--tax <id>] [--semantic <code>] [--date YYYY-MM-DD] [--json]
+open-tax resolve <pack> --date YYYY-MM-DD [--tax <id>] [--treatment <id>] [--semantic <code>]
+open-tax validate [path] [--strict] [--json] [--verbose]
 ```
 
-`validate` checks a checkout that contains `schemas/` and `packs/`, one pack folder, or a `regime.json` file. With no path, it searches upward from the current directory.
+`<pack>` is a pack id, a pack folder or a `regime.json` file. A path that exists wins over an id. `list` uses today's date unless you give one. `resolve` checks the pack first and prints the JSON of `resolveTaxAtDate`.
 
-`resolve` prints the JSON array returned by `resolveTaxAtDate`. `base_formula` and `value` are copied as published. The command does not evaluate the formula.
+`validate` checks a checkout, a pack, one diff or one dictionary. With no path it searches upward for a checkout. `--strict` also fails on warnings, and `--verbose` prints notes, such as start dates that are only bounds.
 
-`--version` reads `version` from this package's `package.json`.
+To install the command, run `npm install -g open-tax` or `pnpm add -g open-tax`.
 
 ## Library
 
-```ts
-import { validatePack, resolveTaxAtDate, diffPolicyChanges, getSchemas } from "open-tax";
-```
+| Function | Result |
+| --- | --- |
+| `listPacks()`, `loadPack(id)` | The bundled packs; one regime |
+| `loadPolicyDiffs(id)`, `loadDictionaries(id)` | Its change log; its filing and commodity codes |
+| `resolveTaxAtDate(regime, { date, taxId, treatmentId, semanticCode })` | The rows in force on that day, both ends inclusive. Only `date` is required |
+| `explainNoMatch(regime, query)` | Why a query returns nothing |
+| `listTreatments(regime, { date, taxId, semanticCode })` | What a pack contains |
+| `getInstrument(regime, id)` | The status entry of a law |
+| `validatePack(data)`, `parsePack(data)` | The issues found; the typed regime, or an error |
+| `validatePolicyDiff`, `checkPolicyDiffAgainstPack`, `validateDictionary`, `checkDictionaryAgainstPack` | The same for diffs and dictionaries |
+| `diffPolicyChanges(diffs, filter)`, `diffPolicyChanges(before, after)` | The change log, filtered; the edits between two regimes |
+| `getSchemas()` | The three JSON Schemas |
 
-- `validatePack(regime)` checks JSON Schema draft 2020-12 and pack integrity (citations, successor links, non-overlapping dates).
-- `resolveTaxAtDate(regime, { date, treatmentId, semanticCode, taxId })` returns the versions in force on that inclusive date. It returns `base_formula` and any stated `value` as written. It does not evaluate the formula.
-- `diffPolicyChanges(diffs, filter)` filters maintainer-authored policy diffs. `diffPolicyChanges(before, after)` reports structural edits between two regimes and does not invent a legal citation.
-- `getSchemas()` returns the regime, policy-diff, and dictionary schemas. After `npm run build`, the same files are importable as `open-tax/schemas/regime.schema.json` and its siblings.
+`open-tax/resolve` has the lookup functions alone, without file access, for browsers and single-file bundles. Import the data there from `open-tax/packs/id/regime.json`. The schemas are at `open-tax/schemas/regime.schema.json` and its siblings.
 
-Build with `npm run build` from this package or from the repository root. The `open-tax` bin is `dist/cli.js` and starts with `#!/usr/bin/env node`.
+## Versions and licence
 
-A dataset pull request does not publish this package. A tag `vX.Y.Z` matching `version` in `package.json` runs the repository release workflow, which publishes to npm when `NPM_TOKEN` is configured.
+The [compatibility policy](https://github.com/glc-works/open-tax/blob/main/CONTRIBUTING.md#versions-and-compatibility) says what a new version may change. Report a wrong or outdated rate with the [tax error form](https://github.com/glc-works/open-tax/issues/new/choose).
 
-Pack authoring, country maintainer steps, and the Indonesia starter live in the repository, not in this README.
+Licensed under the [Mozilla Public License 2.0](LICENSE). Attribution is in [NOTICE](NOTICE). You can use the package, packs included, in a closed product; if you distribute changed versions of its files, those files stay under MPL-2.0.

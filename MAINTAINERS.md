@@ -9,7 +9,10 @@ Project home: [glc-works/open-tax](https://github.com/glc-works/open-tax). Attri
 | Scope | Maintainer | Status |
 | --- | --- | --- |
 | Schema, library, and review of new packs | GLC Works / Open-Tax | Active. GitHub team name reserved in `.github/CODEOWNERS` as `@glc-works/open-tax-maintainers` (commented until the team exists). |
-| `packs/id/` | Seat open | Starter encoded in this repository. A named maintainer is added with a CODEOWNERS line after they follow [CONTRIBUTING.md](CONTRIBUTING.md#become-a-country-pack-maintainer). |
+| `packs/id/` | Seat open | The deepest pack. A named maintainer is added with a CODEOWNERS line after they follow [CONTRIBUTING.md](CONTRIBUTING.md#become-a-country-pack-maintainer). |
+| `packs/sg/`, `packs/my/`, `packs/cn/`, `packs/in/` | Seats open | Starters: main consumption-tax rates and, except for India, headline income tax. |
+
+Until a seat is filled, the project maintainers review changes to that pack. No line in `.github/CODEOWNERS` is active, so GitHub does not request a review by itself.
 
 Create the GitHub labels `tax-data` and `country-pack` so the issue forms can apply them. Missing labels do not block the form.
 
@@ -41,10 +44,26 @@ Anyone can report a wrong rate, an outdated regulation, a missing effective date
 
 A maintainer does not give filing advice on the issue. The reply points at the citation and the pack change.
 
+## Review of dates and statuses
+
+A legal status was true on its `status_as_of`, and some rates and laws have a fixed end date. In January and July, and before each release:
+
+1. Look for an `effective_to` or `in_force_to` that has passed or falls in the next six months, and check whether the rule was extended, replaced or left to end.
+2. Check the cited laws again and update `status_as_of`.
+3. Run `npm run validate -- --verbose`, which also lists the start dates that are only bounds.
+
 ## Release of the npm package
 
-`packages/open-tax` is `private: false`. Do not run `npm publish` as part of a data correction.
+The package holds the packs, so a corrected rate reaches npm users with a release. A merged pull request does not publish by itself, and nobody runs `npm publish` by hand.
 
-To release, set `version` in `packages/open-tax/package.json` and push a matching `vX.Y.Z` tag. [`.github/workflows/release.yml`](.github/workflows/release.yml) runs `npm ci`, typecheck, tests, `npm run validate`, and `npm run build`, then attaches the `npm pack` tarball and `SHA256SUMS` to the GitHub release. It runs `npm publish` only when the `NPM_TOKEN` secret is set.
+1. Set `version` in `packages/open-tax/package.json` and in the `packages/open-tax` entry of `package-lock.json`, following [the policy](CONTRIBUTING.md#versions-and-compatibility).
+2. In [CHANGELOG.md](CHANGELOG.md), complete the section of that version and replace "unreleased" with the date. The section becomes the release notes.
+3. Merge to `main`, then push the tag `vX.Y.Z` on that commit.
 
-The Homebrew formula is not in this repository. Copy [`packaging/homebrew/open-tax.rb`](packaging/homebrew/open-tax.rb) into `Formula/open-tax.rb` on [glc-works/homebrew-tap](https://github.com/glc-works/homebrew-tap) and replace `url` and `sha256` from that release. `brew tap glc-works/tap && brew install open-tax` installs that formula.
+[`.github/workflows/release.yml`](.github/workflows/release.yml) stops before publishing when the tag does not match the version or is not on `main`, when the `NPM_TOKEN` secret is missing, when the changelog section is missing or still says unreleased, or when a check fails. Then it publishes to npm, and after that it makes the GitHub release with the tarball and `SHA256SUMS`. It can run again after a failure: a version already on npm is not published twice.
+
+To try the path first, use a version such as `0.2.0-rc.1`. It goes to npm under the tag `next` and is marked as a pre-release on GitHub.
+
+`main` requires a check named exactly `validate`. In [`.github/workflows/validate.yml`](.github/workflows/validate.yml) that is the job that waits for all Node.js versions, so do not rename it.
+
+There is no Homebrew formula yet. The steps to publish one are in [packaging/homebrew](packaging/homebrew/README.md).

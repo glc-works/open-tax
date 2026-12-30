@@ -7,7 +7,7 @@ Copy this folder to `packs/<iso>/`, using the lowercase ISO 3166-1 alpha-2 code 
 ## Minimum contents
 
 1. `regime.json` with the authority, maintainer, one semantic mapping per treatment, and at least one cited rate version.
-2. `README.md` stating what the pack covers and what it deliberately leaves out.
+2. `README.md` stating what the pack covers and what it deliberately leaves out. The validator requires it, and rejects template text such as `REPLACE` outside this folder.
 3. `diffs/` when you encode a change over time. An initial snapshot with no transition does not need a fake diff; delete `CHANGELOG.example.json` in that case.
 4. `dictionaries/` when you map filing codes or commodity codes. A markdown note is enough until the first verified code exists.
 
@@ -39,7 +39,7 @@ A rate version says when a number applies. `instruments` says whether the law be
 }
 ```
 
-The statuses are `in_force`, `amended`, `partly_revoked`, `revoked`, `lapsed` (its period ended without a revocation) and `unknown`. The validator rejects a status that contradicts its dates or links, and warns when a rate runs past the last day of every instrument it cites.
+The statuses are `in_force`, `amended`, `partly_revoked`, `revoked`, `lapsed` (its period ended without a revocation) and `unknown`. A law that is both amended and partly revoked is `partly_revoked` and carries both lists. The validator rejects a status that contradicts its dates or links, and warns when a rate runs past the last day of every instrument it cites.
 
 ## Check
 

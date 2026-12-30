@@ -28,16 +28,21 @@ and official source publications retain their own licenses and rights.
    - one treatment per local rule, with `semantic_code` and a `rule` that says when to pick it
    - at least one rate version per treatment, with `legal_citations`
 5. Cite the law on every version you mark `verified` or `verified_starter`. The citation needs an `instrument` (statute, regulation, or gazette, with the article) and a `url`. A blog summary is not enough for a verified rate. If you know the rate is in force on a date but have not cited the original commencement, set `effective_from_bound` to `in_force_by` and say so in `notes`.
-6. Keep history. When a rate changes, add a new version. Set `effective_to` on the old one to the inclusive last day. Link them with `superseded_by` and `successor_of`. Do not overwrite the old number. If you can establish the legal status of a cited instrument, add it to `instruments` with `status_as_of`, `source_url`, and `amended_by` or `revoked_by`, and point the citation at it with `instrument_id`. Use `unknown` rather than a guess.
-7. Add `packs/<iso>/diffs/<date>-<instrument>.json` when the first version includes a transition. An initial snapshot with no transition does not need a fake diff. Delete `diffs/CHANGELOG.example.json` if you are not using it.
+6. Keep history. When a rate changes, add a new version. Set `effective_to` on the old one to the inclusive last day. Link them with `superseded_by` and `successor_of`. Do not overwrite the old number. A threshold or cap is a parameter: give it `effective_from` and `effective_to`, and repeat its `id` for another period. If you can establish the legal status of a cited instrument, add it to `instruments` with `status_as_of`, `source_url`, and `amended_by` or `revoked_by`, and point the citation at it with `instrument_id`. Use `unknown` rather than a guess.
+7. Add `packs/<iso>/diffs/<date>-<instrument>.json` when the first version includes a transition. Its `id` is the file name without `.json`. An initial snapshot with no transition does not need a fake diff. Delete `diffs/CHANGELOG.example.json` if you are not using it.
 8. Add `packs/<iso>/dictionaries/` when you have filing codes or commodity codes. A code without a cited tax consequence stays out of the file. A markdown note is enough until the first real code exists. Indonesia's KBLI file is an empty structure on purpose.
-9. Write `packs/<iso>/README.md`: what is encoded, what is not, and the URLs you used. State that silence is not zero.
-10. Minimum fixtures, all of which the shared test suite already runs:
+9. Write `packs/<iso>/README.md`: what is encoded, what is not, and the URLs you used. State that silence is not zero. Reviewers check that it names the non-goals.
+10. The validator and the shared tests check, among other things, that:
     - `regime.json` passes `npm run validate`
     - every treatment has a semantic mapping and at least one cited version
     - verified versions include a URL
     - date ranges inside one treatment do not overlap
-    - the pack README names the non-goals
+    - versions that follow each other are linked, without a gap between linked ones
+    - a rate is a share, so 11% is `0.11`, and nothing is above 1
+    - brackets are in order and carry `bracket_method`
+    - `chargeability` is set and agrees with `semantic_code`
+    - a diff agrees with the rates it describes
+    - no template text is left, and the pack has a README
 11. Test locally:
 
     ```bash
@@ -47,7 +52,7 @@ and official source publications retain their own licenses and rights.
     npm run validate
     ```
 
-    Node.js 20 or newer. `npm run validate` walks every directory under `packs/`.
+    Node.js 20 or newer. `npm run validate` walks every directory under `packs/`. `npm run validate -- <iso> --strict` checks one pack and fails on warnings too.
 12. Open a pull request. The template requires the legal citation, the effective dates, a green validation run, and a policy diff or an explanation of why there is no diff.
 13. After the pack is accepted, a project maintainer adds you to [MAINTAINERS.md](MAINTAINERS.md) and uncomments a CODEOWNERS line:
 
@@ -78,11 +83,30 @@ What happens next is in [MAINTAINERS.md](MAINTAINERS.md). Short version: a corre
 
 ## Change the schema or the library
 
-- Schemas are draft 2020-12 in `schemas/`. The package copies them at build time.
-- `packages/open-tax` is ESM and CJS. Public functions are `validatePack`, `resolveTaxAtDate`, and `diffPolicyChanges`. The `open-tax` command is `src/cli.ts`; `npm run validate` runs it with no arguments.
+- Schemas are draft 2020-12 in `schemas/`. The build copies them, the packs and the changelog into the package.
+- `packages/open-tax` is ESM and CJS. The public functions are the exports of `src/index.ts`, listed in the [package README](packages/open-tax/README.md#library). `src/resolve.ts` must not read files, because it is also published alone. The `open-tax` command is `src/cli.ts`; `npm run validate` runs it with no arguments.
 - `base_formula` is a string for humans and agents. Do not evaluate it.
 - Rates in JSON are decimal strings (`0.11` for 11%). Do not put binary floats in the files.
-- Run `npm test`, `npm run typecheck`, and `npm run validate` before opening the pull request.
+- Run `npm test`, `npm run typecheck`, and `npm run validate` before opening the pull request. Add a line to the unreleased section of [CHANGELOG.md](CHANGELOG.md) when users of the package will notice the change.
+
+## Versions and compatibility
+
+There are two version numbers.
+
+`schema_version` is the format of the JSON files. It is in every regime, diff and dictionary.
+
+- A new optional field, or a new value in an enum, raises the middle number. An older open-tax rejects a file that uses it, because the schemas allow no unknown properties. From 0.2.0 on, the message asks for a newer open-tax.
+- Removing or renaming a field, or changing its meaning, raises the first number.
+- A new open-tax keeps reading every earlier format with the same first number. This version reads 1.0.0 and 1.1.0.
+- A file states the lowest version that has the fields it uses.
+
+`version` in `packages/open-tax/package.json` is the npm package, which holds the packs.
+
+- Patch: corrected or added data, and fixes that keep the interface.
+- Minor: new functions, options or format versions. While the version starts with 0, a minor version may also change behaviour. The changelog says so under "Breaking".
+- Treatment ids and version ids are part of the interface. Do not rename or remove one in a patch.
+
+Publish the package together with data in a new format, so that `npx open-tax validate` can read `main`.
 
 ## Code of conduct
 

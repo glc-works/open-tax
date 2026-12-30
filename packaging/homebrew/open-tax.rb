@@ -1,4 +1,4 @@
-# Template for the glc-works/tap Homebrew tap.
+# Template for the glc-works/tap Homebrew tap. Not published yet.
 #
 # `brew tap glc-works/tap` clones https://github.com/glc-works/homebrew-tap.
 # Copy this file to Formula/open-tax.rb in that repository. It is not installed
@@ -9,9 +9,9 @@
 # The placeholder below will not install a bottle or a source build.
 
 class OpenTax < Formula
-  desc "Validate Open-Tax packs and resolve a treatment on a date"
+  desc "Look up tax treatments on a date and validate Open-Tax packs"
   homepage "https://github.com/glc-works/open-tax"
-  url "https://github.com/glc-works/open-tax/releases/download/v0.1.1/open-tax-0.1.1.tgz"
+  url "https://github.com/glc-works/open-tax/releases/download/v0.2.0/open-tax-0.2.0.tgz"
   sha256 "0000000000000000000000000000000000000000000000000000000000000000"
   license "MPL-2.0"
 
