@@ -43,7 +43,7 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pbb-p2-land-for-food-production-and-livestock",
+      "treatment_id": "daerah-pbb-p2-food-land",
       "local_name": "PBB-P2",
       "rule": "Rural and urban land and building tax (PBB-P2). For: land for food production and livestock."
     },
@@ -55,13 +55,13 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line",
+      "treatment_id": "daerah-bphtb-inheritance",
       "local_name": "BPHTB",
       "rule": "Acquisition of land and building rights (BPHTB). For: inheritance or bequest within the family line set by the Perda, incl. spouse."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-bphtb-clan-land",
+      "treatment_id": "daerah-bphtb-customary-land",
       "local_name": "BPHTB",
       "rule": "Acquisition of land and building rights (BPHTB). For: clan land (tanah ulayat/kaum)."
     },
@@ -99,7 +99,7 @@
       "semantic_code": "standard",
       "treatment_id": "daerah-pbjt-nightlife",
       "local_name": "PBJT Hiburan Tertentu",
-      "rule": "Discotheques, karaoke, night clubs and bars. Do not use it for steam baths or spas: see the notes on the ruling of 3 January 2025. For: diskotek, karaoke, kelab malam, bar, mandi uap/spa."
+      "rule": "Discotheques, karaoke, night clubs and bars. The regulation also names steam baths and spas where the line below says so; on 3 January 2025 the Constitutional Court (19/PUU-XXII/2024) limited that to spas outside traditional health services. For: diskotek, karaoke, kelab malam, bar, mandi uap/spa."
     },
     {
       "semantic_code": "standard",
@@ -115,7 +115,7 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-reklame-board-billboard-videotron-megatron",
+      "treatment_id": "daerah-reklame-board",
       "local_name": "Pajak Reklame",
       "rule": "Advertising tax. For: board, billboard, videotron, megatron."
     },
@@ -139,7 +139,7 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-reklame-moving-air-floating-film-slide-demonstration",
+      "treatment_id": "daerah-reklame-moving-and-other",
       "local_name": "Pajak Reklame",
       "rule": "Advertising tax. For: moving, air, floating, film/slide, demonstration."
     },
@@ -239,7 +239,7 @@
           "notes": "Take the band of the NJOP, then apply its rate to the base."
         },
         {
-          "id": "daerah-pbb-p2-land-for-food-production-and-livestock",
+          "id": "daerah-pbb-p2-food-land",
           "name": "Rural and urban land and building tax (PBB-P2): land for food production and livestock",
           "local_name": "PBB-P2",
           "semantic_code": "standard",
@@ -255,7 +255,7 @@
           ],
           "rates": [
             {
-              "id": "daerah-pbb-p2-land-for-food-production-and-livestock-20240105",
+              "id": "daerah-pbb-p2-food-land-20240105",
               "effective_from": "2024-01-05",
               "rate": {
                 "kind": "ad_valorem",
@@ -333,7 +333,7 @@
           }
         },
         {
-          "id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line",
+          "id": "daerah-bphtb-inheritance",
           "name": "Acquisition of land and building rights (BPHTB): inheritance or bequest within the family line set by the Perda, incl. spouse",
           "local_name": "BPHTB",
           "semantic_code": "standard",
@@ -349,7 +349,7 @@
           ],
           "rates": [
             {
-              "id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line-20240105",
+              "id": "daerah-bphtb-inheritance-20240105",
               "effective_from": "2024-01-05",
               "rate": {
                 "kind": "ad_valorem",
@@ -380,7 +380,7 @@
           }
         },
         {
-          "id": "daerah-bphtb-clan-land",
+          "id": "daerah-bphtb-customary-land",
           "name": "Acquisition of land and building rights (BPHTB): clan land (tanah ulayat/kaum)",
           "local_name": "BPHTB",
           "semantic_code": "standard",
@@ -396,7 +396,7 @@
           ],
           "rates": [
             {
-              "id": "daerah-bphtb-clan-land-20240105",
+              "id": "daerah-bphtb-customary-land-20240105",
               "effective_from": "2024-01-05",
               "rate": {
                 "kind": "ad_valorem",
@@ -436,7 +436,7 @@
           "parameters": [
             {
               "id": "turnover-limit",
-              "name": "Sellers with a turnover up to this amount are outside the tax",
+              "name": "Sellers with a turnover below this amount are outside the tax",
               "value": "5000000",
               "unit": "IDR per month"
             }
@@ -747,7 +747,7 @@
           }
         },
         {
-          "id": "daerah-reklame-board-billboard-videotron-megatron",
+          "id": "daerah-reklame-board",
           "name": "Advertising tax: board, billboard, videotron, megatron",
           "local_name": "Pajak Reklame",
           "semantic_code": "standard",
@@ -755,7 +755,7 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-reklame-board-billboard-videotron-megatron-20240105",
+              "id": "daerah-reklame-board-20240105",
               "effective_from": "2024-01-05",
               "rate": {
                 "kind": "ad_valorem",
@@ -903,7 +903,7 @@
           }
         },
         {
-          "id": "daerah-reklame-moving-air-floating-film-slide-demonstration",
+          "id": "daerah-reklame-moving-and-other",
           "name": "Advertising tax: moving, air, floating, film/slide, demonstration",
           "local_name": "Pajak Reklame",
           "semantic_code": "standard",
@@ -911,7 +911,7 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-reklame-moving-air-floating-film-slide-demonstration-20240105",
+              "id": "daerah-reklame-moving-and-other-20240105",
               "effective_from": "2024-01-05",
               "rate": {
                 "kind": "ad_valorem",

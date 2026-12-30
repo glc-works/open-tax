@@ -64,7 +64,7 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pbb-p2-land-for-food-production-and-livestock",
+      "treatment_id": "daerah-pbb-p2-food-land",
       "local_name": "PBB-P2",
       "rule": "Rural and urban land and building tax (PBB-P2). For: land for food production and livestock."
     },
@@ -76,7 +76,7 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line",
+      "treatment_id": "daerah-bphtb-inheritance",
       "local_name": "BPHTB",
       "rule": "Acquisition of land and building rights (BPHTB). For: inheritance or bequest within the family line set by the Perda, incl. spouse."
     },
@@ -108,35 +108,35 @@
       "semantic_code": "standard",
       "treatment_id": "daerah-pbjt-nightlife",
       "local_name": "PBJT Hiburan Tertentu",
-      "rule": "Discotheques, karaoke, night clubs and bars. Do not use it for steam baths or spas: see the notes on the ruling of 3 January 2025. For: diskotek, karaoke, kelab malam, bar, mandi uap/spa."
+      "rule": "Discotheques, karaoke, night clubs and bars. The regulation also names steam baths and spas where the line below says so; on 3 January 2025 the Constitutional Court (19/PUU-XXII/2024) limited that to spas outside traditional health services. For: diskotek, karaoke, kelab malam, bar, mandi uap/spa."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pbjt-electricity-pln-tariff-class-s",
+      "treatment_id": "daerah-pbjt-electricity-class-s",
       "local_name": "PBJT Tenaga Listrik",
       "rule": "Electricity from PLN or another source, other than use by industry and oil and gas mining, and other than own generation. For: PLN tariff class S (S.1-S.3)."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pbjt-electricity-pln-tariff-class-r-1-r-1m-r-2-r-3",
+      "treatment_id": "daerah-pbjt-electricity-class-r",
       "local_name": "PBJT Tenaga Listrik",
       "rule": "Electricity from PLN or another source, other than use by industry and oil and gas mining, and other than own generation. For: PLN tariff class R.1, R.1M, R.2, R.3."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pbjt-electricity-pln-tariff-class-b-1-b-3",
+      "treatment_id": "daerah-pbjt-electricity-class-b",
       "local_name": "PBJT Tenaga Listrik",
       "rule": "Electricity from PLN or another source, other than use by industry and oil and gas mining, and other than own generation. For: PLN tariff class B.1-B.3."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pbjt-electricity-pln-tariff-class-p-1-p-3",
+      "treatment_id": "daerah-pbjt-electricity-class-p",
       "local_name": "PBJT Tenaga Listrik",
       "rule": "Electricity from PLN or another source, other than use by industry and oil and gas mining, and other than own generation. For: PLN tariff class P.1-P.3."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pbjt-electricity-pln-tariff-class-t-c-c-tr-l",
+      "treatment_id": "daerah-pbjt-electricity-class-t",
       "local_name": "PBJT Tenaga Listrik",
       "rule": "Electricity from PLN or another source, other than use by industry and oil and gas mining, and other than own generation. For: PLN tariff class T, C, C/TR, L."
     },
@@ -232,7 +232,7 @@
           "notes": "Take the band of the NJOP, then apply its rate to the base."
         },
         {
-          "id": "daerah-pbb-p2-land-for-food-production-and-livestock",
+          "id": "daerah-pbb-p2-food-land",
           "name": "Rural and urban land and building tax (PBB-P2): land for food production and livestock",
           "local_name": "PBB-P2",
           "semantic_code": "standard",
@@ -248,7 +248,7 @@
           ],
           "rates": [
             {
-              "id": "daerah-pbb-p2-land-for-food-production-and-livestock-20240104",
+              "id": "daerah-pbb-p2-food-land-20240104",
               "effective_from": "2024-01-04",
               "rate": {
                 "kind": "ad_valorem",
@@ -326,7 +326,7 @@
           }
         },
         {
-          "id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line",
+          "id": "daerah-bphtb-inheritance",
           "name": "Acquisition of land and building rights (BPHTB): inheritance or bequest within the family line set by the Perda, incl. spouse",
           "local_name": "BPHTB",
           "semantic_code": "standard",
@@ -342,7 +342,7 @@
           ],
           "rates": [
             {
-              "id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line-20240104",
+              "id": "daerah-bphtb-inheritance-20240104",
               "effective_from": "2024-01-04",
               "rate": {
                 "kind": "ad_valorem",
@@ -576,7 +576,7 @@
           }
         },
         {
-          "id": "daerah-pbjt-electricity-pln-tariff-class-s",
+          "id": "daerah-pbjt-electricity-class-s",
           "name": "Electricity used by households and businesses (PBJT): PLN tariff class S (S.1-S.3)",
           "local_name": "PBJT Tenaga Listrik",
           "semantic_code": "standard",
@@ -584,7 +584,7 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-electricity-pln-tariff-class-s-20250415",
+              "id": "daerah-pbjt-electricity-class-s-20250415",
               "effective_from": "2025-04-15",
               "rate": {
                 "kind": "ad_valorem",
@@ -615,7 +615,7 @@
           }
         },
         {
-          "id": "daerah-pbjt-electricity-pln-tariff-class-r-1-r-1m-r-2-r-3",
+          "id": "daerah-pbjt-electricity-class-r",
           "name": "Electricity used by households and businesses (PBJT): PLN tariff class R.1, R.1M, R.2, R.3",
           "local_name": "PBJT Tenaga Listrik",
           "semantic_code": "standard",
@@ -623,7 +623,7 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-electricity-pln-tariff-class-r-1-r-1m-r-2-r-3-20250415",
+              "id": "daerah-pbjt-electricity-class-r-20250415",
               "effective_from": "2025-04-15",
               "rate": {
                 "kind": "ad_valorem",
@@ -654,7 +654,7 @@
           }
         },
         {
-          "id": "daerah-pbjt-electricity-pln-tariff-class-b-1-b-3",
+          "id": "daerah-pbjt-electricity-class-b",
           "name": "Electricity used by households and businesses (PBJT): PLN tariff class B.1-B.3",
           "local_name": "PBJT Tenaga Listrik",
           "semantic_code": "standard",
@@ -662,7 +662,7 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-electricity-pln-tariff-class-b-1-b-3-20250415",
+              "id": "daerah-pbjt-electricity-class-b-20250415",
               "effective_from": "2025-04-15",
               "rate": {
                 "kind": "ad_valorem",
@@ -693,7 +693,7 @@
           }
         },
         {
-          "id": "daerah-pbjt-electricity-pln-tariff-class-p-1-p-3",
+          "id": "daerah-pbjt-electricity-class-p",
           "name": "Electricity used by households and businesses (PBJT): PLN tariff class P.1-P.3",
           "local_name": "PBJT Tenaga Listrik",
           "semantic_code": "standard",
@@ -701,7 +701,7 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-electricity-pln-tariff-class-p-1-p-3-20250415",
+              "id": "daerah-pbjt-electricity-class-p-20250415",
               "effective_from": "2025-04-15",
               "rate": {
                 "kind": "ad_valorem",
@@ -732,7 +732,7 @@
           }
         },
         {
-          "id": "daerah-pbjt-electricity-pln-tariff-class-t-c-c-tr-l",
+          "id": "daerah-pbjt-electricity-class-t",
           "name": "Electricity used by households and businesses (PBJT): PLN tariff class T, C, C/TR, L",
           "local_name": "PBJT Tenaga Listrik",
           "semantic_code": "standard",
@@ -740,7 +740,7 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-electricity-pln-tariff-class-t-c-c-tr-l-20250415",
+              "id": "daerah-pbjt-electricity-class-t-20250415",
               "effective_from": "2025-04-15",
               "rate": {
                 "kind": "ad_valorem",

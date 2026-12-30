@@ -12,7 +12,7 @@
     "reviewed_on": "2026-12-30",
     "notes": "Annex D of PER-11/PJ/2025 was read once from page images."
   },
-  "notes": "The first two digits of a tax invoice number. When several codes fit, annex D sets the order: 07 or 08, then 02 or 03, then 06 or 10, then 09, then 04 or 05, then 01, with exceptions stated there. The two digits that follow are the status: 00 for a normal invoice, 01 for a replacement. The facility codes (TD), unit codes (UM) and goods and services codes of e-Faktur are not included, because only fragments could be read.",
+  "notes": "The first two digits of a tax invoice number. When several codes fit, annex D sets the order: 07 or 08, then 02 or 03, then 06 or 10, then 09, then 04 or 05, then 01, with exceptions stated there. The two digits that follow are the status: 00 for a normal invoice, 01 for the first replacement, 02 for the second and so on. The facility codes (TD), unit codes (UM) and goods and services codes of e-Faktur are not included, because only fragments could be read.",
   "entries": [
     {
       "code": "01",

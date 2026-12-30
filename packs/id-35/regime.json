@@ -61,37 +61,37 @@
       "semantic_code": "standard",
       "treatment_id": "daerah-pkb",
       "local_name": "PKB",
-      "rule": "Motor vehicle tax, first vehicle. For: First vehicle, private."
+      "rule": "Motor vehicle tax (PKB). For: First vehicle of an individual, every vehicle of an entity."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pkb-second-vehicle-private-individual",
+      "treatment_id": "daerah-pkb-second-vehicle",
       "local_name": "PKB",
-      "rule": "Motor vehicle tax, first vehicle. For: Second vehicle, private individual."
+      "rule": "Motor vehicle tax (PKB). For: Second vehicle, private individual."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pkb-third-vehicle-private-individual",
+      "treatment_id": "daerah-pkb-third-vehicle",
       "local_name": "PKB",
-      "rule": "Motor vehicle tax, first vehicle. For: Third vehicle, private individual."
+      "rule": "Motor vehicle tax (PKB). For: Third vehicle, private individual."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pkb-fourth-vehicle-private-individual",
+      "treatment_id": "daerah-pkb-fourth-vehicle",
       "local_name": "PKB",
-      "rule": "Motor vehicle tax, first vehicle. For: Fourth vehicle, private individual."
+      "rule": "Motor vehicle tax (PKB). For: Fourth vehicle, private individual."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pkb-fifth-vehicle-and-later-private-individual",
+      "treatment_id": "daerah-pkb-fifth-vehicle",
       "local_name": "PKB",
-      "rule": "Motor vehicle tax, first vehicle. For: Fifth vehicle and later, private individual."
+      "rule": "Motor vehicle tax (PKB). For: Fifth vehicle and later, private individual."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pkb-public-transport-employee-and-school-transport",
+      "treatment_id": "daerah-pkb-public-transport-and-social",
       "local_name": "PKB",
-      "rule": "Motor vehicle tax, first vehicle. For: Public transport, employee and school transport, ambulance, fire service, social and religious use, government."
+      "rule": "Motor vehicle tax (PKB). For: Public transport, employee and school transport, ambulance, fire service, social and religious use, government."
     },
     {
       "semantic_code": "standard",
@@ -116,6 +116,12 @@
       "treatment_id": "daerah-fuel",
       "local_name": "PBBKB",
       "rule": "Motor fuel tax."
+    },
+    {
+      "semantic_code": "standard",
+      "treatment_id": "daerah-heavy-equipment",
+      "local_name": "Pajak Alat Berat",
+      "rule": "Heavy equipment tax. For: Ownership or control of heavy equipment."
     }
   ],
   "taxes": [
@@ -127,7 +133,7 @@
       "treatments": [
         {
           "id": "daerah-pkb",
-          "name": "Motor vehicle tax: First vehicle, private",
+          "name": "Motor vehicle tax (PKB): First vehicle of an individual, every vehicle of an entity",
           "local_name": "PKB",
           "semantic_code": "standard",
           "chargeability": "charged",
@@ -165,15 +171,15 @@
           }
         },
         {
-          "id": "daerah-pkb-second-vehicle-private-individual",
-          "name": "Motor vehicle tax: Second vehicle, private individual",
+          "id": "daerah-pkb-second-vehicle",
+          "name": "Motor vehicle tax (PKB): Second vehicle, private individual",
           "local_name": "PKB",
           "semantic_code": "standard",
           "chargeability": "charged",
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pkb-second-vehicle-private-individual-20250105",
+              "id": "daerah-pkb-second-vehicle-20250105",
               "effective_from": "2025-01-05",
               "rate": {
                 "kind": "ad_valorem",
@@ -201,18 +207,19 @@
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
             "notes": "Read once by one reviewer in the official file of the Perda."
-          }
+          },
+          "notes": "Only for four-wheel vehicles, and for two- or three-wheel vehicles of 250 cc or more (Pasal 8 ayat (1))"
         },
         {
-          "id": "daerah-pkb-third-vehicle-private-individual",
-          "name": "Motor vehicle tax: Third vehicle, private individual",
+          "id": "daerah-pkb-third-vehicle",
+          "name": "Motor vehicle tax (PKB): Third vehicle, private individual",
           "local_name": "PKB",
           "semantic_code": "standard",
           "chargeability": "charged",
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pkb-third-vehicle-private-individual-20250105",
+              "id": "daerah-pkb-third-vehicle-20250105",
               "effective_from": "2025-01-05",
               "rate": {
                 "kind": "ad_valorem",
@@ -240,18 +247,19 @@
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
             "notes": "Read once by one reviewer in the official file of the Perda."
-          }
+          },
+          "notes": "Only for four-wheel vehicles, and for two- or three-wheel vehicles of 250 cc or more (Pasal 8 ayat (1))"
         },
         {
-          "id": "daerah-pkb-fourth-vehicle-private-individual",
-          "name": "Motor vehicle tax: Fourth vehicle, private individual",
+          "id": "daerah-pkb-fourth-vehicle",
+          "name": "Motor vehicle tax (PKB): Fourth vehicle, private individual",
           "local_name": "PKB",
           "semantic_code": "standard",
           "chargeability": "charged",
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pkb-fourth-vehicle-private-individual-20250105",
+              "id": "daerah-pkb-fourth-vehicle-20250105",
               "effective_from": "2025-01-05",
               "rate": {
                 "kind": "ad_valorem",
@@ -279,18 +287,19 @@
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
             "notes": "Read once by one reviewer in the official file of the Perda."
-          }
+          },
+          "notes": "Only for four-wheel vehicles, and for two- or three-wheel vehicles of 250 cc or more (Pasal 8 ayat (1))"
         },
         {
-          "id": "daerah-pkb-fifth-vehicle-and-later-private-individual",
-          "name": "Motor vehicle tax: Fifth vehicle and later, private individual",
+          "id": "daerah-pkb-fifth-vehicle",
+          "name": "Motor vehicle tax (PKB): Fifth vehicle and later, private individual",
           "local_name": "PKB",
           "semantic_code": "standard",
           "chargeability": "charged",
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pkb-fifth-vehicle-and-later-private-individual-20250105",
+              "id": "daerah-pkb-fifth-vehicle-20250105",
               "effective_from": "2025-01-05",
               "rate": {
                 "kind": "ad_valorem",
@@ -318,18 +327,19 @@
             "status": "verified_starter",
             "reviewed_on": "2026-12-30",
             "notes": "Read once by one reviewer in the official file of the Perda."
-          }
+          },
+          "notes": "Only for four-wheel vehicles, and for two- or three-wheel vehicles of 250 cc or more (Pasal 8 ayat (1))"
         },
         {
-          "id": "daerah-pkb-public-transport-employee-and-school-transport",
-          "name": "Motor vehicle tax: Public transport, employee and school transport, ambulance, fire service, social and religious use, government",
+          "id": "daerah-pkb-public-transport-and-social",
+          "name": "Motor vehicle tax (PKB): Public transport, employee and school transport, ambulance, fire service, social and religious use, government",
           "local_name": "PKB",
           "semantic_code": "standard",
           "chargeability": "charged",
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pkb-public-transport-employee-and-school-transport-20250105",
+              "id": "daerah-pkb-public-transport-and-social-20250105",
               "effective_from": "2025-01-05",
               "rate": {
                 "kind": "ad_valorem",
@@ -515,6 +525,47 @@
             "reviewed_on": "2026-12-30",
             "notes": "Read once by one reviewer in the official file of the Perda."
           }
+        },
+        {
+          "id": "daerah-heavy-equipment",
+          "name": "Heavy equipment tax",
+          "local_name": "Pajak Alat Berat",
+          "semantic_code": "standard",
+          "chargeability": "charged",
+          "input_credit": "not_applicable",
+          "rates": [
+            {
+              "id": "daerah-heavy-equipment-20240105",
+              "effective_from": "2024-01-05",
+              "effective_to": "2026-07-14",
+              "rate": {
+                "kind": "ad_valorem",
+                "value": "0.002",
+                "base_formula": "equipment sale value"
+              },
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Provinsi Jawa Timur 8/2023",
+                  "instrument_id": "perda-8-2023",
+                  "url": "https://rsudrsoetomo.jatimprov.go.id/storage/files/informasi/tarifKerjasama/perdaJatim2023No8.pdf",
+                  "pinpoint": "Pasal 23",
+                  "publisher": "Pemerintah Provinsi Jawa Timur"
+                }
+              ],
+              "verification": {
+                "status": "verified_starter",
+                "reviewed_on": "2026-12-30",
+                "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+              }
+            }
+          ],
+          "verification": {
+            "status": "verified_starter",
+            "reviewed_on": "2026-12-30",
+            "notes": "Read in a copy of the Perda on a legal database, not in the official file."
+          },
+          "notes": "Perda 3/2026 ended this tax from 15 July 2026."
         }
       ]
     }

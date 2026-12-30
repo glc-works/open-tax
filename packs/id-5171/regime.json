@@ -64,13 +64,13 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pbb-p2-land-for-food-production-and-livestock",
+      "treatment_id": "daerah-pbb-p2-food-land",
       "local_name": "PBB-P2",
       "rule": "Rural and urban land and building tax (PBB-P2). For: land for food production and livestock."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pbb-p2-green-open-space-farm-land-objects-of-low",
+      "treatment_id": "daerah-pbb-p2-green-open-space",
       "local_name": "PBB-P2",
       "rule": "Rural and urban land and building tax (PBB-P2). For: green open space farm land (ecotourism and pure rice fields); objects of low-income residents in the social welfare data."
     },
@@ -82,7 +82,7 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line",
+      "treatment_id": "daerah-bphtb-inheritance",
       "local_name": "BPHTB",
       "rule": "Acquisition of land and building rights (BPHTB). For: inheritance or bequest within the family line set by the Perda, incl. spouse."
     },
@@ -120,7 +120,7 @@
       "semantic_code": "standard",
       "treatment_id": "daerah-pbjt-nightlife",
       "local_name": "PBJT Hiburan Tertentu",
-      "rule": "Discotheques, karaoke, night clubs and bars. Do not use it for steam baths or spas: see the notes on the ruling of 3 January 2025. For: diskotek, karaoke, kelab malam, bar, mandi uap/spa."
+      "rule": "Discotheques, karaoke, night clubs and bars. The regulation also names steam baths and spas where the line below says so; on 3 January 2025 the Constitutional Court (19/PUU-XXII/2024) limited that to spas outside traditional health services. For: diskotek, karaoke, kelab malam, bar, mandi uap/spa."
     },
     {
       "semantic_code": "standard",
@@ -148,7 +148,7 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-bphtb-inheritance-or-bequest-to-other-relatives-than",
+      "treatment_id": "daerah-bphtb-inheritance-other-relatives",
       "local_name": "BPHTB",
       "rule": "Acquisition of land and building rights (BPHTB). For: inheritance or bequest to other relatives than one degree down or spouse."
     }
@@ -220,7 +220,7 @@
           "notes": "Take the band of the NJOP, then apply its rate to the base."
         },
         {
-          "id": "daerah-pbb-p2-land-for-food-production-and-livestock",
+          "id": "daerah-pbb-p2-food-land",
           "name": "Rural and urban land and building tax (PBB-P2): land for food production and livestock",
           "local_name": "PBB-P2",
           "semantic_code": "standard",
@@ -236,7 +236,7 @@
           ],
           "rates": [
             {
-              "id": "daerah-pbb-p2-land-for-food-production-and-livestock-20240101",
+              "id": "daerah-pbb-p2-food-land-20240101",
               "effective_from": "2024-01-01",
               "rate": {
                 "kind": "ad_valorem",
@@ -267,7 +267,7 @@
           }
         },
         {
-          "id": "daerah-pbb-p2-green-open-space-farm-land-objects-of-low",
+          "id": "daerah-pbb-p2-green-open-space",
           "name": "Rural and urban land and building tax (PBB-P2): green open space farm land (ecotourism and pure rice fields); objects of low-income residents in the social welfare data",
           "local_name": "PBB-P2",
           "semantic_code": "standard",
@@ -283,7 +283,7 @@
           ],
           "rates": [
             {
-              "id": "daerah-pbb-p2-green-open-space-farm-land-objects-of-low-20240101",
+              "id": "daerah-pbb-p2-green-open-space-20240101",
               "effective_from": "2024-01-01",
               "rate": {
                 "kind": "ad_valorem",
@@ -361,7 +361,7 @@
           }
         },
         {
-          "id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line",
+          "id": "daerah-bphtb-inheritance",
           "name": "Acquisition of land and building rights (BPHTB): inheritance or bequest within the family line set by the Perda, incl. spouse",
           "local_name": "BPHTB",
           "semantic_code": "standard",
@@ -377,7 +377,7 @@
           ],
           "rates": [
             {
-              "id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line-20240101",
+              "id": "daerah-bphtb-inheritance-20240101",
               "effective_from": "2024-01-01",
               "rate": {
                 "kind": "ad_valorem",
@@ -806,7 +806,7 @@
           }
         },
         {
-          "id": "daerah-bphtb-inheritance-or-bequest-to-other-relatives-than",
+          "id": "daerah-bphtb-inheritance-other-relatives",
           "name": "Acquisition of land and building rights (BPHTB): inheritance or bequest to other relatives than one degree down or spouse",
           "local_name": "BPHTB",
           "semantic_code": "standard",
@@ -814,7 +814,7 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-bphtb-inheritance-or-bequest-to-other-relatives-than-20240101",
+              "id": "daerah-bphtb-inheritance-other-relatives-20240101",
               "effective_from": "2024-01-01",
               "rate": {
                 "kind": "ad_valorem",

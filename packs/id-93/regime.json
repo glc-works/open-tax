@@ -40,13 +40,13 @@
       "semantic_code": "standard",
       "treatment_id": "daerah-pkb",
       "local_name": "PKB",
-      "rule": "Motor vehicle tax, first vehicle. For: Every private vehicle (no progressive rate)."
+      "rule": "Motor vehicle tax (PKB). For: Every private vehicle (no progressive rate)."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pkb-public-transport-employee-and-school-transport",
+      "treatment_id": "daerah-pkb-public-transport-and-social",
       "local_name": "PKB",
-      "rule": "Motor vehicle tax, first vehicle. For: Public transport, employee and school transport, ambulance, fire service, social and religious use, government."
+      "rule": "Motor vehicle tax (PKB). For: Public transport, employee and school transport, ambulance, fire service, social and religious use, government."
     },
     {
       "semantic_code": "standard",
@@ -80,7 +80,7 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-fuel-fuel-for-public-transport-vehicles",
+      "treatment_id": "daerah-fuel-public-transport",
       "local_name": "PBBKB",
       "rule": "Motor fuel tax. For: Fuel for public transport vehicles."
     }
@@ -94,7 +94,7 @@
       "treatments": [
         {
           "id": "daerah-pkb",
-          "name": "Motor vehicle tax: Every private vehicle (no progressive rate)",
+          "name": "Motor vehicle tax (PKB): Every private vehicle (no progressive rate)",
           "local_name": "PKB",
           "semantic_code": "standard",
           "chargeability": "charged",
@@ -132,15 +132,15 @@
           }
         },
         {
-          "id": "daerah-pkb-public-transport-employee-and-school-transport",
-          "name": "Motor vehicle tax: Public transport, employee and school transport, ambulance, fire service, social and religious use, government",
+          "id": "daerah-pkb-public-transport-and-social",
+          "name": "Motor vehicle tax (PKB): Public transport, employee and school transport, ambulance, fire service, social and religious use, government",
           "local_name": "PKB",
           "semantic_code": "standard",
           "chargeability": "charged",
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pkb-public-transport-employee-and-school-transport-20251219",
+              "id": "daerah-pkb-public-transport-and-social-20251219",
               "effective_from": "2025-12-19",
               "rate": {
                 "kind": "ad_valorem",
@@ -367,7 +367,7 @@
           }
         },
         {
-          "id": "daerah-fuel-fuel-for-public-transport-vehicles",
+          "id": "daerah-fuel-public-transport",
           "name": "Motor fuel tax: Fuel for public transport vehicles",
           "local_name": "PBBKB",
           "semantic_code": "standard",
@@ -375,7 +375,7 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-fuel-fuel-for-public-transport-vehicles-20251219",
+              "id": "daerah-fuel-public-transport-20251219",
               "effective_from": "2025-12-19",
               "rate": {
                 "kind": "ad_valorem",

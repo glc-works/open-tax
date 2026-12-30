@@ -10,5 +10,7 @@ Regional taxes of this Indonesian regency: 20 treatments. The national limits an
 ## Limits
 
 - Reviewed on 2026-12-30. 14 of 20 treatments were read in a legal-database copy, the others in the official file. Check the cited article before you charge a tax with it.
+- An amendment set or replaced these rates, and the earlier ones are not encoded, so an earlier date gives no result: `daerah-mblb`, `daerah-pbjt-food`, `daerah-pbjt-hotel`, `daerah-pbjt-parking`, `daerah-pbjt-entertainment`, `daerah-pbjt-nightlife`, `daerah-pbjt-electricity-household-900-va`, `daerah-pbjt-electricity-household-1300-2200-va`, `daerah-pbjt-electricity-household-3500-5500-va`, `daerah-pbjt-electricity-household-6600-va-and-above`, `daerah-pbjt-electricity-business-not-industry`, `daerah-pbjt-electricity-below-900-va`, `daerah-pbjt-electricity-industry`, `daerah-pbjt-electricity-own`, `daerah-groundwater`.
+- The opsen that cities and regencies collect on the vehicle taxes (66%) are the same everywhere and are in [`packs/id`](../id/README.md).
 - Not found or not levied: Swallow nest tax.
 - Temporary reductions and amnesties by the head of the region are not encoded.

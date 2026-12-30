@@ -64,7 +64,7 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pbb-p2-land-for-food-production-and-livestock",
+      "treatment_id": "daerah-pbb-p2-food-land",
       "local_name": "PBB-P2",
       "rule": "Rural and urban land and building tax (PBB-P2). For: land for food production and livestock."
     },
@@ -76,7 +76,7 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line",
+      "treatment_id": "daerah-bphtb-inheritance",
       "local_name": "BPHTB",
       "rule": "Acquisition of land and building rights (BPHTB). For: inheritance or bequest within the family line set by the Perda, incl. spouse."
     },
@@ -112,7 +112,7 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pbjt-entertainment-sports-games-that-carry-the-good-name-of-the",
+      "treatment_id": "daerah-pbjt-entertainment-regional-sports",
       "local_name": "PBJT Jasa Kesenian dan Hiburan",
       "rule": "Arts and entertainment other than discotheques, karaoke, night clubs, bars and steam baths or spas. For: sports games that carry the good name of the region (yang membawa nama baik Daerah)."
     },
@@ -120,7 +120,7 @@
       "semantic_code": "standard",
       "treatment_id": "daerah-pbjt-nightlife",
       "local_name": "PBJT Hiburan Tertentu",
-      "rule": "Discotheques, karaoke, night clubs and bars. Do not use it for steam baths or spas: see the notes on the ruling of 3 January 2025. For: diskotek, karaoke, kelab malam, bar, mandi uap/spa."
+      "rule": "Discotheques, karaoke, night clubs and bars. The regulation also names steam baths and spas where the line below says so; on 3 January 2025 the Constitutional Court (19/PUU-XXII/2024) limited that to spas outside traditional health services. For: diskotek, karaoke, kelab malam, bar, mandi uap/spa."
     },
     {
       "semantic_code": "standard",
@@ -214,7 +214,7 @@
           }
         },
         {
-          "id": "daerah-pbb-p2-land-for-food-production-and-livestock",
+          "id": "daerah-pbb-p2-food-land",
           "name": "Rural and urban land and building tax (PBB-P2): land for food production and livestock",
           "local_name": "PBB-P2",
           "semantic_code": "standard",
@@ -230,7 +230,7 @@
           ],
           "rates": [
             {
-              "id": "daerah-pbb-p2-land-for-food-production-and-livestock-20240102",
+              "id": "daerah-pbb-p2-food-land-20240102",
               "effective_from": "2024-01-02",
               "rate": {
                 "kind": "ad_valorem",
@@ -308,7 +308,7 @@
           }
         },
         {
-          "id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line",
+          "id": "daerah-bphtb-inheritance",
           "name": "Acquisition of land and building rights (BPHTB): inheritance or bequest within the family line set by the Perda, incl. spouse",
           "local_name": "BPHTB",
           "semantic_code": "standard",
@@ -324,7 +324,7 @@
           ],
           "rates": [
             {
-              "id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line-20240102",
+              "id": "daerah-bphtb-inheritance-20240102",
               "effective_from": "2024-01-02",
               "rate": {
                 "kind": "ad_valorem",
@@ -365,8 +365,36 @@
             {
               "id": "turnover-limit",
               "name": "Sellers with a turnover up to this amount are outside the tax",
+              "value": "60000000",
+              "unit": "IDR per year",
+              "effective_to": "2025-12-28",
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Samarinda 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-samarinda-1-tahun-2024",
+                  "pinpoint": "Pasal 20 ayat (2) huruf a",
+                  "publisher": "Pemerintah Kota Samarinda"
+                }
+              ]
+            },
+            {
+              "id": "turnover-limit",
+              "name": "Sellers with a turnover up to this amount are outside the tax",
               "value": "80000000",
-              "unit": "IDR per year"
+              "unit": "IDR per year",
+              "effective_from": "2025-12-29",
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Samarinda 8/2025",
+                  "instrument_id": "perda-8-2025",
+                  "url": "https://pasal.id/peraturan/perda/perda-kota-samarinda-8-2025",
+                  "pinpoint": "Pasal 20 ayat (2) huruf a",
+                  "publisher": "Pemerintah Kota Samarinda"
+                }
+              ]
             }
           ],
           "rates": [
@@ -384,7 +412,7 @@
                   "instrument": "Perda Kota Samarinda 1/2024",
                   "instrument_id": "perda-1-2024",
                   "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-samarinda-1-tahun-2024",
-                  "pinpoint": "Pasal 28 ayat (1); Pasal 20 ayat (2) huruf a as amended by Perda 8/2025",
+                  "pinpoint": "Pasal 28 ayat (1); Pasal 20 ayat (2) huruf a",
                   "publisher": "Pemerintah Kota Samarinda"
                 }
               ],
@@ -558,7 +586,7 @@
           }
         },
         {
-          "id": "daerah-pbjt-entertainment-sports-games-that-carry-the-good-name-of-the",
+          "id": "daerah-pbjt-entertainment-regional-sports",
           "name": "Arts and entertainment (PBJT): sports games that carry the good name of the region (yang membawa nama baik Daerah)",
           "local_name": "PBJT Jasa Kesenian dan Hiburan",
           "semantic_code": "standard",
@@ -566,7 +594,7 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-entertainment-sports-games-that-carry-the-good-name-of-the-20240102",
+              "id": "daerah-pbjt-entertainment-regional-sports-20240102",
               "effective_from": "2024-01-02",
               "rate": {
                 "kind": "ad_valorem",

@@ -59,61 +59,61 @@
   "semantic_mappings": [
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pkb-private-two-or-three-wheel-up-to-150-cc-four",
+      "treatment_id": "daerah-pkb-smaller-engine",
       "local_name": "PKB",
-      "rule": "Motor vehicle tax, first vehicle. For: Private, two- or three-wheel up to 150 cc, four-wheel or more up to 1,500 cc."
+      "rule": "Motor vehicle tax (PKB). For: Private, two- or three-wheel up to 150 cc, four-wheel or more up to 1,500 cc."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pkb-private-two-or-three-wheel-above-150-cc-four",
+      "treatment_id": "daerah-pkb-larger-engine",
       "local_name": "PKB",
-      "rule": "Motor vehicle tax, first vehicle. For: Private, two- or three-wheel above 150 cc, four-wheel or more above 1,500 cc."
+      "rule": "Motor vehicle tax (PKB). For: Private, two- or three-wheel above 150 cc, four-wheel or more above 1,500 cc."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pkb-battery-electric-vehicle",
+      "treatment_id": "daerah-pkb-battery-electric",
       "local_name": "PKB",
-      "rule": "Motor vehicle tax, first vehicle. For: Battery electric vehicle."
+      "rule": "Motor vehicle tax (PKB). For: Battery electric vehicle."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pkb-motor-vehicle-operated-on-water",
+      "treatment_id": "daerah-pkb-on-water",
       "local_name": "PKB",
-      "rule": "Motor vehicle tax, first vehicle. For: Motor vehicle operated on water."
+      "rule": "Motor vehicle tax (PKB). For: Motor vehicle operated on water."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pkb-public-transport-employee-and-school-transport",
+      "treatment_id": "daerah-pkb-public-transport-and-social",
       "local_name": "PKB",
-      "rule": "Motor vehicle tax, first vehicle. For: Public transport, employee and school transport, ambulance, fire service, social and religious use, government."
+      "rule": "Motor vehicle tax (PKB). For: Public transport, employee and school transport, ambulance, fire service, social and religious use, government."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-bbnkb-first-transfer-two-or-three-wheel-up-to-150-cc",
+      "treatment_id": "daerah-bbnkb-smaller-engine",
       "local_name": "BBNKB",
       "rule": "Vehicle ownership transfer duty. For: First transfer, two- or three-wheel up to 150 cc, four-wheel or more up to 1,500 cc."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-bbnkb-first-transfer-two-or-three-wheel-above-150-cc",
+      "treatment_id": "daerah-bbnkb-larger-engine",
       "local_name": "BBNKB",
       "rule": "Vehicle ownership transfer duty. For: First transfer, two- or three-wheel above 150 cc, four-wheel or more above 1,500 cc."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-bbnkb-first-transfer-government-social-public",
+      "treatment_id": "daerah-bbnkb-public-transport-and-social",
       "local_name": "BBNKB",
       "rule": "Vehicle ownership transfer duty. For: First transfer, government, social, public transport, ambulance, fire service."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-bbnkb-first-transfer-battery-electric-vehicle",
+      "treatment_id": "daerah-bbnkb-battery-electric",
       "local_name": "BBNKB",
       "rule": "Vehicle ownership transfer duty. For: First transfer, battery electric vehicle."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-bbnkb-first-transfer-motor-vehicle-operated-on-water",
+      "treatment_id": "daerah-bbnkb-on-water",
       "local_name": "BBNKB",
       "rule": "Vehicle ownership transfer duty. For: First transfer, motor vehicle operated on water."
     },
@@ -137,13 +137,13 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-fuel-non-subsidised-fuel",
+      "treatment_id": "daerah-fuel-non-subsidised",
       "local_name": "PBBKB",
       "rule": "Motor fuel tax. For: Non-subsidised fuel."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-fuel-subsidised-fuel",
+      "treatment_id": "daerah-fuel-subsidised",
       "local_name": "PBBKB",
       "rule": "Motor fuel tax. For: Subsidised fuel."
     }
@@ -156,15 +156,15 @@
       "kind": "other",
       "treatments": [
         {
-          "id": "daerah-pkb-private-two-or-three-wheel-up-to-150-cc-four",
-          "name": "Motor vehicle tax: Private, two- or three-wheel up to 150 cc, four-wheel or more up to 1,500 cc",
+          "id": "daerah-pkb-smaller-engine",
+          "name": "Motor vehicle tax (PKB): Private, two- or three-wheel up to 150 cc, four-wheel or more up to 1,500 cc",
           "local_name": "PKB",
           "semantic_code": "standard",
           "chargeability": "charged",
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pkb-private-two-or-three-wheel-up-to-150-cc-four-20261001",
+              "id": "daerah-pkb-smaller-engine-20261001",
               "effective_from": "2026-10-01",
               "rate": {
                 "kind": "ad_valorem",
@@ -195,15 +195,15 @@
           }
         },
         {
-          "id": "daerah-pkb-private-two-or-three-wheel-above-150-cc-four",
-          "name": "Motor vehicle tax: Private, two- or three-wheel above 150 cc, four-wheel or more above 1,500 cc",
+          "id": "daerah-pkb-larger-engine",
+          "name": "Motor vehicle tax (PKB): Private, two- or three-wheel above 150 cc, four-wheel or more above 1,500 cc",
           "local_name": "PKB",
           "semantic_code": "standard",
           "chargeability": "charged",
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pkb-private-two-or-three-wheel-above-150-cc-four-20261001",
+              "id": "daerah-pkb-larger-engine-20261001",
               "effective_from": "2026-10-01",
               "rate": {
                 "kind": "ad_valorem",
@@ -234,15 +234,15 @@
           }
         },
         {
-          "id": "daerah-pkb-battery-electric-vehicle",
-          "name": "Motor vehicle tax: Battery electric vehicle",
+          "id": "daerah-pkb-battery-electric",
+          "name": "Motor vehicle tax (PKB): Battery electric vehicle",
           "local_name": "PKB",
           "semantic_code": "standard",
           "chargeability": "charged",
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pkb-battery-electric-vehicle-20261001",
+              "id": "daerah-pkb-battery-electric-20261001",
               "effective_from": "2026-10-01",
               "rate": {
                 "kind": "ad_valorem",
@@ -273,15 +273,15 @@
           }
         },
         {
-          "id": "daerah-pkb-motor-vehicle-operated-on-water",
-          "name": "Motor vehicle tax: Motor vehicle operated on water",
+          "id": "daerah-pkb-on-water",
+          "name": "Motor vehicle tax (PKB): Motor vehicle operated on water",
           "local_name": "PKB",
           "semantic_code": "standard",
           "chargeability": "charged",
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pkb-motor-vehicle-operated-on-water-20261001",
+              "id": "daerah-pkb-on-water-20261001",
               "effective_from": "2026-10-01",
               "rate": {
                 "kind": "ad_valorem",
@@ -312,15 +312,15 @@
           }
         },
         {
-          "id": "daerah-pkb-public-transport-employee-and-school-transport",
-          "name": "Motor vehicle tax: Public transport, employee and school transport, ambulance, fire service, social and religious use, government",
+          "id": "daerah-pkb-public-transport-and-social",
+          "name": "Motor vehicle tax (PKB): Public transport, employee and school transport, ambulance, fire service, social and religious use, government",
           "local_name": "PKB",
           "semantic_code": "standard",
           "chargeability": "charged",
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pkb-public-transport-employee-and-school-transport-20261001",
+              "id": "daerah-pkb-public-transport-and-social-20261001",
               "effective_from": "2026-10-01",
               "rate": {
                 "kind": "ad_valorem",
@@ -352,7 +352,7 @@
           "notes": "Grouped label; the Perda lists the exact uses."
         },
         {
-          "id": "daerah-bbnkb-first-transfer-two-or-three-wheel-up-to-150-cc",
+          "id": "daerah-bbnkb-smaller-engine",
           "name": "Vehicle ownership transfer duty: First transfer, two- or three-wheel up to 150 cc, four-wheel or more up to 1,500 cc",
           "local_name": "BBNKB",
           "semantic_code": "standard",
@@ -360,7 +360,7 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-bbnkb-first-transfer-two-or-three-wheel-up-to-150-cc-20261001",
+              "id": "daerah-bbnkb-smaller-engine-20261001",
               "effective_from": "2026-10-01",
               "rate": {
                 "kind": "ad_valorem",
@@ -391,7 +391,7 @@
           }
         },
         {
-          "id": "daerah-bbnkb-first-transfer-two-or-three-wheel-above-150-cc",
+          "id": "daerah-bbnkb-larger-engine",
           "name": "Vehicle ownership transfer duty: First transfer, two- or three-wheel above 150 cc, four-wheel or more above 1,500 cc",
           "local_name": "BBNKB",
           "semantic_code": "standard",
@@ -399,7 +399,7 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-bbnkb-first-transfer-two-or-three-wheel-above-150-cc-20261001",
+              "id": "daerah-bbnkb-larger-engine-20261001",
               "effective_from": "2026-10-01",
               "rate": {
                 "kind": "ad_valorem",
@@ -430,7 +430,7 @@
           }
         },
         {
-          "id": "daerah-bbnkb-first-transfer-government-social-public",
+          "id": "daerah-bbnkb-public-transport-and-social",
           "name": "Vehicle ownership transfer duty: First transfer, government, social, public transport, ambulance, fire service",
           "local_name": "BBNKB",
           "semantic_code": "standard",
@@ -438,7 +438,7 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-bbnkb-first-transfer-government-social-public-20261001",
+              "id": "daerah-bbnkb-public-transport-and-social-20261001",
               "effective_from": "2026-10-01",
               "rate": {
                 "kind": "ad_valorem",
@@ -469,7 +469,7 @@
           }
         },
         {
-          "id": "daerah-bbnkb-first-transfer-battery-electric-vehicle",
+          "id": "daerah-bbnkb-battery-electric",
           "name": "Vehicle ownership transfer duty: First transfer, battery electric vehicle",
           "local_name": "BBNKB",
           "semantic_code": "standard",
@@ -477,7 +477,7 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-bbnkb-first-transfer-battery-electric-vehicle-20261001",
+              "id": "daerah-bbnkb-battery-electric-20261001",
               "effective_from": "2026-10-01",
               "rate": {
                 "kind": "ad_valorem",
@@ -508,7 +508,7 @@
           }
         },
         {
-          "id": "daerah-bbnkb-first-transfer-motor-vehicle-operated-on-water",
+          "id": "daerah-bbnkb-on-water",
           "name": "Vehicle ownership transfer duty: First transfer, motor vehicle operated on water",
           "local_name": "BBNKB",
           "semantic_code": "standard",
@@ -516,7 +516,7 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-bbnkb-first-transfer-motor-vehicle-operated-on-water-20261001",
+              "id": "daerah-bbnkb-on-water-20261001",
               "effective_from": "2026-10-01",
               "rate": {
                 "kind": "ad_valorem",
@@ -664,7 +664,7 @@
           }
         },
         {
-          "id": "daerah-fuel-non-subsidised-fuel",
+          "id": "daerah-fuel-non-subsidised",
           "name": "Motor fuel tax: Non-subsidised fuel",
           "local_name": "PBBKB",
           "semantic_code": "standard",
@@ -672,7 +672,7 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-fuel-non-subsidised-fuel-20261001",
+              "id": "daerah-fuel-non-subsidised-20261001",
               "effective_from": "2026-10-01",
               "rate": {
                 "kind": "ad_valorem",
@@ -703,7 +703,7 @@
           }
         },
         {
-          "id": "daerah-fuel-subsidised-fuel",
+          "id": "daerah-fuel-subsidised",
           "name": "Motor fuel tax: Subsidised fuel",
           "local_name": "PBBKB",
           "semantic_code": "standard",
@@ -711,7 +711,7 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-fuel-subsidised-fuel-20261001",
+              "id": "daerah-fuel-subsidised-20261001",
               "effective_from": "2026-10-01",
               "rate": {
                 "kind": "ad_valorem",

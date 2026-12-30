@@ -12,7 +12,7 @@
     "reviewed_on": "2026-12-30",
     "notes": "All rows of the annex, extracted twice and compared. Names are shortened."
   },
-  "notes": "Codes are written without dots. The annex does not name the edition of the tariff book (BTKI). One code can fall under several items, and the rate then depends on engine size, fuel use or CO2. The annex prints the lowest-efficiency band of two items as above 10.5 km per litre, evidently meant as below. The low-carbon programme has no HS list.",
+  "notes": "Codes are written without dots, as printed in the annex; later changes of the tariff book, such as PMK 50/2026, are not applied. The annex does not name the edition of the tariff book (BTKI). One code can fall under several items, and the rate then depends on engine size, fuel use or CO2. The annex prints the lowest-efficiency band of two items as above 10.5 km per litre, evidently meant as below. The low-carbon programme has no HS list.",
   "entries": [
     {
       "code": "87021060",

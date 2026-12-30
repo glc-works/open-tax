@@ -40,13 +40,13 @@
       "semantic_code": "standard",
       "treatment_id": "daerah-pkb",
       "local_name": "PKB",
-      "rule": "Motor vehicle tax, first vehicle. For: Every private and entity vehicle (no progressive rate)."
+      "rule": "Motor vehicle tax (PKB). For: Every private and entity vehicle (no progressive rate)."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pkb-public-transport-employee-and-school-transport",
+      "treatment_id": "daerah-pkb-public-transport-and-social",
       "local_name": "PKB",
-      "rule": "Motor vehicle tax, first vehicle. For: Public transport, employee and school transport, ambulance, fire service, social and religious use, government."
+      "rule": "Motor vehicle tax (PKB). For: Public transport, employee and school transport, ambulance, fire service, social and religious use, government."
     },
     {
       "semantic_code": "standard",
@@ -88,7 +88,7 @@
       "treatments": [
         {
           "id": "daerah-pkb",
-          "name": "Motor vehicle tax: Every private and entity vehicle (no progressive rate)",
+          "name": "Motor vehicle tax (PKB): Every private and entity vehicle (no progressive rate)",
           "local_name": "PKB",
           "semantic_code": "standard",
           "chargeability": "charged",
@@ -126,15 +126,15 @@
           }
         },
         {
-          "id": "daerah-pkb-public-transport-employee-and-school-transport",
-          "name": "Motor vehicle tax: Public transport, employee and school transport, ambulance, fire service, social and religious use, government",
+          "id": "daerah-pkb-public-transport-and-social",
+          "name": "Motor vehicle tax (PKB): Public transport, employee and school transport, ambulance, fire service, social and religious use, government",
           "local_name": "PKB",
           "semantic_code": "standard",
           "chargeability": "charged",
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pkb-public-transport-employee-and-school-transport-20250105",
+              "id": "daerah-pkb-public-transport-and-social-20250105",
               "effective_from": "2025-01-05",
               "rate": {
                 "kind": "ad_valorem",

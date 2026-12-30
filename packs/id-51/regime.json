@@ -38,21 +38,21 @@
   "semantic_mappings": [
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pkb-private-engine-up-to-200-cc",
+      "treatment_id": "daerah-pkb-up-to-200-cc",
       "local_name": "PKB",
-      "rule": "Motor vehicle tax, first vehicle. For: Private, engine up to 200 cc (no progressive rate)."
+      "rule": "Motor vehicle tax (PKB). For: Private, engine up to 200 cc (no progressive rate)."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pkb-private-engine-above-200-cc",
+      "treatment_id": "daerah-pkb-above-200-cc",
       "local_name": "PKB",
-      "rule": "Motor vehicle tax, first vehicle. For: Private, engine above 200 cc (no progressive rate)."
+      "rule": "Motor vehicle tax (PKB). For: Private, engine above 200 cc (no progressive rate)."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pkb-public-transport-employee-and-school-transport",
+      "treatment_id": "daerah-pkb-public-transport-and-social",
       "local_name": "PKB",
-      "rule": "Motor vehicle tax, first vehicle. For: Public transport, employee and school transport, ambulance, fire service, social and religious use, government."
+      "rule": "Motor vehicle tax (PKB). For: Public transport, employee and school transport, ambulance, fire service, social and religious use, government."
     },
     {
       "semantic_code": "standard",
@@ -93,15 +93,15 @@
       "kind": "other",
       "treatments": [
         {
-          "id": "daerah-pkb-private-engine-up-to-200-cc",
-          "name": "Motor vehicle tax: Private, engine up to 200 cc (no progressive rate)",
+          "id": "daerah-pkb-up-to-200-cc",
+          "name": "Motor vehicle tax (PKB): Private, engine up to 200 cc (no progressive rate)",
           "local_name": "PKB",
           "semantic_code": "standard",
           "chargeability": "charged",
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pkb-private-engine-up-to-200-cc-20250105",
+              "id": "daerah-pkb-up-to-200-cc-20250105",
               "effective_from": "2025-01-05",
               "rate": {
                 "kind": "ad_valorem",
@@ -133,15 +133,15 @@
           "notes": "The words of the Perda confirm 1.055."
         },
         {
-          "id": "daerah-pkb-private-engine-above-200-cc",
-          "name": "Motor vehicle tax: Private, engine above 200 cc (no progressive rate)",
+          "id": "daerah-pkb-above-200-cc",
+          "name": "Motor vehicle tax (PKB): Private, engine above 200 cc (no progressive rate)",
           "local_name": "PKB",
           "semantic_code": "standard",
           "chargeability": "charged",
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pkb-private-engine-above-200-cc-20250105",
+              "id": "daerah-pkb-above-200-cc-20250105",
               "effective_from": "2025-01-05",
               "rate": {
                 "kind": "ad_valorem",
@@ -172,15 +172,15 @@
           }
         },
         {
-          "id": "daerah-pkb-public-transport-employee-and-school-transport",
-          "name": "Motor vehicle tax: Public transport, employee and school transport, ambulance, fire service, social and religious use, government",
+          "id": "daerah-pkb-public-transport-and-social",
+          "name": "Motor vehicle tax (PKB): Public transport, employee and school transport, ambulance, fire service, social and religious use, government",
           "local_name": "PKB",
           "semantic_code": "standard",
           "chargeability": "charged",
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pkb-public-transport-employee-and-school-transport-20250105",
+              "id": "daerah-pkb-public-transport-and-social-20250105",
               "effective_from": "2025-01-05",
               "rate": {
                 "kind": "ad_valorem",

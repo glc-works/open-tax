@@ -64,7 +64,7 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pbb-p2-land-for-food-production-and-livestock",
+      "treatment_id": "daerah-pbb-p2-food-land",
       "local_name": "PBB-P2",
       "rule": "Rural and urban land and building tax (PBB-P2). For: land for food production and livestock."
     },
@@ -76,13 +76,13 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line",
+      "treatment_id": "daerah-bphtb-inheritance",
       "local_name": "BPHTB",
       "rule": "Acquisition of land and building rights (BPHTB). For: inheritance or bequest within the family line set by the Perda, incl. spouse."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-bphtb-grant-for-the-public-interest",
+      "treatment_id": "daerah-bphtb-grant-public-interest",
       "local_name": "BPHTB",
       "rule": "Acquisition of land and building rights (BPHTB). For: grant (hibah) for the public interest."
     },
@@ -114,7 +114,7 @@
       "semantic_code": "standard",
       "treatment_id": "daerah-pbjt-nightlife",
       "local_name": "PBJT Hiburan Tertentu",
-      "rule": "Discotheques, karaoke, night clubs and bars. Do not use it for steam baths or spas: see the notes on the ruling of 3 January 2025. For: diskotek, karaoke, kelab malam, bar, mandi uap/spa."
+      "rule": "Discotheques, karaoke, night clubs and bars. The regulation also names steam baths and spas where the line below says so; on 3 January 2025 the Constitutional Court (19/PUU-XXII/2024) limited that to spas outside traditional health services. For: diskotek, karaoke, kelab malam, bar, mandi uap/spa."
     },
     {
       "semantic_code": "standard",
@@ -232,7 +232,7 @@
           }
         },
         {
-          "id": "daerah-pbb-p2-land-for-food-production-and-livestock",
+          "id": "daerah-pbb-p2-food-land",
           "name": "Rural and urban land and building tax (PBB-P2): land for food production and livestock",
           "local_name": "PBB-P2",
           "semantic_code": "standard",
@@ -248,7 +248,7 @@
           ],
           "rates": [
             {
-              "id": "daerah-pbb-p2-land-for-food-production-and-livestock-20260101",
+              "id": "daerah-pbb-p2-food-land-20260101",
               "effective_from": "2026-01-01",
               "rate": {
                 "kind": "ad_valorem",
@@ -326,7 +326,7 @@
           }
         },
         {
-          "id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line",
+          "id": "daerah-bphtb-inheritance",
           "name": "Acquisition of land and building rights (BPHTB): inheritance or bequest within the family line set by the Perda, incl. spouse",
           "local_name": "BPHTB",
           "semantic_code": "standard",
@@ -342,7 +342,7 @@
           ],
           "rates": [
             {
-              "id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line-20240101",
+              "id": "daerah-bphtb-inheritance-20240101",
               "effective_from": "2024-01-01",
               "rate": {
                 "kind": "ad_valorem",
@@ -373,7 +373,7 @@
           }
         },
         {
-          "id": "daerah-bphtb-grant-for-the-public-interest",
+          "id": "daerah-bphtb-grant-public-interest",
           "name": "Acquisition of land and building rights (BPHTB): grant (hibah) for the public interest",
           "local_name": "BPHTB",
           "semantic_code": "standard",
@@ -381,7 +381,7 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-bphtb-grant-for-the-public-interest-20240101",
+              "id": "daerah-bphtb-grant-public-interest-20240101",
               "effective_from": "2024-01-01",
               "rate": {
                 "kind": "ad_valorem",

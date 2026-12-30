@@ -10,7 +10,7 @@ Add a JSON dictionary entry, validated by `schemas/dictionary-entry.schema.json`
 
 - `code`: the BTKI or HS heading you actually read
 - `kind` on the dictionary: `commodity` or `correlation`
-- `correlates_to`: for example `{ "system": "HS", "code": "the correlated heading" }`
+- `correlates_to`, optional: for example `{ "system": "HS", "code": "the correlated heading" }`
 - `maps_to`: the Open-Tax treatment (`ppn-standard`, `ppn-luxury`, `ppn-dibebaskan`, `out_of_scope`, and so on)
 - `legal_citations`: the PMK, PP, or customs regulation, with a URL
 - `verification.status`: `verified_starter` or `verified` only after that citation is in the file

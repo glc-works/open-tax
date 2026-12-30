@@ -9,4 +9,5 @@ Regional taxes of this Indonesian province: 25 treatments. The national limits a
 ## Limits
 
 - Reviewed on 2026-12-30. All rates were read in the official file of the Perda. Check the cited article before you charge a tax with it.
+- The opsen on PKB and BBNKB do not apply here: Jakarta has no autonomous cities.
 - Temporary reductions and amnesties by the head of the region are not encoded.

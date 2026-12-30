@@ -12,7 +12,7 @@
     "reviewed_on": "2026-12-30",
     "notes": "The annex of PER-11/PJ/2025 was read as page images, once for the unification codes. PER-12/PJ/2026 added codes; its official text could not be opened, so those names are press wording and its new code for book royalties is missing."
   },
-  "notes": "The code identifies the income on a withholding slip in Coretax. It does not set a rate: the annex prints none. maps_to is a proposal from comparing names. Withdrawn codes of older forms are not listed. Codes without effective_from may be older than PER-11/PJ/2025.",
+  "notes": "The code identifies the income on a withholding slip in Coretax. It does not set a rate: the annex prints none. maps_to is a proposal from comparing names. Withdrawn codes of older forms are not listed. PER-12/PJ/2026 replaced the annexes, so a name may have changed since. Codes without effective_from may be older than PER-11/PJ/2025.",
   "entries": [
     {
       "code": "21-100-01",
@@ -1234,7 +1234,7 @@
     {
       "code": "22-101-01",
       "name": "Penghasilan Sehubungan dengan Transaksi Penjualan Barang, Penyerahan Jasa, dan/atau Persewaan serta Penghasilan Lain Sehubungan dengan Penggunaan Harta yang Dilakukan Melalui Pihak Lain dalam Sistem Informasi Pengadaan Pemerintah",
-      "description": "Withholding slip BPPU or BPNR.",
+      "description": "Withholding slip BPPU or BPNR. The annex prints the same name for 22-101-02 and does not explain the difference.",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22"
@@ -1253,7 +1253,7 @@
     {
       "code": "22-101-02",
       "name": "Penghasilan Sehubungan dengan Transaksi Penjualan Barang, Penyerahan Jasa, dan/atau Persewaan serta Penghasilan Lain Sehubungan dengan Penggunaan Harta yang Dilakukan Melalui Pihak Lain dalam Sistem Informasi Pengadaan Pemerintah",
-      "description": "Withholding slip BPPU or BPNR.",
+      "description": "Withholding slip BPPU or BPNR. The annex prints the same name for 22-101-01 and does not explain the difference.",
       "status": "active",
       "maps_to": {
         "tax_id": "pph22"
@@ -1272,10 +1272,11 @@
     {
       "code": "22-102-01",
       "name": "Penghasilan yang Diterima atau Diperoleh Pedagang Dalam Negeri Penjualan Barang, Penyerahan Jasa, dan/atau Persewaan serta Penghasilan Lain Sehubungan dengan Penggunaan Harta yang Dilakukan Melalui Perdagangan Melalui Sistem Elektronik",
-      "description": "Withholding slip BPPU or BPNR.",
+      "description": "Withholding slip BPPU or BPNR. The annex prints the same name for 22-102-02 and does not explain the difference.",
       "status": "active",
       "maps_to": {
-        "tax_id": "pph22"
+        "tax_id": "pph22",
+        "notes": "See pph22-marketplace."
       },
       "legal_citations": [
         {
@@ -1291,10 +1292,11 @@
     {
       "code": "22-102-02",
       "name": "Penghasilan yang Diterima atau Diperoleh Pedagang Dalam Negeri Penjualan Barang, Penyerahan Jasa, dan/atau Persewaan serta Penghasilan Lain Sehubungan dengan Penggunaan Harta yang Dilakukan Melalui Perdagangan Melalui Sistem Elektronik",
-      "description": "Withholding slip BPPU or BPNR.",
+      "description": "Withholding slip BPPU or BPNR. The annex prints the same name for 22-102-01 and does not explain the difference.",
       "status": "active",
       "maps_to": {
-        "tax_id": "pph22"
+        "tax_id": "pph22",
+        "notes": "See pph22-marketplace."
       },
       "legal_citations": [
         {
@@ -1334,7 +1336,8 @@
       "description": "Withholding slip BPPU or BPNR. Final.",
       "status": "active",
       "maps_to": {
-        "tax_id": "pph22"
+        "tax_id": "pph22",
+        "notes": "pph22-fuel-other-spbu-agent or pph22-fuel-other-agent, both 0.3%."
       },
       "legal_citations": [
         {
@@ -1498,7 +1501,8 @@
       "description": "Withholding slip BPPU or BPNR.",
       "status": "active",
       "maps_to": {
-        "tax_id": "pph22"
+        "tax_id": "pph22",
+        "notes": "pph22-crypto-foreign, or pph22-crypto-unregistered until July 2025."
       },
       "legal_citations": [
         {
@@ -1639,7 +1643,8 @@
       "description": "Withholding slip BPPU or BPNR.",
       "status": "active",
       "maps_to": {
-        "tax_id": "pph23"
+        "tax_id": "pph23",
+        "notes": "pph23-15, or pph23-dividend-domestic-company when a resident company receives the dividend."
       },
       "legal_citations": [
         {
@@ -1679,7 +1684,8 @@
       "description": "Withholding slip BPPU or BPNR.",
       "status": "active",
       "maps_to": {
-        "tax_id": "pph23"
+        "tax_id": "pph23",
+        "notes": "pph23-15, or pph23-royalty-nppn for an individual who uses the net-income norm."
       },
       "legal_citations": [
         {
@@ -3677,7 +3683,9 @@
       "description": "Withholding slip BPPU or BPNR.",
       "status": "active",
       "maps_to": {
-        "tax_id": "pph4-2"
+        "tax_id": "pph4-2",
+        "treatment_id": "pph4-2-treasury-bill-discount",
+        "semantic_code": "final"
       },
       "legal_citations": [
         {
@@ -5332,7 +5340,7 @@
     {
       "code": "28-411-04",
       "name": "Imbalan yang Dibayarkan/Terutang kepada Perusahaan Pelayaran dan/atau Penerbangan Luar Negeri Sehubungan dengan Pengangkutan Orang dan/atau Barang (Selain Berdasarkan Perjanjian Charter) sehubungan Pelaksanaan Proyek Pemerintah yang Dibiayai dengan Hibah atau Dana Pinjaman Luar Negeri",
-      "description": "Withholding slip BPPU or BPNR.",
+      "description": "Withholding slip BPPU or BPNR. The annex prints the same name for 28-411-05 and does not explain the difference.",
       "status": "active",
       "maps_to": {
         "tax_id": "pph15"
@@ -5351,7 +5359,7 @@
     {
       "code": "28-411-05",
       "name": "Imbalan yang Dibayarkan/Terutang kepada Perusahaan Pelayaran dan/atau Penerbangan Luar Negeri Sehubungan dengan Pengangkutan Orang dan/atau Barang (Selain Berdasarkan Perjanjian Charter) sehubungan Pelaksanaan Proyek Pemerintah yang Dibiayai dengan Hibah atau Dana Pinjaman Luar Negeri",
-      "description": "Withholding slip BPPU or BPNR.",
+      "description": "Withholding slip BPPU or BPNR. The annex prints the same name for 28-411-04 and does not explain the difference.",
       "status": "active",
       "maps_to": {
         "tax_id": "pph15"
@@ -5737,7 +5745,7 @@
     {
       "code": "28-408-02",
       "name": "Pengalihan saham dengan cara hibah dalam rangka penatausahaan struktur kepemilikan BUMN",
-      "description": "Withholding slip BPPU or BPNR. Final. Name from the press. The 0% rate for these codes still waited for a government regulation in the reports read.",
+      "description": "Withholding slip BPPU or BPNR. Final. Name from the press. By its name this code belongs to PP 41/2026: a final tax of 0% from 19 October 2026 to 31 December 2029, on conditions. No treatment is encoded for it.",
       "status": "active",
       "maps_to": {
         "tax_id": "pph4-2"
@@ -5757,7 +5765,7 @@
     {
       "code": "28-408-03",
       "name": "Penerimaan hibah saham dalam rangka penatausahaan struktur kepemilikan BUMN",
-      "description": "Withholding slip BPPU or BPNR. Final. Name from the press. The 0% rate for these codes still waited for a government regulation in the reports read.",
+      "description": "Withholding slip BPPU or BPNR. Final. Name from the press. By its name this code belongs to PP 41/2026: a final tax of 0% from 19 October 2026 to 31 December 2029, on conditions. No treatment is encoded for it.",
       "status": "active",
       "maps_to": {
         "tax_id": "pph4-2"
@@ -5777,7 +5785,7 @@
     {
       "code": "28-408-04",
       "name": "Transaksi restrukturisasi BUMN dan anak usaha BUMN yang dapat menggunakan nilai buku berupa pembelian kembali atau penarikan kembali saham nontunai",
-      "description": "Withholding slip BPPU or BPNR. Final. Name from the press. The 0% rate for these codes still waited for a government regulation in the reports read.",
+      "description": "Withholding slip BPPU or BPNR. Final. Name from the press. By its name this code belongs to PP 41/2026: a final tax of 0% from 19 October 2026 to 31 December 2029, on conditions. No treatment is encoded for it.",
       "status": "active",
       "maps_to": {
         "tax_id": "pph4-2"
@@ -5797,7 +5805,7 @@
     {
       "code": "28-408-05",
       "name": "Transaksi restrukturisasi BUMN dan anak usaha BUMN yang dapat menggunakan nilai buku berupa penurunan nilai nominal saham nontunai",
-      "description": "Withholding slip BPPU or BPNR. Final. Name from the press. The 0% rate for these codes still waited for a government regulation in the reports read.",
+      "description": "Withholding slip BPPU or BPNR. Final. Name from the press. By its name this code belongs to PP 41/2026: a final tax of 0% from 19 October 2026 to 31 December 2029, on conditions. No treatment is encoded for it.",
       "status": "active",
       "maps_to": {
         "tax_id": "pph4-2"
@@ -5817,7 +5825,7 @@
     {
       "code": "28-408-06",
       "name": "Transaksi restrukturisasi BUMN dan anak usaha BUMN yang dapat menggunakan nilai buku berupa pengalihan dan perolehan lini usaha dengan kas",
-      "description": "Withholding slip BPPU or BPNR. Final. Name from the press. The 0% rate for these codes still waited for a government regulation in the reports read.",
+      "description": "Withholding slip BPPU or BPNR. Final. Name from the press. By its name this code belongs to PP 41/2026: a final tax of 0% from 19 October 2026 to 31 December 2029, on conditions. No treatment is encoded for it.",
       "status": "active",
       "maps_to": {
         "tax_id": "pph4-2"
@@ -5837,7 +5845,7 @@
     {
       "code": "28-408-07",
       "name": "Keuntungan dari pembebasan utang yang diterima entitas restrukturisasi dalam rangka restrukturisasi BUMN dan anak usaha BUMN",
-      "description": "Withholding slip BPPU or BPNR. Final. Name from the press. The 0% rate for these codes still waited for a government regulation in the reports read.",
+      "description": "Withholding slip BPPU or BPNR. Final. Name from the press. By its name this code belongs to PP 41/2026: a final tax of 0% from 19 October 2026 to 31 December 2029, on conditions. No treatment is encoded for it.",
       "status": "active",
       "maps_to": {
         "tax_id": "pph4-2"

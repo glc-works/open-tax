@@ -64,7 +64,7 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pbb-p2-land-for-food-production-and-livestock",
+      "treatment_id": "daerah-pbb-p2-food-land",
       "local_name": "PBB-P2",
       "rule": "Rural and urban land and building tax (PBB-P2). For: land for food production and livestock."
     },
@@ -76,7 +76,7 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line",
+      "treatment_id": "daerah-bphtb-inheritance",
       "local_name": "BPHTB",
       "rule": "Acquisition of land and building rights (BPHTB). For: inheritance or bequest within the family line set by the Perda, incl. spouse."
     },
@@ -100,13 +100,13 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pbjt-entertainment-film-shows-exhibitions-sports-recreation",
+      "treatment_id": "daerah-pbjt-entertainment-listed-kinds",
       "local_name": "PBJT Jasa Kesenian dan Hiburan",
       "rule": "Arts and entertainment other than discotheques, karaoke, night clubs, bars and steam baths or spas. For: film, shows, exhibitions, sports, recreation, massage and reflexology (11 kinds)."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pbjt-entertainment-local-or-traditional-art-music-dance-fashion",
+      "treatment_id": "daerah-pbjt-entertainment-traditional",
       "local_name": "PBJT Jasa Kesenian dan Hiburan",
       "rule": "Arts and entertainment other than discotheques, karaoke, night clubs, bars and steam baths or spas. For: local or traditional art, music, dance, fashion, beauty and bodybuilding shows."
     },
@@ -114,7 +114,7 @@
       "semantic_code": "standard",
       "treatment_id": "daerah-pbjt-nightlife",
       "local_name": "PBJT Hiburan Tertentu",
-      "rule": "Discotheques, karaoke, night clubs and bars. Do not use it for steam baths or spas: see the notes on the ruling of 3 January 2025. For: diskotek, karaoke, kelab malam, bar, mandi uap/spa."
+      "rule": "Discotheques, karaoke, night clubs and bars. The regulation also names steam baths and spas where the line below says so; on 3 January 2025 the Constitutional Court (19/PUU-XXII/2024) limited that to spas outside traditional health services. For: diskotek, karaoke, kelab malam, bar, mandi uap/spa."
     },
     {
       "semantic_code": "standard",
@@ -309,7 +309,7 @@
           "notes": "Take the band of the NJOP, then apply its rate to the base."
         },
         {
-          "id": "daerah-pbb-p2-land-for-food-production-and-livestock",
+          "id": "daerah-pbb-p2-food-land",
           "name": "Rural and urban land and building tax (PBB-P2): land for food production and livestock",
           "local_name": "PBB-P2",
           "semantic_code": "standard",
@@ -325,7 +325,7 @@
           ],
           "rates": [
             {
-              "id": "daerah-pbb-p2-land-for-food-production-and-livestock-20240104",
+              "id": "daerah-pbb-p2-food-land-20240104",
               "effective_from": "2024-01-04",
               "rate": {
                 "kind": "ad_valorem",
@@ -403,7 +403,7 @@
           }
         },
         {
-          "id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line",
+          "id": "daerah-bphtb-inheritance",
           "name": "Acquisition of land and building rights (BPHTB): inheritance or bequest within the family line set by the Perda, incl. spouse",
           "local_name": "BPHTB",
           "semantic_code": "standard",
@@ -419,7 +419,7 @@
           ],
           "rates": [
             {
-              "id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line-20240104",
+              "id": "daerah-bphtb-inheritance-20240104",
               "effective_from": "2024-01-04",
               "rate": {
                 "kind": "ad_valorem",
@@ -466,8 +466,8 @@
           ],
           "rates": [
             {
-              "id": "daerah-pbjt-food-20250707",
-              "effective_from": "2025-07-07",
+              "id": "daerah-pbjt-food-20240104",
+              "effective_from": "2024-01-04",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.10",
@@ -476,10 +476,10 @@
               "legal_citations": [
                 {
                   "title": "Pajak Daerah dan Retribusi Daerah",
-                  "instrument": "Perda Kota Bekasi 9/2025",
-                  "instrument_id": "perda-9-2025",
-                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
-                  "pinpoint": "Pasal 33 as amended; Pasal 25 ayat (2) huruf a of Perda 1/2024",
+                  "instrument": "Perda Kota Bekasi 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354539/2024pd32231.pdf",
+                  "pinpoint": "Pasal 33; Pasal 25 ayat (2) huruf a",
                   "publisher": "Pemerintah Kota Bekasi"
                 }
               ],
@@ -505,8 +505,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-hotel-20250707",
-              "effective_from": "2025-07-07",
+              "id": "daerah-pbjt-hotel-20240104",
+              "effective_from": "2024-01-04",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.10",
@@ -515,10 +515,10 @@
               "legal_citations": [
                 {
                   "title": "Pajak Daerah dan Retribusi Daerah",
-                  "instrument": "Perda Kota Bekasi 9/2025",
-                  "instrument_id": "perda-9-2025",
-                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
-                  "pinpoint": "Pasal 33 as amended",
+                  "instrument": "Perda Kota Bekasi 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354539/2024pd32231.pdf",
+                  "pinpoint": "Pasal 33",
                   "publisher": "Pemerintah Kota Bekasi"
                 }
               ],
@@ -544,8 +544,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-parking-20250707",
-              "effective_from": "2025-07-07",
+              "id": "daerah-pbjt-parking-20240104",
+              "effective_from": "2024-01-04",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.10",
@@ -554,10 +554,10 @@
               "legal_citations": [
                 {
                   "title": "Pajak Daerah dan Retribusi Daerah",
-                  "instrument": "Perda Kota Bekasi 9/2025",
-                  "instrument_id": "perda-9-2025",
-                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
-                  "pinpoint": "Pasal 33 as amended",
+                  "instrument": "Perda Kota Bekasi 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354539/2024pd32231.pdf",
+                  "pinpoint": "Pasal 33",
                   "publisher": "Pemerintah Kota Bekasi"
                 }
               ],
@@ -575,7 +575,7 @@
           }
         },
         {
-          "id": "daerah-pbjt-entertainment-film-shows-exhibitions-sports-recreation",
+          "id": "daerah-pbjt-entertainment-listed-kinds",
           "name": "Arts and entertainment (PBJT): film, shows, exhibitions, sports, recreation, massage and reflexology (11 kinds)",
           "local_name": "PBJT Jasa Kesenian dan Hiburan",
           "semantic_code": "standard",
@@ -583,8 +583,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-entertainment-film-shows-exhibitions-sports-recreation-20250707",
-              "effective_from": "2025-07-07",
+              "id": "daerah-pbjt-entertainment-listed-kinds-20240104",
+              "effective_from": "2024-01-04",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.10",
@@ -593,10 +593,10 @@
               "legal_citations": [
                 {
                   "title": "Pajak Daerah dan Retribusi Daerah",
-                  "instrument": "Perda Kota Bekasi 9/2025",
-                  "instrument_id": "perda-9-2025",
-                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
-                  "pinpoint": "Pasal 33 as amended",
+                  "instrument": "Perda Kota Bekasi 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354539/2024pd32231.pdf",
+                  "pinpoint": "Pasal 33",
                   "publisher": "Pemerintah Kota Bekasi"
                 }
               ],
@@ -614,7 +614,7 @@
           }
         },
         {
-          "id": "daerah-pbjt-entertainment-local-or-traditional-art-music-dance-fashion",
+          "id": "daerah-pbjt-entertainment-traditional",
           "name": "Arts and entertainment (PBJT): local or traditional art, music, dance, fashion, beauty and bodybuilding shows",
           "local_name": "PBJT Jasa Kesenian dan Hiburan",
           "semantic_code": "standard",
@@ -622,8 +622,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-entertainment-local-or-traditional-art-music-dance-fashion-20250707",
-              "effective_from": "2025-07-07",
+              "id": "daerah-pbjt-entertainment-traditional-20240104",
+              "effective_from": "2024-01-04",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.05",
@@ -632,9 +632,9 @@
               "legal_citations": [
                 {
                   "title": "Pajak Daerah dan Retribusi Daerah",
-                  "instrument": "Perda Kota Bekasi 9/2025",
-                  "instrument_id": "perda-9-2025",
-                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "instrument": "Perda Kota Bekasi 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354539/2024pd32231.pdf",
                   "pinpoint": "Pasal 33 ayat (5) huruf b",
                   "publisher": "Pemerintah Kota Bekasi"
                 }
@@ -661,8 +661,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-nightlife-20250707",
-              "effective_from": "2025-07-07",
+              "id": "daerah-pbjt-nightlife-20240104",
+              "effective_from": "2024-01-04",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.40",
@@ -671,9 +671,9 @@
               "legal_citations": [
                 {
                   "title": "Pajak Daerah dan Retribusi Daerah",
-                  "instrument": "Perda Kota Bekasi 9/2025",
-                  "instrument_id": "perda-9-2025",
-                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "instrument": "Perda Kota Bekasi 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354539/2024pd32231.pdf",
                   "pinpoint": "Pasal 33 ayat (5) huruf c",
                   "publisher": "Pemerintah Kota Bekasi"
                 }
@@ -700,8 +700,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-electricity-household-450-va-20250707",
-              "effective_from": "2025-07-07",
+              "id": "daerah-pbjt-electricity-household-450-va-20240104",
+              "effective_from": "2024-01-04",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.03",
@@ -710,9 +710,9 @@
               "legal_citations": [
                 {
                   "title": "Pajak Daerah dan Retribusi Daerah",
-                  "instrument": "Perda Kota Bekasi 9/2025",
-                  "instrument_id": "perda-9-2025",
-                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "instrument": "Perda Kota Bekasi 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354539/2024pd32231.pdf",
                   "pinpoint": "Pasal 33 ayat (2)",
                   "publisher": "Pemerintah Kota Bekasi"
                 }
@@ -739,8 +739,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-electricity-household-900-va-20250707",
-              "effective_from": "2025-07-07",
+              "id": "daerah-pbjt-electricity-household-900-va-20240104",
+              "effective_from": "2024-01-04",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.05",
@@ -749,9 +749,9 @@
               "legal_citations": [
                 {
                   "title": "Pajak Daerah dan Retribusi Daerah",
-                  "instrument": "Perda Kota Bekasi 9/2025",
-                  "instrument_id": "perda-9-2025",
-                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "instrument": "Perda Kota Bekasi 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354539/2024pd32231.pdf",
                   "pinpoint": "Pasal 33 ayat (2)",
                   "publisher": "Pemerintah Kota Bekasi"
                 }
@@ -778,8 +778,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-electricity-household-1300-va-20250707",
-              "effective_from": "2025-07-07",
+              "id": "daerah-pbjt-electricity-household-1300-va-20240104",
+              "effective_from": "2024-01-04",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.07",
@@ -788,9 +788,9 @@
               "legal_citations": [
                 {
                   "title": "Pajak Daerah dan Retribusi Daerah",
-                  "instrument": "Perda Kota Bekasi 9/2025",
-                  "instrument_id": "perda-9-2025",
-                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "instrument": "Perda Kota Bekasi 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354539/2024pd32231.pdf",
                   "pinpoint": "Pasal 33 ayat (2)",
                   "publisher": "Pemerintah Kota Bekasi"
                 }
@@ -817,8 +817,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-electricity-household-2200-va-20250707",
-              "effective_from": "2025-07-07",
+              "id": "daerah-pbjt-electricity-household-2200-va-20240104",
+              "effective_from": "2024-01-04",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.08",
@@ -827,9 +827,9 @@
               "legal_citations": [
                 {
                   "title": "Pajak Daerah dan Retribusi Daerah",
-                  "instrument": "Perda Kota Bekasi 9/2025",
-                  "instrument_id": "perda-9-2025",
-                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "instrument": "Perda Kota Bekasi 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354539/2024pd32231.pdf",
                   "pinpoint": "Pasal 33 ayat (2)",
                   "publisher": "Pemerintah Kota Bekasi"
                 }
@@ -856,8 +856,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-electricity-household-3500-va-20250707",
-              "effective_from": "2025-07-07",
+              "id": "daerah-pbjt-electricity-household-3500-va-20240104",
+              "effective_from": "2024-01-04",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.085",
@@ -866,9 +866,9 @@
               "legal_citations": [
                 {
                   "title": "Pajak Daerah dan Retribusi Daerah",
-                  "instrument": "Perda Kota Bekasi 9/2025",
-                  "instrument_id": "perda-9-2025",
-                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "instrument": "Perda Kota Bekasi 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354539/2024pd32231.pdf",
                   "pinpoint": "Pasal 33 ayat (2)",
                   "publisher": "Pemerintah Kota Bekasi"
                 }
@@ -895,8 +895,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-electricity-household-4400-va-and-above-20250707",
-              "effective_from": "2025-07-07",
+              "id": "daerah-pbjt-electricity-household-4400-va-and-above-20240104",
+              "effective_from": "2024-01-04",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.09",
@@ -905,9 +905,9 @@
               "legal_citations": [
                 {
                   "title": "Pajak Daerah dan Retribusi Daerah",
-                  "instrument": "Perda Kota Bekasi 9/2025",
-                  "instrument_id": "perda-9-2025",
-                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "instrument": "Perda Kota Bekasi 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354539/2024pd32231.pdf",
                   "pinpoint": "Pasal 33 ayat (2)",
                   "publisher": "Pemerintah Kota Bekasi"
                 }
@@ -934,8 +934,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-electricity-business-450-va-20250707",
-              "effective_from": "2025-07-07",
+              "id": "daerah-pbjt-electricity-business-450-va-20240104",
+              "effective_from": "2024-01-04",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.04",
@@ -944,9 +944,9 @@
               "legal_citations": [
                 {
                   "title": "Pajak Daerah dan Retribusi Daerah",
-                  "instrument": "Perda Kota Bekasi 9/2025",
-                  "instrument_id": "perda-9-2025",
-                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "instrument": "Perda Kota Bekasi 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354539/2024pd32231.pdf",
                   "pinpoint": "Pasal 33 ayat (2)",
                   "publisher": "Pemerintah Kota Bekasi"
                 }
@@ -973,8 +973,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-electricity-business-900-va-20250707",
-              "effective_from": "2025-07-07",
+              "id": "daerah-pbjt-electricity-business-900-va-20240104",
+              "effective_from": "2024-01-04",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.06",
@@ -983,9 +983,9 @@
               "legal_citations": [
                 {
                   "title": "Pajak Daerah dan Retribusi Daerah",
-                  "instrument": "Perda Kota Bekasi 9/2025",
-                  "instrument_id": "perda-9-2025",
-                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "instrument": "Perda Kota Bekasi 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354539/2024pd32231.pdf",
                   "pinpoint": "Pasal 33 ayat (2)",
                   "publisher": "Pemerintah Kota Bekasi"
                 }
@@ -1012,8 +1012,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-electricity-business-1300-va-20250707",
-              "effective_from": "2025-07-07",
+              "id": "daerah-pbjt-electricity-business-1300-va-20240104",
+              "effective_from": "2024-01-04",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.075",
@@ -1022,9 +1022,9 @@
               "legal_citations": [
                 {
                   "title": "Pajak Daerah dan Retribusi Daerah",
-                  "instrument": "Perda Kota Bekasi 9/2025",
-                  "instrument_id": "perda-9-2025",
-                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "instrument": "Perda Kota Bekasi 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354539/2024pd32231.pdf",
                   "pinpoint": "Pasal 33 ayat (2)",
                   "publisher": "Pemerintah Kota Bekasi"
                 }
@@ -1051,8 +1051,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-electricity-business-2200-va-20250707",
-              "effective_from": "2025-07-07",
+              "id": "daerah-pbjt-electricity-business-2200-va-20240104",
+              "effective_from": "2024-01-04",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.085",
@@ -1061,9 +1061,9 @@
               "legal_citations": [
                 {
                   "title": "Pajak Daerah dan Retribusi Daerah",
-                  "instrument": "Perda Kota Bekasi 9/2025",
-                  "instrument_id": "perda-9-2025",
-                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "instrument": "Perda Kota Bekasi 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354539/2024pd32231.pdf",
                   "pinpoint": "Pasal 33 ayat (2)",
                   "publisher": "Pemerintah Kota Bekasi"
                 }
@@ -1090,8 +1090,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-electricity-business-3500-va-20250707",
-              "effective_from": "2025-07-07",
+              "id": "daerah-pbjt-electricity-business-3500-va-20240104",
+              "effective_from": "2024-01-04",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.09",
@@ -1100,9 +1100,9 @@
               "legal_citations": [
                 {
                   "title": "Pajak Daerah dan Retribusi Daerah",
-                  "instrument": "Perda Kota Bekasi 9/2025",
-                  "instrument_id": "perda-9-2025",
-                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "instrument": "Perda Kota Bekasi 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354539/2024pd32231.pdf",
                   "pinpoint": "Pasal 33 ayat (2)",
                   "publisher": "Pemerintah Kota Bekasi"
                 }
@@ -1129,8 +1129,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-electricity-business-4400-va-and-above-20250707",
-              "effective_from": "2025-07-07",
+              "id": "daerah-pbjt-electricity-business-4400-va-and-above-20240104",
+              "effective_from": "2024-01-04",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.095",
@@ -1139,9 +1139,9 @@
               "legal_citations": [
                 {
                   "title": "Pajak Daerah dan Retribusi Daerah",
-                  "instrument": "Perda Kota Bekasi 9/2025",
-                  "instrument_id": "perda-9-2025",
-                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "instrument": "Perda Kota Bekasi 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354539/2024pd32231.pdf",
                   "pinpoint": "Pasal 33 ayat (2)",
                   "publisher": "Pemerintah Kota Bekasi"
                 }
@@ -1168,8 +1168,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-electricity-commercial-social-20250707",
-              "effective_from": "2025-07-07",
+              "id": "daerah-pbjt-electricity-commercial-social-20240104",
+              "effective_from": "2024-01-04",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.03",
@@ -1178,9 +1178,9 @@
               "legal_citations": [
                 {
                   "title": "Pajak Daerah dan Retribusi Daerah",
-                  "instrument": "Perda Kota Bekasi 9/2025",
-                  "instrument_id": "perda-9-2025",
-                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "instrument": "Perda Kota Bekasi 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354539/2024pd32231.pdf",
                   "pinpoint": "Pasal 33 ayat (2)",
                   "publisher": "Pemerintah Kota Bekasi"
                 }
@@ -1324,8 +1324,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-electricity-industry-20250707",
-              "effective_from": "2025-07-07",
+              "id": "daerah-pbjt-electricity-industry-20240104",
+              "effective_from": "2024-01-04",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.03",
@@ -1334,9 +1334,9 @@
               "legal_citations": [
                 {
                   "title": "Pajak Daerah dan Retribusi Daerah",
-                  "instrument": "Perda Kota Bekasi 9/2025",
-                  "instrument_id": "perda-9-2025",
-                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "instrument": "Perda Kota Bekasi 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354539/2024pd32231.pdf",
                   "pinpoint": "Pasal 33 ayat (2) huruf d-e",
                   "publisher": "Pemerintah Kota Bekasi"
                 }
@@ -1363,8 +1363,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-electricity-own-20250707",
-              "effective_from": "2025-07-07",
+              "id": "daerah-pbjt-electricity-own-20240104",
+              "effective_from": "2024-01-04",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.015",
@@ -1373,9 +1373,9 @@
               "legal_citations": [
                 {
                   "title": "Pajak Daerah dan Retribusi Daerah",
-                  "instrument": "Perda Kota Bekasi 9/2025",
-                  "instrument_id": "perda-9-2025",
-                  "url": "https://jdih.bekasikota.go.id/jdih/web/uploads/2025pd32239.pdf",
+                  "instrument": "Perda Kota Bekasi 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/354539/2024pd32231.pdf",
                   "pinpoint": "Pasal 33 ayat (2) huruf d-e",
                   "publisher": "Pemerintah Kota Bekasi"
                 }

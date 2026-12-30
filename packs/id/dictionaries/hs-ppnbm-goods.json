@@ -12,7 +12,7 @@
     "reviewed_on": "2026-12-30",
     "notes": "All rows of the annex, extracted twice and checked against page images. Names are shortened."
   },
-  "notes": "Codes are written without dots. The annex does not name the edition of the tariff book (BTKI). Luxury homes have no HS code.",
+  "notes": "Codes are written without dots, as printed in the annex; later changes of the tariff book, such as PMK 50/2026, are not applied. The annex does not name the edition of the tariff book (BTKI). Luxury homes have no HS code.",
   "entries": [
     {
       "code": "88010000",

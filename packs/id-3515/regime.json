@@ -43,13 +43,13 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pbb-p2-land-for-food-production-and-livestock",
+      "treatment_id": "daerah-pbb-p2-food-land",
       "local_name": "PBB-P2",
       "rule": "Rural and urban land and building tax (PBB-P2). For: land for food production and livestock."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pbb-p2-cultural-heritage-area-or-building",
+      "treatment_id": "daerah-pbb-p2-cultural-heritage",
       "local_name": "PBB-P2",
       "rule": "Rural and urban land and building tax (PBB-P2). For: cultural heritage area or building."
     },
@@ -61,13 +61,13 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line",
+      "treatment_id": "daerah-bphtb-inheritance",
       "local_name": "BPHTB",
       "rule": "Acquisition of land and building rights (BPHTB). For: inheritance or bequest within the family line set by the Perda, incl. spouse."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-bphtb-other-inheritance-or-bequest-named-in-pasal-15",
+      "treatment_id": "daerah-bphtb-inheritance-other",
       "local_name": "BPHTB",
       "rule": "Acquisition of land and building rights (BPHTB). For: other inheritance or bequest named in Pasal 15 ayat (7)."
     },
@@ -109,15 +109,15 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pbjt-nightlife-diskotek-kelab-malam-bar",
+      "treatment_id": "daerah-pbjt-nightlife-discotheque-club-bar",
       "local_name": "PBJT Hiburan Tertentu",
-      "rule": "Discotheques, karaoke, night clubs and bars. Do not use it for steam baths or spas: see the notes on the ruling of 3 January 2025. For: diskotek, kelab malam, bar."
+      "rule": "Discotheques, karaoke, night clubs and bars. The regulation also names steam baths and spas where the line below says so; on 3 January 2025 the Constitutional Court (19/PUU-XXII/2024) limited that to spas outside traditional health services. For: diskotek, kelab malam, bar."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pbjt-nightlife-karaoke-mandi-uap-spa",
+      "treatment_id": "daerah-pbjt-nightlife-karaoke-spa",
       "local_name": "PBJT Hiburan Tertentu",
-      "rule": "Discotheques, karaoke, night clubs and bars. Do not use it for steam baths or spas: see the notes on the ruling of 3 January 2025. For: karaoke, mandi uap/spa."
+      "rule": "Discotheques, karaoke, night clubs and bars. The regulation also names steam baths and spas where the line below says so; on 3 January 2025 the Constitutional Court (19/PUU-XXII/2024) limited that to spas outside traditional health services. For: karaoke, mandi uap/spa."
     },
     {
       "semantic_code": "standard",
@@ -226,7 +226,7 @@
           "notes": "Take the band of the NJOP, then apply its rate to the base."
         },
         {
-          "id": "daerah-pbb-p2-land-for-food-production-and-livestock",
+          "id": "daerah-pbb-p2-food-land",
           "name": "Rural and urban land and building tax (PBB-P2): land for food production and livestock",
           "local_name": "PBB-P2",
           "semantic_code": "standard",
@@ -242,7 +242,7 @@
           ],
           "rates": [
             {
-              "id": "daerah-pbb-p2-land-for-food-production-and-livestock-20240105",
+              "id": "daerah-pbb-p2-food-land-20240105",
               "effective_from": "2024-01-05",
               "rate": {
                 "kind": "ad_valorem",
@@ -273,7 +273,7 @@
           }
         },
         {
-          "id": "daerah-pbb-p2-cultural-heritage-area-or-building",
+          "id": "daerah-pbb-p2-cultural-heritage",
           "name": "Rural and urban land and building tax (PBB-P2): cultural heritage area or building",
           "local_name": "PBB-P2",
           "semantic_code": "standard",
@@ -289,7 +289,7 @@
           ],
           "rates": [
             {
-              "id": "daerah-pbb-p2-cultural-heritage-area-or-building-20240105",
+              "id": "daerah-pbb-p2-cultural-heritage-20240105",
               "effective_from": "2024-01-05",
               "rate": {
                 "kind": "ad_valorem",
@@ -367,7 +367,7 @@
           }
         },
         {
-          "id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line",
+          "id": "daerah-bphtb-inheritance",
           "name": "Acquisition of land and building rights (BPHTB): inheritance or bequest within the family line set by the Perda, incl. spouse",
           "local_name": "BPHTB",
           "semantic_code": "standard",
@@ -383,7 +383,7 @@
           ],
           "rates": [
             {
-              "id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line-20240105",
+              "id": "daerah-bphtb-inheritance-20240105",
               "effective_from": "2024-01-05",
               "rate": {
                 "kind": "ad_valorem",
@@ -414,7 +414,7 @@
           }
         },
         {
-          "id": "daerah-bphtb-other-inheritance-or-bequest-named-in-pasal-15",
+          "id": "daerah-bphtb-inheritance-other",
           "name": "Acquisition of land and building rights (BPHTB): other inheritance or bequest named in Pasal 15 ayat (7)",
           "local_name": "BPHTB",
           "semantic_code": "standard",
@@ -430,7 +430,7 @@
           ],
           "rates": [
             {
-              "id": "daerah-bphtb-other-inheritance-or-bequest-named-in-pasal-15-20240105",
+              "id": "daerah-bphtb-inheritance-other-20240105",
               "effective_from": "2024-01-05",
               "rate": {
                 "kind": "ad_valorem",
@@ -703,7 +703,7 @@
           }
         },
         {
-          "id": "daerah-pbjt-nightlife-diskotek-kelab-malam-bar",
+          "id": "daerah-pbjt-nightlife-discotheque-club-bar",
           "name": "Discotheques, karaoke, night clubs and bars (PBJT): diskotek, kelab malam, bar",
           "local_name": "PBJT Hiburan Tertentu",
           "semantic_code": "standard",
@@ -711,7 +711,7 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-nightlife-diskotek-kelab-malam-bar-20240105",
+              "id": "daerah-pbjt-nightlife-discotheque-club-bar-20240105",
               "effective_from": "2024-01-05",
               "rate": {
                 "kind": "ad_valorem",
@@ -742,7 +742,7 @@
           }
         },
         {
-          "id": "daerah-pbjt-nightlife-karaoke-mandi-uap-spa",
+          "id": "daerah-pbjt-nightlife-karaoke-spa",
           "name": "Discotheques, karaoke, night clubs and bars (PBJT): karaoke, mandi uap/spa",
           "local_name": "PBJT Hiburan Tertentu",
           "semantic_code": "standard",
@@ -750,7 +750,7 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-nightlife-karaoke-mandi-uap-spa-20240105",
+              "id": "daerah-pbjt-nightlife-karaoke-spa-20240105",
               "effective_from": "2024-01-05",
               "rate": {
                 "kind": "ad_valorem",

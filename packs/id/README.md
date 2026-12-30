@@ -72,14 +72,17 @@ If a field is missing, the pack is silent. Do not infer zero.
 
 | File in `dictionaries/` | Codes | Source |
 | --- | --- | --- |
-| `kap-kjs.json` | 209 payment codes (KAP-KJS) | PER-8/PJ/2026 |
+| `kap-kjs.json` | 203 payment codes (KAP-KJS), plus six retired ones marked as deprecated | PER-8/PJ/2026 |
 | `kode-objek-pajak.json` | 288 tax object codes for withholding slips | PER-11/PJ/2025, with 7 later codes named from press reports |
 | `kode-transaksi-faktur.json` | 10 transaction codes of the tax invoice | PER-11/PJ/2025 |
 | `hs-pph22-import.json` | 1,912 HS codes with their own PPh 22 import rate | PMK 51/2025 |
 | `hs-pph22-export-minerals.json` | 70 HS codes, PPh 22 on exports | PMK 51/2025 |
 | `hs-ppnbm-goods.json`, `hs-ppnbm-vehicles.json` | 41 and 264 HS codes | PMK 15/PMK.03/2023, PMK 42/PMK.010/2022 |
 | `hs-ppn-basic-goods.json`, `hs-ppn-feed-ingredients.json`, `hs-ppn-defence-goods.json` | 156, 26 and 57 HS codes exempt from PPN | PP 49/2022, PMK 142/PMK.010/2017, PMK 157/2023 with PMK 45/2025 |
-| `pph23-services.json`, `ptkp-status.json`, `kbli-pph21-dtp.json` | PPh 23 services, PTKP statuses, sectors of the PPh 21 incentive | see each file |
+| `pph23-services.json` | The 62 services of PPh 23 | PMK 141/PMK.03/2015 |
+| `ptkp-status.json` | The 12 PTKP statuses and their TER category | PMK 101/PMK.010/2016, PP 58/2023 |
+| `kbli-pph21-dtp.json` | The 133 KBLI codes of the PPh 21 incentive, tourism from October 2025 and the rest from January 2025 | see the file |
+| `kbli-tax-hints.sample.json` | An empty, labelled structure | |
 
 Missing: the unit, goods and services codes and the facility codes (TD) of e-Faktur, the
 code for book royalties that PER-12/PJ/2026 added, and withdrawn tax object codes.
@@ -91,18 +94,24 @@ for many vehicles the rate depends on engine size, fuel use or CO2.
 
 A pack `id-` plus the region code of the Ministry of Home Affairs holds the rates of one region:
 `id-31` is DKI Jakarta, `id-32` Jawa Barat, `id-3273` Kota Bandung, `id-3578` Kota Surabaya.
-Provinces levy the vehicle, fuel, heavy equipment and surface water taxes. Cities and
-regencies levy PBB-P2, BPHTB and PBJT, which includes the restaurant tax once called PB1. DKI Jakarta
-levies both. The treatment ids are those of this pack, such as `daerah-pbjt-food`, with an
+Provinces levy the vehicle, fuel, heavy equipment and surface water taxes and the opsen on the
+minerals tax. Cities and regencies levy PBB-P2, BPHTB and PBJT, which includes the restaurant tax
+once called PB1, and smaller taxes. DKI Jakarta levies both. The cigarette tax and the opsen on vehicle
+taxes are the same everywhere, so they are only in this pack. The treatment ids are those of this pack, such as `daerah-pbjt-food`, with an
 addition where a region has more than one rate.
 
 ```bash
 open-tax resolve id-3578 --date 2026-12-30 --treatment daerah-pbjt-food
 ```
 
-Most Perda were read once, about a third in the copy of a legal database. Each pack names its
-Perda, its amendments and what is missing. Maluku Utara, Papua Pegunungan, Papua Barat Daya and
-Kabupaten Badung have no pack, because the text of their Perda could not be read.
+Most Perda were read once, about a third in the copy of a legal database. The README of each pack
+names the Perda, the amendments that were found and the limits. The packs start from the rates in force on
+30 December 2026; rates that an amendment replaced are mostly not encoded.
+
+The other cities and regencies, more than 460, have no pack yet. Nor have Maluku Utara, Papua
+Pegunungan and Papua Barat Daya, because the text of their Perda could not be read.
+`jurisdiction.subdivision` holds the ISO 3166-2 code for a province and the ministry's code for a
+city or regency.
 
 ## Sources used for the numbers
 
@@ -404,8 +413,8 @@ text still names them. Which rate a spa pays is a question for the Perda.
 | Status | Count | Meaning |
 | --- | --- | --- |
 | `in_force` | 53 | No later change found |
-| `amended` | 25 | In force, as changed by `amended_by` |
-| `partly_revoked` | 11 | Some provisions revoked, the rest in force |
+| `amended` | 24 | In force, as changed by `amended_by` |
+| `partly_revoked` | 12 | Some provisions revoked, the rest in force |
 | `revoked` | 8 | Replaced as a whole. Kept because older rates cite it |
 | `lapsed` | 6 | Incentives whose period ended without a revocation |
 
@@ -428,17 +437,7 @@ Read the status together with its date:
 - Explanations, press releases, court rulings and news items have no
   `instrument_id`. A few citations in diffs and dictionaries are not linked.
 
-## Dictionaries
-
-| File | Content |
-| --- | --- |
-| `kap-kjs.json` | 203 payment codes from PER-8/PJ/2026, plus six retired codes marked as deprecated |
-| `ptkp-status.json` | The 12 PTKP statuses and their TER category |
-| `pph23-services.json` | The 62 services of PMK 141/2015 |
-| `kbli-pph21-dtp.json` | The 133 KBLI codes eligible for PPh 21 DTP, tourism from October 2025 and the rest from January 2025 |
-| `kbli-tax-hints.sample.json` | An empty, labelled structure |
-
-### What to check next
+## What to check next
 
 - Early January 2027: successors to the DTP incentives, and any PMK that raises PTKP.
 - UU 6/2026 (PFII): final tax of 0% for financial experts and lower corporate tax,
@@ -446,7 +445,9 @@ Read the status together with its date:
 - PP 41/2026 (Danantara) in the official text.
 - The 2027 Permendagri with the vehicle tax base, and further SPP-TDLN issuers.
 - UMKM: some individuals and single-person companies leave the 0.5% rate on 1 January 2027.
-- Regional rates, one Perda at a time, starting with DKI Jakarta.
+- Regional rates: the regions without a pack, starting with Kabupaten Badung, and the amendments
+  of which only an abstract was read (Kota Pontianak, Kalimantan Timur, Maluku).
+- The official text of PER-12/PJ/2026, for the names of its new tax object codes.
 - Early 2027: the planned government regulation on a 1.5% final tax on authors'
   royalties (code 411128-423), according to news reports. Until then PPh 23 applies:
   `pph23-15` or `pph23-royalty-nppn`.

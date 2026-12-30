@@ -12,12 +12,12 @@
     "reviewed_on": "2026-12-30",
     "notes": "All rows, extracted twice and checked against page images."
   },
-  "notes": "Codes are written without dots. The annex does not name the edition of the tariff book (BTKI). The list dates from 2017, before the tariff book of 2022, so a code may have moved. The exemption has conditions.",
+  "notes": "Codes are written without dots, as printed in the annex; later changes of the tariff book, such as PMK 50/2026, are not applied. The annex does not name the edition of the tariff book (BTKI). The list dates from 2017, before the tariff book of 2022, so a code may have moved. The exemption has conditions.",
   "entries": [
     {
       "code": "05059090",
       "name": "Hydrolyzed feather meal, feather meal",
-      "description": "Also: Chicken feather meal. Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Also: Chicken feather meal. For livestock and fish feed. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -39,6 +39,7 @@
     {
       "code": "05119120",
       "name": "Telur Artemia",
+      "description": "For fish feed.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -60,7 +61,7 @@
     {
       "code": "05119990",
       "name": "Blood meal dari ruminansia",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "For livestock and fish feed. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -82,6 +83,7 @@
     {
       "code": "10059090",
       "name": "Jagung",
+      "description": "For livestock and fish feed.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -103,6 +105,7 @@
     {
       "code": "12019000",
       "name": "Kacang Kedelai, pecah maupun tidak",
+      "description": "For livestock and fish feed.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -124,6 +127,7 @@
     {
       "code": "12122920",
       "name": "Rumput laut dan ganggang dari jenis yang digunakan untuk industri pakan, segar, didinginkan atau dikeringkan",
+      "description": "For fish feed.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -145,7 +149,7 @@
     {
       "code": "15041090",
       "name": "Minyak hati cumi (squid liver oil) dimurnikan maupun tidak, tetapi tidak dimodifikasi secara kimia",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "For fish feed. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -167,7 +171,7 @@
     {
       "code": "15042090",
       "name": "Squid Oil dimurnikan maupun tidak, tetapi tidak dimodifikasi secara kimia",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "For fish feed. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -189,6 +193,7 @@
     {
       "code": "21022010",
       "name": "Ragi tidak aktif, mikro-organisme bersel tunggal lainnya, mati",
+      "description": "For fish feed.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -210,7 +215,7 @@
     {
       "code": "23011000",
       "name": "Tepung, tepung kasar dan pellet dari ruminansia dan unggas",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "For livestock and fish feed. Marked ex for livestock feed: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -232,6 +237,7 @@
     {
       "code": "23012010",
       "name": "Tepung, tepung kasar dan pelet dari ikan",
+      "description": "For fish feed.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -253,6 +259,7 @@
     {
       "code": "23012020",
       "name": "Tepung, tepung kasar dan pelet dari ikan",
+      "description": "For fish feed.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -274,6 +281,7 @@
     {
       "code": "23012090",
       "name": "Tepung, tepung kasar dan pelet, dari krustasea, moluska atau invertebrata air lainnya",
+      "description": "For fish feed.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -295,6 +303,7 @@
     {
       "code": "23023010",
       "name": "Sekam, dedak dan residu lainnya, berbentuk pelet maupun tidak, berasal dari pengayakan, penggilingan atau pengerjaan lainnya dari gandum",
+      "description": "For livestock and fish feed.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -316,6 +325,7 @@
     {
       "code": "23023090",
       "name": "Sekam, dedak dan residu lainnya, berbentuk pelet maupun tidak, berasal dari pengayakan, penggilingan atau pengerjaan lainnya dari gandum",
+      "description": "For livestock and fish feed.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -337,6 +347,7 @@
     {
       "code": "23024010",
       "name": "Sekam, dedak dan residu lainnya, berbentuk pelet maupun tidak, berasal dari pengayakan, penggilingan atau pengerjaan lainnya dari beras",
+      "description": "For fish feed.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -358,6 +369,7 @@
     {
       "code": "23024090",
       "name": "Sekam, dedak dan residu lainnya, berbentuk pelet maupun tidak, berasal dari pengayakan, penggilingan atau pengerjaan lainnya dari canary grass",
+      "description": "For livestock feed.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -379,6 +391,7 @@
     {
       "code": "23025000",
       "name": "Sekam, dedak dan residu lainnya, berbentuk pelet maupun tidak, berasal dari pengayakan, penggilingan atau pengerjaan lainnya dari tanaman polongan",
+      "description": "For livestock feed.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -400,7 +413,7 @@
     {
       "code": "23031090",
       "name": "Residu dari pembuatan pati dan residu semacam itu dari gluten jagung",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "For livestock and fish feed. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -422,6 +435,7 @@
     {
       "code": "23033000",
       "name": "Endapan dan sisa dari pembuatan bir atau penyulingan",
+      "description": "For livestock and fish feed.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -443,7 +457,7 @@
     {
       "code": "23040090",
       "name": "Bungkil dan residu padat lainnya, dihancurkan maupun tidak atau berbentuk pelet, hasil dari ekstrasi minyak kacang kedelai, selain tepung kedelai yang dihilangkan lemaknya yang tidak layak untuk dikonsumsi manusia",
-      "description": "Also: Bungkil dan residu padat lainnya, dihancurkan maupun tidak atau berbentuk pelet, hasil dari ekstraksi minyak kacang kedelai, selain tepung kedelai yang dihilangkan lemaknya, yang layak untuk dikonsumsi manusia.",
+      "description": "Also: Bungkil dan residu padat lainnya, dihancurkan maupun tidak atau berbentuk pelet, hasil dari ekstraksi minyak kacang kedelai, selain tepung kedelai yang dihilangkan lemaknya, yang layak untuk dikonsumsi manusia. For livestock and fish feed.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -465,6 +479,7 @@
     {
       "code": "23063000",
       "name": "Bungkil dan residu padat lainnya, dihancurkan maupun tidak atau berbentuk pelet, hasil dari ekstraksi lemak atau minyak nabati dari biji bunga matahari",
+      "description": "For livestock feed.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -486,6 +501,7 @@
     {
       "code": "23064110",
       "name": "Bungkil dan residu padat lainnya, dihancurkan maupun tidak atau berbentuk pelet, hasil dari ekstraksi lemak atau minyak nabati dari biji lobak yang mengandung asam erusat rendah",
+      "description": "For livestock and fish feed.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -507,6 +523,7 @@
     {
       "code": "23064910",
       "name": "Bungkil dan residu padat lainnya, dihancurkan maupun tidak atau berbentuk pelet, hasil dari ekstraksi lemak atau minyak nabati dari biji lobak lainnya",
+      "description": "For fish feed.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -528,6 +545,7 @@
     {
       "code": "23080000",
       "name": "Bahan nabati dan sisa nabati, residu nabati dan hasil sampingannya, dalam bentuk pelet maupun tidak, dari jenis yang digunakan untuk makanan hewan, tidak dirinci atau termasuk dalam pos lainnya",
+      "description": "For livestock feed.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -549,7 +567,7 @@
     {
       "code": "29232010",
       "name": "Soya lecithin",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "For livestock feed. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",

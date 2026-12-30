@@ -64,7 +64,7 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pbb-p2-land-for-food-production-and-livestock",
+      "treatment_id": "daerah-pbb-p2-food-land",
       "local_name": "PBB-P2",
       "rule": "Rural and urban land and building tax (PBB-P2). For: land for food production and livestock."
     },
@@ -76,7 +76,7 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line",
+      "treatment_id": "daerah-bphtb-inheritance",
       "local_name": "BPHTB",
       "rule": "Acquisition of land and building rights (BPHTB). For: inheritance or bequest within the family line set by the Perda, incl. spouse."
     },
@@ -106,39 +106,39 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pbjt-food-business-with-an-electronic-turnover-recording",
+      "treatment_id": "daerah-pbjt-food-recording-system",
       "local_name": "PBJT Makanan dan/atau Minuman",
       "rule": "Food and drink served by restaurants and caterers. This replaces PPN on the same supply; do not charge both. For: business with an electronic turnover recording system linked to the regional tax information system."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pbjt-hotel-business-with-an-electronic-turnover-recording",
+      "treatment_id": "daerah-pbjt-hotel-recording-system",
       "local_name": "PBJT Jasa Perhotelan",
       "rule": "Accommodation and supporting hotel services. This replaces PPN on the same supply. For: business with an electronic turnover recording system linked to the regional tax information system."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pbjt-entertainment-business-with-an-electronic-turnover-recording",
+      "treatment_id": "daerah-pbjt-entertainment-recording-system",
       "local_name": "PBJT Jasa Kesenian dan Hiburan",
       "rule": "Arts and entertainment other than discotheques, karaoke, night clubs, bars and steam baths or spas. For: business with an electronic turnover recording system linked to the regional tax information system."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pbjt-parking-business-with-an-electronic-turnover-recording",
+      "treatment_id": "daerah-pbjt-parking-recording-system",
       "local_name": "PBJT Jasa Parkir",
       "rule": "Provision of parking places and valet services outside the exclusions of Pasal 54. For: business with an electronic turnover recording system linked to the regional tax information system."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pbjt-nightlife-mandi-uap-spa-karaoke",
+      "treatment_id": "daerah-pbjt-nightlife-karaoke-spa",
       "local_name": "PBJT Hiburan Tertentu",
-      "rule": "Discotheques, karaoke, night clubs and bars. Do not use it for steam baths or spas: see the notes on the ruling of 3 January 2025. For: mandi uap/spa, karaoke."
+      "rule": "Discotheques, karaoke, night clubs and bars. The regulation also names steam baths and spas where the line below says so; on 3 January 2025 the Constitutional Court (19/PUU-XXII/2024) limited that to spas outside traditional health services. For: mandi uap/spa, karaoke."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pbjt-nightlife-diskotek-kelab-malam-bar",
+      "treatment_id": "daerah-pbjt-nightlife-discotheque-club-bar",
       "local_name": "PBJT Hiburan Tertentu",
-      "rule": "Discotheques, karaoke, night clubs and bars. Do not use it for steam baths or spas: see the notes on the ruling of 3 January 2025. For: diskotek, kelab malam, bar."
+      "rule": "Discotheques, karaoke, night clubs and bars. The regulation also names steam baths and spas where the line below says so; on 3 January 2025 the Constitutional Court (19/PUU-XXII/2024) limited that to spas outside traditional health services. For: diskotek, kelab malam, bar."
     },
     {
       "semantic_code": "standard",
@@ -202,19 +202,19 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-groundwater-with-an-electronic-turnover-recording-system",
+      "treatment_id": "daerah-groundwater-recording-system",
       "local_name": "Pajak Air Tanah",
       "rule": "Groundwater tax. For: with an electronic turnover recording system."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-groundwater-with-that-system-and-groundwater-conservation",
+      "treatment_id": "daerah-groundwater-recording-system-and-conservation",
       "local_name": "Pajak Air Tanah",
       "rule": "Groundwater tax. For: with that system and groundwater conservation."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-groundwater-with-groundwater-conservation-only",
+      "treatment_id": "daerah-groundwater-conservation",
       "local_name": "Pajak Air Tanah",
       "rule": "Groundwater tax. For: with groundwater conservation only."
     }
@@ -274,7 +274,7 @@
           }
         },
         {
-          "id": "daerah-pbb-p2-land-for-food-production-and-livestock",
+          "id": "daerah-pbb-p2-food-land",
           "name": "Rural and urban land and building tax (PBB-P2): land for food production and livestock",
           "local_name": "PBB-P2",
           "semantic_code": "standard",
@@ -290,8 +290,8 @@
           ],
           "rates": [
             {
-              "id": "daerah-pbb-p2-land-for-food-production-and-livestock-20250812",
-              "effective_from": "2025-08-12",
+              "id": "daerah-pbb-p2-food-land-20240102",
+              "effective_from": "2024-01-02",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.0005",
@@ -300,9 +300,9 @@
               "legal_citations": [
                 {
                   "title": "Pajak Daerah dan Retribusi Daerah",
-                  "instrument": "Perda Kota Depok 8/2025",
-                  "instrument_id": "perda-8-2025",
-                  "url": "https://pasal.id/peraturan/perda/perda-kota-depok-8-2025",
+                  "instrument": "Perda Kota Depok 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/382235/Perda%20No%201%20Kota%20Depok%202024.pdf?embed=True",
                   "pinpoint": "Pasal 11 ayat (2)",
                   "publisher": "Pemerintah Kota Depok"
                 }
@@ -368,7 +368,7 @@
           }
         },
         {
-          "id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line",
+          "id": "daerah-bphtb-inheritance",
           "name": "Acquisition of land and building rights (BPHTB): inheritance or bequest within the family line set by the Perda, incl. spouse",
           "local_name": "BPHTB",
           "semantic_code": "standard",
@@ -384,7 +384,7 @@
           ],
           "rates": [
             {
-              "id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line-20240102",
+              "id": "daerah-bphtb-inheritance-20240102",
               "effective_from": "2024-01-02",
               "rate": {
                 "kind": "ad_valorem",
@@ -579,7 +579,7 @@
           }
         },
         {
-          "id": "daerah-pbjt-food-business-with-an-electronic-turnover-recording",
+          "id": "daerah-pbjt-food-recording-system",
           "name": "Restaurant food and drink (PBJT): business with an electronic turnover recording system linked to the regional tax information system",
           "local_name": "PBJT Makanan dan/atau Minuman",
           "semantic_code": "standard",
@@ -587,7 +587,7 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-food-business-with-an-electronic-turnover-recording-20240102",
+              "id": "daerah-pbjt-food-recording-system-20240102",
               "effective_from": "2024-01-02",
               "rate": {
                 "kind": "ad_valorem",
@@ -618,7 +618,7 @@
           }
         },
         {
-          "id": "daerah-pbjt-hotel-business-with-an-electronic-turnover-recording",
+          "id": "daerah-pbjt-hotel-recording-system",
           "name": "Hotel services (PBJT): business with an electronic turnover recording system linked to the regional tax information system",
           "local_name": "PBJT Jasa Perhotelan",
           "semantic_code": "standard",
@@ -626,7 +626,7 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-hotel-business-with-an-electronic-turnover-recording-20240102",
+              "id": "daerah-pbjt-hotel-recording-system-20240102",
               "effective_from": "2024-01-02",
               "rate": {
                 "kind": "ad_valorem",
@@ -657,7 +657,7 @@
           }
         },
         {
-          "id": "daerah-pbjt-entertainment-business-with-an-electronic-turnover-recording",
+          "id": "daerah-pbjt-entertainment-recording-system",
           "name": "Arts and entertainment (PBJT): business with an electronic turnover recording system linked to the regional tax information system",
           "local_name": "PBJT Jasa Kesenian dan Hiburan",
           "semantic_code": "standard",
@@ -665,7 +665,7 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-entertainment-business-with-an-electronic-turnover-recording-2024010",
+              "id": "daerah-pbjt-entertainment-recording-system-20240102",
               "effective_from": "2024-01-02",
               "rate": {
                 "kind": "ad_valorem",
@@ -696,7 +696,7 @@
           }
         },
         {
-          "id": "daerah-pbjt-parking-business-with-an-electronic-turnover-recording",
+          "id": "daerah-pbjt-parking-recording-system",
           "name": "Parking services (PBJT): business with an electronic turnover recording system linked to the regional tax information system",
           "local_name": "PBJT Jasa Parkir",
           "semantic_code": "standard",
@@ -704,7 +704,7 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-parking-business-with-an-electronic-turnover-recording-20240102",
+              "id": "daerah-pbjt-parking-recording-system-20240102",
               "effective_from": "2024-01-02",
               "rate": {
                 "kind": "ad_valorem",
@@ -735,7 +735,7 @@
           }
         },
         {
-          "id": "daerah-pbjt-nightlife-mandi-uap-spa-karaoke",
+          "id": "daerah-pbjt-nightlife-karaoke-spa",
           "name": "Discotheques, karaoke, night clubs and bars (PBJT): mandi uap/spa, karaoke",
           "local_name": "PBJT Hiburan Tertentu",
           "semantic_code": "standard",
@@ -743,7 +743,7 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-nightlife-mandi-uap-spa-karaoke-20240102",
+              "id": "daerah-pbjt-nightlife-karaoke-spa-20240102",
               "effective_from": "2024-01-02",
               "rate": {
                 "kind": "ad_valorem",
@@ -774,7 +774,7 @@
           }
         },
         {
-          "id": "daerah-pbjt-nightlife-diskotek-kelab-malam-bar",
+          "id": "daerah-pbjt-nightlife-discotheque-club-bar",
           "name": "Discotheques, karaoke, night clubs and bars (PBJT): diskotek, kelab malam, bar",
           "local_name": "PBJT Hiburan Tertentu",
           "semantic_code": "standard",
@@ -782,7 +782,7 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-nightlife-diskotek-kelab-malam-bar-20240102",
+              "id": "daerah-pbjt-nightlife-discotheque-club-bar-20240102",
               "effective_from": "2024-01-02",
               "rate": {
                 "kind": "ad_valorem",
@@ -821,8 +821,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-electricity-household-business-social-250-1000-va-20250812",
-              "effective_from": "2025-08-12",
+              "id": "daerah-pbjt-electricity-household-business-social-250-1000-va-20240102",
+              "effective_from": "2024-01-02",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.03",
@@ -831,10 +831,10 @@
               "legal_citations": [
                 {
                   "title": "Pajak Daerah dan Retribusi Daerah",
-                  "instrument": "Perda Kota Depok 8/2025",
-                  "instrument_id": "perda-8-2025",
-                  "url": "https://pasal.id/peraturan/perda/perda-kota-depok-8-2025",
-                  "pinpoint": "Pasal 29 ayat (7) as amended",
+                  "instrument": "Perda Kota Depok 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/382235/Perda%20No%201%20Kota%20Depok%202024.pdf?embed=True",
+                  "pinpoint": "Pasal 29 ayat (7)",
                   "publisher": "Pemerintah Kota Depok"
                 }
               ],
@@ -860,8 +860,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-electricity-household-business-social-1001-3500-va-20250812",
-              "effective_from": "2025-08-12",
+              "id": "daerah-pbjt-electricity-household-business-social-1001-3500-va-20240102",
+              "effective_from": "2024-01-02",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.04",
@@ -870,10 +870,10 @@
               "legal_citations": [
                 {
                   "title": "Pajak Daerah dan Retribusi Daerah",
-                  "instrument": "Perda Kota Depok 8/2025",
-                  "instrument_id": "perda-8-2025",
-                  "url": "https://pasal.id/peraturan/perda/perda-kota-depok-8-2025",
-                  "pinpoint": "Pasal 29 ayat (7) as amended",
+                  "instrument": "Perda Kota Depok 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/382235/Perda%20No%201%20Kota%20Depok%202024.pdf?embed=True",
+                  "pinpoint": "Pasal 29 ayat (7)",
                   "publisher": "Pemerintah Kota Depok"
                 }
               ],
@@ -899,8 +899,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-electricity-household-business-social-above-3500-va-20250812",
-              "effective_from": "2025-08-12",
+              "id": "daerah-pbjt-electricity-household-business-social-above-3500-va-20240102",
+              "effective_from": "2024-01-02",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.07",
@@ -909,10 +909,10 @@
               "legal_citations": [
                 {
                   "title": "Pajak Daerah dan Retribusi Daerah",
-                  "instrument": "Perda Kota Depok 8/2025",
-                  "instrument_id": "perda-8-2025",
-                  "url": "https://pasal.id/peraturan/perda/perda-kota-depok-8-2025",
-                  "pinpoint": "Pasal 29 ayat (7) as amended",
+                  "instrument": "Perda Kota Depok 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/382235/Perda%20No%201%20Kota%20Depok%202024.pdf?embed=True",
+                  "pinpoint": "Pasal 29 ayat (7)",
                   "publisher": "Pemerintah Kota Depok"
                 }
               ],
@@ -977,8 +977,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-electricity-industry-20250812",
-              "effective_from": "2025-08-12",
+              "id": "daerah-pbjt-electricity-industry-20240102",
+              "effective_from": "2024-01-02",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.03",
@@ -987,10 +987,10 @@
               "legal_citations": [
                 {
                   "title": "Pajak Daerah dan Retribusi Daerah",
-                  "instrument": "Perda Kota Depok 8/2025",
-                  "instrument_id": "perda-8-2025",
-                  "url": "https://pasal.id/peraturan/perda/perda-kota-depok-8-2025",
-                  "pinpoint": "Pasal 29 ayat (7) as amended",
+                  "instrument": "Perda Kota Depok 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/382235/Perda%20No%201%20Kota%20Depok%202024.pdf?embed=True",
+                  "pinpoint": "Pasal 29 ayat (7)",
                   "publisher": "Pemerintah Kota Depok"
                 }
               ],
@@ -1016,8 +1016,8 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-electricity-own-20250812",
-              "effective_from": "2025-08-12",
+              "id": "daerah-pbjt-electricity-own-20240102",
+              "effective_from": "2024-01-02",
               "rate": {
                 "kind": "ad_valorem",
                 "value": "0.015",
@@ -1026,10 +1026,10 @@
               "legal_citations": [
                 {
                   "title": "Pajak Daerah dan Retribusi Daerah",
-                  "instrument": "Perda Kota Depok 8/2025",
-                  "instrument_id": "perda-8-2025",
-                  "url": "https://pasal.id/peraturan/perda/perda-kota-depok-8-2025",
-                  "pinpoint": "Pasal 29 ayat (7) as amended",
+                  "instrument": "Perda Kota Depok 1/2024",
+                  "instrument_id": "perda-1-2024",
+                  "url": "https://peraturan.bpk.go.id/Download/382235/Perda%20No%201%20Kota%20Depok%202024.pdf?embed=True",
+                  "pinpoint": "Pasal 29 ayat (7)",
                   "publisher": "Pemerintah Kota Depok"
                 }
               ],
@@ -1203,7 +1203,7 @@
           }
         },
         {
-          "id": "daerah-groundwater-with-an-electronic-turnover-recording-system",
+          "id": "daerah-groundwater-recording-system",
           "name": "Groundwater tax: with an electronic turnover recording system",
           "local_name": "Pajak Air Tanah",
           "semantic_code": "standard",
@@ -1211,7 +1211,7 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-groundwater-with-an-electronic-turnover-recording-system-20240102",
+              "id": "daerah-groundwater-recording-system-20240102",
               "effective_from": "2024-01-02",
               "rate": {
                 "kind": "ad_valorem",
@@ -1242,7 +1242,7 @@
           }
         },
         {
-          "id": "daerah-groundwater-with-that-system-and-groundwater-conservation",
+          "id": "daerah-groundwater-recording-system-and-conservation",
           "name": "Groundwater tax: with that system and groundwater conservation",
           "local_name": "Pajak Air Tanah",
           "semantic_code": "standard",
@@ -1250,7 +1250,7 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-groundwater-with-that-system-and-groundwater-conservation-20240102",
+              "id": "daerah-groundwater-recording-system-and-conservation-20240102",
               "effective_from": "2024-01-02",
               "rate": {
                 "kind": "ad_valorem",
@@ -1281,7 +1281,7 @@
           }
         },
         {
-          "id": "daerah-groundwater-with-groundwater-conservation-only",
+          "id": "daerah-groundwater-conservation",
           "name": "Groundwater tax: with groundwater conservation only",
           "local_name": "Pajak Air Tanah",
           "semantic_code": "standard",
@@ -1289,7 +1289,7 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-groundwater-with-groundwater-conservation-only-20240102",
+              "id": "daerah-groundwater-conservation-20240102",
               "effective_from": "2024-01-02",
               "rate": {
                 "kind": "ad_valorem",

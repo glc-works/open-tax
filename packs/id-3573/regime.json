@@ -64,7 +64,7 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pbb-p2-land-for-food-production-and-livestock",
+      "treatment_id": "daerah-pbb-p2-food-land",
       "local_name": "PBB-P2",
       "rule": "Rural and urban land and building tax (PBB-P2). For: land for food production and livestock."
     },
@@ -76,7 +76,7 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line",
+      "treatment_id": "daerah-bphtb-inheritance",
       "local_name": "BPHTB",
       "rule": "Acquisition of land and building rights (BPHTB). For: inheritance or bequest within the family line set by the Perda, incl. spouse."
     },
@@ -114,7 +114,7 @@
       "semantic_code": "standard",
       "treatment_id": "daerah-pbjt-nightlife",
       "local_name": "PBJT Hiburan Tertentu",
-      "rule": "Discotheques, karaoke, night clubs and bars. Do not use it for steam baths or spas: see the notes on the ruling of 3 January 2025. For: diskotek, karaoke, kelab malam, bar, mandi uap/spa."
+      "rule": "Discotheques, karaoke, night clubs and bars. The regulation also names steam baths and spas where the line below says so; on 3 January 2025 the Constitutional Court (19/PUU-XXII/2024) limited that to spas outside traditional health services. For: diskotek, karaoke, kelab malam, bar, mandi uap/spa."
     },
     {
       "semantic_code": "standard",
@@ -196,7 +196,7 @@
           }
         },
         {
-          "id": "daerah-pbb-p2-land-for-food-production-and-livestock",
+          "id": "daerah-pbb-p2-food-land",
           "name": "Rural and urban land and building tax (PBB-P2): land for food production and livestock",
           "local_name": "PBB-P2",
           "semantic_code": "standard",
@@ -212,7 +212,7 @@
           ],
           "rates": [
             {
-              "id": "daerah-pbb-p2-land-for-food-production-and-livestock-20250618",
+              "id": "daerah-pbb-p2-food-land-20250618",
               "effective_from": "2025-06-18",
               "rate": {
                 "kind": "ad_valorem",
@@ -290,7 +290,7 @@
           }
         },
         {
-          "id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line",
+          "id": "daerah-bphtb-inheritance",
           "name": "Acquisition of land and building rights (BPHTB): inheritance or bequest within the family line set by the Perda, incl. spouse",
           "local_name": "BPHTB",
           "semantic_code": "standard",
@@ -306,7 +306,7 @@
           ],
           "rates": [
             {
-              "id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line-20240101",
+              "id": "daerah-bphtb-inheritance-20240101",
               "effective_from": "2024-01-01",
               "rate": {
                 "kind": "ad_valorem",
@@ -347,8 +347,36 @@
             {
               "id": "turnover-limit",
               "name": "Sellers with a turnover up to this amount are outside the tax",
+              "value": "5000000",
+              "unit": "IDR per month",
+              "effective_to": "2025-06-17",
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Malang 4/2023",
+                  "instrument_id": "perda-4-2023",
+                  "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-malang-4-tahun-2023",
+                  "pinpoint": "Pasal 18 ayat (2) huruf a",
+                  "publisher": "Pemerintah Kota Malang"
+                }
+              ]
+            },
+            {
+              "id": "turnover-limit",
+              "name": "Sellers with a turnover up to this amount are outside the tax",
               "value": "15000000",
-              "unit": "IDR per month"
+              "unit": "IDR per month",
+              "effective_from": "2025-06-18",
+              "legal_citations": [
+                {
+                  "title": "Pajak Daerah dan Retribusi Daerah",
+                  "instrument": "Perda Kota Malang 1/2025",
+                  "instrument_id": "perda-1-2025",
+                  "url": "https://pasal.id/peraturan/perda/perda-kota-malang-1-2025",
+                  "pinpoint": "Pasal 18 ayat (2) huruf a",
+                  "publisher": "Pemerintah Kota Malang"
+                }
+              ]
             }
           ],
           "rates": [
@@ -366,7 +394,7 @@
                   "instrument": "Perda Kota Malang 4/2023",
                   "instrument_id": "perda-4-2023",
                   "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-malang-4-tahun-2023",
-                  "pinpoint": "Pasal 25 ayat (1); Pasal 18 ayat (2) huruf a as amended by Perda 1/2025",
+                  "pinpoint": "Pasal 25 ayat (1); Pasal 18 ayat (2) huruf a",
                   "publisher": "Pemerintah Kota Malang"
                 }
               ],

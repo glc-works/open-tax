@@ -43,7 +43,7 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pbb-p2-land-for-food-production-and-livestock-njop",
+      "treatment_id": "daerah-pbb-p2-food-land",
       "local_name": "PBB-P2",
       "rule": "Rural and urban land and building tax (PBB-P2). For: land for food production and livestock, NJOP tier."
     },
@@ -55,7 +55,7 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line",
+      "treatment_id": "daerah-bphtb-inheritance",
       "local_name": "BPHTB",
       "rule": "Acquisition of land and building rights (BPHTB). For: inheritance or bequest within the family line set by the Perda, incl. spouse."
     },
@@ -91,21 +91,21 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pbjt-entertainment-traditional-art-music-and-dance-shows",
+      "treatment_id": "daerah-pbjt-entertainment-traditional",
       "local_name": "PBJT Jasa Kesenian dan Hiburan",
       "rule": "Arts and entertainment other than discotheques, karaoke, night clubs, bars and steam baths or spas. For: traditional art, music and dance shows."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pbjt-nightlife-kelab-malam-bar-pub-rumah-minum-diskotik",
+      "treatment_id": "daerah-pbjt-nightlife-discotheque-club-bar",
       "local_name": "PBJT Hiburan Tertentu",
-      "rule": "Discotheques, karaoke, night clubs and bars. Do not use it for steam baths or spas: see the notes on the ruling of 3 January 2025. For: kelab malam, bar, pub/rumah minum, diskotik."
+      "rule": "Discotheques, karaoke, night clubs and bars. The regulation also names steam baths and spas where the line below says so; on 3 January 2025 the Constitutional Court (19/PUU-XXII/2024) limited that to spas outside traditional health services. For: kelab malam, bar, pub/rumah minum, diskotik."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pbjt-nightlife-karaoke-eksekutif-karaoke-keluarga-panti-pijat",
+      "treatment_id": "daerah-pbjt-nightlife-karaoke-massage-spa",
       "local_name": "PBJT Hiburan Tertentu",
-      "rule": "Discotheques, karaoke, night clubs and bars. Do not use it for steam baths or spas: see the notes on the ruling of 3 January 2025. For: karaoke eksekutif, karaoke keluarga, panti pijat, mandi uap/spa."
+      "rule": "Discotheques, karaoke, night clubs and bars. The regulation also names steam baths and spas where the line below says so; on 3 January 2025 the Constitutional Court (19/PUU-XXII/2024) limited that to spas outside traditional health services. For: karaoke eksekutif, karaoke keluarga, panti pijat, mandi uap/spa."
     },
     {
       "semantic_code": "standard",
@@ -215,7 +215,7 @@
           "notes": "Each rate applies to the part of NJOP inside its band."
         },
         {
-          "id": "daerah-pbb-p2-land-for-food-production-and-livestock-njop",
+          "id": "daerah-pbb-p2-food-land",
           "name": "Rural and urban land and building tax (PBB-P2): land for food production and livestock, NJOP tier",
           "local_name": "PBB-P2",
           "semantic_code": "standard",
@@ -231,12 +231,12 @@
           ],
           "rates": [
             {
-              "id": "daerah-pbb-p2-land-for-food-production-and-livestock-njop-20240105",
+              "id": "daerah-pbb-p2-food-land-20240105",
               "effective_from": "2024-01-05",
               "rate": {
                 "kind": "schedule",
                 "currency": "IDR",
-                "bracket_method": "marginal",
+                "bracket_method": "whole_amount",
                 "base_formula": "share of NJOP less NJOPTKP that the head of the region sets (20% to 100%)",
                 "brackets": [
                   {
@@ -271,7 +271,7 @@
             "reviewed_on": "2026-12-30",
             "notes": "Read once by one reviewer in the official file of the Perda."
           },
-          "notes": "Each rate applies to the part of NJOP inside its band."
+          "notes": "Take the band of the NJOP, then apply its rate to the base."
         },
         {
           "id": "daerah-bphtb",
@@ -321,7 +321,7 @@
           }
         },
         {
-          "id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line",
+          "id": "daerah-bphtb-inheritance",
           "name": "Acquisition of land and building rights (BPHTB): inheritance or bequest within the family line set by the Perda, incl. spouse",
           "local_name": "BPHTB",
           "semantic_code": "standard",
@@ -337,7 +337,7 @@
           ],
           "rates": [
             {
-              "id": "daerah-bphtb-inheritance-or-bequest-within-the-family-line-20240105",
+              "id": "daerah-bphtb-inheritance-20240105",
               "effective_from": "2024-01-05",
               "rate": {
                 "kind": "ad_valorem",
@@ -571,7 +571,7 @@
           }
         },
         {
-          "id": "daerah-pbjt-entertainment-traditional-art-music-and-dance-shows",
+          "id": "daerah-pbjt-entertainment-traditional",
           "name": "Arts and entertainment (PBJT): traditional art, music and dance shows",
           "local_name": "PBJT Jasa Kesenian dan Hiburan",
           "semantic_code": "standard",
@@ -579,7 +579,7 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-entertainment-traditional-art-music-and-dance-shows-20240105",
+              "id": "daerah-pbjt-entertainment-traditional-20240105",
               "effective_from": "2024-01-05",
               "rate": {
                 "kind": "ad_valorem",
@@ -610,7 +610,7 @@
           }
         },
         {
-          "id": "daerah-pbjt-nightlife-kelab-malam-bar-pub-rumah-minum-diskotik",
+          "id": "daerah-pbjt-nightlife-discotheque-club-bar",
           "name": "Discotheques, karaoke, night clubs and bars (PBJT): kelab malam, bar, pub/rumah minum, diskotik",
           "local_name": "PBJT Hiburan Tertentu",
           "semantic_code": "standard",
@@ -618,7 +618,7 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-nightlife-kelab-malam-bar-pub-rumah-minum-diskotik-20240105",
+              "id": "daerah-pbjt-nightlife-discotheque-club-bar-20240105",
               "effective_from": "2024-01-05",
               "rate": {
                 "kind": "ad_valorem",
@@ -649,7 +649,7 @@
           }
         },
         {
-          "id": "daerah-pbjt-nightlife-karaoke-eksekutif-karaoke-keluarga-panti-pijat",
+          "id": "daerah-pbjt-nightlife-karaoke-massage-spa",
           "name": "Discotheques, karaoke, night clubs and bars (PBJT): karaoke eksekutif, karaoke keluarga, panti pijat, mandi uap/spa",
           "local_name": "PBJT Hiburan Tertentu",
           "semantic_code": "standard",
@@ -657,7 +657,7 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pbjt-nightlife-karaoke-eksekutif-karaoke-keluarga-panti-pijat-20240105",
+              "id": "daerah-pbjt-nightlife-karaoke-massage-spa-20240105",
               "effective_from": "2024-01-05",
               "rate": {
                 "kind": "ad_valorem",

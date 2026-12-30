@@ -10,6 +10,8 @@ Regional taxes of this Indonesian city: 21 treatments. The national limits and t
 ## Limits
 
 - Reviewed on 2026-12-30. All rates were read in a legal-database copy of the Perda. Check the cited article before you charge a tax with it.
+- An amendment set or replaced these rates, and the earlier ones are not encoded, so an earlier date gives no result: `daerah-pbjt-food`, `daerah-pbjt-hotel`, `daerah-pbjt-parking`, `daerah-pbjt-entertainment`, `daerah-pbjt-nightlife`, `daerah-pbjt-electricity-household-subsidised-450-900-va`, `daerah-pbjt-electricity-household-900-4400-va`, `daerah-pbjt-electricity-household-5500-11000-va`, `daerah-pbjt-electricity-household-above-13200-va`, `daerah-pbjt-electricity-business`, `daerah-pbjt-electricity-public`, `daerah-pbjt-electricity-social-450-4400-va`, `daerah-pbjt-electricity-social-5500-13200-va`, `daerah-pbjt-electricity-social-16500-va-and-above`, `daerah-pbjt-electricity-industry`, `daerah-pbjt-electricity-own`, `daerah-mblb`.
+- The opsen that cities and regencies collect on the vehicle taxes (66%) are the same everywhere and are in [`packs/id`](../id/README.md).
 - Not found or not levied: Rural and urban land and building tax (PBB-P2); Swallow nest tax.
 - Rural and urban land and building tax (PBB-P2), highest rate only: the Perda gives a possibility or a maximum, not a fixed rate, so there is no row.
 - Temporary reductions and amnesties by the head of the region are not encoded.

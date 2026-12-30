@@ -12,11 +12,12 @@
     "reviewed_on": "2026-12-30",
     "notes": "All rows of Annex B, extracted twice and checked against page images."
   },
-  "notes": "Codes are written without dots. The annex does not name the edition of the tariff book (BTKI). Fresh fruit and fishery products are exempt too, but the annexes give no HS codes for them.",
+  "notes": "Codes are written without dots, as printed in the annex; later changes of the tariff book, such as PMK 50/2026, are not applied. The annex does not name the edition of the tariff book (BTKI). A code alone does not give the exemption: each entry states the condition of the annex. Fresh fruit and fishery products are exempt too, but the annexes give no HS codes for them.",
   "entries": [
     {
       "code": "02011000",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -38,6 +39,7 @@
     {
       "code": "02012000",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -59,6 +61,7 @@
     {
       "code": "02013000",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -80,6 +83,7 @@
     {
       "code": "02021000",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -101,6 +105,7 @@
     {
       "code": "02022000",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -122,6 +127,7 @@
     {
       "code": "02023000",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -143,6 +149,7 @@
     {
       "code": "02031100",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -164,6 +171,7 @@
     {
       "code": "02031200",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -185,6 +193,7 @@
     {
       "code": "02031900",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -206,6 +215,7 @@
     {
       "code": "02032100",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -227,6 +237,7 @@
     {
       "code": "02032200",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -248,6 +259,7 @@
     {
       "code": "02032900",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -269,6 +281,7 @@
     {
       "code": "02041000",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -290,6 +303,7 @@
     {
       "code": "02042100",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -311,6 +325,7 @@
     {
       "code": "02042200",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -332,6 +347,7 @@
     {
       "code": "02042300",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -353,6 +369,7 @@
     {
       "code": "02043000",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -374,6 +391,7 @@
     {
       "code": "02044100",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -395,6 +413,7 @@
     {
       "code": "02044200",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -416,6 +435,7 @@
     {
       "code": "02044300",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -437,6 +457,7 @@
     {
       "code": "02045000",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -458,6 +479,7 @@
     {
       "code": "02071100",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -479,6 +501,7 @@
     {
       "code": "02071200",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -500,7 +523,7 @@
     {
       "code": "02071300",
       "name": "Daging (potongan daging selain sisa)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -522,6 +545,7 @@
     {
       "code": "02071410",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -543,6 +567,7 @@
     {
       "code": "02071420",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -564,6 +589,7 @@
     {
       "code": "02071491",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -585,7 +611,7 @@
     {
       "code": "02071499",
       "name": "Daging (potongan daging selain sisa)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -607,6 +633,7 @@
     {
       "code": "02072400",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -628,6 +655,7 @@
     {
       "code": "02072500",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -649,7 +677,7 @@
     {
       "code": "02072600",
       "name": "Daging (potongan daging selain sisa)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -671,6 +699,7 @@
     {
       "code": "02072791",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -692,7 +721,7 @@
     {
       "code": "02072799",
       "name": "Daging (potongan daging selain sisa)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -714,6 +743,7 @@
     {
       "code": "02074100",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -735,6 +765,7 @@
     {
       "code": "02074200",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -756,7 +787,7 @@
     {
       "code": "02074400",
       "name": "Daging (potongan daging selain sisa)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -778,7 +809,7 @@
     {
       "code": "02074590",
       "name": "Daging (potongan daging selain sisa)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -800,6 +831,7 @@
     {
       "code": "02075100",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -821,6 +853,7 @@
     {
       "code": "02075200",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -842,7 +875,7 @@
     {
       "code": "02075400",
       "name": "Daging (potongan daging selain sisa)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -864,7 +897,7 @@
     {
       "code": "02075590",
       "name": "Daging (potongan daging selain sisa)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -886,6 +919,7 @@
     {
       "code": "02076010",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -907,6 +941,7 @@
     {
       "code": "02076020",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -928,7 +963,7 @@
     {
       "code": "02076030",
       "name": "Daging (potongan daging selain sisa)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -950,7 +985,7 @@
     {
       "code": "02076040",
       "name": "Daging (potongan daging selain sisa)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -972,7 +1007,7 @@
     {
       "code": "02081000",
       "name": "Daging (selain sisa)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -994,6 +1029,7 @@
     {
       "code": "02101100",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1015,6 +1051,7 @@
     {
       "code": "02101200",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1036,6 +1073,7 @@
     {
       "code": "02101930",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1057,6 +1095,7 @@
     {
       "code": "02101990",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1078,6 +1117,7 @@
     {
       "code": "02102000",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1099,6 +1139,7 @@
     {
       "code": "02109910",
       "name": "Daging",
+      "description": "Exempt only when: fresh meat of livestock and poultry, with or without bone, not processed; it may be chilled, frozen, salted, limed, pickled or preserved in another way.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1120,7 +1161,7 @@
     {
       "code": "04011010",
       "name": "Susu (selain kepala susu)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: milk that is only chilled or pasteurised, without added sugar or other substances. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1142,7 +1183,7 @@
     {
       "code": "04011090",
       "name": "Susu (selain kepala susu)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: milk that is only chilled or pasteurised, without added sugar or other substances. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1164,7 +1205,7 @@
     {
       "code": "04012010",
       "name": "Susu (selain kepala susu)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: milk that is only chilled or pasteurised, without added sugar or other substances. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1186,7 +1227,7 @@
     {
       "code": "04012090",
       "name": "Susu (selain kepala susu)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: milk that is only chilled or pasteurised, without added sugar or other substances. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1208,6 +1249,7 @@
     {
       "code": "04014010",
       "name": "Susu",
+      "description": "Exempt only when: milk that is only chilled or pasteurised, without added sugar or other substances.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1229,6 +1271,7 @@
     {
       "code": "04014020",
       "name": "Susu",
+      "description": "Exempt only when: milk that is only chilled or pasteurised, without added sugar or other substances.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1250,7 +1293,7 @@
     {
       "code": "04014090",
       "name": "Susu (selain kepala susu)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: milk that is only chilled or pasteurised, without added sugar or other substances. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1272,7 +1315,7 @@
     {
       "code": "04015010",
       "name": "Susu (selain kepala susu)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: milk that is only chilled or pasteurised, without added sugar or other substances. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1294,7 +1337,7 @@
     {
       "code": "04015090",
       "name": "Susu (selain kepala susu)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: milk that is only chilled or pasteurised, without added sugar or other substances. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1316,6 +1359,7 @@
     {
       "code": "04072100",
       "name": "Telur",
+      "description": "Exempt only when: eggs that are not processed; they may be cleaned, salted or preserved, and are not for hatching.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1337,6 +1381,7 @@
     {
       "code": "04072910",
       "name": "Telur",
+      "description": "Exempt only when: eggs that are not processed; they may be cleaned, salted or preserved, and are not for hatching.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1358,6 +1403,7 @@
     {
       "code": "04072990",
       "name": "Telur",
+      "description": "Exempt only when: eggs that are not processed; they may be cleaned, salted or preserved, and are not for hatching.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1379,7 +1425,7 @@
     {
       "code": "04079010",
       "name": "Telur (selain yang dimasak)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: eggs that are not processed; they may be cleaned, salted or preserved, and are not for hatching. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1401,7 +1447,7 @@
     {
       "code": "04079020",
       "name": "Telur (selain yang dimasak)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: eggs that are not processed; they may be cleaned, salted or preserved, and are not for hatching. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1423,7 +1469,7 @@
     {
       "code": "04079090",
       "name": "Telur (selain yang dimasak)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: eggs that are not processed; they may be cleaned, salted or preserved, and are not for hatching. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1445,6 +1491,7 @@
     {
       "code": "07019010",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1466,6 +1513,7 @@
     {
       "code": "07020000",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1487,6 +1535,7 @@
     {
       "code": "07031019",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1508,6 +1557,7 @@
     {
       "code": "07031029",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1529,6 +1579,7 @@
     {
       "code": "07032090",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1550,6 +1601,7 @@
     {
       "code": "07039090",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1571,6 +1623,7 @@
     {
       "code": "07041010",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1592,6 +1645,7 @@
     {
       "code": "07041020",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1613,6 +1667,7 @@
     {
       "code": "07041090",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1634,6 +1689,7 @@
     {
       "code": "07042000",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1655,6 +1711,7 @@
     {
       "code": "07049010",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1676,6 +1733,7 @@
     {
       "code": "07049020",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1697,6 +1755,7 @@
     {
       "code": "07049030",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1718,6 +1777,7 @@
     {
       "code": "07049090",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1739,6 +1799,7 @@
     {
       "code": "07051100",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1760,6 +1821,7 @@
     {
       "code": "07051900",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1781,6 +1843,7 @@
     {
       "code": "07052100",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1802,6 +1865,7 @@
     {
       "code": "07052900",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1823,6 +1887,7 @@
     {
       "code": "07061010",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1844,6 +1909,7 @@
     {
       "code": "07061020",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1865,6 +1931,7 @@
     {
       "code": "07069000",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1886,6 +1953,7 @@
     {
       "code": "07070000",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1907,6 +1975,7 @@
     {
       "code": "07081000",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1928,6 +1997,7 @@
     {
       "code": "07082010",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1949,6 +2019,7 @@
     {
       "code": "07082020",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1970,6 +2041,7 @@
     {
       "code": "07082090",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -1991,6 +2063,7 @@
     {
       "code": "07089000",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2012,6 +2085,7 @@
     {
       "code": "07092000",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2033,6 +2107,7 @@
     {
       "code": "07093000",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2054,6 +2129,7 @@
     {
       "code": "07094000",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2075,6 +2151,7 @@
     {
       "code": "07095100",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2096,6 +2173,7 @@
     {
       "code": "07095200",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2117,6 +2195,7 @@
     {
       "code": "07095300",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2138,6 +2217,7 @@
     {
       "code": "07095400",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2159,6 +2239,7 @@
     {
       "code": "07095500",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2180,6 +2261,7 @@
     {
       "code": "07095600",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2201,6 +2283,7 @@
     {
       "code": "07095920",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2222,6 +2305,7 @@
     {
       "code": "07095990",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2243,6 +2327,7 @@
     {
       "code": "07096010",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2264,6 +2349,7 @@
     {
       "code": "07096090",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2285,6 +2371,7 @@
     {
       "code": "07097000",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2306,6 +2393,7 @@
     {
       "code": "07099100",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2327,6 +2415,7 @@
     {
       "code": "07099200",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2348,6 +2437,7 @@
     {
       "code": "07099300",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2369,6 +2459,7 @@
     {
       "code": "07099910",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2390,6 +2481,7 @@
     {
       "code": "07099920",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2411,6 +2503,7 @@
     {
       "code": "07099990",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2432,7 +2525,7 @@
     {
       "code": "07101000",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan (selain yang dimasak)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2454,7 +2547,7 @@
     {
       "code": "07102100",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan (selain yang dimasak)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2476,7 +2569,7 @@
     {
       "code": "07102200",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan (selain yang dimasak)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2498,7 +2591,7 @@
     {
       "code": "07102900",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan (selain yang dimasak)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2520,7 +2613,7 @@
     {
       "code": "07103000",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan (selain yang dimasak)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2542,7 +2635,7 @@
     {
       "code": "07104000",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan (selain yang dimasak)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2564,7 +2657,7 @@
     {
       "code": "07108000",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan (selain yang dimasak)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2586,7 +2679,7 @@
     {
       "code": "07109000",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan (selain yang dimasak)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2608,7 +2701,7 @@
     {
       "code": "07141019",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan (selain dalam bentuk pelet dan selain yang dikeringkan)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2630,6 +2723,7 @@
     {
       "code": "07141091",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2651,7 +2745,7 @@
     {
       "code": "07141099",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan (selain yang dikeringkan)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2673,6 +2767,7 @@
     {
       "code": "07142010",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2694,7 +2789,7 @@
     {
       "code": "07142090",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan (selain yang dikeringkan)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2716,6 +2811,7 @@
     {
       "code": "07143010",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2737,7 +2833,7 @@
     {
       "code": "07143090",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan (selain yang dikeringkan)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2759,6 +2855,7 @@
     {
       "code": "07144010",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2780,7 +2877,7 @@
     {
       "code": "07144090",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan (selain yang dikeringkan)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2802,6 +2899,7 @@
     {
       "code": "07145010",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2823,7 +2921,7 @@
     {
       "code": "07145090",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan (selain yang dikeringkan)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2845,6 +2943,7 @@
     {
       "code": "07149011",
       "name": "Sagu",
+      "description": "Exempt only when: sago pith, flour, meal or powder.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2866,6 +2965,7 @@
     {
       "code": "07149019",
       "name": "Sagu",
+      "description": "Exempt only when: sago pith, flour, meal or powder.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2887,6 +2987,7 @@
     {
       "code": "09042110",
       "name": "Sayur-sayuran, ubi-ubian dan bumbu-bumbuan",
+      "description": "Exempt only when: fresh vegetables (picked, washed, drained, chopped, chilled or frozen), fresh tubers, or spices that are fresh or dried and not crushed or ground.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2908,6 +3009,7 @@
     {
       "code": "10059010",
       "name": "Jagung",
+      "description": "Exempt only when: maize, peeled or not, whole or broken, not seed.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2929,6 +3031,7 @@
     {
       "code": "10059091",
       "name": "Jagung",
+      "description": "Exempt only when: maize, peeled or not, whole or broken, not seed.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2950,6 +3053,7 @@
     {
       "code": "10059099",
       "name": "Jagung",
+      "description": "Exempt only when: maize, peeled or not, whole or broken, not seed.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2971,6 +3075,7 @@
     {
       "code": "10061090",
       "name": "Beras dan gabah",
+      "description": "Exempt only when: rice or paddy, husked, milled or polished or not, whole or broken, not suitable for sowing.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -2992,6 +3097,7 @@
     {
       "code": "10062010",
       "name": "Beras dan gabah",
+      "description": "Exempt only when: rice or paddy, husked, milled or polished or not, whole or broken, not suitable for sowing.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -3013,6 +3119,7 @@
     {
       "code": "10062090",
       "name": "Beras dan gabah",
+      "description": "Exempt only when: rice or paddy, husked, milled or polished or not, whole or broken, not suitable for sowing.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -3034,6 +3141,7 @@
     {
       "code": "10063030",
       "name": "Beras dan gabah",
+      "description": "Exempt only when: rice or paddy, husked, milled or polished or not, whole or broken, not suitable for sowing.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -3055,6 +3163,7 @@
     {
       "code": "10063040",
       "name": "Beras dan gabah",
+      "description": "Exempt only when: rice or paddy, husked, milled or polished or not, whole or broken, not suitable for sowing.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -3076,6 +3185,7 @@
     {
       "code": "10063050",
       "name": "Beras dan gabah",
+      "description": "Exempt only when: rice or paddy, husked, milled or polished or not, whole or broken, not suitable for sowing.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -3097,6 +3207,7 @@
     {
       "code": "10063060",
       "name": "Beras dan gabah",
+      "description": "Exempt only when: rice or paddy, husked, milled or polished or not, whole or broken, not suitable for sowing.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -3118,6 +3229,7 @@
     {
       "code": "10063070",
       "name": "Beras dan gabah",
+      "description": "Exempt only when: rice or paddy, husked, milled or polished or not, whole or broken, not suitable for sowing.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -3139,6 +3251,7 @@
     {
       "code": "10063091",
       "name": "Beras dan gabah",
+      "description": "Exempt only when: rice or paddy, husked, milled or polished or not, whole or broken, not suitable for sowing.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -3160,6 +3273,7 @@
     {
       "code": "10063099",
       "name": "Beras dan gabah",
+      "description": "Exempt only when: rice or paddy, husked, milled or polished or not, whole or broken, not suitable for sowing.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -3181,6 +3295,7 @@
     {
       "code": "10064090",
       "name": "Beras dan gabah",
+      "description": "Exempt only when: rice or paddy, husked, milled or polished or not, whole or broken, not suitable for sowing.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -3202,7 +3317,7 @@
     {
       "code": "11031300",
       "name": "Jagung (hanya menir)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: maize, peeled or not, whole or broken, not seed. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -3224,7 +3339,7 @@
     {
       "code": "11031920",
       "name": "Beras dan gabah (hanya menir)",
-      "description": "Marked ex: only the goods described, not the whole tariff line.",
+      "description": "Exempt only when: rice or paddy, husked, milled or polished or not, whole or broken, not suitable for sowing. Marked ex: only the goods described, not the whole tariff line.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -3246,6 +3361,7 @@
     {
       "code": "11062020",
       "name": "Sagu",
+      "description": "Exempt only when: sago pith, flour, meal or powder.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -3267,6 +3383,7 @@
     {
       "code": "12019000",
       "name": "Kedelai",
+      "description": "Exempt only when: soybeans in the husk, whole or split, not seed.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -3288,6 +3405,7 @@
     {
       "code": "25010010",
       "name": "Garam konsumsi",
+      "description": "Exempt only when: salt for consumption, iodised or not, for the basic needs of the public.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",
@@ -3309,6 +3427,7 @@
     {
       "code": "25010091",
       "name": "Garam konsumsi",
+      "description": "Exempt only when: salt for consumption, iodised or not, for the basic needs of the public.",
       "status": "active",
       "maps_to": {
         "tax_id": "ppn",

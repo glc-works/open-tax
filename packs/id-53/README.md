@@ -10,4 +10,6 @@ Regional taxes of this Indonesian province: 7 treatments. The national limits an
 ## Limits
 
 - Reviewed on 2026-12-30. 4 of 7 treatments were read in a legal-database copy, the others in the official file. Check the cited article before you charge a tax with it.
+- An amendment set or replaced these rates, and the earlier ones are not encoded, so an earlier date gives no result: `daerah-pkb`, `daerah-pkb-public-transport-and-social`, `daerah-fuel`.
+- The cigarette tax (10%) and the opsen on PKB and BBNKB (66%) are the same everywhere and are in [`packs/id`](../id/README.md).
 - Temporary reductions and amnesties by the head of the region are not encoded.

@@ -40,25 +40,25 @@
       "semantic_code": "standard",
       "treatment_id": "daerah-pkb",
       "local_name": "PKB",
-      "rule": "Motor vehicle tax, first vehicle. For: First vehicle, private."
+      "rule": "Motor vehicle tax (PKB). For: First vehicle, private."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pkb-second-vehicle-private-individual",
+      "treatment_id": "daerah-pkb-second-vehicle",
       "local_name": "PKB",
-      "rule": "Motor vehicle tax, first vehicle. For: Second vehicle, private individual."
+      "rule": "Motor vehicle tax (PKB). For: Second vehicle, private individual."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pkb-third-vehicle-private-individual",
+      "treatment_id": "daerah-pkb-third-vehicle",
       "local_name": "PKB",
-      "rule": "Motor vehicle tax, first vehicle. For: Third vehicle, private individual."
+      "rule": "Motor vehicle tax (PKB). For: Third vehicle, private individual."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pkb-public-transport-employee-and-school-transport",
+      "treatment_id": "daerah-pkb-public-transport-and-social",
       "local_name": "PKB",
-      "rule": "Motor vehicle tax, first vehicle. For: Public transport, employee and school transport, ambulance, fire service, social and religious use, government."
+      "rule": "Motor vehicle tax (PKB). For: Public transport, employee and school transport, ambulance, fire service, social and religious use, government."
     },
     {
       "semantic_code": "standard",
@@ -92,7 +92,7 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-fuel-fuel-for-public-transport-vehicles",
+      "treatment_id": "daerah-fuel-public-transport",
       "local_name": "PBBKB",
       "rule": "Motor fuel tax. For: Fuel for public transport vehicles."
     }
@@ -106,7 +106,7 @@
       "treatments": [
         {
           "id": "daerah-pkb",
-          "name": "Motor vehicle tax: First vehicle, private",
+          "name": "Motor vehicle tax (PKB): First vehicle, private",
           "local_name": "PKB",
           "semantic_code": "standard",
           "chargeability": "charged",
@@ -144,15 +144,15 @@
           }
         },
         {
-          "id": "daerah-pkb-second-vehicle-private-individual",
-          "name": "Motor vehicle tax: Second vehicle, private individual",
+          "id": "daerah-pkb-second-vehicle",
+          "name": "Motor vehicle tax (PKB): Second vehicle, private individual",
           "local_name": "PKB",
           "semantic_code": "standard",
           "chargeability": "charged",
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pkb-second-vehicle-private-individual-20250105",
+              "id": "daerah-pkb-second-vehicle-20250105",
               "effective_from": "2025-01-05",
               "rate": {
                 "kind": "ad_valorem",
@@ -183,15 +183,15 @@
           }
         },
         {
-          "id": "daerah-pkb-third-vehicle-private-individual",
-          "name": "Motor vehicle tax: Third vehicle, private individual",
+          "id": "daerah-pkb-third-vehicle",
+          "name": "Motor vehicle tax (PKB): Third vehicle, private individual",
           "local_name": "PKB",
           "semantic_code": "standard",
           "chargeability": "charged",
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pkb-third-vehicle-private-individual-20250105",
+              "id": "daerah-pkb-third-vehicle-20250105",
               "effective_from": "2025-01-05",
               "rate": {
                 "kind": "ad_valorem",
@@ -223,15 +223,15 @@
           "notes": "Fourth and later vehicles: the Qanun gives only a maximum of 6 percent, so no row."
         },
         {
-          "id": "daerah-pkb-public-transport-employee-and-school-transport",
-          "name": "Motor vehicle tax: Public transport, employee and school transport, ambulance, fire service, social and religious use, government",
+          "id": "daerah-pkb-public-transport-and-social",
+          "name": "Motor vehicle tax (PKB): Public transport, employee and school transport, ambulance, fire service, social and religious use, government",
           "local_name": "PKB",
           "semantic_code": "standard",
           "chargeability": "charged",
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pkb-public-transport-employee-and-school-transport-20250105",
+              "id": "daerah-pkb-public-transport-and-social-20250105",
               "effective_from": "2025-01-05",
               "rate": {
                 "kind": "ad_valorem",
@@ -458,7 +458,7 @@
           }
         },
         {
-          "id": "daerah-fuel-fuel-for-public-transport-vehicles",
+          "id": "daerah-fuel-public-transport",
           "name": "Motor fuel tax: Fuel for public transport vehicles",
           "local_name": "PBBKB",
           "semantic_code": "standard",
@@ -466,7 +466,7 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-fuel-fuel-for-public-transport-vehicles-20240229",
+              "id": "daerah-fuel-public-transport-20240229",
               "effective_from": "2024-02-29",
               "rate": {
                 "kind": "ad_valorem",

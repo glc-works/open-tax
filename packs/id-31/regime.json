@@ -40,43 +40,43 @@
       "semantic_code": "standard",
       "treatment_id": "daerah-pkb",
       "local_name": "PKB",
-      "rule": "Motor vehicle tax, first vehicle. For: First vehicle, private individual."
+      "rule": "Motor vehicle tax (PKB). For: First vehicle, private individual."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pkb-second-vehicle-private-individual",
+      "treatment_id": "daerah-pkb-second-vehicle",
       "local_name": "PKB",
-      "rule": "Motor vehicle tax, first vehicle. For: Second vehicle, private individual."
+      "rule": "Motor vehicle tax (PKB). For: Second vehicle, private individual."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pkb-third-vehicle-private-individual",
+      "treatment_id": "daerah-pkb-third-vehicle",
       "local_name": "PKB",
-      "rule": "Motor vehicle tax, first vehicle. For: Third vehicle, private individual."
+      "rule": "Motor vehicle tax (PKB). For: Third vehicle, private individual."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pkb-fourth-vehicle-private-individual",
+      "treatment_id": "daerah-pkb-fourth-vehicle",
       "local_name": "PKB",
-      "rule": "Motor vehicle tax, first vehicle. For: Fourth vehicle, private individual."
+      "rule": "Motor vehicle tax (PKB). For: Fourth vehicle, private individual."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pkb-fifth-vehicle-and-later-private-individual",
+      "treatment_id": "daerah-pkb-fifth-vehicle",
       "local_name": "PKB",
-      "rule": "Motor vehicle tax, first vehicle. For: Fifth vehicle and later, private individual."
+      "rule": "Motor vehicle tax (PKB). For: Fifth vehicle and later, private individual."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pkb-entity-every-vehicle",
+      "treatment_id": "daerah-pkb-entity",
       "local_name": "PKB",
-      "rule": "Motor vehicle tax, first vehicle. For: Entity (badan), every vehicle."
+      "rule": "Motor vehicle tax (PKB). For: Entity (badan), every vehicle."
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pkb-public-transport-employee-and-school-transport",
+      "treatment_id": "daerah-pkb-public-transport-and-social",
       "local_name": "PKB",
-      "rule": "Motor vehicle tax, first vehicle. For: Public transport, employee and school transport, ambulance, fire service, social and religious use, government."
+      "rule": "Motor vehicle tax (PKB). For: Public transport, employee and school transport, ambulance, fire service, social and religious use, government."
     },
     {
       "semantic_code": "standard",
@@ -98,7 +98,7 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-fuel-fuel-for-public-transport-vehicles",
+      "treatment_id": "daerah-fuel-public-transport",
       "local_name": "PBBKB",
       "rule": "Motor fuel tax. For: Fuel for public transport vehicles."
     },
@@ -116,7 +116,7 @@
     },
     {
       "semantic_code": "standard",
-      "treatment_id": "daerah-pbb-p2-land-for-food-production-and-livestock",
+      "treatment_id": "daerah-pbb-p2-food-land",
       "local_name": "PBB-P2",
       "rule": "Rural and urban land and building tax (PBB-P2). For: Land for food production and livestock."
     },
@@ -154,7 +154,7 @@
       "semantic_code": "standard",
       "treatment_id": "daerah-pbjt-nightlife",
       "local_name": "PBJT Hiburan Tertentu",
-      "rule": "Discotheques, karaoke, night clubs and bars. Do not use it for steam baths or spas: see the notes on the ruling of 3 January 2025. For: Discotheque, karaoke, night club, bar, steam bath and spa."
+      "rule": "Discotheques, karaoke, night clubs and bars. The regulation also names steam baths and spas where the line below says so; on 3 January 2025 the Constitutional Court (19/PUU-XXII/2024) limited that to spas outside traditional health services. For: Discotheque, karaoke, night club, bar, steam bath and spa."
     },
     {
       "semantic_code": "standard",
@@ -196,7 +196,7 @@
       "treatments": [
         {
           "id": "daerah-pkb",
-          "name": "Motor vehicle tax: First vehicle, private individual",
+          "name": "Motor vehicle tax (PKB): First vehicle, private individual",
           "local_name": "PKB",
           "semantic_code": "standard",
           "chargeability": "charged",
@@ -234,15 +234,15 @@
           }
         },
         {
-          "id": "daerah-pkb-second-vehicle-private-individual",
-          "name": "Motor vehicle tax: Second vehicle, private individual",
+          "id": "daerah-pkb-second-vehicle",
+          "name": "Motor vehicle tax (PKB): Second vehicle, private individual",
           "local_name": "PKB",
           "semantic_code": "standard",
           "chargeability": "charged",
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pkb-second-vehicle-private-individual-20250105",
+              "id": "daerah-pkb-second-vehicle-20250105",
               "effective_from": "2025-01-05",
               "rate": {
                 "kind": "ad_valorem",
@@ -273,15 +273,15 @@
           }
         },
         {
-          "id": "daerah-pkb-third-vehicle-private-individual",
-          "name": "Motor vehicle tax: Third vehicle, private individual",
+          "id": "daerah-pkb-third-vehicle",
+          "name": "Motor vehicle tax (PKB): Third vehicle, private individual",
           "local_name": "PKB",
           "semantic_code": "standard",
           "chargeability": "charged",
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pkb-third-vehicle-private-individual-20250105",
+              "id": "daerah-pkb-third-vehicle-20250105",
               "effective_from": "2025-01-05",
               "rate": {
                 "kind": "ad_valorem",
@@ -312,15 +312,15 @@
           }
         },
         {
-          "id": "daerah-pkb-fourth-vehicle-private-individual",
-          "name": "Motor vehicle tax: Fourth vehicle, private individual",
+          "id": "daerah-pkb-fourth-vehicle",
+          "name": "Motor vehicle tax (PKB): Fourth vehicle, private individual",
           "local_name": "PKB",
           "semantic_code": "standard",
           "chargeability": "charged",
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pkb-fourth-vehicle-private-individual-20250105",
+              "id": "daerah-pkb-fourth-vehicle-20250105",
               "effective_from": "2025-01-05",
               "rate": {
                 "kind": "ad_valorem",
@@ -351,15 +351,15 @@
           }
         },
         {
-          "id": "daerah-pkb-fifth-vehicle-and-later-private-individual",
-          "name": "Motor vehicle tax: Fifth vehicle and later, private individual",
+          "id": "daerah-pkb-fifth-vehicle",
+          "name": "Motor vehicle tax (PKB): Fifth vehicle and later, private individual",
           "local_name": "PKB",
           "semantic_code": "standard",
           "chargeability": "charged",
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pkb-fifth-vehicle-and-later-private-individual-20250105",
+              "id": "daerah-pkb-fifth-vehicle-20250105",
               "effective_from": "2025-01-05",
               "rate": {
                 "kind": "ad_valorem",
@@ -390,15 +390,15 @@
           }
         },
         {
-          "id": "daerah-pkb-entity-every-vehicle",
-          "name": "Motor vehicle tax: Entity (badan), every vehicle",
+          "id": "daerah-pkb-entity",
+          "name": "Motor vehicle tax (PKB): Entity (badan), every vehicle",
           "local_name": "PKB",
           "semantic_code": "standard",
           "chargeability": "charged",
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pkb-entity-every-vehicle-20250105",
+              "id": "daerah-pkb-entity-20250105",
               "effective_from": "2025-01-05",
               "rate": {
                 "kind": "ad_valorem",
@@ -430,15 +430,15 @@
           "notes": "No progressive rate for entities."
         },
         {
-          "id": "daerah-pkb-public-transport-employee-and-school-transport",
-          "name": "Motor vehicle tax: Public transport, employee and school transport, ambulance, fire service, social and religious use, government",
+          "id": "daerah-pkb-public-transport-and-social",
+          "name": "Motor vehicle tax (PKB): Public transport, employee and school transport, ambulance, fire service, social and religious use, government",
           "local_name": "PKB",
           "semantic_code": "standard",
           "chargeability": "charged",
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-pkb-public-transport-employee-and-school-transport-20250105",
+              "id": "daerah-pkb-public-transport-and-social-20250105",
               "effective_from": "2025-01-05",
               "rate": {
                 "kind": "ad_valorem",
@@ -588,7 +588,7 @@
           }
         },
         {
-          "id": "daerah-fuel-fuel-for-public-transport-vehicles",
+          "id": "daerah-fuel-public-transport",
           "name": "Motor fuel tax: Fuel for public transport vehicles",
           "local_name": "PBBKB",
           "semantic_code": "standard",
@@ -596,7 +596,7 @@
           "input_credit": "not_applicable",
           "rates": [
             {
-              "id": "daerah-fuel-fuel-for-public-transport-vehicles-20240105",
+              "id": "daerah-fuel-public-transport-20240105",
               "effective_from": "2024-01-05",
               "rate": {
                 "kind": "ad_valorem",
@@ -696,7 +696,7 @@
                   "instrument": "Perda Provinsi DKI Jakarta 1/2024",
                   "instrument_id": "perda-1-2024",
                   "url": "https://api-rsudbudhiasih.jakarta.go.id/filemanagement/media/website/PDF/E.%20Keputusan%20Gubernur/E.4%20Perda%20Nomor%201%20Tahun%202024%20Tentang%20Pajak%20Dan%20Retribusi%20Daerah.pdf",
-                  "pinpoint": "Pasal 34 ayat (1)",
+                  "pinpoint": "Pasal 34 ayat (1); Pasal 33 ayat (4)",
                   "publisher": "Pemerintah Provinsi DKI Jakarta"
                 }
               ],
@@ -714,7 +714,7 @@
           }
         },
         {
-          "id": "daerah-pbb-p2-land-for-food-production-and-livestock",
+          "id": "daerah-pbb-p2-food-land",
           "name": "Rural and urban land and building tax (PBB-P2): Land for food production and livestock",
           "local_name": "PBB-P2",
           "semantic_code": "standard",
@@ -730,7 +730,7 @@
           ],
           "rates": [
             {
-              "id": "daerah-pbb-p2-land-for-food-production-and-livestock-20240105",
+              "id": "daerah-pbb-p2-food-land-20240105",
               "effective_from": "2024-01-05",
               "rate": {
                 "kind": "ad_valorem",
@@ -743,7 +743,7 @@
                   "instrument": "Perda Provinsi DKI Jakarta 1/2024",
                   "instrument_id": "perda-1-2024",
                   "url": "https://api-rsudbudhiasih.jakarta.go.id/filemanagement/media/website/PDF/E.%20Keputusan%20Gubernur/E.4%20Perda%20Nomor%201%20Tahun%202024%20Tentang%20Pajak%20Dan%20Retribusi%20Daerah.pdf",
-                  "pinpoint": "Pasal 34 ayat (2)",
+                  "pinpoint": "Pasal 34 ayat (2); Pasal 33 ayat (4)",
                   "publisher": "Pemerintah Provinsi DKI Jakarta"
                 }
               ],
@@ -796,7 +796,7 @@
                   "instrument": "Perda Provinsi DKI Jakarta 1/2024",
                   "instrument_id": "perda-1-2024",
                   "url": "https://api-rsudbudhiasih.jakarta.go.id/filemanagement/media/website/PDF/E.%20Keputusan%20Gubernur/E.4%20Perda%20Nomor%201%20Tahun%202024%20Tentang%20Pajak%20Dan%20Retribusi%20Daerah.pdf",
-                  "pinpoint": "Pasal 40",
+                  "pinpoint": "Pasal 40; Pasal 39 ayat (4)-(5)",
                   "publisher": "Pemerintah Provinsi DKI Jakarta"
                 }
               ],
@@ -843,7 +843,7 @@
                   "instrument": "Perda Provinsi DKI Jakarta 1/2024",
                   "instrument_id": "perda-1-2024",
                   "url": "https://api-rsudbudhiasih.jakarta.go.id/filemanagement/media/website/PDF/E.%20Keputusan%20Gubernur/E.4%20Perda%20Nomor%201%20Tahun%202024%20Tentang%20Pajak%20Dan%20Retribusi%20Daerah.pdf",
-                  "pinpoint": "Pasal 53 ayat (1)",
+                  "pinpoint": "Pasal 53 ayat (1); Pasal 45 ayat (2) huruf a",
                   "publisher": "Pemerintah Provinsi DKI Jakarta"
                 }
               ],
