@@ -1,0 +1,186 @@
+{
+  "$schema": "https://raw.githubusercontent.com/glc-works/open-tax/main/schemas/policy-diff.schema.json",
+  "schema_version": "1.0.0",
+  "id": "2026-11-01-gst-council-57",
+  "jurisdiction": "IN",
+  "pack_id": "in",
+  "title": "57th GST Council: rate changes from 1 November 2026",
+  "summary": "Notifications 02/2026 to 10/2026-Central Tax (Rate), dated 27 October 2026, put the recommendations of the 57th GST Council into force on 1 November 2026. The press release and FAQ of the Council give the content but no dates. Notification 02/2026 was read in a copy on a trade site; the others in secondary summaries.",
+  "legal_basis": [
+    {
+      "title": "Recommendations of the 57th Meeting of the GST Council (PIB press release, 08 Oct 2026)",
+      "instrument": "GST Council / PIB press release",
+      "url": "https://www.gstcouncil.gov.in/sites/default/files/2026-10/press_release_0.pdf",
+      "pinpoint": "C1 goods, C2 services; no commencement dates",
+      "publisher": "GST Council"
+    },
+    {
+      "title": "FAQs on recommendations made in the 57th GST Council meeting",
+      "instrument": "GST Council FAQ, October 2026",
+      "url": "https://www.gstcouncil.gov.in/sites/default/files/2026-10/faqs_on_recommendations_made_in_57th_gst_council_meeting_0.pdf",
+      "publisher": "GST Council"
+    },
+    {
+      "title": "Notification No. 02/2026-Central Tax (Rate)",
+      "instrument": "Notification No. 02/2026-Central Tax (Rate), dated 27 October 2026, amending No. 9/2025-Central Tax (Rate)",
+      "url": "https://www.caalley.com/gst26/cgst-rate-notification-02.pdf",
+      "pinpoint": "In force 1 November 2026; Schedule I new S. No. 272A, retreaded tractor tyres (4012)",
+      "publisher": "Copy on a trade site"
+    },
+    {
+      "title": "CBIC GST updates, October 2026",
+      "instrument": "Summary of Notifications 02/2026 to 10/2026-Central Tax (Rate), dated 27 October 2026",
+      "url": "https://hnallp.com/a/cbic-gst-updates-october-2026",
+      "pinpoint": "All in force 1 November 2026",
+      "publisher": "HNA (secondary)"
+    }
+  ],
+  "changes": [
+    {
+      "id": "in-gst-tractor-tyres",
+      "effective_from": "2026-11-01",
+      "change_type": "rate_change",
+      "summary": "Retreaded tractor tyres (4012) move from 18% to 5%.",
+      "affected": {
+        "semantic_codes": [
+          "standard",
+          "reduced"
+        ],
+        "treatment_ids": [
+          "in-gst-standard",
+          "in-gst-reduced-5"
+        ],
+        "tax_ids": [
+          "gst"
+        ]
+      },
+      "migration_impact": {
+        "severity": "low",
+        "summary": "Recode retreaded tractor tyres. Other retreaded tyres stay at 18%.",
+        "systems": [
+          "invoicing"
+        ]
+      },
+      "before": {
+        "statutory_rate": "0.18",
+        "effective_rate": "0.18"
+      },
+      "after": {
+        "statutory_rate": "0.05",
+        "effective_rate": "0.05"
+      }
+    },
+    {
+      "id": "in-gst-psyllium",
+      "effective_from": "2026-11-01",
+      "change_type": "scope_change",
+      "summary": "Psyllium (isabgol) seeds of every kind (1211 90 13) become exempt.",
+      "affected": {
+        "semantic_codes": [
+          "exempt"
+        ],
+        "treatment_ids": [
+          "in-gst-exempt"
+        ],
+        "tax_ids": [
+          "gst"
+        ]
+      },
+      "migration_impact": {
+        "severity": "low",
+        "summary": "Stop charging GST on psyllium seeds and reverse the credit that belongs to them.",
+        "systems": [
+          "invoicing"
+        ]
+      }
+    },
+    {
+      "id": "in-gst-delivery-5",
+      "effective_from": "2026-11-01",
+      "change_type": "rate_change",
+      "summary": "Delivery services through an e-commerce operator, other than post and courier, are charged at 5% without input credit. The operator pays the tax unless the delivery supplier must register.",
+      "affected": {
+        "semantic_codes": [
+          "standard",
+          "reduced"
+        ],
+        "treatment_ids": [
+          "in-gst-standard",
+          "in-gst-reduced-5"
+        ],
+        "tax_ids": [
+          "gst"
+        ]
+      },
+      "migration_impact": {
+        "severity": "high",
+        "summary": "Platforms charge 5% on delivery and take no credit for it.",
+        "systems": [
+          "ecommerce",
+          "invoicing",
+          "filing"
+        ]
+      },
+      "before": {
+        "statutory_rate": "0.18",
+        "effective_rate": "0.18"
+      },
+      "after": {
+        "statutory_rate": "0.05",
+        "effective_rate": "0.05"
+      }
+    },
+    {
+      "id": "in-gst-ev-hotels-credit",
+      "effective_from": "2026-11-01",
+      "change_type": "scope_change",
+      "summary": "Passenger transport and rental with electric vehicles may choose 5% with restricted credit. Hotels up to Rs 7,500 a day, restaurants and outdoor catering at 5% may take credit for inputs in the same line of business.",
+      "affected": {
+        "semantic_codes": [
+          "reduced"
+        ],
+        "treatment_ids": [
+          "in-gst-reduced-5"
+        ],
+        "tax_ids": [
+          "gst"
+        ]
+      },
+      "migration_impact": {
+        "severity": "medium",
+        "summary": "Review credit rules for 5% services. The rate for hotels and restaurants does not change.",
+        "systems": [
+          "filing",
+          "invoicing"
+        ]
+      }
+    },
+    {
+      "id": "in-gst-scrap-rcm",
+      "effective_from": "2026-11-01",
+      "change_type": "collection_change",
+      "summary": "Reverse charge starts on used cooking oil and on plastic, tyre and electronic waste and scrap bought by a registered person from an unregistered one. This pack has no reverse charge treatment for India.",
+      "affected": {
+        "semantic_codes": [
+          "reverse_charge"
+        ],
+        "tax_ids": [
+          "gst"
+        ]
+      },
+      "migration_impact": {
+        "severity": "medium",
+        "summary": "Registered buyers pay the tax on these purchases themselves. The rate follows the heading.",
+        "systems": [
+          "filing",
+          "invoicing"
+        ]
+      }
+    }
+  ],
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-30",
+    "notes": "Confirm each item in Notifications 02/2026 to 10/2026-Central Tax (Rate) before relying on it."
+  }
+}
