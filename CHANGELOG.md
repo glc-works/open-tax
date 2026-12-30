@@ -22,16 +22,16 @@ Versions of the [`open-tax`](https://www.npmjs.com/package/open-tax) package. Th
 
 ### Data
 
-The first version with tax data. 314 treatments with 396 dated rate versions, each with citations. 57 treatments have more than one version:
+The first version with tax data. 315 treatments with 401 dated rate versions, each with citations. 58 treatments have more than one version:
 
-- Indonesia: 249 treatments and the status of 95 laws and regulations, with dictionaries for payment codes, PTKP statuses, PPh 23 services and the PPh 21 incentive.
-- Singapore 22, Malaysia 21, China 13 and India 9 treatments, as starters.
+- Indonesia: 250 treatments and the status of 97 laws and regulations, with dictionaries for payment codes, PTKP statuses, PPh 23 services and the PPh 21 incentive.
+- Singapore 22, Malaysia 22, China 13 and India 8 treatments, as starters.
 
 What each pack leaves out is listed in its README. If you used the packs from the repository before this version:
 
 - China: withholding on non-residents is 10% (Implementation Regulations, Art. 91), not the statutory 20%.
 - Singapore: the brackets of the partial and start-up exemptions hold tax rates (0.0425, 0.085, 0.17), not the exempt share.
-- Renamed: `meterai-exempt` is `meterai-non-objek`, `in-gst-zero` is `in-gst-nil-rated` with the code `exempt`, and `in-gst-demerit-deferred` is `in-gst-tobacco-pan-masala`.
+- Renamed: `meterai-exempt` is `meterai-non-objek`, `in-gst-zero` is part of `in-gst-exempt`, and `in-gst-demerit-deferred` is `in-gst-tobacco-pan-masala`.
 - Rate versions that are gone: `cn-eit-nr-passive-20` (now `-10`), `pph23-no-npwp-15-20261114` and `pph23-no-npwp-2-20261114` (now `-20090101`), `pph4-2-dividend-individual-20090101` (now `pph4-2-dividend-individual-withheld-20090101`), and `in-gst-luxury-40-tobacco` (now `in-gst-tobacco-pan-masala-40`).
 
 ### Format 1.1.0
