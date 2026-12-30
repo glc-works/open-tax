@@ -103,6 +103,8 @@ export interface Rate {
   unit?: string;
   currency?: string;
   brackets?: Bracket[];
+  /** marginal: each rate on its own layer. whole_amount: one rate on the whole base. category: classes named by label. */
+  bracket_method?: "marginal" | "whole_amount" | "category";
   notes?: string;
 }
 
@@ -172,7 +174,7 @@ export interface Tax {
 
 export interface Regime {
   $schema?: string;
-  schema_version: "1.0.0";
+  schema_version: "1.0.0" | "1.1.0";
   pack_id: string;
   jurisdiction: {
     code: string;
@@ -246,7 +248,7 @@ export interface PolicyChange {
 
 export interface PolicyDiff {
   $schema?: string;
-  schema_version: "1.0.0";
+  schema_version: "1.0.0" | "1.1.0";
   id: string;
   jurisdiction: string;
   pack_id?: string;
@@ -284,7 +286,7 @@ export interface DictionaryEntry {
 
 export interface Dictionary {
   $schema?: string;
-  schema_version: "1.0.0";
+  schema_version: "1.0.0" | "1.1.0";
   dictionary_id: string;
   jurisdiction: string;
   pack_id?: string;

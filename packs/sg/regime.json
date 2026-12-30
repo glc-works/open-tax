@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/glc-works/open-tax/main/schemas/regime.schema.json",
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "pack_id": "sg",
   "jurisdiction": {
     "code": "SG",
@@ -847,6 +847,7 @@
               "effective_from_bound": "exact",
               "rate": {
                 "kind": "schedule",
+                "bracket_method": "marginal",
                 "brackets": [
                   {
                     "label": "First S$10,000 of chargeable income",
@@ -900,6 +901,7 @@
               "effective_from_bound": "exact",
               "rate": {
                 "kind": "schedule",
+                "bracket_method": "marginal",
                 "brackets": [
                   {
                     "label": "First S$100,000 of chargeable income",

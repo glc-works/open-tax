@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/regime.schema.json",
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "pack_id": "id",
   "jurisdiction": {
     "code": "ID",
@@ -6410,6 +6410,7 @@
               "effective_from_bound": "exact",
               "rate": {
                 "kind": "schedule",
+                "bracket_method": "whole_amount",
                 "brackets": [
                   {
                     "label": "Sampai dengan Rp450.000 per hari",
@@ -6481,6 +6482,7 @@
               "rate": {
                 "kind": "schedule",
                 "currency": "IDR",
+                "bracket_method": "whole_amount",
                 "brackets": [
                   {
                     "rate": "0",
@@ -6755,6 +6757,7 @@
               "rate": {
                 "kind": "schedule",
                 "currency": "IDR",
+                "bracket_method": "whole_amount",
                 "brackets": [
                   {
                     "rate": "0",
@@ -7009,6 +7012,7 @@
               "rate": {
                 "kind": "schedule",
                 "currency": "IDR",
+                "bracket_method": "whole_amount",
                 "brackets": [
                   {
                     "rate": "0",
@@ -7263,6 +7267,7 @@
               "effective_from_bound": "in_force_by",
               "rate": {
                 "kind": "schedule",
+                "bracket_method": "marginal",
                 "brackets": [
                   {
                     "label": "Sampai dengan Rp50 juta",
@@ -7307,6 +7312,7 @@
               "effective_from_bound": "exact",
               "rate": {
                 "kind": "schedule",
+                "bracket_method": "marginal",
                 "brackets": [
                   {
                     "label": "Sampai dengan Rp60 juta",
@@ -7366,6 +7372,7 @@
               "effective_from_bound": "exact",
               "rate": {
                 "kind": "schedule",
+                "bracket_method": "marginal",
                 "brackets": [
                   {
                     "label": "Sampai dengan Rp60 juta",
@@ -7448,6 +7455,7 @@
               "effective_from_bound": "exact",
               "rate": {
                 "kind": "schedule",
+                "bracket_method": "marginal",
                 "brackets": [
                   {
                     "label": "Sampai dengan Rp60 juta",
@@ -7530,6 +7538,7 @@
               "effective_from_bound": "exact",
               "rate": {
                 "kind": "schedule",
+                "bracket_method": "marginal",
                 "brackets": [
                   {
                     "label": "Sampai dengan Rp60 juta",
@@ -7612,6 +7621,7 @@
               "effective_from_bound": "exact",
               "rate": {
                 "kind": "schedule",
+                "bracket_method": "marginal",
                 "brackets": [
                   {
                     "label": "Sampai dengan Rp60 juta",
@@ -7694,6 +7704,7 @@
               "effective_from_bound": "exact",
               "rate": {
                 "kind": "schedule",
+                "bracket_method": "marginal",
                 "brackets": [
                   {
                     "label": "Sampai dengan Rp60 juta",
@@ -7819,6 +7830,7 @@
               "effective_from_bound": "exact",
               "rate": {
                 "kind": "schedule",
+                "bracket_method": "marginal",
                 "brackets": [
                   {
                     "label": "Sampai dengan Rp60 juta",
@@ -10620,6 +10632,7 @@
               "rate": {
                 "kind": "schedule",
                 "base_formula": "Gross income from the placement",
+                "bracket_method": "category",
                 "brackets": [
                   {
                     "label": "Tenor of 1 month to under 3 months",
@@ -10682,6 +10695,7 @@
               "rate": {
                 "kind": "schedule",
                 "base_formula": "Gross income from the placement",
+                "bracket_method": "category",
                 "brackets": [
                   {
                     "label": "Tenor of 1 month to under 3 months",
@@ -10938,6 +10952,7 @@
                 "kind": "schedule",
                 "base_formula": "Gross interest for the month",
                 "currency": "IDR",
+                "bracket_method": "whole_amount",
                 "brackets": [
                   {
                     "label": "Monthly interest up to IDR 240,000",
@@ -10995,6 +11010,7 @@
                 "kind": "schedule",
                 "base_formula": "Cumulative gross severance paid within two calendar years",
                 "currency": "IDR",
+                "bracket_method": "marginal",
                 "brackets": [
                   {
                     "up_to": "50000000",
@@ -11068,6 +11084,7 @@
                 "kind": "schedule",
                 "base_formula": "Cumulative gross benefit paid within two calendar years",
                 "currency": "IDR",
+                "bracket_method": "marginal",
                 "brackets": [
                   {
                     "up_to": "50000000",

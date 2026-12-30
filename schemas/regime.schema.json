@@ -17,7 +17,11 @@
   ],
   "properties": {
     "$schema": { "type": "string" },
-    "schema_version": { "const": "1.0.0" },
+    "schema_version": {
+      "type": "string",
+      "enum": ["1.0.0", "1.1.0"],
+      "description": "Format version. 1.1.0 adds instruments, instrument_id, bracket_method and dated parameters. Files that use none of these may keep 1.0.0."
+    },
     "pack_id": {
       "type": "string",
       "pattern": "^[a-z]{2}(-[a-z0-9]{1,12})?$",
@@ -229,9 +233,18 @@
       "required": ["rate"],
       "properties": {
         "label": { "type": "string" },
-        "over": { "$ref": "#/$defs/decimal" },
-        "up_to": { "$ref": "#/$defs/decimal" },
-        "rate": { "$ref": "#/$defs/decimal" },
+        "over": {
+          "$ref": "#/$defs/decimal",
+          "description": "Exclusive lower limit of the base. Omit on the first band."
+        },
+        "up_to": {
+          "$ref": "#/$defs/decimal",
+          "description": "Inclusive upper limit of the base. Omit on the last, open band."
+        },
+        "rate": {
+          "$ref": "#/$defs/decimal",
+          "description": "Tax rate for the band. Never an exemption share or a discount."
+        },
         "notes": { "type": "string" }
       }
     },
@@ -248,7 +261,10 @@
           "$ref": "#/$defs/decimal",
           "description": "Stated rate or stated effective equivalent. Not computed by the library."
         },
-        "statutory_value": { "$ref": "#/$defs/decimal" },
+        "statutory_value": {
+          "$ref": "#/$defs/decimal",
+          "description": "Rate printed in the law, to be applied to the base in base_formula. Not a rate on the full price when base_formula reduces the base."
+        },
         "base_formula": {
           "type": "string",
           "description": "Human-readable base. Never evaluated."
@@ -258,6 +274,11 @@
         "brackets": {
           "type": "array",
           "items": { "$ref": "#/$defs/bracket" }
+        },
+        "bracket_method": {
+          "type": "string",
+          "enum": ["marginal", "whole_amount", "category"],
+          "description": "How to apply brackets. marginal: each rate applies to the part of the base inside its band. whole_amount: the band that holds the whole base gives one rate for all of it. category: bands are classes named by label, not amounts."
         },
         "notes": { "type": "string" }
       }
@@ -303,6 +324,13 @@
         "name": { "type": "string", "minLength": 1 },
         "value": { "type": "string" },
         "unit": { "type": "string" },
+        "effective_from": { "type": "string", "format": "date" },
+        "effective_to": { "type": "string", "format": "date", "description": "Inclusive last day." },
+        "legal_citations": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/citation" }
+        },
         "notes": { "type": "string" }
       }
     },
@@ -334,7 +362,8 @@
             "withheld",
             "final_withheld",
             "reverse_charged"
-          ]
+          ],
+          "description": "withheld: creditable tax collected or paid during the year. final_withheld: final tax, whether the payer withholds it or the recipient pays it; collection.method says which."
         },
         "input_credit": {
           "type": "string",

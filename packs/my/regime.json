@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/glc-works/open-tax/main/schemas/regime.schema.json",
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "pack_id": "my",
   "jurisdiction": {
     "code": "MY",
@@ -537,6 +537,7 @@
               "effective_from_bound": "exact",
               "rate": {
                 "kind": "schedule",
+                "bracket_method": "marginal",
                 "brackets": [
                   {
                     "label": "First RM150,000",
