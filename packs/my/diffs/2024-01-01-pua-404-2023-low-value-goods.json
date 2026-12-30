@@ -1,0 +1,67 @@
+{
+  "$schema": "https://raw.githubusercontent.com/glc-works/open-tax/main/schemas/policy-diff.schema.json",
+  "schema_version": "1.1.0",
+  "id": "2024-01-01-pua-404-2023-low-value-goods",
+  "jurisdiction": "MY",
+  "pack_id": "my",
+  "title": "P.U.(A) 404/2023: 10% sales tax on low value goods from 1 January 2024",
+  "summary": "Goods sold at RM500 or less and brought into Malaysia by land, sea or air are charged 10% sales tax by the registered seller.",
+  "legal_basis": [
+    {
+      "title": "Sales Tax (Rate of Tax for Low Value Goods) Order 2023",
+      "instrument": "P.U. (A) 404/2023",
+      "instrument_id": "pua-404-2023",
+      "url": "https://mysst.customs.gov.my/wp-content/uploads/2025/03/Perintah-Cukai-Jualan-Kadar-Cukai-Bagi-Barang-Bernilai-Rendah-2023.pdf",
+      "pinpoint": "In operation 1 January 2024; para 2: ten per cent",
+      "publisher": "Federal Government Gazette / AGC"
+    },
+    {
+      "title": "Sales Tax (Determination of Low Value Goods) Order 2023",
+      "instrument": "P.U. (A) 403/2023",
+      "instrument_id": "pua-403-2023",
+      "url": "https://mysst.customs.gov.my/wp-content/uploads/2025/03/Perintah-Cukai-Jualan-Penentuan-Barang-Bernilai-Rendah-2023.pdf",
+      "pinpoint": "In operation 1 January 2024; para 2(1): sold at not more than RM500 and brought in by land, sea or air; the Schedule lists the goods left out",
+      "publisher": "Federal Government Gazette / AGC"
+    }
+  ],
+  "changes": [
+    {
+      "id": "my-sales-tax-lvg",
+      "effective_from": "2024-01-01",
+      "change_type": "treatment_added",
+      "summary": "Sales tax of 10% starts on low value goods sold from abroad.",
+      "affected": {
+        "semantic_codes": [
+          "standard"
+        ],
+        "treatment_ids": [
+          "my-sales-tax-low-value-goods"
+        ],
+        "tax_ids": [
+          "sales-tax"
+        ]
+      },
+      "migration_impact": {
+        "severity": "high",
+        "summary": "Registered sellers and marketplaces add 10% at checkout for goods at RM500 or less. Tobacco, liquor and vaping goods are left out of this charge.",
+        "systems": [
+          "ecommerce",
+          "invoicing",
+          "filing"
+        ]
+      },
+      "computation": {
+        "statutory_rate": "0.10",
+        "effective_rate": "0.10"
+      },
+      "after": {
+        "statutory_rate": "0.10",
+        "effective_rate": "0.10"
+      }
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "reviewed_on": "2026-12-30"
+  }
+}
