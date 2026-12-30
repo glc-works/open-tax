@@ -98,8 +98,7 @@ try {
     join(project, "use.mjs"),
     `import * as tax from "open-tax";
     import * as pure from "open-tax/resolve";
-    import { createRequire } from "node:module";
-    const data = createRequire(import.meta.url)("open-tax/packs/id/regime.json");
+    import data from "open-tax/packs/id/regime.json" with { type: "json" };
     ${body}`,
   );
   writeFileSync(
@@ -108,6 +107,7 @@ try {
     const pure = require("open-tax/resolve");
     const data = require("open-tax/packs/id/regime.json");
     require("open-tax/schemas/regime.schema.json");
+    require("open-tax/package.json");
     ${body}`,
   );
   run(process.execPath, ["use.mjs"], project);
@@ -128,11 +128,20 @@ try {
   check(rows[0]?.rate.value === "0.11", "open-tax resolve id is wrong.");
   check(run(command, ["list", "sg"], project).includes("sg-gst-standard"), "open-tax list sg is wrong.");
   check(run(command, ["validate", "id"], project).includes("0 error(s)"), "open-tax validate id failed.");
+  check(run(command, [], project).includes("Usage:"), "open-tax alone should print the help outside a checkout.");
   check(run(command, ["validate", repoRoot], project).includes("0 error(s)"), "open-tax validate failed.");
 
   // From the package folder, validate must reach the checkout and not the copies made by the build.
   const report = JSON.parse(run(process.execPath, ["dist/cli.js", "validate", "--json"], packageRoot));
   check(report.packs > packs.length, "validate read the built copy of the packs instead of the checkout.");
+  // npm runs the script in the package folder. A path must still mean the file in packs/, not the copy.
+  const npm = run("npm", ["run", "--silent", "validate", "--", "packs/id", "--json"], repoRoot);
+  const checkedFiles = JSON.parse(npm).issues.map((item) => item.file);
+  check(checkedFiles.length > 0, "npm run validate -- packs/id reported no notes to check.");
+  check(
+    checkedFiles.every((file) => file.startsWith(join(repoRoot, "packs"))),
+    "npm run validate -- packs/id read the built copy.",
+  );
 } finally {
   rmSync(project, { recursive: true, force: true });
 }

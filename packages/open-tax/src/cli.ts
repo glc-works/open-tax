@@ -3,10 +3,10 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this
 // file, You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import { existsSync, readdirSync, realpathSync, statSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, realpathSync, statSync } from "node:fs";
 import { basename, dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { checkPlaceholders } from "./integrity.js";
+import { checkPlaceholders, percent } from "./integrity.js";
 import {
   checkDictionaryAgainstPack,
   checkPolicyDiffAgainstPack,
@@ -46,7 +46,8 @@ Usage:
   open-tax [--help] [--version]
 
 <pack> is the id of a pack in this package, such as id or sg, a pack folder, or
-a regime.json file. A path that exists wins over an id.
+a regime.json file. Write a folder with a slash, as in ./id: id alone is the
+pack in this package.
 
 Commands:
   list               List the packs, or the treatments of one pack with their rates.
@@ -61,12 +62,12 @@ Options:
   --tax <id>         Tax id
   --treatment <id>   Treatment id
   --semantic <code>  Semantic code, for example standard or withholding
-  --json             Print JSON (list, validate)
+  --json             Print JSON (list, validate). resolve always does
   --strict           Fail on warnings too (validate)
   --verbose          Also print notes, such as start dates that are only bounds (validate)
   --no-validate      Skip the check of the pack before resolve or list
 
-With no command, open-tax runs validate.
+With no command, open-tax validates the checkout you are in, or prints this help.
 
 Pack data is a coded reference, not a filing position.
 `;
@@ -170,27 +171,36 @@ function duplicateId(seen: Set<string>, id: string, path: string): ValidationIss
   return [{ level: "error", path, message: `Another file of this pack already has the id ${id}.` }];
 }
 
-function inspectPack(dir: string): { issues: ValidationIssue[]; counted: boolean } {
+interface PackInspection {
+  issues: ValidationIssue[];
+  /** Why the diffs and dictionaries could not be compared with the regime. Also in issues. */
+  notCompared?: ValidationIssue;
+  counted: boolean;
+}
+
+function inspectPack(dir: string): PackInspection {
   const issues: ValidationIssue[] = [];
   const regimePath = join(dir, "regime.json");
   const add = (level: IssueLevel, path: string, message: string): void => {
     issues.push({ level, path, file: path, message });
   };
-  if (!existsSync(regimePath)) {
-    add("error", regimePath, "Pack folder has no regime.json.");
-    return { issues, counted: false };
-  }
-
+  const counted = existsSync(regimePath);
   const expectedPackId = folderPackId(dir);
   const template = basename(dir) === "_template";
-  const regime = inspectFile<Regime>(
-    regimePath,
-    (data) => validatePack(data, expectedPackId === undefined ? {} : { expectedPackId }),
-    issues,
-  );
+  const regime = counted
+    ? inspectFile<Regime>(
+        regimePath,
+        (data) => validatePack(data, expectedPackId === undefined ? {} : { expectedPackId }),
+        issues,
+      )
+    : undefined;
+  if (!counted) add("error", regimePath, "Pack folder has no regime.json.");
+  let notCompared = counted ? undefined : issues.at(-1);
   const readme = join(dir, "README.md");
   if (expectedPackId !== undefined && !existsSync(readme)) {
     add("error", readme, "A pack needs a README.md that says what it covers and what it leaves out.");
+  } else if (expectedPackId !== undefined && !template) {
+    issues.push(...inFile(readme, checkPlaceholders(readFileSync(readme, "utf8"), "/")));
   }
 
   const diffIds = new Set<string>();
@@ -225,14 +235,15 @@ function inspectPack(dir: string): { issues: ValidationIssue[]; counted: boolean
 
   if (regime) {
     issues.push(...inFile(regimePath, checkUnusedInstruments(regime, diffs, dictionaries)));
-  } else if (existsSync(join(dir, "diffs")) || existsSync(dictionariesDir)) {
+  } else if (counted && (existsSync(join(dir, "diffs")) || existsSync(dictionariesDir))) {
     add(
       "warning",
       regimePath,
       "regime.json has errors, so the diffs and dictionaries were not compared with it.",
     );
+    notCompared = issues.at(-1);
   }
-  return { issues, counted: true };
+  return { issues, counted, ...(notCompared ? { notCompared } : {}) };
 }
 
 function toReport(issues: ValidationIssue[], packs: number): RepositoryReport {
@@ -249,6 +260,9 @@ export function validateRepository(root: string): RepositoryReport {
     const result = inspectPack(join(packsDir, folder));
     issues.push(...result.issues);
     if (result.counted) packs += 1;
+  }
+  if (folders.length === 0) {
+    issues.push({ level: "error", path: packsDir, file: packsDir, message: "There is no pack in this folder." });
   }
   return toReport([...issues, ...schemaDrift(root)], packs);
 }
@@ -406,19 +420,29 @@ function unknownOption(
   return undefined;
 }
 
-/** Turn a pack id, a pack folder or a file into the path to read. A path that exists wins. */
+/**
+ * Turn a pack id or a path into the path to read. A bare name is a pack id,
+ * because a project can have a folder id, in or my that is not a pack.
+ */
 function locate(arg: string): string {
+  if (!/[\\/]|^\.|\.json$/.test(arg)) {
+    const bundled = findPackDir(arg);
+    if (bundled !== undefined) return bundled;
+    const local = existsSync(resolve(arg)) ? ` For the folder, write ./${arg}.` : "";
+    throw new Error(`"${arg}" is not a pack id.${local}${packHint(arg)}`);
+  }
   const path = resolve(arg);
   if (existsSync(path)) return path;
-  const bundled = findPackDir(arg);
-  if (bundled !== undefined) return bundled;
-  throw new Error(`Path not found: ${path}. "${arg}" is not a pack id either.${packHint(arg)}`);
+  throw new Error(`Path not found: ${path}.`);
+}
+
+function currentCheckout(): string | undefined {
+  return findRepoRoot(process.cwd()) ?? findRepoRoot(dirname(fileURLToPath(import.meta.url)));
 }
 
 function runValidate(pathArg: string | undefined, options: ParsedArgs["options"]): ValidationResult {
   if (pathArg === undefined) {
-    const root =
-      findRepoRoot(process.cwd()) ?? findRepoRoot(dirname(fileURLToPath(import.meta.url)));
+    const root = currentCheckout();
     if (!root) {
       return fail(
         "Could not find an open-tax checkout (schemas/ and packs/). Name a path or a pack, for example: open-tax validate id",
@@ -445,10 +469,11 @@ function runValidate(pathArg: string | undefined, options: ParsedArgs["options"]
   );
 }
 
-/** With onlyFile, check the pack but report that file alone. */
+/** With onlyFile, check the pack but report that file, and why it was not compared with the regime. */
 function reportFromPack(dir: string, onlyFile?: string): RepositoryReport {
-  const { issues, counted } = inspectPack(dir);
-  const kept = onlyFile === undefined ? issues : issues.filter((item) => item.file === onlyFile);
+  const { issues, counted, notCompared } = inspectPack(dir);
+  const kept =
+    onlyFile === undefined ? issues : issues.filter((item) => item.file === onlyFile || item === notCompared);
   return toReport(kept, counted ? 1 : 0);
 }
 
@@ -497,17 +522,10 @@ function runResolve(arg: string, options: ParsedArgs["options"]): ValidationResu
   if (rows.length === 0) {
     const explanation = explainNoMatch(regime, query);
     if (explanation) console.error(explanation.message);
+  } else {
+    noteFutureDate(date);
   }
   return ok();
-}
-
-/** "0.075" becomes "7.5%", by moving the decimal point. */
-function percent(value: string): string {
-  const [whole = "0", part = ""] = value.split(".");
-  const digits = part.padEnd(2, "0");
-  const integer = `${whole}${digits.slice(0, 2)}`.replace(/^0+(?=\d)/, "");
-  const fraction = digits.slice(2).replace(/0+$/, "");
-  return `${integer}${fraction ? `.${fraction}` : ""}%`;
 }
 
 function describeRate(rate: Rate): string {
@@ -521,7 +539,7 @@ function describeRate(rate: Rate): string {
   }
   if (value !== undefined) {
     const differs = statutory !== undefined && statutory !== value;
-    return differs ? `${percent(value)} (${percent(statutory)} x reduced base)` : percent(value);
+    return differs ? `${percent(value)} (statutory ${percent(statutory)})` : percent(value);
   }
   if (statutory !== undefined) return `${percent(statutory)} x base_formula`;
   return rate.kind === "formula" ? "see base_formula" : "no rate";
@@ -550,8 +568,18 @@ function today(): string {
   return `${pad(now.getFullYear(), 4)}-${pad(now.getMonth() + 1, 2)}-${pad(now.getDate(), 2)}`;
 }
 
+/** An open version says that no end was known, not that the rate will hold. */
+function noteFutureDate(date: string): void {
+  if (date <= today()) return;
+  console.error(
+    `${date} is in the future. These are the rules known at the last review (verification.reviewed_on), and they can still change.`,
+  );
+}
+
 function runList(arg: string | undefined, options: ParsedArgs["options"]): ValidationResult {
   if (arg === undefined) {
+    const filter = ["tax", "semantic", "date"].find((name) => options[name] !== undefined);
+    if (filter !== undefined) return fail(`--${filter} needs a pack, for example: open-tax list id --${filter} ...`);
     const packs = listPacks();
     console.log(
       options.json !== undefined
@@ -570,6 +598,7 @@ function runList(arg: string | undefined, options: ParsedArgs["options"]): Valid
   };
   const regime = readRegime(arg, options);
   const rows = listTreatments(regime, query);
+  noteFutureDate(date);
   if (options.json !== undefined) {
     console.log(JSON.stringify({ pack: regime.pack_id, date, treatments: rows }, null, 2));
     return ok();
@@ -617,6 +646,10 @@ export function runCli(argv: readonly string[]): ValidationResult {
   const command = parsed.positionals[0];
   const rest = parsed.positionals.slice(1);
   try {
+    if (argv.length === 0 && currentCheckout() === undefined) {
+      console.log(HELP);
+      return ok();
+    }
     if (command === undefined || command === "validate") {
       const unknown = unknownOption(parsed.options, ["json", "strict", "verbose"]);
       if (unknown) return unknown;
@@ -624,7 +657,7 @@ export function runCli(argv: readonly string[]): ValidationResult {
       return runValidate(rest[0], parsed.options);
     }
     if (command === "resolve") {
-      const unknown = unknownOption(parsed.options, ["date", "semantic", "tax", "treatment", "no-validate"]);
+      const unknown = unknownOption(parsed.options, ["date", "json", "semantic", "tax", "treatment", "no-validate"]);
       if (unknown) return unknown;
       const pack = rest[0];
       if (rest.length !== 1 || pack === undefined) {

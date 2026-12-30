@@ -53,6 +53,9 @@ export function packHint(id: string): string {
 }
 
 function requirePackDir(id: string): string {
+  if (typeof id !== "string") {
+    throw new TypeError(`Expected a pack id, for example "id". Packs in this version: ${packIds(resolvePacksRoot()).join(", ")}.`);
+  }
   const dir = findPackDir(id);
   if (dir === undefined) throw new RangeError(`Unknown pack "${id}".${packHint(id)}`);
   return dir;

@@ -106,7 +106,7 @@ test("a row carries every field of the regime that a caller needs, and is a copy
   assert.equal(row.currency, "USD");
   assert.deepEqual(row.collection, { method: "invoice", interim: true });
   assert.deepEqual(row.authorityCodes, ["1"]);
-  assert.deepEqual(row.verification, { status: "structure_only" });
+  assert.deepEqual(row.verification, { status: "unverified" });
   assert.deepEqual(row.parameters?.map((item) => item.value), ["20", "5"]);
   assert.deepEqual(on("2024-06-30").parameters?.map((item) => item.value), ["10", "5"]);
   assert.deepEqual(row.instruments?.map((item) => item.id), ["ex-2"]);
@@ -146,4 +146,11 @@ test("listTreatments gives the contents of a pack, with rates when a date is giv
   assert.ok(gst.every((row) => row.taxId === "gst" && row.semanticCode === "standard"));
   assert.equal(gst.find((row) => row.treatmentId === "sg-gst-standard")?.rate?.value, "0.09");
   assert.throws(() => listTreatments(regime, { taxId: "vat" }), /Unknown tax/);
+});
+
+test("a wrong argument gets a message that says what to pass", () => {
+  const loose = resolveTaxAtDate as unknown as (...args: unknown[]) => unknown;
+  assert.throws(() => loose("id", { date: "2025-06-01" }), /for example loadPack\("id"\)\. Received the string "id"/);
+  assert.throws(() => loose(), /Expected a regime object/);
+  assert.throws(() => loose(loadPack("sg")), /Expected a query object/);
 });

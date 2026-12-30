@@ -44,7 +44,47 @@ test("a percentage typed as a whole number is an error", () => {
   expectIssue(withRate({ kind: "ad_valorem", value: "11" }), "error", /above 1\. Write 11% as 0\.11/);
   expectIssue(withRate({ kind: "formula", statutory_value: "12", base_formula: "x" }), "error", /above 1/);
   assert.deepEqual(withRate({ kind: "ad_valorem", value: "1.00" }), []);
-  assert.deepEqual(withRate({ kind: "specific", value: "25", currency: "USD" }), []);
+  assert.deepEqual(withRate({ kind: "specific", value: "25", currency: "USD", unit: "per kg" }), []);
+});
+
+test("a rate that leaves its meaning open is reported", () => {
+  expectIssue(withRate({ kind: "specific", value: "25", currency: "USD" }), "error", /needs unit/);
+  expectIssue(withRate({ kind: "formula", base_formula: " " }), "error", /base_formula is blank/);
+  expectIssue(withRate({ kind: "formula", value: "0.1" }), "error", /formula rate needs base_formula/);
+  expectIssue(withRate({ kind: "ad_valorem", value: "0.05", statutory_value: "0.11" }), "warning", /Say in base_formula/);
+  assert.deepEqual(withRate({ kind: "ad_valorem", value: "0.05", statutory_value: "0.050" }), []);
+
+  const base = (statutory_value: string, base_formula: string) =>
+    withRate({ kind: "formula", statutory_value, base_formula });
+  expectIssue(base("0.12", "12% x 11/12 x price"), "warning", /repeats the rate 12%/);
+  expectIssue(base("0.12", "11/12 * 0.12 * price"), "warning", /repeats the rate/);
+  expectIssue(base("0.025", "2.5 % of the price"), "warning", /repeats the rate 2\.5%/);
+  for (const text of ["11/12 * price", "0.825 * price", "112% of cost", "0.125 * price", "5.12% of cost"]) {
+    assert.deepEqual(base("0.12", text), [], text);
+  }
+  assert.deepEqual(base("0", "price"), []);
+  // With value, the text may show how the law gets there.
+  assert.deepEqual(withRate({ kind: "formula", value: "0.02", statutory_value: "0.12", base_formula: "12% less 10 points" }), []);
+});
+
+test("a review date in the future is reported", () => {
+  const verification = { status: "unverified", reviewed_on: "2099-01-01" } as const;
+  expectIssue(check((treatment) => { treatment.verification = verification; }), "warning", /reviewed_on 2099-01-01 is in the future/);
+  expectIssue(check((treatment) => { treatment.rates[0]!.verification = verification; }), "warning", /in the future/);
+  expectIssue(validatePolicyDiff(diffWith({}, { verification })).issues, "warning", /in the future/);
+});
+
+test("a real pack does not leave a rate out", () => {
+  const real = (change: (treatment: Treatment) => void) =>
+    check((treatment, regime) => {
+      regime.pack_id = "de";
+      regime.jurisdiction.code = "DE";
+      change(treatment);
+    });
+  assert.deepEqual(real(() => undefined), []);
+  expectIssue(real((treatment) => { treatment.rates[0]!.rate = { kind: "none" }; }), "warning", /is standard but its kind is none/);
+  expectIssue(real((treatment) => { treatment.verification = { status: "structure_only" }; }), "warning", /structure_only, which means no rate/);
+  expectIssue(real((treatment) => { treatment.notes = "Placeholder. Not a rate."; }), "error", /Template text/);
 });
 
 test("fields that do not belong to the rate kind are errors", () => {
@@ -67,6 +107,9 @@ test("brackets must be ordered, adjacent and say how they apply", () => {
   expectIssue(bands([{ rate: "0.1" }, { rate: "0.2" }]), "error", /Only the first band/);
   expectIssue(bands([{ up_to: "100", rate: "0.1" }, { over: "200", rate: "0.2" }]), "warning", /No band covers/);
   expectIssue(bands([{ up_to: "100", rate: "5" }]), "error", /above 1/);
+  expectIssue(bands([{ over: "100", rate: "0.1" }]), "warning", /bands start at 100/);
+  expectIssue(bands([{ up_to: "5", rate: "0.1" }]), "warning", /No band covers the base above 5/);
+  assert.deepEqual(bands([{ over: "0", up_to: "5", rate: "0.1", notes: "Above 5 another table applies." }]), []);
   expectIssue(bands([{ rate: "0.1" }, { label: "b", rate: "0.2" }], "category"), "error", /needs a label/);
   assert.deepEqual(bands([{ label: "a", rate: "0.1" }, { label: "b", rate: "0.2" }], "category"), []);
 
@@ -251,6 +294,9 @@ test("a policy diff is compared with the rates it describes", () => {
   const compare = (diff: PolicyDiff) => checkPolicyDiffAgainstPack(diff, exampleRegime());
   assert.deepEqual(compare(diffWith({})), []);
   expectIssue(compare(diffWith({ after: { effective_rate: "0.99" } })), "warning", /states an effective rate of 0\.99/);
+  expectIssue(compare(diffWith({ after: { statutory_rate: "0.99" } })), "warning", /states a statutory rate of 0\.99/);
+  assert.deepEqual(compare(diffWith({ before: { effective_rate: "0.1" }, after: { statutory_rate: "0.12" } })), []);
+  expectIssue(compare(diffWith({ before: { effective_rate: "0.5" } })), "info", /0\.5 before the change, .* ended with 0\.10/);
   expectIssue(compare(diffWith({ effective_from: "1999-01-01" })), "warning", /no listed treatment has a version that starts then/);
   expectIssue(
     compare(diffWith({ affected: { treatment_ids: ["example-standard"], semantic_codes: ["luxury"] } })),

@@ -25,6 +25,8 @@ import {
   type UnmatchedTreatment,
 } from "./types.js";
 
+export type * from "./types.js";
+
 interface Selection {
   taxId?: string;
   treatmentId?: string;
@@ -34,7 +36,16 @@ interface Selection {
 const RESOLVE_KEYS = ["date", "taxId", "treatmentId", "semanticCode"];
 const LIST_KEYS = ["date", "taxId", "semanticCode"];
 
+function checkRegime(regime: Regime): void {
+  if (Array.isArray((regime as Regime | undefined)?.taxes)) return;
+  const got = typeof regime === "string" ? `the string "${String(regime)}"` : regime === null ? "null" : typeof regime;
+  throw new TypeError(`Expected a regime object, for example loadPack("id"). Received ${got}.`);
+}
+
 function checkKeys(query: object, allowed: readonly string[]): void {
+  if (typeof query !== "object" || query === null) {
+    throw new TypeError('Expected a query object, for example { date: "2025-06-01" }.');
+  }
   for (const [key, value] of Object.entries(query)) {
     if (!allowed.includes(key)) {
       throw new TypeError(
@@ -149,6 +160,7 @@ function toResolvedRate(
  * are copies: changing one does not change the regime.
  */
 export function resolveTaxAtDate(regime: Regime, query: ResolveQuery): ResolvedRate[] {
+  checkRegime(regime);
   checkKeys(query, RESOLVE_KEYS);
   assertIsoDate(query.date, "query.date");
   checkIds(regime, query);
@@ -213,6 +225,7 @@ function describeUnmatched(item: UnmatchedTreatment, date: string): string {
  * when it does return something. Throws on the same mistakes.
  */
 export function explainNoMatch(regime: Regime, query: ResolveQuery): NoMatchExplanation | undefined {
+  checkRegime(regime);
   checkKeys(query, RESOLVE_KEYS);
   assertIsoDate(query.date, "query.date");
   checkIds(regime, query);
@@ -241,12 +254,14 @@ export function explainNoMatch(regime: Regime, query: ResolveQuery): NoMatchExpl
 
 /** The status entry of a cited law, by the `instrument_id` of a citation. Undefined when absent. */
 export function getInstrument(regime: Regime, id: string): Instrument | undefined {
+  checkRegime(regime);
   const found = regime.instruments?.find((instrument) => instrument.id === id);
   return found && structuredClone(found);
 }
 
 /** What a pack contains: every treatment, with the rate on `query.date` when a date is given. */
 export function listTreatments(regime: Regime, query: TreatmentListQuery = {}): TreatmentSummary[] {
+  checkRegime(regime);
   checkKeys(query, LIST_KEYS);
   const { date } = query;
   if (date !== undefined) assertIsoDate(date, "query.date");

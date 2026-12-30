@@ -5,12 +5,13 @@
 
 import { assertIsoDate, rangesOverlap } from "./dates.js";
 import { didYouMean } from "./suggest.js";
-import type {
-  Instrument,
-  PolicyDiff,
-  PolicyDiffFilter,
-  Regime,
-  RegimeChange,
+import {
+  SEMANTIC_CODES,
+  type Instrument,
+  type PolicyDiff,
+  type PolicyDiffFilter,
+  type Regime,
+  type RegimeChange,
 } from "./types.js";
 
 function isPolicyDiffList(value: readonly PolicyDiff[] | Regime): value is readonly PolicyDiff[] {
@@ -24,7 +25,8 @@ function intersects(left: readonly string[] | undefined, right: readonly string[
   return left.some((item) => wanted.has(item));
 }
 
-const FILTER_KEYS = ["from", "to", "semanticCodes", "authorityCodes", "taxIds", "treatmentIds"];
+const LIST_KEYS = ["semanticCodes", "authorityCodes", "taxIds", "treatmentIds"] as const;
+const FILTER_KEYS = ["from", "to", ...LIST_KEYS];
 
 function checkFilter(filter: PolicyDiffFilter): void {
   for (const key of Object.keys(filter)) {
@@ -34,8 +36,23 @@ function checkFilter(filter: PolicyDiffFilter): void {
       );
     }
   }
-  if (filter.from !== undefined) assertIsoDate(filter.from, "filter.from");
-  if (filter.to !== undefined) assertIsoDate(filter.to, "filter.to");
+  const from = filter.from === undefined ? undefined : assertIsoDate(filter.from, "filter.from");
+  const to = filter.to === undefined ? undefined : assertIsoDate(filter.to, "filter.to");
+  if (from !== undefined && to !== undefined && from > to) {
+    throw new RangeError(`filter.from ${filter.from} is later than filter.to ${filter.to}.`);
+  }
+  for (const key of LIST_KEYS) {
+    if (filter[key] !== undefined && !Array.isArray(filter[key])) {
+      throw new TypeError(`filter.${key} must be a list, for example ["..."].`);
+    }
+  }
+  for (const code of filter.semanticCodes ?? []) {
+    if (!SEMANTIC_CODES.includes(code)) {
+      throw new RangeError(
+        `Unknown semantic code "${code}".${didYouMean(code, SEMANTIC_CODES)} Expected one of: ${SEMANTIC_CODES.join(", ")}.`,
+      );
+    }
+  }
 }
 
 function filterDiffs(diffs: readonly PolicyDiff[], filter: PolicyDiffFilter): PolicyDiff[] {
@@ -60,7 +77,7 @@ function filterDiffs(diffs: readonly PolicyDiff[], filter: PolicyDiffFilter): Po
       return true;
     });
     if (changes.length === 0) continue;
-    selected.push({ ...diff, changes });
+    selected.push(structuredClone({ ...diff, changes }));
   }
   return selected;
 }
@@ -233,6 +250,9 @@ function diffRegimes(before: Regime, after: Regime): RegimeChange[] {
  *
  * Comparing regimes reports structural edits. It does not invent a legal citation.
  * Pass diffs when you want the maintainer-authored change log.
+ *
+ * The filter throws on a wrong key, date, semantic code or type. An unknown tax,
+ * treatment or authority code gives an empty list: the diffs do not list them all.
  */
 export function diffPolicyChanges(
   diffs: readonly PolicyDiff[],

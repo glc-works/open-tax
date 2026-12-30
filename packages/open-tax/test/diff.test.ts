@@ -90,6 +90,10 @@ test("a filter rejects a date that does not exist and an unknown key, and takes 
     () => diffPolicyChanges(diffs, { treatmentId: ["a"] } as object),
     /Unknown filter key "treatmentId"\. Did you mean treatmentIds/,
   );
+  assert.throws(() => diffPolicyChanges(diffs, { from: "2026-01-01", to: "2020-01-01" }), /later than filter\.to/);
+  assert.throws(() => diffPolicyChanges(diffs, { treatmentIds: "a" } as object), /treatmentIds must be a list/);
+  assert.throws(() => diffPolicyChanges(diffs, { semanticCodes: ["Standard"] } as object), /Did you mean standard/);
+  assert.notEqual(diffPolicyChanges(diffs)[0]?.changes[0], diffs[0]?.changes[0]);
   const listed = structuredClone(diffs);
   listed[0]!.changes[0]!.affected.treatment_ids = ["example-standard"];
   const found = diffPolicyChanges(listed, { treatmentIds: ["example-standard"] });

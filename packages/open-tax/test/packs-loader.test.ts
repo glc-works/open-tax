@@ -28,6 +28,7 @@ test("loadPack reads a fresh regime and rejects an unknown id", () => {
   for (const wrong of ["xy", "_template", "../packs/id", "ID"]) {
     assert.throws(() => loadPack(wrong), /Unknown pack .*Packs in this version: .*id/);
   }
+  assert.throws(() => (loadPack as () => unknown)(), /Expected a pack id/);
 });
 
 test("diffs and dictionaries load by pack id", () => {

@@ -33,6 +33,7 @@
         "default": "./dist/resolve.cjs"
       }
     },
+    "./package.json": "./package.json",
     "./packs/*": "./packs/*",
     "./schemas/regime.schema.json": "./schemas/regime.schema.json",
     "./schemas/policy-diff.schema.json": "./schemas/policy-diff.schema.json",
@@ -72,7 +73,7 @@
     "build": "node scripts/clean-dist.mjs && tsup && node scripts/copy-data.mjs && node scripts/prepare-cli.mjs",
     "typecheck": "tsc --noEmit",
     "test": "node --import tsx --test test/*.test.ts",
-    "validate": "node --import tsx src/cli.ts validate",
+    "validate": "cd ../.. && node --import tsx packages/open-tax/src/cli.ts validate",
     "prepack": "npm run build"
   },
   "dependencies": {

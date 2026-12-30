@@ -7,7 +7,9 @@ import { Ajv2020, type ErrorObject, type ValidateFunction } from "ajv/dist/2020.
 import { parseIsoDate, rangesOverlap } from "./dates.js";
 import {
   checkInstruments,
+  checkMissingRates,
   checkPlaceholders,
+  checkReviewDate,
   checkTreatment,
   checkTreatmentNames,
 } from "./integrity.js";
@@ -198,7 +200,7 @@ export function checkPackIntegrity(regime: Regime, options: ValidateOptions = {}
     if (regime.currency === "XXX") {
       issues.push(issue("error", "/currency", "XXX is the template's placeholder, not a currency."));
     }
-    issues.push(...checkPlaceholders(regime));
+    issues.push(...checkPlaceholders(regime), ...checkMissingRates(regime));
   }
 
   const taxIds = new Set<string>();
@@ -342,7 +344,7 @@ export function checkPackIntegrity(regime: Regime, options: ValidateOptions = {}
         if (version.rate.kind === "ad_valorem" && version.rate.value === undefined) {
           issues.push(issue("error", `${versionPath}/rate/value`, "An ad valorem rate needs value."));
         }
-        if (version.rate.kind === "formula" && !version.rate.base_formula) {
+        if (version.rate.kind === "formula" && version.rate.base_formula === undefined) {
           issues.push(
             issue("error", `${versionPath}/rate/base_formula`, "A formula rate needs base_formula."),
           );
@@ -441,6 +443,7 @@ export function validatePolicyDiff(data: unknown): ValidationResult {
   const issues = schemaIssues("policyDiff", data);
   if (issues.some((item) => item.level === "error")) return result(data, issues);
   const diff = data as PolicyDiff;
+  issues.push(...checkReviewDate(diff.verification, ""));
   const changeIds = new Set<string>();
   diff.changes.forEach((change, index) => {
     if (changeIds.has(change.id)) {
@@ -467,6 +470,7 @@ export function validateDictionary(data: unknown): ValidationResult {
   const issues = schemaIssues("dictionaryEntry", data);
   if (issues.some((item) => item.level === "error")) return result(data, issues);
   const dictionary = data as Dictionary;
+  issues.push(...checkReviewDate(dictionary.verification, ""));
   if (
     (dictionary.verification?.status === "verified" ||
       dictionary.verification?.status === "verified_starter") &&
@@ -491,6 +495,7 @@ export function validateDictionary(data: unknown): ValidationResult {
       );
     }
     byCode.set(entry.code, [...same, entry]);
+    issues.push(...checkReviewDate(entry.verification, `/entries/${index}`));
     const status = entry.verification ?? dictionary.verification;
     requireVerifiedCitation(issues, `/entries/${index}/legal_citations`, status, entry.legal_citations);
     if (entry.effective_from && entry.effective_to) {

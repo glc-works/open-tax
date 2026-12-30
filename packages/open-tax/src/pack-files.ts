@@ -59,32 +59,49 @@ function checkChange(change: PolicyChange, treatments: Treatments, path: string)
     }
   }
 
+  const { before, after, computation } = change;
   const versions = listed.flatMap(({ treatment }) => treatment.rates);
   const day = parseIsoDate(change.effective_from) ?? 0;
   const starting = versions.filter((version) => version.effective_from === change.effective_from);
-  const ending = versions.some(
+  const ending = versions.filter(
     (version) =>
       version.effective_to !== undefined && (parseIsoDate(version.effective_to) ?? 0) + DAY === day,
   );
   const dated = ["rate_change", "treatment_added", "treatment_removed"].includes(change.change_type);
-  if (dated && starting.length === 0 && !ending) {
+  if (dated && starting.length === 0 && ending.length === 0) {
     warn(
       "effective_from",
       `${change.id} is a ${change.change_type} on ${change.effective_from}, but no listed treatment has a version that starts then or ends the day before.`,
     );
   }
-  const stated = change.after?.effective_rate ?? change.computation?.effective_rate;
-  const values = starting.map((version) => version.rate.value).filter((value) => value !== undefined);
-  if (
-    change.change_type === "rate_change" &&
-    stated !== undefined &&
-    values.length > 0 &&
-    !values.some((value) => compareDecimals(value, stated) === 0)
-  ) {
-    warn(
-      change.after?.effective_rate === undefined ? "computation/effective_rate" : "after/effective_rate",
-      `${change.id} states an effective rate of ${stated}, but the listed treatments start ${change.effective_from} with ${[...new Set(values)].join(", ")}.`,
-    );
+  if (change.change_type !== "rate_change") return issues;
+
+  /** The rates of these versions when none of them is the stated one, otherwise an empty text. */
+  const others = (stated: string | undefined, rates: ReadonlyArray<string | undefined>): string => {
+    const found = [...new Set(rates.filter((rate) => rate !== undefined))];
+    const same = stated === undefined || found.some((rate) => compareDecimals(rate, stated) === 0);
+    return same ? "" : found.join(", ");
+  };
+  const effective = (list: typeof versions) => list.map(({ rate }) => rate.value);
+  const printed = (list: typeof versions) => list.map(({ rate }) => rate.statutory_value ?? rate.value);
+
+  for (const field of ["effective_rate", "statutory_rate"] as const) {
+    const kind = field === "effective_rate" ? "an effective" : "a statutory";
+    const rates = field === "effective_rate" ? effective : printed;
+    const stated = after?.[field] ?? computation?.[field];
+    const started = others(stated, rates(starting));
+    if (started) {
+      warn(
+        after?.[field] === undefined ? `computation/${field}` : `after/${field}`,
+        `${change.id} states ${kind} rate of ${stated}, but the listed treatments start ${change.effective_from} with ${started}.`,
+      );
+    }
+    // Only a note: goods can move here from a treatment that the change does not list.
+    const ended = others(before?.[field], rates(ending));
+    if (ended) {
+      const message = `${change.id} states ${kind} rate of ${before?.[field]} before the change, but the listed treatments ended with ${ended}.`;
+      issues.push(issue("info", `${path}/before/${field}`, message));
+    }
   }
   return issues;
 }

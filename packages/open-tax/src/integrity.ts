@@ -19,6 +19,7 @@ import type {
   Treatment,
   TreatmentParameter,
   ValidationIssue,
+  Verification,
 } from "./types.js";
 
 const DAY = 86_400_000;
@@ -34,6 +35,15 @@ export function compareDecimals(left: string, right: string): number {
   return difference === 0n ? 0 : difference > 0n ? 1 : -1;
 }
 
+/** "0.075" becomes "7.5%", by moving the decimal point. */
+export function percent(value: string): string {
+  const [whole = "0", part = ""] = value.split(".");
+  const digits = part.padEnd(2, "0");
+  const integer = `${whole}${digits.slice(0, 2)}`.replace(/^0+(?=\d)/, "");
+  const fraction = digits.slice(2).replace(/0+$/, "");
+  return `${integer}${fraction ? `.${fraction}` : ""}%`;
+}
+
 function isPositive(value: string | undefined): boolean {
   return value !== undefined && compareDecimals(value, "0") > 0;
 }
@@ -43,16 +53,72 @@ function dayBefore(date: string): string | undefined {
   return day === undefined ? undefined : new Date(day - DAY).toISOString().slice(0, 10);
 }
 
-const PLACEHOLDER = /\bREPLACE\b|\bReplace (?:with|this)\b|\breplace-with-|\(replace with |^xxxx-/;
+// One day of slack, because the reviewer's calendar day can be ahead of UTC.
+function isFuture(date: string): boolean {
+  return date > new Date(Date.now() + DAY).toISOString().slice(0, 10);
+}
+
+export function checkReviewDate(verification: Verification | undefined, path: string): ValidationIssue[] {
+  const reviewed = verification?.reviewed_on;
+  if (reviewed === undefined || !isFuture(reviewed)) return [];
+  return [issue("warning", `${path}/verification/reviewed_on`, `reviewed_on ${reviewed} is in the future.`)];
+}
+
+const PLACEHOLDER = new RegExp(
+  [
+    "\\bREPLACE\\b",
+    "\\bReplace (?:with|this)\\b",
+    "\\breplace-with-",
+    "\\(replace (?:with|or) ",
+    "^xxxx-",
+    "^Placeholder\\b",
+    "^Starter shape only\\b",
+    "^Example value-added tax$",
+    "^# Country pack template\\b",
+  ].join("|"),
+);
 
 /** Text left over from packs/_template. */
 export function checkPlaceholders(data: unknown, path = ""): ValidationIssue[] {
   if (typeof data === "string") {
-    if (!PLACEHOLDER.test(data)) return [];
-    return [issue("error", path, `Template text is still in place: "${data.slice(0, 60)}".`)];
+    const found = PLACEHOLDER.exec(data);
+    if (!found) return [];
+    const shown = data.slice(found.index, found.index + 60).split("\n", 1)[0] ?? "";
+    return [issue("error", path, `Template text is still in place: "${shown}".`)];
   }
   if (typeof data !== "object" || data === null) return [];
   return Object.entries(data).flatMap(([key, value]) => checkPlaceholders(value, `${path}/${key}`));
+}
+
+const NEEDS_RATE: readonly SemanticCode[] = [
+  "standard",
+  "reduced",
+  "super_reduced",
+  "luxury",
+  "withholding",
+  "final",
+];
+
+/** Entries that look unfinished. Not for the template, which has no real rate. */
+export function checkMissingRates(regime: Regime): ValidationIssue[] {
+  return regime.taxes.flatMap((tax, taxIndex) =>
+    tax.treatments.flatMap((treatment, treatmentIndex) =>
+      treatment.rates.flatMap((version, index) => {
+        const path = `/taxes/${taxIndex}/treatments/${treatmentIndex}/rates/${index}/rate`;
+        const { rate } = version;
+        const code = treatment.semantic_code;
+        if (rate.kind === "none" && NEEDS_RATE.includes(code)) {
+          return [issue("warning", `${path}/kind`, `${version.id} is ${code} but its kind is none. Give the rate.`)];
+        }
+        const status = (version.verification ?? treatment.verification)?.status;
+        const stated = rate.value ?? rate.statutory_value ?? rate.brackets?.[0]?.rate;
+        if (status === "structure_only" && stated !== undefined) {
+          return [issue("warning", path, `${version.id} is structure_only, which means no rate, but it has one.`)];
+        }
+        return [];
+      }),
+    ),
+  );
 }
 
 export function checkTreatmentNames(tax: Tax, path: string): ValidationIssue[] {
@@ -145,7 +211,31 @@ function checkBrackets(rate: Rate, brackets: readonly Bracket[], path: string): 
       );
     }
   }
+
+  const first = brackets[0];
+  const last = brackets[brackets.length - 1];
+  if (first?.over !== undefined && isPositive(first.over) && !first.notes) {
+    issues.push(
+      issue("warning", `${path}/brackets/0`, `The bands start at ${first.over}. Add the band below it, or explain in its notes.`),
+    );
+  }
+  if (last?.up_to !== undefined && !last.notes) {
+    issues.push(
+      issue(
+        "warning",
+        `${path}/brackets/${brackets.length - 1}`,
+        `No band covers the base above ${last.up_to}. Add it, or explain in the notes of the last band.`,
+      ),
+    );
+  }
   return issues;
+}
+
+/** Without value, the tax is statutory_value times base_formula, so the base must not hold the rate too. */
+function repeatsRate(formula: string, rate: string): boolean {
+  const asPercent = percent(rate).slice(0, -1).replace(".", "[.,]");
+  const asShare = rate.replace(/0+$/, "").replace(".", "[.,]");
+  return new RegExp(`(?<![\\d.,])(?:${asPercent}\\s?%|${asShare}0*(?![\\d%]))`).test(formula);
 }
 
 function checkRate(
@@ -168,6 +258,25 @@ function checkRate(
         fail(field, `Rate ${value} is above 1. Write 11% as 0.11.`);
       }
     }
+  }
+  const { value, statutory_value: statutory, base_formula: formula } = rate;
+  if (formula !== undefined && formula.trim() === "") fail("base_formula", "base_formula is blank.");
+  if (rate.kind === "specific" && !rate.unit?.trim()) {
+    fail("unit", "A specific rate needs unit: what the amount is charged on.");
+  }
+  if (statutory !== undefined && value !== undefined && formula === undefined && compareDecimals(statutory, value) !== 0) {
+    issues.push(
+      issue("warning", path, `value ${value} and statutory_value ${statutory} differ. Say in base_formula how the law gets from one to the other.`),
+    );
+  }
+  if (statutory !== undefined && value === undefined && formula !== undefined && isPositive(statutory) && repeatsRate(formula, statutory)) {
+    issues.push(
+      issue(
+        "warning",
+        `${path}/base_formula`,
+        `Without value, the tax is statutory_value times base_formula, but base_formula repeats the rate ${percent(statutory)}. Describe the base alone.`,
+      ),
+    );
   }
   if (rate.kind === "none" && (isPositive(rate.value) || isPositive(rate.statutory_value))) {
     fail("value", "A none rate cannot carry a positive value.");
@@ -277,6 +386,8 @@ export function checkTreatment(
       checkRate(treatment, version, `${path}/rates/${index}/rate`, schemaVersion),
     ),
     ...checkSequence(treatment, path),
+    ...checkReviewDate(treatment.verification, path),
+    ...treatment.rates.flatMap((version, index) => checkReviewDate(version.verification, `${path}/rates/${index}`)),
   ];
 }
 
@@ -397,10 +508,8 @@ function checkInstrument(
   if (verification.reviewed_on !== undefined && asOf > verification.reviewed_on) {
     fail(`status_as_of ${asOf} is later than verification.reviewed_on ${verification.reviewed_on}.`);
   }
-  // One day of slack, because the reviewer's calendar day can be ahead of UTC.
-  if (asOf > new Date(Date.now() + DAY).toISOString().slice(0, 10)) {
-    fail(`status_as_of ${asOf} is in the future.`);
-  }
+  if (isFuture(asOf)) fail(`status_as_of ${asOf} is in the future.`);
+  issues.push(...checkReviewDate(verification, path));
   if (
     (verification.status === "verified" || verification.status === "verified_starter") &&
     !instrument.source_url
