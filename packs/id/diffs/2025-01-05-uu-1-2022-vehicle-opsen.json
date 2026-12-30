@@ -12,7 +12,8 @@
       "instrument": "UU 1/2022",
       "url": "https://jdih.kemenkeu.go.id/download/770ecf1d-664b-48a1-88f4-8849b8ca7258/1TAHUN2022UU.pdf",
       "pinpoint": "Pasal 9-15, 73-74, 83",
-      "publisher": "Kementerian Keuangan"
+      "publisher": "Kementerian Keuangan",
+      "instrument_id": "uu-1-2022"
     },
     {
       "title": "Modul PDRD: Opsen Pajak Daerah (edisi revisi)",
@@ -43,10 +44,13 @@
           "daerah-bbnkb",
           "daerah-opsen-pkb",
           "daerah-opsen-bbnkb",
-          "daerah-opsen-mblb"
+          "daerah-opsen-mblb",
+          "daerah-pkb-renewable",
+          "daerah-bbnkb-renewable"
         ],
         "semantic_codes": [
-          "standard"
+          "standard",
+          "out_of_scope"
         ]
       },
       "migration_impact": {

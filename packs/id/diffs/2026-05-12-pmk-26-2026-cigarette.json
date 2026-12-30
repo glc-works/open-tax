@@ -1,0 +1,51 @@
+{
+  "$schema": "../../../schemas/policy-diff.schema.json",
+  "schema_version": "1.0.0",
+  "id": "2026-05-12-pmk-26-2026-cigarette",
+  "jurisdiction": "ID",
+  "pack_id": "id",
+  "title": "PMK 26/2026: scope of the cigarette tax",
+  "summary": "PMK 26/2026 states which tobacco products carry the regional cigarette tax. The 10% rate is unchanged.",
+  "legal_basis": [
+    {
+      "title": "PMK 26/2026",
+      "instrument": "PMK 26/2026",
+      "url": "https://jdih.kemenkeu.go.id/api/download/98c28feb-6288-4e06-84e4-b618d82f6f60/2026pmkeuangan026.pdf",
+      "pinpoint": "Pasal 2, 42 dan 43: objek, pengecualian, tarif 10%; berlaku 12 Mei 2026",
+      "publisher": "Kementerian Keuangan",
+      "instrument_id": "pmk-26-2026"
+    }
+  ],
+  "verification": {
+    "status": "verified_starter",
+    "reviewed_on": "2026-12-30",
+    "notes": "Read in the official instrument text through a text extraction of the PDF."
+  },
+  "changes": [
+    {
+      "id": "2026-05-12-pmk-26-2026-cigarette-coverage",
+      "effective_from": "2026-05-12",
+      "change_type": "clarification",
+      "summary": "PMK 26/2026 states which tobacco products carry the regional cigarette tax. The 10% rate is unchanged.",
+      "affected": {
+        "tax_ids": [
+          "pajak-daerah"
+        ],
+        "treatment_ids": [
+          "daerah-cigarette"
+        ],
+        "semantic_codes": [
+          "standard"
+        ]
+      },
+      "migration_impact": {
+        "severity": "low",
+        "summary": "Leave out shredded, molasses, snuff and chewing tobacco.",
+        "systems": [
+          "invoicing",
+          "filing"
+        ]
+      }
+    }
+  ]
+}

@@ -69,7 +69,7 @@ test("other final taxes carry the statutory rate and scope", () => {
 test("PPnBM programme values equal 15% of the reduced base", () => {
   const rows = resolveTaxAtDate(regime, { taxId: "ppnbm", date: "2026-01-01" })
     .filter((row) => row.treatmentId.startsWith("ppnbm-programme-"));
-  assert.equal(rows.length, 9);
+  assert.equal(rows.length, 10);
   for (const row of rows) {
     const [, whole = "0", part] = /15% x (\d+)(?: (\d\/\d))?%/.exec(row.rate.base_formula!)!;
     const third = part ? Number(part[0]) / Number(part[2]) : 0;
@@ -92,12 +92,13 @@ test("government-borne incentives end with 2026 and are not zero rates", () => {
 
 test("regional limits never pose as a rate", () => {
   const rows = resolveTaxAtDate(regime, { taxId: "pajak-daerah", date: "2026-01-01" });
-  assert.equal(rows.length, 23);
+  assert.equal(rows.length, 25);
   for (const row of rows) {
     const treatment = regime.taxes.find((tax) => tax.id === "pajak-daerah")!
       .treatments.find((item) => item.id === row.treatmentId)!;
     const ceiling = treatment.parameters?.find((item) => item.id === "ceiling-rate");
-    if (ceiling) assert.equal(row.rate.value, undefined, row.treatmentId);
+    if (row.semanticCode === "out_of_scope") assert.equal(row.rate.kind, "none", row.treatmentId);
+    else if (ceiling) assert.equal(row.rate.value, undefined, row.treatmentId);
     else assert.match(row.rate.notes!, /not a ceiling/, row.treatmentId);
   }
 });
